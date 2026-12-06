@@ -1,0 +1,3778 @@
+{
+  "version": "4.0.0",
+  "darkMode": true,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "dim_institution",
+        "schemaName": "public",
+        "x": 40,
+        "y": 72
+      },
+      {
+        "name": "fct_student_enrolment",
+        "schemaName": "public",
+        "x": 40,
+        "y": 1192
+      },
+      {
+        "name": "fct_student_load",
+        "schemaName": "public",
+        "x": 344,
+        "y": 688
+      },
+      {
+        "name": "fct_award_course_completion",
+        "schemaName": "public",
+        "x": 640,
+        "y": 688
+      },
+      {
+        "name": "fct_student_outcome_rate",
+        "schemaName": "public",
+        "x": 40,
+        "y": 688
+      },
+      {
+        "name": "fct_staff_fte",
+        "schemaName": "public",
+        "x": 1288,
+        "y": 72
+      },
+      {
+        "name": "fct_student_staff_ratio",
+        "schemaName": "public",
+        "x": 888,
+        "y": 72
+      },
+      {
+        "name": "fct_research_income",
+        "schemaName": "public",
+        "x": 456,
+        "y": 288
+      },
+      {
+        "name": "fct_research_block_grant",
+        "schemaName": "public",
+        "x": 456,
+        "y": 72
+      }
+    ],
+    "tableGroupCollapseStates": [
+      {
+        "name": "student",
+        "isCollapsed": false
+      },
+      {
+        "name": "staff",
+        "isCollapsed": false
+      },
+      {
+        "name": "shared",
+        "isCollapsed": false
+      },
+      {
+        "name": "research",
+        "isCollapsed": false
+      }
+    ],
+    "stickyNoteLayouts": [
+      {
+        "name": "note_1796253823760",
+        "x": 1464,
+        "y": 737,
+        "width": 192,
+        "height": 192
+      }
+    ],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_student_enrolment",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_student_load",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_award_course_completion",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_student_outcome_rate",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_staff_fte",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_student_staff_ratio",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_research_income",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "institution_code"
+        ],
+        "firstTableName": "dim_institution",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "institution_code"
+        ],
+        "secondTableName": "fct_research_block_grant",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      }
+    ],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
+  },
+  "views": {
+    "Student": {
+      "detailLevel": "All",
+      "relationshipMode": "All",
+      "tablePositions": [
+        {
+          "name": "dim_institution",
+          "schemaName": "ref",
+          "x": 1221.30126953125,
+          "y": 351
+        },
+        {
+          "name": "dim_year",
+          "schemaName": "ref",
+          "x": 1221.30126953125,
+          "y": 665
+        },
+        {
+          "name": "dim_state",
+          "schemaName": "ref",
+          "x": 1011.9004618467836,
+          "y": 395.9404502299674
+        },
+        {
+          "name": "dim_citizenship",
+          "schemaName": "ref",
+          "x": 351.59814453125,
+          "y": 403
+        },
+        {
+          "name": "dim_residence_status",
+          "schemaName": "ref",
+          "x": 600.83056640625,
+          "y": 404
+        },
+        {
+          "name": "dim_course_level",
+          "schemaName": "ref",
+          "x": 334.03662109375,
+          "y": 281
+        },
+        {
+          "name": "dim_field_of_education",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 281
+        },
+        {
+          "name": "dim_gender",
+          "schemaName": "ref",
+          "x": 1008.8154296875,
+          "y": 69
+        },
+        {
+          "name": "dim_liability_status",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 413
+        },
+        {
+          "name": "dim_help_type",
+          "schemaName": "ref",
+          "x": 351.04833984375,
+          "y": 159
+        },
+        {
+          "name": "dim_loan_type",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 69
+        },
+        {
+          "name": "dim_equity_group",
+          "schemaName": "ref",
+          "x": 606.3955078125,
+          "y": 159
+        },
+        {
+          "name": "dim_mode_of_attendance",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 159
+        },
+        {
+          "name": "dim_type_of_attendance",
+          "schemaName": "ref",
+          "x": 551.61962890625,
+          "y": 69
+        },
+        {
+          "name": "dim_special_course",
+          "schemaName": "ref",
+          "x": 278.9072265625,
+          "y": 69
+        },
+        {
+          "name": "fct_student_enrolment",
+          "schemaName": "mart",
+          "x": 1013.0751953125,
+          "y": 1341.5
+        },
+        {
+          "name": "fct_student_load",
+          "schemaName": "mart",
+          "x": 366.75244140625,
+          "y": 1341.5
+        },
+        {
+          "name": "fct_award_course_completion",
+          "schemaName": "mart",
+          "x": 660.69970703125,
+          "y": 1341.5
+        },
+        {
+          "name": "fct_student_residency",
+          "schemaName": "mart",
+          "x": 37,
+          "y": 995.5
+        },
+        {
+          "name": "fct_student_liability_status",
+          "schemaName": "mart",
+          "x": 350.14892578125,
+          "y": 995.5
+        },
+        {
+          "name": "fct_student_first_nations",
+          "schemaName": "mart",
+          "x": 1361.55517578125,
+          "y": 995.5
+        },
+        {
+          "name": "fct_student_help_assistance",
+          "schemaName": "mart",
+          "x": 684.966796875,
+          "y": 995.5
+        },
+        {
+          "name": "fct_help_amounts",
+          "schemaName": "mart",
+          "x": 1026.2529296875,
+          "y": 995.5
+        },
+        {
+          "name": "fct_student_outcome_rate",
+          "schemaName": "mart",
+          "x": 37,
+          "y": 1341.5
+        },
+        {
+          "name": "agg_institution_year",
+          "schemaName": "mart",
+          "x": 1516.46142578125,
+          "y": 465.5
+        },
+        {
+          "name": "dim_institution",
+          "schemaName": "public",
+          "x": 0,
+          "y": 50
+        },
+        {
+          "name": "dim_year",
+          "schemaName": "public",
+          "x": 384.47265625,
+          "y": 50
+        },
+        {
+          "name": "dim_state",
+          "schemaName": "public",
+          "x": 723.07080078125,
+          "y": 50
+        },
+        {
+          "name": "dim_gender",
+          "schemaName": "public",
+          "x": 1107.54345703125,
+          "y": 50
+        },
+        {
+          "name": "dim_citizenship",
+          "schemaName": "public",
+          "x": 1444.6923828125,
+          "y": 50
+        },
+        {
+          "name": "dim_residence_status",
+          "schemaName": "public",
+          "x": 0,
+          "y": 388
+        },
+        {
+          "name": "dim_course_level",
+          "schemaName": "public",
+          "x": 384.47265625,
+          "y": 164
+        },
+        {
+          "name": "dim_field_of_education",
+          "schemaName": "public",
+          "x": 723.07080078125,
+          "y": 164
+        },
+        {
+          "name": "dim_mode_of_attendance",
+          "schemaName": "public",
+          "x": 1107.54345703125,
+          "y": 196
+        },
+        {
+          "name": "dim_type_of_attendance",
+          "schemaName": "public",
+          "x": 1444.6923828125,
+          "y": 164
+        },
+        {
+          "name": "dim_special_course",
+          "schemaName": "public",
+          "x": 0,
+          "y": 534
+        },
+        {
+          "name": "dim_liability_status",
+          "schemaName": "public",
+          "x": 384.47265625,
+          "y": 310
+        },
+        {
+          "name": "dim_help_type",
+          "schemaName": "public",
+          "x": 723.07080078125,
+          "y": 310
+        },
+        {
+          "name": "dim_loan_type",
+          "schemaName": "public",
+          "x": 1107.54345703125,
+          "y": 310
+        },
+        {
+          "name": "dim_equity_group",
+          "schemaName": "public",
+          "x": 1444.6923828125,
+          "y": 278
+        },
+        {
+          "name": "fct_student_enrolment",
+          "schemaName": "public",
+          "x": 0,
+          "y": 648
+        },
+        {
+          "name": "fct_student_load",
+          "schemaName": "public",
+          "x": 384.47265625,
+          "y": 488
+        },
+        {
+          "name": "fct_award_course_completion",
+          "schemaName": "public",
+          "x": 723.07080078125,
+          "y": 456
+        },
+        {
+          "name": "fct_student_residency",
+          "schemaName": "public",
+          "x": 1107.54345703125,
+          "y": 424
+        },
+        {
+          "name": "fct_student_liability_status",
+          "schemaName": "public",
+          "x": 1444.6923828125,
+          "y": 424
+        },
+        {
+          "name": "fct_student_first_nations",
+          "schemaName": "public",
+          "x": 0,
+          "y": 1210
+        },
+        {
+          "name": "fct_student_help_assistance",
+          "schemaName": "public",
+          "x": 384.47265625,
+          "y": 954
+        },
+        {
+          "name": "fct_help_amounts",
+          "schemaName": "public",
+          "x": 723.07080078125,
+          "y": 986
+        },
+        {
+          "name": "fct_student_outcome_rate",
+          "schemaName": "public",
+          "x": 1107.54345703125,
+          "y": 698
+        },
+        {
+          "name": "agg_institution_year",
+          "schemaName": "public",
+          "x": 1444.6923828125,
+          "y": 698
+        }
+      ],
+      "tableGroupCollapseStates": [
+        {
+          "name": "student",
+          "isCollapsed": false
+        },
+        {
+          "name": "shared",
+          "isCollapsed": false
+        },
+        {
+          "name": "student_attributes",
+          "isCollapsed": false
+        }
+      ],
+      "stickyNoteLayouts": [],
+      "referencePaths": [
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "dim_institution",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "dim_residence_status",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "parent_liability_status"
+          ],
+          "secondTableName": "dim_liability_status",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_primary"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_secondary"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "mode_of_attendance"
+          ],
+          "firstTableName": "dim_mode_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "mode_of_attendance"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "type_of_attendance"
+          ],
+          "firstTableName": "dim_type_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "type_of_attendance"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "special_course"
+          ],
+          "firstTableName": "dim_special_course",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "special_course"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "liability_status"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_primary"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_secondary"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "mode_of_attendance"
+          ],
+          "firstTableName": "dim_mode_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "mode_of_attendance"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "type_of_attendance"
+          ],
+          "firstTableName": "dim_type_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "type_of_attendance"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "special_course"
+          ],
+          "firstTableName": "dim_special_course",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "special_course"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "residence_status"
+          ],
+          "firstTableName": "dim_residence_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "residence_status"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "liability_status"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "help_type"
+          ],
+          "firstTableName": "dim_help_type",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "help_type"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "loan_type"
+          ],
+          "firstTableName": "dim_loan_type",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "loan_type"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "equity_group"
+          ],
+          "firstTableName": "dim_equity_group",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "equity_group"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "dim_institution",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "dim_residence_status",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "parent_liability_status"
+          ],
+          "secondTableName": "dim_liability_status",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_primary"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_secondary"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "mode_of_attendance"
+          ],
+          "firstTableName": "dim_mode_of_attendance",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "mode_of_attendance"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "type_of_attendance"
+          ],
+          "firstTableName": "dim_type_of_attendance",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "type_of_attendance"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "special_course"
+          ],
+          "firstTableName": "dim_special_course",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "special_course"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "liability_status"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_primary"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_secondary"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "mode_of_attendance"
+          ],
+          "firstTableName": "dim_mode_of_attendance",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "mode_of_attendance"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "type_of_attendance"
+          ],
+          "firstTableName": "dim_type_of_attendance",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "type_of_attendance"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "special_course"
+          ],
+          "firstTableName": "dim_special_course",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "special_course"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "residence_status"
+          ],
+          "firstTableName": "dim_residence_status",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "residence_status"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "liability_status"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "help_type"
+          ],
+          "firstTableName": "dim_help_type",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "help_type"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "loan_type"
+          ],
+          "firstTableName": "dim_loan_type",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "loan_type"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "equity_group"
+          ],
+          "firstTableName": "dim_equity_group",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "equity_group"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "public",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "public",
+          "secondRelation": "*",
+          "checkPoints": []
+        }
+      ],
+      "elementPositions": [],
+      "groupCollapseStates": [],
+      "linkPaths": []
+    },
+    "Staff": {
+      "detailLevel": "All",
+      "relationshipMode": "All",
+      "tablePositions": [
+        {
+          "name": "dim_institution",
+          "schemaName": "ref",
+          "x": 249.48583984375,
+          "y": 1227
+        },
+        {
+          "name": "dim_year",
+          "schemaName": "ref",
+          "x": 249.48583984375,
+          "y": 1541
+        },
+        {
+          "name": "dim_state",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 1228.75
+        },
+        {
+          "name": "dim_gender",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 945
+        },
+        {
+          "name": "dim_staff_classification",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 191
+        },
+        {
+          "name": "dim_staff_function",
+          "schemaName": "ref",
+          "x": 309.693359375,
+          "y": 69
+        },
+        {
+          "name": "dim_organisational_unit",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 313
+        },
+        {
+          "name": "dim_work_contract",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 69
+        },
+        {
+          "name": "meta_source_table",
+          "schemaName": "ref",
+          "x": 308.62255859375,
+          "y": 945
+        },
+        {
+          "name": "fct_staff_fte",
+          "schemaName": "mart",
+          "x": 746.080078125,
+          "y": 415
+        },
+        {
+          "name": "fct_staff_fte_ou",
+          "schemaName": "mart",
+          "x": 746.080078125,
+          "y": 69
+        },
+        {
+          "name": "fct_student_staff_ratio",
+          "schemaName": "mart",
+          "x": 1035.03857421875,
+          "y": 69
+        },
+        {
+          "name": "agg_institution_year",
+          "schemaName": "mart",
+          "x": 544.64599609375,
+          "y": 1341.5
+        }
+      ],
+      "tableGroupCollapseStates": [
+        {
+          "name": "staff",
+          "isCollapsed": false
+        },
+        {
+          "name": "shared",
+          "isCollapsed": false
+        },
+        {
+          "name": "staff_attributes",
+          "isCollapsed": false
+        }
+      ],
+      "stickyNoteLayouts": [],
+      "referencePaths": [
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "dim_institution",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "current_duties_classification"
+          ],
+          "firstTableName": "dim_staff_classification",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "current_duties_classification"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "function"
+          ],
+          "firstTableName": "dim_staff_function",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "function"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "ou_subgroup"
+          ],
+          "firstTableName": "dim_organisational_unit",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "organisational_unit"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "work_contract"
+          ],
+          "firstTableName": "dim_work_contract",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "work_contract"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "ou_subgroup"
+          ],
+          "firstTableName": "dim_organisational_unit",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "ou_subgroup"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_staff_ratio",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_staff_ratio",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "source_table"
+          ],
+          "firstTableName": "meta_source_table",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "source_table"
+          ],
+          "secondTableName": "fct_student_staff_ratio",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        }
+      ],
+      "elementPositions": [],
+      "groupCollapseStates": [],
+      "linkPaths": []
+    },
+    "Research": {
+      "detailLevel": "All",
+      "relationshipMode": "All",
+      "tablePositions": [],
+      "tableGroupCollapseStates": [],
+      "stickyNoteLayouts": [],
+      "referencePaths": [],
+      "elementPositions": [],
+      "groupCollapseStates": [],
+      "linkPaths": []
+    },
+    "All user tables": {
+      "detailLevel": "All",
+      "relationshipMode": "All",
+      "tablePositions": [
+        {
+          "name": "dim_institution",
+          "schemaName": "ref",
+          "x": 488.48779296875,
+          "y": 881
+        },
+        {
+          "name": "dim_year",
+          "schemaName": "ref",
+          "x": 488.48779296875,
+          "y": 1195
+        },
+        {
+          "name": "dim_state",
+          "schemaName": "ref",
+          "x": 276.001953125,
+          "y": 882.75
+        },
+        {
+          "name": "dim_gender",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 881
+        },
+        {
+          "name": "dim_citizenship",
+          "schemaName": "ref",
+          "x": 1060.67822265625,
+          "y": 403
+        },
+        {
+          "name": "dim_residence_status",
+          "schemaName": "ref",
+          "x": 1309.91064453125,
+          "y": 404
+        },
+        {
+          "name": "dim_course_level",
+          "schemaName": "ref",
+          "x": 1043.11669921875,
+          "y": 281
+        },
+        {
+          "name": "dim_field_of_education",
+          "schemaName": "ref",
+          "x": 746.080078125,
+          "y": 281
+        },
+        {
+          "name": "dim_mode_of_attendance",
+          "schemaName": "ref",
+          "x": 746.080078125,
+          "y": 159
+        },
+        {
+          "name": "dim_type_of_attendance",
+          "schemaName": "ref",
+          "x": 1260.69970703125,
+          "y": 69
+        },
+        {
+          "name": "dim_special_course",
+          "schemaName": "ref",
+          "x": 987.9873046875,
+          "y": 69
+        },
+        {
+          "name": "dim_liability_status",
+          "schemaName": "ref",
+          "x": 746.080078125,
+          "y": 413
+        },
+        {
+          "name": "dim_help_type",
+          "schemaName": "ref",
+          "x": 1060.12841796875,
+          "y": 159
+        },
+        {
+          "name": "dim_loan_type",
+          "schemaName": "ref",
+          "x": 746.080078125,
+          "y": 69
+        },
+        {
+          "name": "dim_equity_group",
+          "schemaName": "ref",
+          "x": 1315.4755859375,
+          "y": 159
+        },
+        {
+          "name": "dim_staff_classification",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 191
+        },
+        {
+          "name": "dim_staff_function",
+          "schemaName": "ref",
+          "x": 309.693359375,
+          "y": 69
+        },
+        {
+          "name": "dim_organisational_unit",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 313
+        },
+        {
+          "name": "dim_work_contract",
+          "schemaName": "ref",
+          "x": 37,
+          "y": 69
+        },
+        {
+          "name": "fct_student_enrolment",
+          "schemaName": "mart",
+          "x": 1228.197265625,
+          "y": 1669
+        },
+        {
+          "name": "fct_student_load",
+          "schemaName": "mart",
+          "x": 1882.4990234375,
+          "y": 1163
+        },
+        {
+          "name": "fct_award_course_completion",
+          "schemaName": "mart",
+          "x": 2190.9462890625,
+          "y": 1163
+        },
+        {
+          "name": "fct_student_residency",
+          "schemaName": "mart",
+          "x": 1228.197265625,
+          "y": 881
+        },
+        {
+          "name": "fct_student_liability_status",
+          "schemaName": "mart",
+          "x": 1541.34619140625,
+          "y": 881
+        },
+        {
+          "name": "fct_student_first_nations",
+          "schemaName": "mart",
+          "x": 1228.197265625,
+          "y": 1163
+        },
+        {
+          "name": "fct_student_help_assistance",
+          "schemaName": "mart",
+          "x": 1876.1640625,
+          "y": 881
+        },
+        {
+          "name": "fct_help_amounts",
+          "schemaName": "mart",
+          "x": 2217.4501953125,
+          "y": 881
+        },
+        {
+          "name": "fct_student_outcome_rate",
+          "schemaName": "mart",
+          "x": 1552.74658203125,
+          "y": 1163
+        },
+        {
+          "name": "fct_staff_fte",
+          "schemaName": "mart",
+          "x": 1717.8955078125,
+          "y": 383
+        },
+        {
+          "name": "fct_staff_fte_ou",
+          "schemaName": "mart",
+          "x": 1717.8955078125,
+          "y": 69
+        },
+        {
+          "name": "fct_student_staff_ratio",
+          "schemaName": "mart",
+          "x": 2021.35400390625,
+          "y": 69
+        },
+        {
+          "name": "agg_institution_year",
+          "schemaName": "mart",
+          "x": 783.64794921875,
+          "y": 995.5
+        }
+      ],
+      "tableGroupCollapseStates": [
+        {
+          "name": "student",
+          "isCollapsed": false
+        },
+        {
+          "name": "staff",
+          "isCollapsed": false
+        },
+        {
+          "name": "shared",
+          "isCollapsed": false
+        },
+        {
+          "name": "student_attributes",
+          "isCollapsed": false
+        },
+        {
+          "name": "staff_attributes",
+          "isCollapsed": false
+        }
+      ],
+      "stickyNoteLayouts": [],
+      "referencePaths": [
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "dim_institution",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "dim_residence_status",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "parent_liability_status"
+          ],
+          "secondTableName": "dim_liability_status",
+          "secondSchemaName": "ref",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_primary"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_secondary"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "mode_of_attendance"
+          ],
+          "firstTableName": "dim_mode_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "mode_of_attendance"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "type_of_attendance"
+          ],
+          "firstTableName": "dim_type_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "type_of_attendance"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "special_course"
+          ],
+          "firstTableName": "dim_special_course",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "special_course"
+          ],
+          "secondTableName": "fct_student_enrolment",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "liability_status"
+          ],
+          "secondTableName": "fct_student_load",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "state"
+          ],
+          "firstTableName": "dim_state",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "state"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "citizenship"
+          ],
+          "firstTableName": "dim_citizenship",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "citizenship"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "detailed_course_level"
+          ],
+          "firstTableName": "dim_course_level",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "detailed_course_level"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_primary"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "field_of_education"
+          ],
+          "firstTableName": "dim_field_of_education",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "field_of_education_secondary"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "mode_of_attendance"
+          ],
+          "firstTableName": "dim_mode_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "mode_of_attendance"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "type_of_attendance"
+          ],
+          "firstTableName": "dim_type_of_attendance",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "type_of_attendance"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "special_course"
+          ],
+          "firstTableName": "dim_special_course",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "special_course"
+          ],
+          "secondTableName": "fct_award_course_completion",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "residence_status"
+          ],
+          "firstTableName": "dim_residence_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "residence_status"
+          ],
+          "secondTableName": "fct_student_residency",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "liability_status"
+          ],
+          "firstTableName": "dim_liability_status",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "liability_status"
+          ],
+          "secondTableName": "fct_student_liability_status",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_first_nations",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "help_type"
+          ],
+          "firstTableName": "dim_help_type",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "help_type"
+          ],
+          "secondTableName": "fct_student_help_assistance",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "loan_type"
+          ],
+          "firstTableName": "dim_loan_type",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "loan_type"
+          ],
+          "secondTableName": "fct_help_amounts",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "equity_group"
+          ],
+          "firstTableName": "dim_equity_group",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "equity_group"
+          ],
+          "secondTableName": "fct_student_outcome_rate",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "current_duties_classification"
+          ],
+          "firstTableName": "dim_staff_classification",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "current_duties_classification"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "function"
+          ],
+          "firstTableName": "dim_staff_function",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "function"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "gender"
+          ],
+          "firstTableName": "dim_gender",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "gender"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "ou_subgroup"
+          ],
+          "firstTableName": "dim_organisational_unit",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "organisational_unit"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "work_contract"
+          ],
+          "firstTableName": "dim_work_contract",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "work_contract"
+          ],
+          "secondTableName": "fct_staff_fte",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "ou_subgroup"
+          ],
+          "firstTableName": "dim_organisational_unit",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "ou_subgroup"
+          ],
+          "secondTableName": "fct_staff_fte_ou",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "fct_student_staff_ratio",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "fct_student_staff_ratio",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "institution_code"
+          ],
+          "firstTableName": "dim_institution",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "institution_code"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        },
+        {
+          "firstFieldNames": [
+            "year"
+          ],
+          "firstTableName": "dim_year",
+          "firstSchemaName": "ref",
+          "firstRelation": "1",
+          "secondFieldNames": [
+            "year"
+          ],
+          "secondTableName": "agg_institution_year",
+          "secondSchemaName": "mart",
+          "secondRelation": "*",
+          "checkPoints": []
+        }
+      ],
+      "elementPositions": [],
+      "groupCollapseStates": [],
+      "linkPaths": []
+    },
+    "Everything (for developers)": {
+      "detailLevel": "All",
+      "relationshipMode": "All",
+      "tablePositions": [],
+      "tableGroupCollapseStates": [],
+      "stickyNoteLayouts": [],
+      "referencePaths": [],
+      "elementPositions": [],
+      "groupCollapseStates": [],
+      "linkPaths": []
+    }
+  }
+}

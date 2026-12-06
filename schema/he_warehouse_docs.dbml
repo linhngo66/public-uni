@@ -1,0 +1,856 @@
+// Australian Higher Education Statistics Warehouse
+// Tables: fct_ = facts you query | agg_ = pre-built totals | dim_ = lookup lists | map_ = background mappings
+
+Project "he_statistics_warehouse" {
+  database_type: 'DuckDB / Parquet'
+  note: '''
+    # Australian Higher Education Statistics Warehouse
+    
+    Clean, ready-to-analyse statistics on students, staff and research funding at Australian universities 
+    (Table A providers, 2015-2025; research funding from 1992). 
+    Every table has one row per combination of its columns and the same two keys: `institution_code` and `year`.
+    
+    ## Where to start
+    | If you want to know… | Use |
+    |---|---|
+    | How many students a university has, and who they are | `fct_student_enrolment` |
+    | Teaching volume (EFTSL) by discipline or funding type | `fct_student_load` |
+    | How many students finish a course | `fct_award_course_completion` |
+    | Attrition, retention, success and equity rates | `fct_student_outcome_rate` |
+    | Share of students who finish within 4, 6 or 9 years | `fct_student_completion_rate` |
+    | Staff numbers and FTE | `fct_staff_fte` |
+    | Student-staff ratio |`fct_student_staff_ratio`|
+    | Research income, e.g. from the ARC | `fct_research_income` |
+    | Research block grants (RTP, RSP) | `fct_research_block_grant` |
+    | University names, codes and states | `dim_institution` |
+    
+    The **Default** diagram view shows these tables. Browse the rest by group: **Student**, **Staff**, **Research**, **Shared**, and the attribute lookup lists.
+    
+    ## Table types
+    | Type | What it means | Rule |
+    |---|---|---|
+    | Detailed | Most detailed level published | Filter and sum freely |
+    | Summary | One fixed breakdown | Use as is; totals may differ slightly from detailed tables |
+    | Rates | Percentages and ratios | Never sum or average; recalculate from counts |
+    | Reference | Lookup lists | Join for labels and roll-up levels |
+    
+    ## Before you analyse
+    - **Small differences in totals:** detailed student counts are slightly adjusted by the Department to protect privacy, so their sums can differ a little from summary tables.
+    - **2025 staff:** casual staff are published a year late, so 2025 staff totals exclude them.
+    - **Mergers:** each university keeps its own code across years; `map_institution_lineage` shows which universities merged.
+    - **Research funding:** amounts are in dollars as reported or allocated, not adjusted for inflation. The research files also cover some providers outside Table A; filter on `dim_institution.provider_table` for Table A only.
+      
+    ## Get access to the data
+    
+  '''
+}
+
+
+
+//////////////////////////////////////////////////////////////////
+// SHARED LOOKUPS
+//////////////////////////////////////////////////////////////////
+
+Table dim_institution [headercolor: #374151] {
+  institution_code varchar [pk, note: 'Short code for the university, e.g. UMELB. Same code in every table and year.']
+  institution_name varchar [not null, note: 'Official university name, standardised across years.']
+  short_name varchar [note: 'Common short name, e.g. UniMelb.']
+  state varchar [note: 'State or territory of the main campus.']
+  provider_table varchar [note: 'A, B or other: the list the university belongs to under the Higher Education Support Act.']
+  hep_provider_code varchar [note: 'Department of Education provider code, e.g. 3030. Used to match the research files.']
+  university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Today\'s network, applied to all years.']
+  active_from integer [note: 'First year the university appears under this code. Empty if before the data starts.']
+  active_to integer [note: 'Last year the university appears under this code. Empty if still operating.']
+
+  Note: '''
+  **Universities.** One row per university, including ones that have since merged.
+  Use it to add state, Table A/B or university network to any table, or to list universities.
+  '''
+}
+
+Table dim_year [headercolor: #374151] {
+  year integer [pk, note: 'Calendar year, 1992-2026.']
+
+  Note: '''
+  **Years** covered by the warehouse. In `fct_student_completion_rate`, the year is `cohort_start_year`: the year the students started, not the year the rate was published.
+  '''
+}
+
+Table dim_gender [headercolor: #374151] {
+  gender varchar [pk, note: 'Male, Female, or Indeterminate/Intersex/Unspecified (reported from 2020).']
+  label_history varchar [note: 'How this category was labelled in earlier years.']
+
+  Note: '**Gender categories** used in student and staff tables. The third category only exists from 2020.'
+}
+
+//////////////////////////////////////////////////////////////////
+// STUDENT LOOKUPS
+//////////////////////////////////////////////////////////////////
+
+Table dim_citizenship [headercolor: #5FA8A8] {
+  citizenship varchar [pk, note: 'Domestic or Overseas.']
+
+  Note: '**Citizenship.** Domestic includes Australian and New Zealand citizens and permanent residents; Overseas means international students.'
+}
+
+Table dim_residence_status [headercolor: #5FA8A8] {
+  residence_status varchar [pk, note: 'Detailed status, e.g. Australian Citizen, New Zealand Citizen, Permanent Resident, Permanent Humanitarian Visa, Overseas.']
+  citizenship varchar [not null, ref: > dim_citizenship.citizenship, note: 'Domestic or Overseas']
+
+  Note: '**Detailed residence status**, with its Domestic/Overseas group. Use it to roll `fct_student_residency` up to citizenship.'
+}
+
+Table dim_course_level [headercolor: #5FA8A8] {
+  detailed_course_level varchar [pk, note: 'Detailed level, e.g. Bachelor Pass, Master by Coursework, Doctorate by Research.']
+  broad_course_level varchar [not null, note: 'Broad level: Postgraduate, Undergraduate, Enabling or Non-award.']
+
+  Note: '**Course levels**, detailed and broad.'
+}
+
+Table dim_field_of_education [headercolor: #5FA8A8] {
+  field_of_education varchar [pk, note: 'Broad field of education, e.g. Health, Information Technology, Society and Culture.']
+  asced_code varchar [note: 'Two-digit code from the Australian Standard Classification of Education (ASCED).']
+
+  Note: '**Fields of education** (ASCED broad fields).'
+}
+
+Table dim_mode_of_attendance [headercolor: #5FA8A8] {
+  mode_of_attendance varchar [pk, note: 'How students study, e.g. Internal (on campus), External (online/distance), Multi-modal.']
+
+  Note: '**Mode of attendance.**'
+}
+
+Table dim_type_of_attendance [headercolor: #5FA8A8] {
+  type_of_attendance varchar [pk, note: 'Full-time or Part-time.']
+
+  Note: '**Type of attendance.**'
+}
+
+Table dim_special_course [headercolor: #5FA8A8] {
+  special_course varchar [pk, note: 'Special course type, e.g. Enabling, Non-award, or Neither.']
+
+  Note: '**Special course type**, used to separate enabling and non-award study from award courses.'
+}
+
+Table dim_liability_status [headercolor: #5FA8A8] {
+  liability_status varchar [pk, note: 'Funding arrangement for the student, e.g. Commonwealth supported, Domestic fee-paying, International fee-paying.']
+  level varchar [not null, note: 'detailed or broad.']
+  parent_liability_status varchar [ref: > dim_liability_status.liability_status, note: 'Broad status a detailed status rolls up to. Empty for broad statuses.']
+
+  Note: '''
+  **Liability status**: how a student's place is funded. Detailed statuses (in `fct_student_liability_status`) roll up to the broad statuses used in `fct_student_load`.
+  '''
+}
+
+Table dim_help_type [headercolor: #5FA8A8] {
+  help_type varchar [pk, note: 'HECS-HELP, FEE-HELP, SA-HELP, OS-HELP, STARTUP-HELP, or FEE-FREE Uni Ready.']
+  is_loan_scheme boolean [note: 'TRUE for HELP loans; FALSE for FEE-FREE Uni Ready, which is a fee-free program, not a loan.']
+
+  Note: '**HELP assistance types.** Filter on `is_loan_scheme` to count loan recipients only.'
+}
+
+Table dim_loan_type [headercolor: #5FA8A8] {
+  loan_type varchar [pk, note: 'CPS (Commonwealth supported place) or Domestic fee-paying.']
+
+  Note: '**Loan types** used in `fct_help_amounts`.'
+}
+
+Table dim_equity_group [headercolor: #5FA8A8] {
+  equity_group varchar [pk, note: 'Low SES, Regional, Remote, First Nations, Disability, Non-English speaking background, Women in non-traditional areas, or All domestic students.']
+  definition varchar [note: 'How the group is defined, e.g. Low SES uses the latest SEIFA index.']
+
+  Note: '**Equity groups** used in outcome rates.'
+}
+
+//////////////////////////////////////////////////////////////////
+// STAFF LOOKUPS
+//////////////////////////////////////////////////////////////////
+
+Table dim_staff_classification [headercolor: #E2A36B] {
+  current_duties_classification varchar [pk, note: 'Job level, e.g. Lecturer (Level B), Above Senior Lecturer, HEW Level 5.']
+  is_academic_classification boolean [not null, note: 'TRUE for academic levels; FALSE for professional (HEW and other) levels.']
+
+  Note: '**Staff classifications.** Use `is_academic_classification` to separate academic from professional staff.'
+}
+
+Table dim_staff_function [headercolor: #E2A36B] {
+  function varchar [pk, note: 'Teaching only, Research only, Teaching and research, or Other function.']
+  is_teaching_function boolean [not null, note: 'TRUE for Teaching only and Teaching and research.']
+
+  Note: '**Staff functions**: the main type of work a staff member does.'
+}
+
+Table dim_organisational_unit [headercolor: #E2A36B] {
+  ou_subgroup varchar [pk, note: 'Detailed unit group, e.g. an academic discipline group, Student Services, Institution Overhead Services, or Cooperative Research Centres.']
+  ou varchar [not null, note: 'Broad unit: Academic Organisational Unit, Non-Academic Organisational Unit, or Cooperative Research Centre.']
+  is_academic_ou boolean [not null, note: 'TRUE for academic (teaching and research) units.']
+
+  Note: '**Organisational units**, detailed and broad.'
+}
+
+Table dim_work_contract [headercolor: #E2A36B] {
+  work_contract varchar [pk, note: 'Full-time, Fractional full-time, or Actual casual.']
+  is_casual boolean [not null, note: 'TRUE for casual staff.']
+
+  Note: '**Work contract types.**'
+}
+
+//////////////////////////////////////////////////////////////////
+// STUDENT: DETAILED
+//////////////////////////////////////////////////////////////////
+
+Table fct_student_enrolment [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
+  state varchar [note: 'State or territory.']
+  citizenship varchar [ref: > dim_citizenship.citizenship, note: 'Domestic or Overseas.']
+  commencing varchar [note: 'Commencing (first year in the course) or Continuing.']
+  detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
+  broad_course_level varchar [note: 'Postgraduate, Undergraduate, Enabling or Non-award.']
+  field_of_education_primary varchar [ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
+  field_of_education_secondary varchar [ref: > dim_field_of_education.field_of_education, note: 'Second field for combined (double) degrees; empty otherwise.']
+  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
+  mode_of_attendance varchar [ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
+  type_of_attendance varchar [ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
+  special_course varchar [ref: > dim_special_course.special_course, note: 'Enabling, Non-award or Neither.']
+  student_enrolment integer [note: 'Number of students enrolled (headcount).']
+
+  Note: '''
+  **Student enrolments.** Detailed — filter and sum freely.
+  One row per university, year and combination of student characteristics.
+  - Example: overseas commencing students by university = filter `citizenship = 'Overseas'`, `commencing = 'Commencing'`, then sum `student_enrolment` by `institution_name`, `year`.
+  - Counts are slightly adjusted for privacy, so totals can differ a little from summary tables.
+  - To count students by field, use `field_of_education_primary` only, or double-degree students are counted twice.
+  '''
+}
+
+Table fct_student_load [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
+  state varchar [note: 'State or territory.']
+  citizenship varchar [ref: > dim_citizenship.citizenship, note: 'Domestic or Overseas.']
+  commencing varchar [note: 'Commencing or Continuing.']
+  detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
+  broad_course_level varchar [note: 'Postgraduate, Undergraduate, Enabling or Non-award.']
+  discipline varchar [note: 'Discipline (field of study) of the units taught.']
+  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
+  liability_status varchar [ref: > dim_liability_status.liability_status, note: 'Broad funding arrangement, e.g. Commonwealth supported, Domestic fee-paying, International fee-paying.']
+  student_load decimal(12, 4) [note: 'Equivalent full-time student load (EFTSL). 1.0 = one student studying full-time for a year.']
+
+  Note: '''
+  **Student load (EFTSL).** Detailed — filter and sum freely.
+  Measures teaching volume rather than headcount: two part-time students may add up to one EFTSL. Used for funding and student–staff ratios.
+  - Example: EFTSL by discipline = sum `student_load` by `discipline`, `year`.
+  - Values are slightly adjusted for privacy.
+  '''
+}
+
+Table fct_award_course_completion [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Year of completion, 2016-2025.']
+  state varchar [note: 'State or territory.']
+  citizenship varchar [ref: > dim_citizenship.citizenship, note: 'Domestic or Overseas.']
+  detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
+  broad_course_level varchar [note: 'Postgraduate or Undergraduate.']
+  field_of_education_primary varchar [ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
+  field_of_education_secondary varchar [ref: > dim_field_of_education.field_of_education, note: 'Second field for combined degrees; empty otherwise.']
+  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
+  mode_of_attendance varchar [ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
+  type_of_attendance varchar [ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
+  special_course varchar [ref: > dim_special_course.special_course, note: 'Special course type.']
+  award_course_completion integer [note: 'Number of students who completed an award course (graduates).']
+
+  Note: '''
+  **Award course completions** (graduates). Detailed — filter and sum freely.
+  - Example: IT graduates by university = filter `field_of_education_primary = 'Information Technology'`, sum by `institution_name`, `year`.
+  - Counts are slightly adjusted for privacy.
+  '''
+}
+
+//////////////////////////////////////////////////////////////////
+// STUDENT: SUMMARY
+//////////////////////////////////////////////////////////////////
+
+Table fct_student_residency [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
+  residence_status varchar [not null, ref: > dim_residence_status.residence_status, note: 'Detailed residence status.']
+  enrolment_commencing integer [note: 'Commencing students.']
+  enrolment_all integer [note: 'All students, including commencing. Do not add to enrolment_commencing.']
+
+  Note: '''
+  **Enrolments by detailed residence status** (e.g. New Zealand citizens, permanent residents). Summary.
+  Use when citizenship (Domestic/Overseas) is not detailed enough.
+  '''
+}
+
+Table fct_student_liability_status [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
+  liability_status varchar [not null, ref: > dim_liability_status.liability_status, note: 'Detailed funding arrangement.']
+  student_load decimal(12, 4) [note: 'Student load (EFTSL).']
+  student_enrolment integer [note: 'Number of students (headcount).']
+
+  Note: '''
+  **Students by detailed funding arrangement** (liability status). Summary.
+  More detail on funding than `fct_student_load`, but no other breakdowns.
+  '''
+}
+
+Table fct_student_first_nations [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
+  enrolment_commencing integer [note: 'Commencing First Nations students.']
+  enrolment_all integer [note: 'All First Nations students, including commencing.']
+  load_commencing decimal(12, 4) [note: 'EFTSL of commencing First Nations students.']
+  load_all decimal(12, 4) [note: 'EFTSL of all First Nations students.']
+  award_course_completion integer [note: 'First Nations students who completed an award course.']
+
+  Note: '''
+  **First Nations students**: enrolments, load and completions. Summary, one row per university and year.
+  Do not add commencing and all columns together; "all" already includes commencing.
+  '''
+}
+
+Table fct_student_help_assistance [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
+  help_type varchar [not null, ref: > dim_help_type.help_type, note: 'HELP scheme, or FEE-FREE Uni Ready (2025 only).']
+  student_enrolment integer [note: 'Students receiving this type of HELP. For FEE-FREE Uni Ready: all students in the program.']
+  student_load decimal(12, 4) [note: 'Student load (EFTSL). FEE-FREE Uni Ready only; empty for HELP loans.']
+
+  Note: '''
+  **Students receiving HELP assistance**, by scheme. Summary.
+  - A student can use more than one scheme, so don't add schemes together to count students.
+  - FEE-FREE Uni Ready is a program, not a loan: filter it out (`dim_help_type.is_loan_scheme`) when counting loan recipients.
+  '''
+}
+
+Table fct_help_amounts [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
+  loan_type varchar [not null, ref: > dim_loan_type.loan_type, note: 'CPS or Domestic fee-paying.']
+  amount_charged decimal(14, 2) [note: 'Total student contributions and fees charged, AUD.']
+  amount_paid_upfront decimal(14, 2) [note: 'Amount students paid up-front, AUD.']
+  debt_amount decimal(14, 2) [note: 'Amount deferred as HELP debt, AUD.']
+
+  Note: '''
+  **HELP amounts in dollars**: charged, paid up-front and taken as debt. Summary.
+  - Example: share paid up-front = `amount_paid_upfront / amount_charged`.
+  '''
+}
+
+//////////////////////////////////////////////////////////////////
+// STUDENT: RATES
+//////////////////////////////////////////////////////////////////
+
+Table fct_student_outcome_rate [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2011 - 2024']
+  population varchar [not null, note: 'Student population groups: Domestic/Overseas/All commencing bachelor, Domestic undergraduate, Total domestic']
+  equity_group varchar [ref: > dim_equity_group.equity_group]
+  metric varchar [not null, note: 'attrition, retention, success, access or participation. See the table note for definitions.']
+  unit varchar [not null, note: 'percent or ratio.']
+  value decimal(10, 4) [note: 'The rate or ratio. Check unit.']
+
+  Note: '''
+  **Student outcome rates**: how students progress and how equity groups are represented. Rates — **never sum or average**.
+  One row per university, year, population, equity group and metric.
+
+  | metric | What it measures |
+  |---|---|
+  | attrition | Of the students who started a course in `year`, the % who neither completed nor returned in `year` + 1 |
+  | retention | Of the students who started a course in `year`, the % who returned in `year` + 1 (or completed) |
+  | success | Of all the units students attempted in `year` (in EFTSL), the % they passed. Withdrawals and fails are counted as not passed. |
+  | access | Commencing domestic students from the equity group as a % of all commencing domestic students in `year`. |
+  | participation | All domestic students from the equity group as a % of all domestic students in `year`. |
+
+  - Always filter on `metric` and `population` first; different metrics sit in the same `value` column.
+  - Rates with unit = ratio compare an equity group with everyone else: the group's rate divided by the rate for all students. 1.0 means the same as everyone else; below 1.0 means under-represented (access, participation) or worse outcomes (success, retention).
+  - Source: Section 15 (2025); Section 16.1 - 16. 3, 16.8 - 16.10 (2025)
+  '''
+}
+
+Table fct_student_completion_rate [headercolor: #0B5E5E] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University the students started at.']
+  institution_name varchar [not null, note: 'University name.']
+  cohort_start_year integer [not null, ref: > dim_year.year, note: 'Year the students started their course']
+  cohort_end_year integer [not null, ref: > dim_year.year, note: 'Last year of the observation window. Students are counted if having completed the degree up to and including this year.']
+  population varchar [not null, note: 'Student population groups: Domestic undergraduate, Commencing domestic bachelor']
+  equity_group varchar [ref: > dim_equity_group.equity_group]
+  completion_window integer [not null, note: 'How long the cohort was followed: 4,6,9']
+  pct_completed decimal(10, 4) [note: 'Completed in any year: % of the cohort who had completed a course by cohort_end_year. This is the completion rate.']
+  pct_never_returned decimal(10, 4) [note: 'Never came back after the first year: % of the cohort who studied only in cohort_start_year and did not enrol again.']
+  pct_reenrolled_dropped_out decimal(10, 4) [note: 'Re-enrolled, but dropped out: % who came back after the first year but had left without completing by cohort_end_year.']
+  pct_still_enrolled decimal(10, 4) [note: 'Still enrolled at the end of the period: % who had not completed but were still studying in cohort_end_year.']
+
+  Note: '''
+  **Student completion rates**: follows the students who started a bachelor course in `cohort_start_year` to `cohort_end_year` (four, six or nine years) and shows where each of them ended up. Rates — **never sum or average across rows**.
+  One row per university, cohort start year, population, equity group and completion window.
+  - Each student falls into exactly one of the four outcomes, so within a row the four `pct_` columns add up to 100%.
+  - `pct_completed` is the headline completion rate. `pct_never_returned` + `pct_reenrolled_dropped_out` is the share who left without completing.
+  - The cohort is fixed when the students start, so the rates describe students who started years earlier. A nine-year window needs nine years of follow-up, so recent cohorts only have the shorter windows.
+  - Longer windows move students from "still enrolled" to "completed" or "dropped out", so compare universities within one `completion_window`.
+  '''
+}
+
+//////////////////////////////////////////////////////////////////
+// STAFF
+//////////////////////////////////////////////////////////////////
+
+Table fct_staff_fte [headercolor: #C2650A] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2017-2025.']
+  current_duties_classification varchar [ref: > dim_staff_classification.current_duties_classification, note: 'Job level.']
+  function varchar [ref: > dim_staff_function.function, note: 'Teaching only, Research only, Teaching and research, or Other.']
+  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
+  organisational_unit varchar [ref: > dim_organisational_unit.ou_subgroup, note: 'Part of the university the staff member works in.']
+  work_contract varchar [ref: > dim_work_contract.work_contract, note: 'Full-time, Fractional full-time or Actual casual.']
+  staff_count integer [note: 'Number of staff (headcount).']
+  staff_fte decimal(12, 4) [note: 'Full-time equivalent. 1.0 = one person working full-time.']
+
+  Note: '''
+  **Staff numbers and FTE.** Detailed — filter and sum freely.
+  - Example: academic FTE = join `dim_staff_classification`, filter `is_academic_classification = TRUE`, sum `staff_fte`.
+  - **2025:** casual staff are not yet published, so 2025 totals are lower than earlier years and not directly comparable.
+  '''
+}
+
+Table fct_staff_fte_ou [headercolor: #C2650A] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
+  ou varchar [not null, note: 'Broad unit: Academic, Non-Academic, or Cooperative Research Centre.']
+  ou_subgroup varchar [not null, ref: > dim_organisational_unit.ou_subgroup, note: 'Detailed unit group.']
+  fte_all decimal(12, 4) [note: 'FTE of all staff. Empty for 2025.']
+  fte_casual decimal(12, 4) [note: 'FTE of casual staff. Empty for 2025 (published a year late).']
+
+  Note: '''
+  **Staff FTE by organisational unit.** Summary.
+  Shows where staff work: academic discipline groups, student services, overheads and research centres. Excludes TAFE and independent operations.
+  '''
+}
+
+Table fct_student_staff_ratio [headercolor: #C2650A] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2024.']
+  eftsl_onshore decimal(12, 4) [note: 'Student load (EFTSL) of onshore students.']
+  fte_academic decimal(12, 4) [note: 'Academic staff FTE.']
+  fte_professional decimal(12, 4) [note: 'Professional staff FTE.']
+  student_staff_ratio_academic decimal(8, 2) [note: 'Onshore EFTSL per academic FTE.']
+  student_staff_ratio_professional decimal(8, 2) [note: 'Onshore EFTSL per professional FTE.']
+
+  Note: '''
+  **Student–staff ratios**, with the counts behind them. Rates — **never average across universities**.
+  - Example: sector ratio = `sum(eftsl_onshore) / sum(fte_academic)`, not the average of the ratios.
+  '''
+}
+
+//////////////////////////////////////////////////////////////////
+// RESEARCH FUNDING
+//////////////////////////////////////////////////////////////////
+
+Table fct_research_income [headercolor: #6B4FA0] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Year the income was received, 1992-2024.']
+  category_code integer [not null, ref: > dim_research_income_category.category_code, note: 'Main income category, 1-4.']
+  subcategory_code varchar [not null, ref: > dim_research_income_subcategory.subcategory_code, note: 'Detailed income source, e.g. C1_ARC.']
+  subcategory_name varchar [not null, note: 'Name of the income source, e.g. Commonwealth Australian Research Council.']
+  amount_aud decimal(16, 2) [not null, note: 'Research income, AUD. Can be negative.']
+
+  indexes {
+    (institution_code, year, subcategory_code) [pk]
+  }
+
+  Note: '''
+  **Research income** by source. Detailed — filter and sum freely.
+  One row per university, year and income sub-category; sub-categories not collected in a year have no row.
+  - Example: ARC income over time = filter `subcategory_code = 'C1_ARC'`, sum `amount_aud` by `institution_name`, `year`.
+  - Sub-categories changed in 2017: compare across 2017 by category or `dim_research_income_subcategory.comparable_group`.
+  - 2017 Category 4 (CRC) covers 18 months.
+  - Negative amounts are genuine adjustments; keep them when summing.
+  '''
+}
+
+Records fct_research_income(institution_code, institution_name, year, category_code, subcategory_code, subcategory_name, amount_aud) {
+  'ACU', 'Australian Catholic University', 2024, 1, 'C1_NHMRC', 'Commonwealth National Health and Medical Research Council', 974404
+  'ACU', 'Australian Catholic University', 2024, 1, 'C1_ARC', 'Commonwealth Australian Research Council', 3445763
+  'ACU', 'Australian Catholic University', 2024, 1, 'C1_MRFF', 'Medical Research Future Fund', 70993
+  'ACU', 'Australian Catholic University', 2024, 2, 'C2_CWLTH_OWN', 'Commonwealth (own purpose)', 231183
+  'JCU', 'James Cook University', 2024, 3, 'C3_INTL_FORPROFIT', 'International for-profit organisations', -655303
+}
+
+Table fct_research_block_grant [headercolor: #6B4FA0] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Year the funding is allocated for, 2001-2026.']
+  program_code varchar [not null, ref: > dim_rbg_program.program_code, note: 'Block grant program, e.g. RTP, RSP, APA.']
+  amount_aud decimal(16, 2) [not null, note: 'Allocation, AUD.']
+
+  indexes {
+    (institution_code, year, program_code) [pk]
+  }
+
+  Note: '''
+  **Research block grants**: formula-based government funding for research and research training. Detailed — filter and sum freely.
+  One row per university, year and program.
+  - Example: research training funding, including the programs RTP replaced = join `dim_rbg_program`, filter `current_program = 'RTP'`, sum `amount_aud` by `year`.
+  - 2021 RSP includes a one-off $1 billion COVID-19 boost; see `fct_rbg_rsp_2021_breakdown`.
+  - Years are allocation years; 2026 is the planned allocation.
+  '''
+}
+
+Records fct_research_block_grant(institution_code, institution_name, year, program_code, amount_aud) {
+  'DEAKIN', 'Deakin University', 2026, 'RSP', 28555035
+  'DEAKIN', 'Deakin University', 2026, 'RTP', 34831005
+  'CURTIN', 'Curtin University', 2026, 'RSP', 25109253
+  'CURTIN', 'Curtin University', 2026, 'RTP', 31256282
+  'ADELAIDEU', 'Adelaide University', 2026, 'RSP', 64130915
+}
+
+Table fct_rbg_rsp_2021_breakdown [headercolor: #6B4FA0] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Always 2021.']
+  rsp_base_aud decimal(16, 2) [note: 'Regular RSP allocation, before rounding.']
+  rsp_additional_aud decimal(16, 2) [note: 'One-off COVID-19 additional RSP, before rounding.']
+  rsp_total_aud decimal(16, 2) [note: 'Base + additional, before rounding.']
+
+  indexes {
+    (institution_code, year) [pk]
+  }
+
+  Note: '''
+  **2021 Research Support Program: base vs COVID-19 boost.** Summary, one row per university.
+  Use `rsp_base_aud` to compare 2021 with other years. Values are before rounding, so totals can differ by under $1 from `fct_research_block_grant`.
+  '''
+}
+
+Records fct_rbg_rsp_2021_breakdown(institution_code, institution_name, year, rsp_base_aud, rsp_additional_aud, rsp_total_aud) {
+  'ACU', 'Australian Catholic University', 2021, 3042417.30, 1888067.99, 4930485.29
+  'CURTIN', 'Curtin University', 2021, 21275529.02, 22998453.12, 44273982.14
+}
+
+//////////////////////////////////////////////////////////////////
+// RESEARCH LOOKUPS
+//////////////////////////////////////////////////////////////////
+
+Table dim_research_income_category [headercolor: #9B6FD0] {
+  category_code integer [pk, note: '1, 2, 3 or 4.']
+  category_name varchar [not null, note: 'Official category name.']
+  description varchar [note: 'What income the category covers.']
+
+  Note: '**Research income categories** (the four HERDC categories). Unchanged since 1992.'
+}
+
+Records dim_research_income_category(category_code, category_name, description) {
+  1, 'Australian competitive grant R&D income', 'Income from competitive research grant schemes, e.g. ARC, NHMRC, MRFF.'
+  2, 'Other public sector R&D income', 'Income from Australian government bodies that is not a competitive grant.'
+  3, 'Industry and other R&D income', 'Income from businesses, not-for-profits, philanthropy and international sources.'
+  4, 'CRC R&D income', 'Income received through participation in Cooperative Research Centres.'
+}
+
+Table dim_research_income_subcategory [headercolor: #9B6FD0] {
+  subcategory_code varchar [pk, note: 'Short code, e.g. C1_ARC. Prefix = category.']
+  category_code integer [not null, ref: > dim_research_income_category.category_code, note: 'Category the sub-category belongs to.']
+  subcategory_name varchar [not null, note: 'Name as published.']
+  first_year integer [not null, note: 'First year the sub-category was collected.']
+  last_year integer [not null, note: 'Last year collected (2024 if still current).']
+  is_current boolean [not null, note: 'TRUE if still collected.']
+  comparable_group varchar [not null, note: 'Sub-categories in the same group cover the same income and can be compared across 2017.']
+
+  Note: '''
+  **Research income sub-categories**, current and historical.
+  Several were split, merged or replaced in 2017; group by `comparable_group` for trends across that year. Category 3 has no match across 2017, so compare it as a whole.
+  '''
+}
+
+Records dim_research_income_subcategory(subcategory_code, category_code, subcategory_name, first_year, last_year, is_current, comparable_group) {
+  'C1_NHMRC', 1, 'Commonwealth National Health and Medical Research Council', 1992, 2024, true, 'C1 NHMRC'
+  'C1_ARC', 1, 'Commonwealth Australian Research Council', 1992, 2024, true, 'C1 ARC'
+  'C1_RURAL', 1, 'Commonwealth Rural R&D', 1992, 2024, true, 'C1 Rural R&D'
+  'C1_CWLTH_OTHER', 1, 'Commonwealth other', 1992, 2024, true, 'C1 Commonwealth other'
+  'C1_OTHER_ACG', 1, 'Other Australian Competitive Grants', 1992, 2024, true, 'C1 Other competitive grants'
+  'C1_STATE', 1, 'State/Territory Government', 2010, 2024, true, 'C1 State/Territory'
+  'C1_MRFF', 1, 'Medical Research Future Fund', 2017, 2024, true, 'C1 MRFF'
+  'C2_CWLTH_OWN', 2, 'Commonwealth (own purpose)', 2017, 2024, true, 'C2 Commonwealth'
+  'C2_CWLTH_OTHER', 2, 'Commonwealth (other)', 2017, 2024, true, 'C2 Commonwealth'
+  'C2_CWLTH_GOV', 2, 'Commonwealth Government', 1992, 2016, false, 'C2 Commonwealth'
+  'C2_STL_OWN', 2, 'State/Territory/Local (own purpose)', 2017, 2024, true, 'C2 State and local'
+  'C2_STL_OTHER', 2, 'State/Territory/Local (other)', 2017, 2024, true, 'C2 State and local'
+  'C2_STATE_GOV', 2, 'State Government', 1992, 2016, false, 'C2 State and local'
+  'C2_LOCAL_GOV', 2, 'Local Government', 1992, 2016, false, 'C2 State and local'
+  'C3_AU_FORPROFIT', 3, 'Australian for-profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_AU_NFP', 3, 'Australian not-for profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_AU_PHIL', 3, 'Australian philanthropy', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_FORPROFIT', 3, 'International for-profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_NFP', 3, 'International not-for profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_PHIL', 3, 'International philanthropy', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_GOV_OWN', 3, 'International government (own purpose)', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_GOV_OTHER', 3, 'International government (other)', 2017, 2024, true, 'C3 Category total'
+  'C3_AU_CONTRACTS', 3, 'Australian Contracts', 1992, 2016, false, 'C3 Category total'
+  'C3_AU_GRANTS', 3, 'Australian Grants', 1992, 2016, false, 'C3 Category total'
+  'C3_AU_DONATIONS', 3, 'Australian Donations Bequests and Foundations', 1992, 2016, false, 'C3 Category total'
+  'C3_INTL_COMP', 3, 'International Competitive', 2007, 2016, false, 'C3 Category total'
+  'C3_INTL_OTHER', 3, 'International other', 2007, 2016, false, 'C3 Category total'
+  'C3_AU_HDR_FEES', 3, 'Australian Domestic HDR Fees', 2011, 2016, false, 'C3 Category total'
+  'C3_INTL_HDR_FEES', 3, 'International HDR fees', 2011, 2016, false, 'C3 Category total'
+  'C3_INTL_UNCLASS', 3, 'International Unclassified', 1992, 2006, false, 'C3 Category total'
+  'C3_SYNDICATED', 3, 'Syndicated Research and Development', 1995, 2003, false, 'C3 Category total'
+  'C3_OTHER', 3, 'Other Category 3 Funding', 1992, 1993, false, 'C3 Category total'
+  'C4_CRC_GOV', 4, 'CRC Australian Government Funding', 2000, 2024, true, 'C4 CRC Australian Government'
+  'C4_CRC_PRIVATE', 4, 'CRC private industry income', 2017, 2024, true, 'C4 CRC other sources'
+  'C4_CRC_OTHER', 4, 'CRC other income', 2017, 2024, true, 'C4 CRC other sources'
+  'C4_CRC_PARTNER', 4, 'CRC Partner Funding', 2000, 2016, false, 'C4 CRC other sources'
+  'C4_CRC_NONPARTNER', 4, 'CRC Non-partner Funding', 2000, 2016, false, 'C4 CRC other sources'
+}
+
+Table dim_rbg_program [headercolor: #9B6FD0] {
+  program_code varchar [pk, note: 'Short name, e.g. RTP.']
+  program_name varchar [not null, note: 'Full program name.']
+  purpose varchar [note: 'What the program funded, in brief.']
+  first_year integer [note: 'First year of operation (may be before the data starts).']
+  last_year integer [note: 'Last year of operation; empty if current.']
+  is_current boolean [not null, note: 'TRUE for RTP and RSP.']
+  replaced_by varchar [ref: > dim_rbg_program.program_code, note: 'Program that directly replaced it; empty if current or discontinued.']
+  current_program varchar [note: 'RTP or RSP: the current program this money now sits under. Empty if discontinued.']
+
+  Note: '''
+  **Block grant programs**, current and historical. Since 2017: **RTP** (Research Training Program) and **RSP** (Research Support Program).
+  `current_program` follows the chain of replacements (e.g. IGS → JRE → RSP), so grouping by it gives a consistent training vs support split from 2001. Discontinued programs (CTS, RPS) have none.
+  '''
+}
+
+Records dim_rbg_program(program_code, program_name, purpose, first_year, last_year, is_current, replaced_by, current_program) {
+  'RTP', 'Research Training Program', 'Research student support', 2017, null, true, null, 'RTP'
+  'RSP', 'Research Support Program', 'General costs of research', 2017, null, true, null, 'RSP'
+  'APA', 'Australian Postgraduate Awards', 'Domestic research student scholarships', 1990, 2016, false, 'RTP', 'RTP'
+  'IPRS', 'International Postgraduate Research Scholarships', 'International research student scholarships', 1990, 2016, false, 'RTP', 'RTP'
+  'RTS', 'Research Training Scheme', 'Research training block funding', 2001, 2016, false, 'RTP', 'RTP'
+  'RIBG', 'Research Infrastructure Block Grant', 'Research infrastructure costs', 1975, 2016, false, 'RSP', 'RSP'
+  'JRE', 'Joint Research Engagement', 'Research with industry and end users', 2010, 2016, false, 'RSP', 'RSP'
+  'SRE', 'Sustainable Research Excellence', 'Indirect costs of competitive research', 2010, 2016, false, 'RSP', 'RSP'
+  'IGS', 'Institutional Grants Scheme', 'General research support', 2001, 2009, false, 'JRE', 'RSP'
+  'CTS', 'Commercialisation Training Scheme', 'Commercialisation training for research students', 2007, 2011, false, null, null
+  'RPS', 'Regional Protection Scheme', 'Protection for regional universities', 2001, 2008, false, null, null
+}
+
+//////////////////////////////////////////////////////////////////
+// SHARED SUMMARY
+//////////////////////////////////////////////////////////////////
+
+// Table agg_institution_year [headercolor: #374151] {
+//   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+//   institution_name varchar [not null, note: 'University name.']
+//   year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
+//   enrolment_all integer [note: 'All enrolled students.']
+//   enrolment_commencing integer [note: 'Commencing students.']
+//   enrolment_domestic integer [note: 'Domestic students.']
+//   enrolment_overseas integer [note: 'Overseas students.']
+//   student_load decimal(12, 4) [note: 'Total student load (EFTSL).']
+//   award_course_completion integer [note: 'Total completions.']
+//   first_nations_enrolment integer [note: 'First Nations students.']
+//   help_debt_amount decimal(14, 2) [note: 'Total HELP debt incurred, AUD.']
+
+//   indexes {
+//     (institution_code, year) [pk]
+//   }
+//   Note: '''
+//   **Headline totals per university and year.** One row per university and year.
+//   The quickest way to compare universities, and the table to join with other data at university × year level.
+//   '''
+// }
+
+//////////////////////////////////////////////////////////////////
+// BACKGROUND
+//////////////////////////////////////////////////////////////////
+
+Table map_institution_alias [headercolor: #9CA3AF] {
+  alias varchar [not null, note: 'A university name exactly as it appears in a published file.']
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code the name maps to.']
+  context varchar [not null, note: 'Collection this spelling appears in, e.g. Student or Staff.']
+  valid_from integer [note: 'First year this spelling applies.']
+  valid_to integer [note: 'Last year this spelling applies.']
+
+  indexes {
+    (alias, context) [pk]
+  }
+  Note: '''
+  **University name variants.** Background — used to build the warehouse.
+  Maps every spelling of a university name (e.g. "The University of New South Wales", "UNSW Sydney") to one code.
+  '''
+}
+
+Table map_institution_lineage [headercolor: #9CA3AF] {
+  predecessor_code varchar [not null, ref: > dim_institution.institution_code, note: 'University before the change.']
+  successor_code varchar [not null, ref: > dim_institution.institution_code, note: 'University after the change.']
+  effective_year integer [not null, note: 'First year under the successor.']
+  event_type varchar [not null, note: 'merger, rename or split.']
+
+  indexes {
+    (predecessor_code, successor_code) [pk]
+  }
+  Note: '''
+  **University mergers.** Background.
+  Use it to combine earlier years of merged universities into one continuous series, e.g. University of Adelaide + University of South Australia -> Adelaide University.
+  '''
+}
+
+//////////////////////////////////////////////////////////////////
+// TABLE GROUPS
+//////////////////////////////////////////////////////////////////
+
+TableGroup student [color: #0B5E5E] {
+  fct_student_enrolment
+  fct_student_load
+  fct_award_course_completion
+  fct_student_residency
+  fct_student_liability_status
+  fct_student_first_nations
+  fct_student_help_assistance
+  fct_help_amounts
+  fct_student_outcome_rate
+  fct_student_completion_rate
+  Note: '''
+  **Student**: enrolments, load, completions, HELP, First Nations students and outcome rates.
+  Start with enrolments, load or completions.
+  '''
+}
+
+TableGroup staff [color: #C2650A] {
+  fct_staff_fte
+  fct_staff_fte_ou
+  fct_student_staff_ratio
+  Note: '''
+  **Staff**: staff numbers and FTE, FTE by organisational unit, and student–staff ratios.
+  Start with `fct_staff_fte`.
+  '''
+}
+
+TableGroup research [color: #6B4FA0] {
+  fct_research_income
+  fct_research_block_grant
+  fct_rbg_rsp_2021_breakdown
+  Note: '''
+  **Research funding**: research income by source (1992-2024) and research block grants (2001-2026).
+  Start with `fct_research_income` or `fct_research_block_grant`.
+  '''
+}
+
+TableGroup shared [color: #374151] {
+  // agg_institution_year
+  dim_institution
+  dim_year
+  dim_gender
+  Note: '**Shared**: universities, years, and headline totals per university and year.'
+}
+
+TableGroup student_attributes [color: #5FA8A8] {
+  dim_citizenship
+  dim_residence_status
+  dim_course_level
+  dim_field_of_education
+  dim_mode_of_attendance
+  dim_type_of_attendance
+  dim_special_course
+  dim_liability_status
+  dim_help_type
+  dim_loan_type
+  dim_equity_group
+  Note: '**Student lookup lists.** Student tables already include these labels; join only for roll-up levels or flags.'
+}
+
+TableGroup staff_attributes [color: #E2A36B] {
+  dim_staff_classification
+  dim_staff_function
+  dim_organisational_unit
+  dim_work_contract
+  Note: '**Staff lookup lists**, including flags for academic, teaching and casual staff.'
+}
+
+TableGroup research_attributes [color: #9B6FD0] {
+  dim_research_income_category
+  dim_research_income_subcategory
+  dim_rbg_program
+  Note: '**Research lookup lists**: income categories and sub-categories (with groups for comparing across 2017), and block grant programs (with their current program).'
+}
+
+TableGroup background_mappings [color: #9CA3AF] {
+  map_institution_alias
+  map_institution_lineage
+  Note: '**Background**: name variants and mergers. Most users never need these.'
+}
+
+//////////////////////////////////////////////////////////////////
+// DIAGRAM VIEWS (Default works on every plan; named views need a paid plan)
+//////////////////////////////////////////////////////////////////
+
+DiagramView Default {
+  Tables {
+    fct_student_enrolment
+    fct_student_load
+    fct_award_course_completion
+    fct_student_outcome_rate
+    fct_student_completion_rate
+    fct_staff_fte
+    fct_student_staff_ratio
+    fct_research_income
+    fct_research_block_grant
+    dim_institution
+  }
+}
+
+DiagramView "Student" {
+  TableGroups {
+    student
+    student_attributes
+    shared
+  }
+}
+
+DiagramView "Staff" {
+  TableGroups {
+    staff
+    staff_attributes
+    shared
+  }
+}
+
+DiagramView "Research" {
+  TableGroups {
+    research
+    research_attributes
+    shared
+  }
+}
+
+DiagramView "All user tables" {
+  TableGroups {
+    student
+    staff
+    research
+    shared
+    student_attributes
+    staff_attributes
+    research_attributes
+  }
+}
+
+DiagramView "Everything (for developers)" {
+  Tables { * }
+  TableGroups { * }
+  Notes { * }
+  Schemas { * }
+}

@@ -1,0 +1,344 @@
+// Research funding: R&D income (1992-2024) and research block grants (2001-2026)
+// Stand-alone draft. Shared tables are simplified copies of the main model, included only so this file renders on its own.
+
+Project research_funding {
+  database_type: 'DuckDB / Parquet'
+  Note: '''
+# Research funding
+
+Money universities receive for research, from two Department of Education collections:
+- **Research income** (1992-2024): what each university reports earning for research, by funding source.
+- **Research block grants** (2001-2026): formula-based Australian Government funding for research and research training.
+
+The two are linked: block grants are allocated by formula using, among other things, each university's reported research income.
+
+## Start here
+| You want… | Use |
+|---|---|
+| Total research income, or income from a source such as the ARC | `fct_research_income` |
+| Income by the four main categories | `fct_research_income` + `dim_research_income_category` |
+| Block grant funding per university | `fct_research_block_grant` |
+| Research training vs research support funding over time | `fct_research_block_grant` + `dim_rbg_program.current_program` |
+| 2021 block grants without the COVID-19 boost | `fct_rbg_rsp_2021_breakdown` |
+
+## Research income categories
+| Category | Covers |
+|---|---|
+| 1 Australian competitive grants | Competitive grants such as ARC, NHMRC, MRFF |
+| 2 Other public sector income | Income from Australian government bodies that is not a competitive grant |
+| 3 Industry and other income | Businesses, not-for-profits, philanthropy and international sources |
+| 4 CRC income | Income from Cooperative Research Centre participation |
+
+## Block grant programs
+Since 2017: **RTP** (Research Training Program, supports research students) and **RSP** (Research Support Program, general costs of research). Nine earlier programs (2001-2016) were replaced by these or discontinued; `dim_rbg_program` maps each to its current program.
+
+## Before you analyse
+- **Research income sub-categories changed in 2017.** Compare across 2017 at category level or with `comparable_group`.
+- **2017 CRC income covers 18 months**, so Category 4 spikes that year.
+- **2021 RSP includes a one-off $1 billion COVID-19 boost.**
+- **Block grant years are allocation years**: 2026 is the planned allocation.
+- **Adelaide University appears from 2026** in block grants (merger of the University of Adelaide and the University of South Australia).
+- **Amounts are in dollars as reported or allocated, not adjusted for inflation.** Some research income amounts are negative adjustments; keep them when summing.
+- **Providers include more than Table A.** Filter on `dim_institution.provider_table` for Table A only.
+
+Data: © Commonwealth of Australia (Department of Education), CC BY 4.0.
+  '''
+}
+
+//////////////////////////////////////////////////////////////////
+// RESEARCH INCOME: FACT
+//////////////////////////////////////////////////////////////////
+
+Table fct_research_income [tier: 'core', table_type: 'detailed'] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name (current name).']
+  year integer [not null, ref: > dim_year.year, note: 'Calendar year the income was received, 1992-2024.']
+  category_code integer [not null, ref: > dim_research_income_category.category_code, note: 'Main income category, 1-4.']
+  subcategory_code varchar [not null, ref: > dim_research_income_subcategory.subcategory_code, note: 'Detailed income source, e.g. C1_ARC.']
+  subcategory_name varchar [not null, note: 'Name of the income source, e.g. Commonwealth Australian Research Council.']
+  amount_aud decimal(16, 2) [not null, note: 'Research income in Australian dollars, as reported (not inflation-adjusted). Can be negative.']
+
+  indexes {
+    (institution_code, year, subcategory_code) [pk]
+  }
+
+  Note: '''
+  **Research and development income.** Detailed — filter and sum freely.
+  One row per university, year and income sub-category. Sub-categories not collected in a year have no row (rather than a zero).
+
+  **Examples**
+  - Total research income: sum `amount_aud` by `institution_name`, `year`.
+  - Share of income from competitive grants: Category 1 income ÷ total income.
+  - ARC income over time: filter `subcategory_code = 'C1_ARC'` (consistent 1992-2024).
+
+  **Watch out for**
+  - The 2017 change in sub-categories: use `dim_research_income_subcategory.comparable_group` for trends across 2017.
+  - 2017 Category 4 (CRC) covers 18 months.
+  - Negative amounts are genuine adjustments; don't filter them out.
+  '''
+}
+
+Records fct_research_income(institution_code, institution_name, year, category_code, subcategory_code, subcategory_name, amount_aud) {
+  'ACU', 'Australian Catholic University', 2024, 1, 'C1_NHMRC', 'Commonwealth National Health and Medical Research Council', 974404
+  'ACU', 'Australian Catholic University', 2024, 1, 'C1_ARC', 'Commonwealth Australian Research Council', 3445763
+  'ACU', 'Australian Catholic University', 2024, 1, 'C1_MRFF', 'Medical Research Future Fund', 70993
+  'ACU', 'Australian Catholic University', 2024, 2, 'C2_CWLTH_OWN', 'Commonwealth (own purpose)', 231183
+  'JCU', 'James Cook University', 2024, 3, 'C3_INTL_FORPROFIT', 'International for-profit organisations', -655303
+}
+
+//////////////////////////////////////////////////////////////////
+// RESEARCH INCOME: LOOKUPS
+//////////////////////////////////////////////////////////////////
+
+Table dim_research_income_category [table_type: 'reference'] {
+  category_code integer [pk, note: '1, 2, 3 or 4.']
+  category_name varchar [not null, note: 'Official category name.']
+  description varchar [note: 'What income the category covers.']
+
+  Note: '''
+  **Research income categories** (the four HERDC categories). Stable since 1992.
+  '''
+}
+
+Records dim_research_income_category(category_code, category_name, description) {
+  1, 'Australian competitive grant R&D income', 'Income from competitive research grant schemes, e.g. ARC, NHMRC, MRFF.'
+  2, 'Other public sector R&D income', 'Income from Australian government bodies that is not a competitive grant.'
+  3, 'Industry and other R&D income', 'Income from businesses, not-for-profits, philanthropy and international sources.'
+  4, 'CRC R&D income', 'Income received through participation in Cooperative Research Centres.'
+}
+
+Table dim_research_income_subcategory [table_type: 'reference'] {
+  subcategory_code varchar [pk, note: 'Short code, e.g. C1_ARC. Prefix = category.']
+  category_code integer [not null, ref: > dim_research_income_category.category_code, note: 'Category the sub-category belongs to.']
+  subcategory_name varchar [not null, note: 'Name as published.']
+  first_year integer [not null, note: 'First year the sub-category was collected.']
+  last_year integer [not null, note: 'Last year collected (2024 if still current).']
+  is_current boolean [not null, note: 'TRUE if still collected.']
+  comparable_group varchar [not null, note: 'Group to use for trends across the 2017 change. Sub-categories in the same group can be added together and compared over time.']
+
+  Note: '''
+  **Research income sub-categories**, current and historical, with the years each was collected.
+
+  **Comparing across 2017:** in 2017 several sub-categories were split, merged or replaced. `comparable_group` puts old and new sub-categories that cover the same income into one group:
+  - Category 2 Commonwealth: *Commonwealth Government* (to 2016) = *Commonwealth (own purpose)* + *Commonwealth (other)* (from 2017).
+  - Category 2 State and local: *State Government* + *Local Government* (to 2016) = *State/Territory/Local (own purpose)* + *(other)* (from 2017).
+  - Category 4 non-government CRC: *CRC Partner Funding* + *CRC Non-partner Funding* (to 2016) = *CRC private industry income* + *CRC other income* (from 2017).
+  - Category 3 has no correspondence; its comparable group is the whole category.
+  - HDR fee sub-categories (2011-2016) were discontinued, so Category 3 before 2017 includes income later not collected.
+  '''
+}
+
+Records dim_research_income_subcategory(subcategory_code, category_code, subcategory_name, first_year, last_year, is_current, comparable_group) {
+  'C1_NHMRC', 1, 'Commonwealth National Health and Medical Research Council', 1992, 2024, true, 'C1 NHMRC'
+  'C1_ARC', 1, 'Commonwealth Australian Research Council', 1992, 2024, true, 'C1 ARC'
+  'C1_RURAL', 1, 'Commonwealth Rural R&D', 1992, 2024, true, 'C1 Rural R&D'
+  'C1_CWLTH_OTHER', 1, 'Commonwealth other', 1992, 2024, true, 'C1 Commonwealth other'
+  'C1_OTHER_ACG', 1, 'Other Australian Competitive Grants', 1992, 2024, true, 'C1 Other competitive grants'
+  'C1_STATE', 1, 'State/Territory Government', 2010, 2024, true, 'C1 State/Territory'
+  'C1_MRFF', 1, 'Medical Research Future Fund', 2017, 2024, true, 'C1 MRFF'
+  'C2_CWLTH_OWN', 2, 'Commonwealth (own purpose)', 2017, 2024, true, 'C2 Commonwealth'
+  'C2_CWLTH_OTHER', 2, 'Commonwealth (other)', 2017, 2024, true, 'C2 Commonwealth'
+  'C2_CWLTH_GOV', 2, 'Commonwealth Government', 1992, 2016, false, 'C2 Commonwealth'
+  'C2_STL_OWN', 2, 'State/Territory/Local (own purpose)', 2017, 2024, true, 'C2 State and local'
+  'C2_STL_OTHER', 2, 'State/Territory/Local (other)', 2017, 2024, true, 'C2 State and local'
+  'C2_STATE_GOV', 2, 'State Government', 1992, 2016, false, 'C2 State and local'
+  'C2_LOCAL_GOV', 2, 'Local Government', 1992, 2016, false, 'C2 State and local'
+  'C3_AU_FORPROFIT', 3, 'Australian for-profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_AU_NFP', 3, 'Australian not-for profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_AU_PHIL', 3, 'Australian philanthropy', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_FORPROFIT', 3, 'International for-profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_NFP', 3, 'International not-for profit organisations', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_PHIL', 3, 'International philanthropy', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_GOV_OWN', 3, 'International government (own purpose)', 2017, 2024, true, 'C3 Category total'
+  'C3_INTL_GOV_OTHER', 3, 'International government (other)', 2017, 2024, true, 'C3 Category total'
+  'C3_AU_CONTRACTS', 3, 'Australian Contracts', 1992, 2016, false, 'C3 Category total'
+  'C3_AU_GRANTS', 3, 'Australian Grants', 1992, 2016, false, 'C3 Category total'
+  'C3_AU_DONATIONS', 3, 'Australian Donations Bequests and Foundations', 1992, 2016, false, 'C3 Category total'
+  'C3_INTL_COMP', 3, 'International Competitive', 2007, 2016, false, 'C3 Category total'
+  'C3_INTL_OTHER', 3, 'International other', 2007, 2016, false, 'C3 Category total'
+  'C3_AU_HDR_FEES', 3, 'Australian Domestic HDR Fees', 2011, 2016, false, 'C3 Category total'
+  'C3_INTL_HDR_FEES', 3, 'International HDR fees', 2011, 2016, false, 'C3 Category total'
+  'C3_INTL_UNCLASS', 3, 'International Unclassified', 1992, 2006, false, 'C3 Category total'
+  'C3_SYNDICATED', 3, 'Syndicated Research and Development', 1995, 2003, false, 'C3 Category total'
+  'C3_OTHER', 3, 'Other Category 3 Funding', 1992, 1993, false, 'C3 Category total'
+  'C4_CRC_GOV', 4, 'CRC Australian Government Funding', 2000, 2024, true, 'C4 CRC Australian Government'
+  'C4_CRC_PRIVATE', 4, 'CRC private industry income', 2017, 2024, true, 'C4 CRC other sources'
+  'C4_CRC_OTHER', 4, 'CRC other income', 2017, 2024, true, 'C4 CRC other sources'
+  'C4_CRC_PARTNER', 4, 'CRC Partner Funding', 2000, 2016, false, 'C4 CRC other sources'
+  'C4_CRC_NONPARTNER', 4, 'CRC Non-partner Funding', 2000, 2016, false, 'C4 CRC other sources'
+}
+
+//////////////////////////////////////////////////////////////////
+// RESEARCH BLOCK GRANTS: FACTS
+//////////////////////////////////////////////////////////////////
+
+Table fct_research_block_grant [tier: 'core', table_type: 'detailed'] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name (current name).']
+  year integer [not null, ref: > dim_year.year, note: 'Year the funding is allocated for, 2001-2026.']
+  program_code varchar [not null, ref: > dim_rbg_program.program_code, note: 'Block grant program, e.g. RTP, RSP, APA.']
+  amount_aud decimal(16, 2) [not null, note: 'Allocation in Australian dollars, as allocated (not inflation-adjusted).']
+
+  indexes {
+    (institution_code, year, program_code) [pk]
+  }
+
+  Note: '''
+  **Research block grant allocations.** Detailed — filter and sum freely.
+  One row per university, year and program. Programs a university did not receive in a year have no row.
+
+  **Examples**
+  - Total block grants per university: sum `amount_aud` by `institution_name`, `year`.
+  - Research training funding over time, including the programs RTP replaced: join `dim_rbg_program`, filter `current_program = 'RTP'`, sum by `year`.
+
+  **Watch out for**
+  - 2021 RSP includes the one-off COVID-19 boost (see `fct_rbg_rsp_2021_breakdown`).
+  - 2026 is an allocation, not actual spending.
+  - Adelaide University from 2026 replaces two universities; use the merger table to build a continuous series.
+  '''
+}
+
+Records fct_research_block_grant(institution_code, institution_name, year, program_code, amount_aud) {
+  'DEAKIN', 'Deakin University', 2026, 'RSP', 28555035
+  'DEAKIN', 'Deakin University', 2026, 'RTP', 34831005
+  'CURTIN', 'Curtin University', 2026, 'RSP', 25109253
+  'CURTIN', 'Curtin University', 2026, 'RTP', 31256282
+  'ADELAIDEU', 'Adelaide University', 2026, 'RSP', 64130915
+}
+
+Table fct_rbg_rsp_2021_breakdown [tier: 'subject', table_type: 'summary'] {
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution_name varchar [not null, note: 'University name.']
+  year integer [not null, ref: > dim_year.year, note: 'Always 2021.']
+  rsp_base_aud decimal(16, 2) [note: 'Regular RSP allocation, before rounding.']
+  rsp_additional_aud decimal(16, 2) [note: 'One-off COVID-19 additional RSP, before rounding.']
+  rsp_total_aud decimal(16, 2) [note: 'Base + additional, before rounding.']
+
+  indexes {
+    (institution_code, year) [pk]
+  }
+
+  Note: '''
+  **2021 Research Support Program: base vs COVID-19 boost.** Summary, one row per university (42 universities).
+  In 2021 the Government added $1 billion to the RSP to relieve pandemic pressures. Use this table to remove the boost when comparing 2021 with other years.
+  - Example: 2021 RSP without the boost = `rsp_base_aud`.
+  - Values are before rounding, so `rsp_total_aud` can differ by under $1 from the 2021 RSP amount in `fct_research_block_grant`.
+  '''
+}
+
+Records fct_rbg_rsp_2021_breakdown(institution_code, institution_name, year, rsp_base_aud, rsp_additional_aud, rsp_total_aud) {
+  'ACU', 'Australian Catholic University', 2021, 3042417.30, 1888067.99, 4930485.29
+  'CURTIN', 'Curtin University', 2021, 21275529.02, 22998453.12, 44273982.14
+}
+
+//////////////////////////////////////////////////////////////////
+// RESEARCH BLOCK GRANTS: LOOKUP
+//////////////////////////////////////////////////////////////////
+
+Table dim_rbg_program [table_type: 'reference'] {
+  program_code varchar [pk, note: 'Short name, e.g. RTP.']
+  program_name varchar [not null, note: 'Full program name.']
+  purpose varchar [note: 'What the program funded, in brief.']
+  first_year integer [note: 'First year of operation.']
+  last_year integer [note: 'Last year of operation; empty if current.']
+  is_current boolean [not null, note: 'TRUE for RTP and RSP.']
+  replaced_by varchar [ref: > dim_rbg_program.program_code, note: 'Program that directly replaced it; empty if current or discontinued.']
+  current_program varchar [note: 'RTP or RSP: the current program this money now sits under, following the replacement chain. Empty if the program was discontinued.']
+
+  Note: '''
+  **Block grant programs**, current and historical.
+  `current_program` follows the chain of replacements to today (e.g. IGS → JRE → RSP), so grouping by it gives a consistent research-training vs research-support split from 2001.
+  Discontinued programs (CTS, RPS) have no `current_program`; include them separately or as "Other".
+  The first year of programs that began before 2001 is when the program started, not when the data starts.
+  '''
+}
+
+Records dim_rbg_program(program_code, program_name, purpose, first_year, last_year, is_current, replaced_by, current_program) {
+  'RTP', 'Research Training Program', 'Research student support', 2017, null, true, null, 'RTP'
+  'RSP', 'Research Support Program', 'General costs of research', 2017, null, true, null, 'RSP'
+  'APA', 'Australian Postgraduate Awards', 'Domestic research student scholarships', 1990, 2016, false, 'RTP', 'RTP'
+  'IPRS', 'International Postgraduate Research Scholarships', 'International research student scholarships', 1990, 2016, false, 'RTP', 'RTP'
+  'RTS', 'Research Training Scheme', 'Research training block funding', 2001, 2016, false, 'RTP', 'RTP'
+  'RIBG', 'Research Infrastructure Block Grant', 'Research infrastructure costs', 1975, 2016, false, 'RSP', 'RSP'
+  'JRE', 'Joint Research Engagement', 'Research with industry and end users', 2010, 2016, false, 'RSP', 'RSP'
+  'SRE', 'Sustainable Research Excellence', 'Indirect costs of competitive research', 2010, 2016, false, 'RSP', 'RSP'
+  'IGS', 'Institutional Grants Scheme', 'General research support', 2001, 2009, false, 'JRE', 'RSP'
+  'CTS', 'Commercialisation Training Scheme', 'Commercialisation training for research students', 2007, 2011, false, null, null
+  'RPS', 'Regional Protection Scheme', 'Protection for regional universities', 2001, 2008, false, null, null
+}
+
+//////////////////////////////////////////////////////////////////
+// SHARED (simplified copies of the main model, for rendering only)
+//////////////////////////////////////////////////////////////////
+
+Table dim_institution [table_type: 'reference'] {
+  institution_code varchar [pk, note: 'Short code for the university, e.g. DEAKIN.']
+  institution_name varchar [not null, note: 'Current official name.']
+  hep_provider_code varchar [note: 'Department of Education provider code, e.g. 3030. Used to match the research files.']
+  state varchar [ref: > dim_state.state, note: 'State or territory; Multi-State for universities across several states (shown as OTHER in the source).']
+  provider_table varchar [note: 'A, B or other (Higher Education Support Act list).']
+  university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Current designation applied to all years.']
+
+  Note: '''
+  **Universities** (shared table). Research files add two attributes: `hep_provider_code` and `university_group`.
+  `university_group` is the network a university belongs to **today**; it is not historical.
+  '''
+}
+
+Table map_institution_lineage [table_type: 'mapping'] {
+  predecessor_code varchar [not null, ref: > dim_institution.institution_code, note: 'University before the change.']
+  successor_code varchar [not null, ref: > dim_institution.institution_code, note: 'University after the change.']
+  effective_year integer [not null, note: 'First year under the successor.']
+  event_type varchar [not null, note: 'merger, rename or split.']
+
+  indexes {
+    (predecessor_code, successor_code) [pk]
+  }
+  Note: '**University mergers** (shared table). Adelaide University (2026) = University of Adelaide + University of South Australia.'
+}
+
+Table dim_year [table_type: 'reference'] {
+  year integer [pk, note: 'Calendar year.']
+  Note: '**Years** (shared table).'
+}
+
+Table dim_state [table_type: 'reference'] {
+  state varchar [pk, note: 'NSW, VIC, QLD, WA, SA, TAS, ACT, NT or Multi-State.']
+  Note: '**States and territories** (shared table).'
+}
+
+//////////////////////////////////////////////////////////////////
+// GROUPS AND VIEW
+//////////////////////////////////////////////////////////////////
+
+TableGroup research_income [color: #6B4FA0] {
+  fct_research_income
+  dim_research_income_category
+  dim_research_income_subcategory
+  Note: '**Research income**: R&D income by source, 1992-2024. Start with `fct_research_income`.'
+}
+
+TableGroup research_block_grants [color: #9B6FD0] {
+  fct_research_block_grant
+  fct_rbg_rsp_2021_breakdown
+  dim_rbg_program
+  Note: '**Research block grants**: formula-based research funding, 2001-2026. Start with `fct_research_block_grant`.'
+}
+
+TableGroup shared [color: #374151] {
+  dim_institution
+  map_institution_lineage
+  dim_year
+  dim_state
+  Note: '**Shared** lookups used across the warehouse.'
+}
+
+DiagramView Default {
+  Tables {
+    fct_research_income
+    fct_research_block_grant
+    dim_research_income_subcategory
+    dim_rbg_program
+    dim_institution
+  }
+}

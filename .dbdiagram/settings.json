@@ -1,0 +1,14 @@
+{
+  "dbml": {
+    "entry": "schema/he_warehouse_docs.dbml"
+  },
+  "diagram": {
+    "id": "",
+    "workspaceId": ""
+  },
+  "document": {
+    "source": "file",
+    "workspaceUrlName": "linhngo2monashedu",
+    "projectUrlName": "public-uni"
+  }
+}
