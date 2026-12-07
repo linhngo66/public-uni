@@ -258,7 +258,7 @@ Table fct_award_course_completion [headercolor: #0B5E5E] {
   mode_of_attendance varchar [ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
   type_of_attendance varchar [ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
   special_course varchar [ref: > dim_special_course.special_course, note: 'Special course type.']
-  award_course_completion integer [note: 'Number of students who completed an award course (graduates).']
+  completions integer [note: 'Number of students who completed an award course (graduates).']
 
   Note: '''
   **Award course completions** (graduates). Detailed — filter and sum freely.
@@ -378,7 +378,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
 
   - Always filter on `metric` and `population` first; different metrics sit in the same `value` column.
   - Rates with unit = ratio compare an equity group with everyone else: the group's rate divided by the rate for all students. 1.0 means the same as everyone else; below 1.0 means under-represented (access, participation) or worse outcomes (success, retention).
-  - Source: Section 15 (2025); Section 16.1 - 16. 3, 16.8 - 16.10 (2025)
+  **Sources:** Section 15 (2025); Section 16.1 - 16. 3, 16.8 - 16.10 (2025)
   '''
 }
 
@@ -399,7 +399,7 @@ Table fct_student_completion_rate [headercolor: #0B5E5E] {
   **Student completion rates**: follows the students who started a bachelor course in `cohort_start_year` to `cohort_end_year` (four, six or nine years) and shows where each of them ended up. Rates — **never sum or average across rows**.
   **Grain:** one row per university, cohort start year, population, equity group and completion window.
   - Each student falls into exactly one of the four outcomes, so within a row the four `pct_` columns add up to 100%.
-  - Source: Section 16.5 - 16.7 (2025); Section 17.3 (2025)
+  **Sources:** Section 16.5 - 16.7 (2025); Section 17.3 (2025)
   '''
 }
 
@@ -458,6 +458,7 @@ Table fct_student_staff_ratio [headercolor: #C2650A] {
   **Student–staff ratios**, with the counts behind them. Rates — **never average across universities**.
   **Grain:** one row per university and year.
   - Example: sector ratio = `sum(student_load_onshore) / sum(staff_fte_academic)`, not the average of the ratios.
+  **Sources:** Appendix 2 - Student staff ratio (2025)
   '''
 }
 
