@@ -1,0 +1,22 @@
+# .github/workflows/sync-diagram.yml
+name: Sync dbdiagram
+on:
+  push:
+    branches: [main]
+    paths: ['schema/he_warehouse_docs.dbml']
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install -g dbdiagram
+      - run: >
+          dbdiagram build document
+          --from-file schema/he_warehouse_docs.dbml
+          --project linhngo2monashedu/public-uni
+          --version-name "${{ github.sha }}"
+        env:
+          DBDIAGRAM_TOKEN: ${{ secrets.DBDIAGRAM_TOKEN }}
