@@ -52,12 +52,11 @@ Project "he_statistics_warehouse" {
 //////////////////////////////////////////////////////////////////
 
 Table dim_institution [headercolor: #374151] {
-  institution_code varchar [pk, note: 'Short code for the university, e.g. UMELB. Same code in every table and year.']
+  institution_code varchar [pk, note: 'Higher education provider (HEP) code from the Department of Education, e.g. 3030 for Deakin. Same code in every table and year.']
   institution varchar [not null, note: 'Official university name, standardised across years.']
   short_name varchar [note: 'Common short name, e.g. UniMelb.']
   state varchar [note: 'State or territory of the main campus.']
   provider_table varchar [note: 'A, B or other: the list the university belongs to under the Higher Education Support Act.']
-  hep_provider_code varchar [note: 'Department of Education provider code, e.g. 3030. Used to match the research files.']
   university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Today\'s network, applied to all years.']
   active_from integer [note: 'First year the university appears under this code. Empty if before the data starts.']
   active_to integer [note: 'Last year the university appears under this code. Empty if still operating.']
@@ -150,7 +149,7 @@ Table dim_help_type [headercolor: #5FA8A8] {
 Table dim_loan_type [headercolor: #5FA8A8] {
   loan_type varchar [pk, note: 'CPS (Commonwealth supported place) or Domestic fee-paying.']
 
-  Note: '**Loan types** used in `fct_help_amounts`.'
+  Note: '**Loan types** used in `fct_student_help_amount`.'
 }
 
 Table dim_equity_group [headercolor: #5FA8A8] {
@@ -334,7 +333,7 @@ Table fct_student_help_assistance [headercolor: #0B5E5E] {
   '''
 }
 
-Table fct_help_amounts [headercolor: #0B5E5E] {
+Table fct_student_help_amount [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name.']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
@@ -347,6 +346,8 @@ Table fct_help_amounts [headercolor: #0B5E5E] {
   **HELP amounts in dollars**: charged, paid up-front and taken as debt. Summary.
   **Grain:** one row per university, year and loan type.
   - Example: share paid up-front = `amount_paid_upfront / amount_charged`.
+  - `amount_charged` does not always equal `amount_paid_upfront + debt_amount` in the published data; use each column as reported.
+  - Universities only; non-university providers are excluded.
   '''
 }
 
@@ -490,11 +491,11 @@ Table fct_research_income [headercolor: #6B4FA0] {
 }
 
 Records fct_research_income(institution_code, institution, year, category_code, subcategory_code, subcategory_name, amount_aud) {
-  'ACU', 'Australian Catholic University', 2024, 1, 'C1_NHMRC', 'Commonwealth National Health and Medical Research Council', 974404
-  'ACU', 'Australian Catholic University', 2024, 1, 'C1_ARC', 'Commonwealth Australian Research Council', 3445763
-  'ACU', 'Australian Catholic University', 2024, 1, 'C1_MRFF', 'Medical Research Future Fund', 70993
-  'ACU', 'Australian Catholic University', 2024, 2, 'C2_CWLTH_OWN', 'Commonwealth (own purpose)', 231183
-  'JCU', 'James Cook University', 2024, 3, 'C3_INTL_FORPROFIT', 'International for-profit organisations', -655303
+  '3006', 'Australian Catholic University', 2024, 1, 'C1_NHMRC', 'Commonwealth National Health and Medical Research Council', 974404
+  '3006', 'Australian Catholic University', 2024, 1, 'C1_ARC', 'Commonwealth Australian Research Council', 3445763
+  '3006', 'Australian Catholic University', 2024, 1, 'C1_MRFF', 'Medical Research Future Fund', 70993
+  '3006', 'Australian Catholic University', 2024, 2, 'C2_CWLTH_OWN', 'Commonwealth (own purpose)', 231183
+  '1019', 'James Cook University', 2024, 3, 'C3_INTL_FORPROFIT', 'International for-profit organisations', -655303
 }
 
 Table fct_research_block_grant [headercolor: #6B4FA0] {
@@ -512,41 +513,17 @@ Table fct_research_block_grant [headercolor: #6B4FA0] {
   **Research block grants**: formula-based government funding for research and research training. Detailed — filter and sum freely.
   **Grain:** one row per university, year and program.
   - Example: research training funding, including the programs RTP replaced = join `dim_rbg_program`, filter `current_program = 'RTP'`, sum `amount_aud` by `year`.
-  - 2021 RSP includes a one-off $1 billion COVID-19 boost; see `fct_rbg_rsp_2021_breakdown`.
+  - 2021 RSP includes a one-off $1 billion COVID-19 boost
   - Years are allocation years; 2026 is the planned allocation.
   '''
 }
 
 Records fct_research_block_grant(institution_code, institution, year, program_code, amount_aud) {
-  'DEAKIN', 'Deakin University', 2026, 'RSP', 28555035
-  'DEAKIN', 'Deakin University', 2026, 'RTP', 34831005
-  'CURTIN', 'Curtin University', 2026, 'RSP', 25109253
-  'CURTIN', 'Curtin University', 2026, 'RTP', 31256282
-  'ADELAIDEU', 'Adelaide University', 2026, 'RSP', 64130915
-}
-
-Table fct_rbg_rsp_2021_breakdown [headercolor: #6B4FA0] {
-  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
-  year integer [not null, ref: > dim_year.year, note: 'Always 2021.']
-  rsp_base_aud decimal(16, 2) [note: 'Regular RSP allocation, before rounding.']
-  rsp_additional_aud decimal(16, 2) [note: 'One-off COVID-19 additional RSP, before rounding.']
-  rsp_total_aud decimal(16, 2) [note: 'Base + additional, before rounding.']
-
-  indexes {
-    (institution_code, year) [pk]
-  }
-
-  Note: '''
-  **2021 Research Support Program: base vs COVID-19 boost.** Summary.
-  **Grain:** one row per university (2021 only).
-  Use `rsp_base_aud` to compare 2021 with other years. Values are before rounding, so totals can differ by under $1 from `fct_research_block_grant`.
-  '''
-}
-
-Records fct_rbg_rsp_2021_breakdown(institution_code, institution, year, rsp_base_aud, rsp_additional_aud, rsp_total_aud) {
-  'ACU', 'Australian Catholic University', 2021, 3042417.30, 1888067.99, 4930485.29
-  'CURTIN', 'Curtin University', 2021, 21275529.02, 22998453.12, 44273982.14
+  '3030', 'Deakin University', 2026, 'RSP', 28555035
+  '3030', 'Deakin University', 2026, 'RTP', 34831005
+  '2236', 'Curtin University', 2026, 'RSP', 25109253
+  '2236', 'Curtin University', 2026, 'RTP', 31256282
+  '6102', 'Adelaide University', 2026, 'RSP', 64130915
 }
 
 //////////////////////////////////////////////////////////////////
@@ -626,7 +603,6 @@ Records dim_research_income_subcategory(subcategory_code, category_code, subcate
 Table dim_rbg_program [headercolor: #9B6FD0] {
   program_code varchar [pk, note: 'Short name, e.g. RTP.']
   program_name varchar [not null, note: 'Full program name.']
-  purpose varchar [note: 'What the program funded, in brief.']
   first_year integer [note: 'First year of operation (may be before the data starts).']
   last_year integer [note: 'Last year of operation; empty if current.']
   is_current boolean [not null, note: 'TRUE for RTP and RSP.']
@@ -639,18 +615,18 @@ Table dim_rbg_program [headercolor: #9B6FD0] {
   '''
 }
 
-Records dim_rbg_program(program_code, program_name, purpose, first_year, last_year, is_current, replaced_by, current_program) {
-  'RTP', 'Research Training Program', 'Research student support', 2017, null, true, null, 'RTP'
-  'RSP', 'Research Support Program', 'General costs of research', 2017, null, true, null, 'RSP'
-  'APA', 'Australian Postgraduate Awards', 'Domestic research student scholarships', 1990, 2016, false, 'RTP', 'RTP'
-  'IPRS', 'International Postgraduate Research Scholarships', 'International research student scholarships', 1990, 2016, false, 'RTP', 'RTP'
-  'RTS', 'Research Training Scheme', 'Research training block funding', 2001, 2016, false, 'RTP', 'RTP'
-  'RIBG', 'Research Infrastructure Block Grant', 'Research infrastructure costs', 1975, 2016, false, 'RSP', 'RSP'
-  'JRE', 'Joint Research Engagement', 'Research with industry and end users', 2010, 2016, false, 'RSP', 'RSP'
-  'SRE', 'Sustainable Research Excellence', 'Indirect costs of competitive research', 2010, 2016, false, 'RSP', 'RSP'
-  'IGS', 'Institutional Grants Scheme', 'General research support', 2001, 2009, false, 'JRE', 'RSP'
-  'CTS', 'Commercialisation Training Scheme', 'Commercialisation training for research students', 2007, 2011, false, null, null
-  'RPS', 'Regional Protection Scheme', 'Protection for regional universities', 2001, 2008, false, null, null
+Records dim_rbg_program(program_code, program_name, first_year, last_year, is_current, replaced_by, current_program) {
+  'RTP', 'Research Training Program', 2017, null, true, null, 'RTP'
+  'RSP', 'Research Support Program', 2017, null, true, null, 'RSP'
+  'APA', 'Australian Postgraduate Awards', 1990, 2016, false, 'RTP', 'RTP'
+  'IPRS', 'International Postgraduate Research Scholarships', 1990, 2016, false, 'RTP', 'RTP'
+  'RTS', 'Research Training Scheme', 2001, 2016, false, 'RTP', 'RTP'
+  'RIBG', 'Research Infrastructure Block Grant', 1975, 2016, false, 'RSP', 'RSP'
+  'JRE', 'Joint Research Engagement', 2010, 2016, false, 'RSP', 'RSP'
+  'SRE', 'Sustainable Research Excellence', 2010, 2016, false, 'RSP', 'RSP'
+  'IGS', 'Institutional Grants Scheme', 2001, 2009, false, 'JRE', 'RSP'
+  'CTS', 'Commercialisation Training Scheme', 2007, 2011, false, null, null
+  'RPS', 'Regional Protection Scheme', 2001, 2008, false, null, null
 }
 
 //////////////////////////////////////////////////////////////////
@@ -726,7 +702,7 @@ TableGroup student [color: #0B5E5E] {
   fct_student_liability_status
   fct_student_first_nations
   fct_student_help_assistance
-  fct_help_amounts
+  fct_student_help_amount
   fct_student_outcome_rate
   fct_student_completion_rate
   Note: '''
@@ -748,7 +724,6 @@ TableGroup staff [color: #C2650A] {
 TableGroup research [color: #6B4FA0] {
   fct_research_income
   fct_research_block_grant
-  fct_rbg_rsp_2021_breakdown
   Note: '''
   **Research funding**: research income by source (1992-2024) and research block grants (2001-2026).
   Start with `fct_research_income` or `fct_research_block_grant`.
