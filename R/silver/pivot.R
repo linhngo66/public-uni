@@ -10,7 +10,8 @@ staff_pivot <- staff_2021 |>
   filter(year != 2021) |> 
   bind_rows(staff_2025) |> 
   rename(
-    staff_fte = fte_staff_count
+    staff_fte = fte_staff_count,
+    broad_org_unit = organisational_unit
   ) |> 
   select(-state)
 
@@ -57,4 +58,3 @@ write_csv(staff_pivot, "data/fct_staff_fte.csv")
 write_csv(student_enrolment, "data/fct_student_enrolment.csv")
 write_csv(student_load, "data/fct_student_load.csv")
 write_csv(award_course_completion, "data/fct_award_course_completion.csv")
-

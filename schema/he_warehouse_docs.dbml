@@ -178,9 +178,9 @@ Table dim_staff_function [headercolor: #E2A36B] {
   Note: '**Staff functions**: the main type of work a staff member does.'
 }
 
-Table dim_organisational_unit [headercolor: #E2A36B] {
-  detailed_organisational_unit varchar [pk, note: 'Detailed unit group (OU subgroup), e.g. an academic discipline group, Student Services, Institution Overhead Services, or Cooperative Research Centres.']
-  broad_organisational_unit varchar [not null, note: 'Broad unit (OU): Academic Organisational Unit, Non-Academic Organisational Unit, or Cooperative Research Centre.']
+Table dim_org_unit [headercolor: #E2A36B] {
+  detailed_org_unit varchar [pk, note: 'Detailed unit group (OU subgroup), e.g. an academic discipline group, Student Services, Institution Overhead Services, or Cooperative Research Centres.']
+  broad_org_unit varchar [not null, note: 'Broad unit (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres).']
   is_academic_ou boolean [not null, note: 'TRUE for academic (teaching and research) units.']
 
   Note: '**Organisational units**, detailed and broad.'
@@ -414,7 +414,7 @@ Table fct_staff_fte [headercolor: #C2650A] {
   current_duties_classification varchar [ref: > dim_staff_classification.current_duties_classification, note: 'Job level.']
   function varchar [ref: > dim_staff_function.function, note: 'Teaching only, Research only, Teaching and research, or Other.']
   gender varchar [ref: > dim_gender.gender, note: 'Gender.']
-  broad_organisational_unit varchar [note: 'Broad part of the university the staff member works in (OU): Academic, Non-Academic, or Cooperative Research Centre. Same values as dim_organisational_unit.broad_organisational_unit.']
+  broad_org_unit varchar [note: 'Broad part of the university the staff member works in (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres). Same values as dim_org_unit.broad_org_unit.']
   work_contract varchar [ref: > dim_work_contract.work_contract, note: 'Full-time, Fractional full-time or Actual casual.']
   staff_count integer [note: 'Number of staff (headcount).']
   staff_fte decimal(12, 4) [note: 'Full-time equivalent. 1.0 = one person working full-time.']
@@ -432,8 +432,8 @@ Table fct_staff_fte_ou [headercolor: #C2650A] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name.']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
-  broad_organisational_unit varchar [not null, note: 'Broad unit (OU): Academic, Non-Academic, or Cooperative Research Centre.']
-  detailed_organisational_unit varchar [not null, ref: > dim_organisational_unit.detailed_organisational_unit, note: 'Detailed unit group (OU subgroup).']
+  broad_org_unit varchar [not null, note: 'Broad unit (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres).']
+  detailed_org_unit varchar [not null, ref: > dim_org_unit.detailed_org_unit, note: 'Detailed unit group (OU subgroup).']
   staff_fte decimal(12, 4) [note: 'FTE of all staff, including casual. Empty for 2025.']
   staff_fte_casual decimal(12, 4) [note: 'FTE of casual staff. Included in staff_fte. Empty for 2025 (published a year late).']
 
@@ -780,7 +780,7 @@ TableGroup student_attributes [color: #5FA8A8] {
 TableGroup staff_attributes [color: #E2A36B] {
   dim_staff_classification
   dim_staff_function
-  dim_organisational_unit
+  dim_org_unit
   dim_work_contract
   Note: '**Staff lookup lists**, including flags for academic, teaching and casual staff.'
 }

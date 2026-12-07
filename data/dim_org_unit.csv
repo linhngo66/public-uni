@@ -1,0 +1,19 @@
+detailed_org_unit,broad_org_unit,is_academic_ou
+Natural and Physical Sciences,Academic Organisational Units,TRUE
+Information Technology,Academic Organisational Units,TRUE
+Engineering and Related Technologies,Academic Organisational Units,TRUE
+Architecture and Building,Academic Organisational Units,TRUE
+"Agriculture, Environmental and Related Studies",Academic Organisational Units,TRUE
+Health,Academic Organisational Units,TRUE
+Education,Academic Organisational Units,TRUE
+Management and Commerce,Academic Organisational Units,TRUE
+Society and Culture,Academic Organisational Units,TRUE
+Creative Arts,Academic Organisational Units,TRUE
+Mixed Field Programmes,Academic Organisational Units,TRUE
+No info on AOU Group,Academic Organisational Units,TRUE
+Research Only or Other function,Academic Organisational Units,TRUE
+Academic Support,Non-Academic Organisational Units,FALSE
+Student Services,Non-Academic Organisational Units,FALSE
+Public Services,Non-Academic Organisational Units,FALSE
+General Institution Services and Institution Overhead Services,Non-Academic Organisational Units,FALSE
+Cooperative Research Centres,CRC (Cooperative Research Centres),FALSE
