@@ -93,7 +93,7 @@ Transformation stays as plain, numbered R scripts (`01_bronze_*.R`, `02_silver_*
 | **Research publications** | Gold | Planned | Leiden Ranking (institution × field × window), possibly Nature Index, Highly Cited Researchers |
 | **Research funding** | Gold | Planned | RBG allocations, research income (categories 1–4), HERD |
 | **Financial performance** | Mart | Planned | Department finance tables (2018 onward) continued with annual reports mapped to the same line items |
-| **Shared dimensions** | Gold | Drafted | `dim_institution`, `dim_year`, `dim_gender`, `dim_state`, … |
+| **Shared dimensions** | Gold | Drafted | `dim_institution` (incl. state), `dim_year`, `dim_gender`, … |
 | **Mappings** | Background | Drafted | `map_institution_alias`, `map_institution_lineage` |
 | **Metadata** | Gold | Drafted | `meta_source_table` |
 | **Staging / intermediate** | Background | Not modelled in DBML yet | `stg_*`, `int_*` |
@@ -107,7 +107,7 @@ Transformation stays as plain, numbered R scripts (`01_bronze_*.R`, `02_silver_*
 | Table | Type | Grain | Years | Source |
 |---|---|---|---|---|
 | `fct_student_enrolment` | Detailed | institution × year × citizenship × course level × field (primary, secondary) × gender × mode × type of attendance × special course × commencing | 2016–2025 | Enrolment pivot (2020, 2025 releases) |
-| `fct_student_load` | Detailed | institution × year × citizenship × course level × discipline × gender × liability status (broad) × commencing | 2016–2025 | Load pivot |
+| `fct_student_load` | Detailed | institution × year × citizenship × course level × field of education (of units taught) × gender × liability status (broad) × commencing | 2016–2025 | Load pivot |
 | `fct_award_course_completion` | Detailed | as enrolment, without commencing | 2016–2025 | Completion pivot |
 | `fct_student_residency` | Summary | institution × year × residence status | 2015–2025 | Tables 1.10/1.12, 2.10/2.12 |
 | `fct_student_liability_status` | Summary | institution × year × detailed liability status | 2015–2025 | Tables 5.4, 5.6 |
@@ -132,7 +132,7 @@ Transformation stays as plain, numbered R scripts (`01_bronze_*.R`, `02_silver_*
 | `agg_institution_year` | Summary | Headline totals per institution × year; the join point across subject areas |
 | `dim_institution` | Reference | Codes, names, state, Table A/B, HEP code, active years |
 
-Dimensions: `dim_year`, `dim_state`, `dim_citizenship`, `dim_residence_status`, `dim_course_level`, `dim_field_of_education`, `dim_gender`, `dim_mode_of_attendance`, `dim_type_of_attendance`, `dim_special_course`, `dim_liability_status`, `dim_help_type`, `dim_loan_type`, `dim_equity_group`, `dim_staff_classification`, `dim_staff_function`, `dim_organisational_unit`, `dim_work_contract`.
+Dimensions: `dim_year`, `dim_residence_status` (incl. citizenship), `dim_course_level`, `dim_field_of_education`, `dim_gender`, `dim_mode_of_attendance`, `dim_type_of_attendance`, `dim_special_course`, `dim_liability_status`, `dim_help_type`, `dim_loan_type`, `dim_equity_group`, `dim_staff_classification`, `dim_staff_function`, `dim_organisational_unit`, `dim_work_contract`.
 
 ### Which tables share which attributes (bus matrix)
 
@@ -160,12 +160,13 @@ Every table also has `institution_code` and `year`. ● = column in table; ○ =
 | **Perturbed detailed tables** | The three detailed student tables are perturbed by the Department, so their sums differ slightly from exact published totals. Measure the gap at institution × year first. If small: use as is and document. If material: rescale each institution × year to the exact total in one step and keep the original value in `*_published`, flagged by `value_basis`. Never mix perturbed and exact values in one derived measure (e.g. offshore = all − onshore). |
 | **Name variations** | `map_institution_alias` maps every spelling per source to one `institution_code`; the build fails on any unmatched name. |
 | **Mergers** | `map_institution_lineage` records predecessor → successor (e.g. University of Adelaide + UniSA → Adelaide University, 2026, to confirm). Facts stay as published; users roll up only when they want a continuous series. |
-| **Liability status** | Hierarchy in `dim_liability_status` (detailed → broad). Detailed table reconciles to `fct_student_load` at broad level. |
+| **Liability status** | `dim_liability_status` has one row per detailed status, with the broad status flattened into `broad_liability_status`. `fct_student_load` stores only the broad level, in a column of the same name with no ref; the build checks every value exists in `dim_liability_status.broad_liability_status`. Detailed table reconciles to `fct_student_load` at broad level. |
 | **HELP + FEE-FREE Uni Ready** | Kept in one table; `dim_help_type.is_loan_scheme` separates loan recipients from program enrolments. |
 | **Outcome rates** | Attrition, retention, success and equity performance rates share one long table with `metric` and `unit`. Completion rates have their own table, `fct_student_completion_rate`, keyed on `cohort_start_year`, so `year` never changes meaning between rows. |
 | **2025 staff** | Actual casual staff published a year in arrears: no casual rows for 2025, so 2025 staff totals are not comparable. |
 | **Staff type (academic / professional)** | Not stored. Derive at query time from `is_academic_classification` and `is_teaching_function` once the rule is agreed. |
 | **Commencing vs all** | In supplementary tables kept as separate columns (not rows) because "all" includes commencing. |
+| **Measure names** | One name = one definition. Same measure keeps its base name in every table (`student_enrolment`, `student_load`, `staff_fte`); subsets add a suffix (`_commencing`, `_casual`, `_onshore`, `_academic`). A different definition gets a different name (`help_recipients`). Precision (perturbed vs exact) is documented in the table note, not the name. |
 
 ---
 
@@ -328,9 +329,9 @@ he-warehouse/
 1. Hugging Face: public or private dataset at launch; which organisation account hosts it.
 2. Time range to clean: proposal is the most recent 10 years.
 3. Perturbation: size of the gap at institution × year; calibrate or document.
-4. `fct_staff_fte.organisational_unit`: pivot level (OU vs OU subgroup).
+4. ~~`fct_staff_fte` organisational unit level.~~ Resolved: the staff pivot is at broad OU level, stored as `broad_organisational_unit` with no ref (same values as `dim_organisational_unit.broad_organisational_unit`).
 5. `fct_staff_fte_ou` year range.
-6. Pivot `state`: institution or campus state; load `discipline` vs field of education; double counting of combined courses by field.
+6. Pivot `state`: dropped from the facts on the assumption it is the institution's state (taken from `dim_institution`). If the pivots report campus state, it is a real attribute and must come back. Load `field_of_education` values must match `dim_field_of_education`; double counting of combined courses by field.
 7. Academic / professional staff rule (if needed as a column later).
 8. Licensing for Leiden, Nature Index, Highly Cited Researchers, annual reports.
 9. dbdocs plan: free (two projects) or paid (named views).
