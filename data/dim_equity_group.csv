@@ -1,0 +1,19 @@
+equity_group,broad_equity_group,definition,is_latest_edition
+All domestic students,All domestic students,All domestic students (reference group for the ratios).,TRUE
+First Nations,First Nations,Aboriginal and/or Torres Strait Islander students.,TRUE
+Students with a disability,Disability,Students who report a disability.,TRUE
+First Address Low SES by SA1 (2011 SEIFA),Low SES,Home address (first address) in the bottom 25% of SA1 areas on the 2011 SEIFA index.,FALSE
+First Address Low SES by SA1 (2016 SEIFA),Low SES,Home address (first address) in the bottom 25% of SA1 areas on the 2016 SEIFA index.,FALSE
+First Address Low SES by SA1 (2021 SEIFA),Low SES,Home address (first address) in the bottom 25% of SA1 areas on the 2021 SEIFA index.,TRUE
+First Address Regional (2011 ASGS),Regional,"Regional area of home (first address), by postcode, 2011 ASGS remoteness areas.",FALSE
+First Address Regional (2016 ASGS),Regional,"Regional area of home (first address), by postcode, 2016 ASGS remoteness areas.",FALSE
+First Address Regional (2021 ASGS),Regional,"Regional area of home (first address), by postcode, 2021 ASGS remoteness areas.",TRUE
+First Address Remote (2011 ASGS),Remote,"Remote area of home (first address), by postcode, 2011 ASGS remoteness areas.",FALSE
+First Address Remote (2016 ASGS),Remote,"Remote area of home (first address), by postcode, 2016 ASGS remoteness areas.",FALSE
+First Address Remote (2021 ASGS),Remote,"Remote area of home (first address), by postcode, 2021 ASGS remoteness areas.",TRUE
+First Address Regional/Remote (2011 ASGS),Regional/Remote,"Regional/Remote area of home (first address), by postcode, 2011 ASGS remoteness areas.",FALSE
+First Address Regional/Remote (2016 ASGS),Regional/Remote,"Regional/Remote area of home (first address), by postcode, 2016 ASGS remoteness areas.",FALSE
+First Address Regional/Remote (2021 ASGS),Regional/Remote,"Regional/Remote area of home (first address), by postcode, 2021 ASGS remoteness areas.",TRUE
+First Address Regional by SA1 (2021 ASGS),Regional,"Regional area of home (first address), by SA1, 2021 ASGS remoteness areas.",TRUE
+First Address Remote by SA1 (2021 ASGS),Remote,"Remote area of home (first address), by SA1, 2021 ASGS remoteness areas.",TRUE
+First Address Regional/Remote by SA1 (2021 ASGS),Regional/Remote,"Regional/Remote area of home (first address), by SA1, 2021 ASGS remoteness areas.",TRUE

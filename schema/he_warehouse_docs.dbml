@@ -76,10 +76,10 @@ Table dim_year [headercolor: #374151] {
 }
 
 Table dim_gender [headercolor: #374151] {
-  gender varchar [pk, note: 'Male, Female, or Indeterminate/Intersex/Unspecified (reported from 2020).']
-  label_history varchar [note: 'How this category was labelled in earlier years.']
+  gender varchar [pk, note: 'Male, Female, Indeterminate/Intersex/Unspecified, Other Genders, or Not provided.']
+  label_history varchar [note: 'How this category was labelled, and the years it is used.']
 
-  Note: '**Gender categories** used in student and staff tables. The third category only exists from 2020.'
+  Note: '**Gender categories** used in student and staff tables. In student data, Indeterminate/Intersex/Unspecified is used to 2020 and replaced by Other Genders and Not provided from 2021.'
 }
 
 //////////////////////////////////////////////////////////////////
@@ -87,20 +87,23 @@ Table dim_gender [headercolor: #374151] {
 //////////////////////////////////////////////////////////////////
 
 Table dim_residence_status [headercolor: #5FA8A8] {
-  residence_status varchar [pk, note: 'Detailed status, e.g. Australian Citizen, New Zealand Citizen, Permanent Resident, Permanent Humanitarian Visa, Overseas.']
-  citizenship varchar [not null, note: 'Domestic or Overseas: the group the residence status rolls up to. Same values as the citizenship column in the student facts.']
+  residence_status varchar [pk, note: 'Detailed status: Australian citizen, New Zealand citizen, Other domestic (to 2020), Permanent resident, Permanent humanitarian visa (from 2021), Temporary entry permit, Other overseas, or Not provided (2021-2023).']
+  citizenship varchar [not null, note: 'Domestic, Overseas, or Not provided: the group the residence status rolls up to. Same values as the citizenship column in the student facts.']
+  first_year integer [note: 'First year the status is published.']
+  last_year integer [note: 'Last year the status is published; empty if current.']
 
   Note: '''
   **Residence status and citizenship**: one row per detailed residence status, with its citizenship group.
   - Domestic includes Australian and New Zealand citizens and permanent residents; Overseas means international students.
+  - "Other domestic" (to 2020) was split into Permanent resident and Permanent humanitarian visa from 2021.
   - Roll up: join `fct_student_residency` on `residence_status`, then group by `citizenship`.
   - Compare with enrolments, load or completions on `citizenship`, which holds the same values.
   '''
 }
 
 Table dim_course_level [headercolor: #5FA8A8] {
-  detailed_course_level varchar [pk, note: 'Detailed level, e.g. Bachelor Pass, Master by Coursework, Doctorate by Research.']
-  broad_course_level varchar [not null, note: 'Broad level: Postgraduate, Undergraduate, Enabling or Non-award.']
+  detailed_course_level varchar [pk, note: 'Detailed level: Postgraduate research, Postgraduate other, Bachelor, Undergraduate other, Enabling, Non-Award, Non-Award/Microcredentials, or Not provided.']
+  broad_course_level varchar [not null, note: 'Broad level: Postgraduate, Undergraduate, Enabling, Non-Award, Non-Award/Microcredentials, or Not provided.']
 
   Note: '**Course levels**, detailed and broad.'
 }
@@ -114,49 +117,62 @@ Table dim_field_of_education [headercolor: #5FA8A8] {
 
 Table dim_mode_of_attendance [headercolor: #5FA8A8] {
   mode_of_attendance varchar [pk, note: 'How students study, e.g. Internal (on campus), External (online/distance), Multi-modal.']
+  completions_only boolean [not null, note: 'TRUE for values used only in award course completions: Completed through OUA, Completed other than OUA, Submitted original work.']
 
   Note: '**Mode of attendance.**'
 }
 
 Table dim_type_of_attendance [headercolor: #5FA8A8] {
-  type_of_attendance varchar [pk, note: 'Full-time or Part-time.']
+  type_of_attendance varchar [pk, note: 'Full-time, Part-time, or Not provided.']
 
   Note: '**Type of attendance.**'
 }
 
 Table dim_special_course [headercolor: #5FA8A8] {
-  special_course varchar [pk, note: 'Special course type, e.g. Enabling, Non-award, or Neither.']
+  special_course varchar [pk, note: 'Course of special interest, e.g. Course providing initial teacher training, or Not a course of special interest.']
+  is_special_course boolean [not null, note: 'FALSE only for Not a course of special interest.']
 
-  Note: '**Special course type**, used to separate enabling and non-award study from award courses.'
+  Note: '**Courses of special interest** (teaching, nursing, medicine, dentistry, veterinary science, clinical psychology, aviation).'
 }
 
 Table dim_liability_status [headercolor: #5FA8A8] {
-  detailed_liability_status varchar [pk, note: 'Detailed funding arrangement for the student']
-  broad_liability_status varchar [not null, note: 'Broad funding arrangement the detailed status rolls up to, e.g. Commonwealth supported, Domestic fee-paying, International fee-paying. Same values as fct_student_load.broad_liability_status.']
+  detailed_liability_status varchar [pk, note: 'Detailed funding arrangement, e.g. Student contribution liable, FEE-HELP, Paid up front, Overseas fee-paying students.']
+  broad_liability_status varchar [not null, note: 'Commonwealth supported students, Domestic fee-paying students, Other domestic students, Overseas students, or Not provided.']
+  first_year integer [note: 'First year the status is published.']
+  last_year integer [note: 'Last year the status is published; empty if current.']
 
   Note: '''
   **Liability status**: how a student's place is funded. One row per detailed status.
+  - 2015-2016: research students are "RTS students" and overseas students are not split ("Overseas students (not split)"); from 2017 RTP and overseas fee-paying are shown separately.
   '''
 }
 
 Table dim_help_type [headercolor: #5FA8A8] {
-  help_type varchar [pk, note: 'HECS-HELP, FEE-HELP, SA-HELP, OS-HELP, STARTUP-HELP, or FEE-FREE Uni Ready.']
+  help_type varchar [pk, note: 'HECS-HELP, FEE-HELP, SA-HELP, OS-HELP, or FEE-FREE Uni Ready.']
   is_loan_scheme boolean [note: 'TRUE for HELP loans; FALSE for FEE-FREE Uni Ready, which is a fee-free program, not a loan.']
+  first_year integer [note: 'First year reported.']
 
-  Note: '**HELP assistance types.** Filter on `is_loan_scheme` to count loan recipients only.'
+  Note: '**HELP assistance types.** Filter on `is_loan_scheme` to count loan recipients only. STARTUP-HELP is not reported separately: it is counted under FEE-HELP.'
 }
 
 Table dim_loan_type [headercolor: #5FA8A8] {
   loan_type varchar [pk, note: 'CPS (Commonwealth supported place) or Domestic fee-paying.']
+  description varchar [note: 'Who the loan type covers.']
 
   Note: '**Loan types** used in `fct_student_help_amount`.'
 }
 
 Table dim_equity_group [headercolor: #5FA8A8] {
-  equity_group varchar [pk, note: 'Low SES, Regional, Remote, First Nations, Disability, Non-English speaking background, Women in non-traditional areas, or All domestic students.']
-  definition varchar [note: 'How the group is defined, e.g. Low SES uses the latest SEIFA index.']
+  equity_group varchar [pk, note: 'Equity group as published, including its definition edition, e.g. First Address Low SES by SA1 (2016 SEIFA).']
+  broad_equity_group varchar [not null, note: 'Low SES, Regional, Remote, Regional/Remote, First Nations, Disability, or All domestic students.']
+  definition varchar [note: 'How the group is defined.']
+  is_latest_edition boolean [not null, note: 'TRUE for the 2021 SEIFA/ASGS editions and for groups with a single definition.']
 
-  Note: '**Equity groups** used in outcome rates.'
+  Note: '''
+  **Equity groups** used in outcome and completion rates. One row per published label.
+  Low SES and Regional/Remote are published under several definition editions (2011, 2016, 2021; by postcode or SA1) that overlap in transition years.
+  To build a time series, filter `broad_equity_group` and use one edition per year: do not add editions together.
+  '''
 }
 
 //////////////////////////////////////////////////////////////////
@@ -297,6 +313,7 @@ Table fct_student_liability_status [headercolor: #0B5E5E] {
   Note: '''
   **Students by detailed funding arrangement** (liability status). Summary.
   **Grain:** one row per university, year and detailed liability status.
+  - `student_load` can be summed across statuses. `student_enrolment` cannot: a student with more than one status is counted in each, so the sum exceeds the number of students.
   '''
 }
 

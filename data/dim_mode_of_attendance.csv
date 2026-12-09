@@ -1,0 +1,8 @@
+mode_of_attendance,completions_only
+Internal,FALSE
+External,FALSE
+Multi-modal,FALSE
+Not provided,FALSE
+Completed through OUA,TRUE
+Completed other than OUA,TRUE
+Submitted original work,TRUE

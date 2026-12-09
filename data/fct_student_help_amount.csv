@@ -1,0 +1,913 @@
+institution_code,institution,year,loan_type,amount_charged,amount_paid_upfront,debt_amount
+3006,Australian Catholic University,2025,CPS,181097499,19690175,161407324
+3006,Australian Catholic University,2025,Domestic fee-paying,15213968,3941538,11272430
+2252,Avondale University,2025,CPS,3127805,746596,2381209
+2252,Avondale University,2025,Domestic fee-paying,2943045,262164,2680881
+3003,Bond University,2025,CPS,0,0,0
+3003,Bond University,2025,Domestic fee-paying,102488665,13472709,89015956
+2200,CQUniversity,2025,CPS,73593179,7956120,65632924
+2200,CQUniversity,2025,Domestic fee-paying,7982892,25155,7929945
+3001,Charles Darwin University,2025,CPS,37644897,5581164,32063734
+3001,Charles Darwin University,2025,Domestic fee-paying,2849053,9307,2839746
+3005,Charles Sturt University,2025,CPS,139701160,16293678,123407482
+3005,Charles Sturt University,2025,Domestic fee-paying,25842211,457398,25384813
+2236,Curtin University,2025,CPS,250148626,25667109,224481517
+2236,Curtin University,2025,Domestic fee-paying,20565021,215047,20347796
+3030,Deakin University,2025,CPS,301124603,26989974,274134629
+3030,Deakin University,2025,Domestic fee-paying,44834787,2003869,42830918
+2235,Edith Cowan University,2025,CPS,99720167,10557626,89162541
+2235,Edith Cowan University,2025,Domestic fee-paying,33316588,202734,33113854
+2154,Federation University Australia,2025,CPS,43113210,5175814,37937396
+2154,Federation University Australia,2025,Domestic fee-paying,81800,5207,76593
+3029,Flinders University,2025,CPS,119286500,9701728,109564963
+3029,Flinders University,2025,Domestic fee-paying,11297864,188390,11106400
+3032,Griffith University,2025,CPS,257827452,20941716,236885736
+3032,Griffith University,2025,Domestic fee-paying,30368543,212992,30155551
+1019,James Cook University,2025,CPS,73309890,7659976,65649914
+1019,James Cook University,2025,Domestic fee-paying,6985579,11500,6974079
+3020,La Trobe University,2025,CPS,196467342,16682318,179783647
+3020,La Trobe University,2025,Domestic fee-paying,33054605,1251951,31791703
+3025,Macquarie University,2025,CPS,295485622,28808641,266676981
+3025,Macquarie University,2025,Domestic fee-paying,46988861,1651354,45336677
+3035,Monash University,2025,CPS,409528175,38887571,370640604
+3035,Monash University,2025,Domestic fee-paying,112515186,2533655,109981531
+1034,Murdoch University,2025,CPS,61458311,5179510,56278801
+1034,Murdoch University,2025,Domestic fee-paying,7071867,1308,7070559
+3042,Queensland University of Technology,2025,CPS,325876049,29658237,296217812
+3042,Queensland University of Technology,2025,Domestic fee-paying,15191567,256795,14926430
+3034,RMIT University,2025,CPS,323033450,30762205,292271245
+3034,RMIT University,2025,Domestic fee-paying,45431400,143968,45287432
+3038,Southern Cross University,2025,CPS,60313039,5647191,54660119
+3038,Southern Cross University,2025,Domestic fee-paying,8720211,119675,8600536
+2177,Swinburne University of Technology,2025,CPS,175731526,15029531,160700331
+2177,Swinburne University of Technology,2025,Domestic fee-paying,38760765,262971,38455967
+3033,The Australian National University,2025,CPS,114865986,12725951,102087665
+3033,The Australian National University,2025,Domestic fee-paying,15584220,491298,15080217
+3010,The University of Adelaide,2025,CPS,146231439,13169468,133061971
+3010,The University of Adelaide,2025,Domestic fee-paying,23674763,679051,22995711
+3036,The University of Melbourne,2025,CPS,277147255,47116717,230030538
+3036,The University of Melbourne,2025,Domestic fee-paying,134965474,14835172,120130302
+3039,The University of New England,2025,CPS,89116674,11901088,77212129
+3039,The University of New England,2025,Domestic fee-paying,6708950,25481,6680055
+3014,The University of Newcastle,2025,CPS,173240441,11925360,161315081
+3014,The University of Newcastle,2025,Domestic fee-paying,17672936,22059,17650754
+3044,The University of Notre Dame Australia,2025,CPS,77604932,4996077,72596111
+3044,The University of Notre Dame Australia,2025,Domestic fee-paying,17342763,1803544,15143129
+3019,The University of Queensland,2025,CPS,292290462,35762100,256528362
+3019,The University of Queensland,2025,Domestic fee-paying,24684949,951085,23691514
+3040,The University of Sydney,2025,CPS,313532502,57794952,255737550
+3040,The University of Sydney,2025,Domestic fee-paying,59843281,1391987,58443987
+1055,The University of Western Australia,2025,CPS,159574521,19927463,139647058
+1055,The University of Western Australia,2025,Domestic fee-paying,15672432,163738,15458669
+4449,Torrens University Australia,2025,CPS,387831,36425,351406
+4449,Torrens University Australia,2025,Domestic fee-paying,152583028,11456358,141092120
+2241,University of Canberra,2025,CPS,73114082,8580611,64533471
+2241,University of Canberra,2025,Domestic fee-paying,32038683,26079,32000376
+4331,University of Divinity,2025,CPS,97014,17136,79878
+4331,University of Divinity,2025,Domestic fee-paying,4394656,102458,4292198
+3013,University of New South Wales,2025,CPS,299561105,44567518,254993587
+3013,University of New South Wales,2025,Domestic fee-paying,55465830,551618,54914212
+3027,University of South Australia,2025,CPS,172292611,16040556,156252055
+3027,University of South Australia,2025,Domestic fee-paying,7658293,177012,7481281
+2201,University of Southern Queensland,2025,CPS,83112407,10443102,72669305
+2201,University of Southern Queensland,2025,Domestic fee-paying,7247930,26617,7221313
+3045,University of Tasmania,2025,CPS,110376844,31635476,78740204
+3045,University of Tasmania,2025,Domestic fee-paying,3898653,2519730,1378922
+3016,University of Technology Sydney,2025,CPS,319372943,33510846,285862097
+3016,University of Technology Sydney,2025,Domestic fee-paying,77092027,2968775,74123252
+1058,University of Wollongong,2025,CPS,139859740,13926061,125930773
+1058,University of Wollongong,2025,Domestic fee-paying,159958,6180,153778
+3043,University of the Sunshine Coast,2025,CPS,97517803,7240452,90277351
+3043,University of the Sunshine Coast,2025,Domestic fee-paying,246823,21103,225721
+3007,Victoria University,2025,CPS,115535376,10316984,105218392
+3007,Victoria University,2025,Domestic fee-paying,20482330,749651,19732679
+3004,Western Sydney University,2025,CPS,259451289,18075561,241366161
+3004,Western Sydney University,2025,Domestic fee-paying,9986530,368506,9618024
+3006,Australian Catholic University,2024,CPS,167647985,17761503,149886482
+3006,Australian Catholic University,2024,Domestic fee-paying,15080189,3781458,11298731
+2252,Avondale University,2024,CPS,2580180,521152,2059028
+2252,Avondale University,2024,Domestic fee-paying,2269665,250940,2018725
+3003,Bond University,2024,CPS,0,0,0
+3003,Bond University,2024,Domestic fee-paying,92374130,12513208,79860922
+2200,CQUniversity,2024,CPS,67437344,7364189,60073155
+2200,CQUniversity,2024,Domestic fee-paying,9561366,28224,9528934
+3001,Charles Darwin University,2024,CPS,35576105,4990205,30585900
+3001,Charles Darwin University,2024,Domestic fee-paying,3350755,50417,3300338
+3005,Charles Sturt University,2024,CPS,126756770,14179694,112575960
+3005,Charles Sturt University,2024,Domestic fee-paying,23089896,492687,22597208
+2236,Curtin University,2024,CPS,223558173,22639244,200918929
+2236,Curtin University,2024,Domestic fee-paying,19941327,199808,19741519
+3030,Deakin University,2024,CPS,273522949,23565545,249957404
+3030,Deakin University,2024,Domestic fee-paying,47818820,2218517,45600303
+2235,Edith Cowan University,2024,CPS,94200036,9760327,84439709
+2235,Edith Cowan University,2024,Domestic fee-paying,30235616,126145,30109471
+2154,Federation University Australia,2024,CPS,38614837,4727137,33886590
+2154,Federation University Australia,2024,Domestic fee-paying,101681,13110,88572
+3029,Flinders University,2024,CPS,106684042,8876884,97802327
+3029,Flinders University,2024,Domestic fee-paying,12530920,143364,12355871
+3032,Griffith University,2024,CPS,242610609,18918056,223691435
+3032,Griffith University,2024,Domestic fee-paying,31422434,254745,31167688
+1019,James Cook University,2024,CPS,68010655,6983870,61026785
+1019,James Cook University,2024,Domestic fee-paying,8767491,11274,8756217
+3020,La Trobe University,2024,CPS,176197013,13443425,162739519
+3020,La Trobe University,2024,Domestic fee-paying,28593725,1259861,27294666
+3025,Macquarie University,2024,CPS,262860954,27214619,235646335
+3025,Macquarie University,2024,Domestic fee-paying,44589052,1716851,42871849
+3035,Monash University,2024,CPS,360663651,37199545,323464106
+3035,Monash University,2024,Domestic fee-paying,100617350,1918286,98699064
+1034,Murdoch University,2024,CPS,60410292,4817309,55592983
+1034,Murdoch University,2024,Domestic fee-paying,6802220,38645,6763576
+3042,Queensland University of Technology,2024,CPS,298174264,28683967,269485825
+3042,Queensland University of Technology,2024,Domestic fee-paying,15891099,484932,15404952
+3034,RMIT University,2024,CPS,283110298,27519964,255590334
+3034,RMIT University,2024,Domestic fee-paying,45510960,106124,45404836
+3038,Southern Cross University,2024,CPS,53953155,4735175,49217980
+3038,Southern Cross University,2024,Domestic fee-paying,10693652,167139,10526513
+2177,Swinburne University of Technology,2024,CPS,161068254,13217966,147848209
+2177,Swinburne University of Technology,2024,Domestic fee-paying,37876285,212011,37618767
+3033,The Australian National University,2024,CPS,106766236,12911279,93854957
+3033,The Australian National University,2024,Domestic fee-paying,14746980,672185,14074795
+3010,The University of Adelaide,2024,CPS,138293232,12454361,125838871
+3010,The University of Adelaide,2024,Domestic fee-paying,30372647,975475,29397171
+3036,The University of Melbourne,2024,CPS,256078360,44448545,211629815
+3036,The University of Melbourne,2024,Domestic fee-paying,126562989,12974601,113588388
+3039,The University of New England,2024,CPS,80204118,11105350,69096728
+3039,The University of New England,2024,Domestic fee-paying,6989407,112832,6856602
+3014,The University of Newcastle,2024,CPS,161369978,11640012,149729966
+3014,The University of Newcastle,2024,Domestic fee-paying,14655778,54786,14599417
+3044,The University of Notre Dame Australia,2024,CPS,70327585,4834097,65493488
+3044,The University of Notre Dame Australia,2024,Domestic fee-paying,16538125,1688378,14849747
+3019,The University of Queensland,2024,CPS,256276108,30996403,225279705
+3019,The University of Queensland,2024,Domestic fee-paying,23062080,849805,22163723
+3040,The University of Sydney,2024,CPS,271656531,50907633,220748898
+3040,The University of Sydney,2024,Domestic fee-paying,62634791,799864,61782519
+1055,The University of Western Australia,2024,CPS,150499292,18035568,132463724
+1055,The University of Western Australia,2024,Domestic fee-paying,14714247,195091,14513124
+4449,Torrens University Australia,2024,CPS,500244,77377,422867
+4449,Torrens University Australia,2024,Domestic fee-paying,146652888,10512714,136136434
+2241,University of Canberra,2024,CPS,68184308,7967010,60217298
+2241,University of Canberra,2024,Domestic fee-paying,28285179,33709,28242069
+4331,University of Divinity,2024,CPS,91800,6953,84848
+4331,University of Divinity,2024,Domestic fee-paying,4046660,108668,3937992
+3013,University of New South Wales,2024,CPS,268432124,42280158,226151966
+3013,University of New South Wales,2024,Domestic fee-paying,55167890,557197,54610693
+3027,University of South Australia,2024,CPS,159206871,15344845,143862026
+3027,University of South Australia,2024,Domestic fee-paying,8514293,276695,8233966
+2201,University of Southern Queensland,2024,CPS,72791497,9770993,63020504
+2201,University of Southern Queensland,2024,Domestic fee-paying,5847954,16948,5824796
+3045,University of Tasmania,2024,CPS,113973714,36306110,77667604
+3045,University of Tasmania,2024,Domestic fee-paying,1722298,121346,1600952
+3016,University of Technology Sydney,2024,CPS,282123574,30156112,251967462
+3016,University of Technology Sydney,2024,Domestic fee-paying,72119310,2518642,69590055
+1058,University of Wollongong,2024,CPS,130652898,13237126,117415772
+1058,University of Wollongong,2024,Domestic fee-paying,202055,6318,195737
+3043,University of the Sunshine Coast,2024,CPS,88029189,6415568,81613621
+3043,University of the Sunshine Coast,2024,Domestic fee-paying,794172,36547,757625
+3007,Victoria University,2024,CPS,104875512,9301629,95573883
+3007,Victoria University,2024,Domestic fee-paying,20135345,619434,19511532
+3004,Western Sydney University,2024,CPS,242562192,14733410,227804350
+3004,Western Sydney University,2024,Domestic fee-paying,11630210,81171,11542679
+3006,Australian Catholic University,2023,CPS,142852478,13768668,129083810
+3006,Australian Catholic University,2023,Domestic fee-paying,17528185,4027763,13500422
+2252,Avondale University,2023,CPS,2344999,529851,1815148
+2252,Avondale University,2023,Domestic fee-paying,2076903,184544,1892359
+3003,Bond University,2023,CPS,0,0,0
+3003,Bond University,2023,Domestic fee-paying,80849120,11419606,69423635
+2200,CQUniversity,2023,CPS,63390473,5530482,57852893
+2200,CQUniversity,2023,Domestic fee-paying,8459984,77435,8376587
+3001,Charles Darwin University,2023,CPS,32973634,4425652,28547626
+3001,Charles Darwin University,2023,Domestic fee-paying,3337721,199425,3138296
+3005,Charles Sturt University,2023,CPS,112017058,11901193,100112411
+3005,Charles Sturt University,2023,Domestic fee-paying,26838836,432849,26404757
+2236,Curtin University,2023,CPS,189660368,18077577,171580717
+2236,Curtin University,2023,Domestic fee-paying,22291681,298701,21992980
+3030,Deakin University,2023,CPS,235940798,19117409,216823389
+3030,Deakin University,2023,Domestic fee-paying,55615536,2510128,53082434
+2235,Edith Cowan University,2023,CPS,82310701,7828988,74478087
+2235,Edith Cowan University,2023,Domestic fee-paying,29228614,132448,29096165
+2154,Federation University Australia,2023,CPS,33113949,3686914,29421027
+2154,Federation University Australia,2023,Domestic fee-paying,88438,6003,82435
+3029,Flinders University,2023,CPS,99547999,11600507,87860169
+3029,Flinders University,2023,Domestic fee-paying,14719858,1597311,13022683
+3032,Griffith University,2023,CPS,216911027,15257252,201650995
+3032,Griffith University,2023,Domestic fee-paying,33568131,360395,33207736
+1019,James Cook University,2023,CPS,62754980,5755979,56993837
+1019,James Cook University,2023,Domestic fee-paying,12083040,31992,12039428
+3020,La Trobe University,2023,CPS,148356497,11130493,137226004
+3020,La Trobe University,2023,Domestic fee-paying,26743975,1224294,25519640
+3025,Macquarie University,2023,CPS,226783933,23637461,203146472
+3025,Macquarie University,2023,Domestic fee-paying,41480956,1325085,40133951
+3035,Monash University,2023,CPS,297121361,27864407,269256954
+3035,Monash University,2023,Domestic fee-paying,100329593,1663365,98666228
+1034,Murdoch University,2023,CPS,57428362,3953108,53475254
+1034,Murdoch University,2023,Domestic fee-paying,6661063,11832,6649231
+3042,Queensland University of Technology,2023,CPS,259758524,24759684,234973019
+3042,Queensland University of Technology,2023,Domestic fee-paying,18271579,258575,18012268
+3034,RMIT University,2023,CPS,238918312,23410397,215496795
+3034,RMIT University,2023,Domestic fee-paying,52645320,206034,52429794
+3038,Southern Cross University,2023,CPS,49138799,3678711,45441552
+3038,Southern Cross University,2023,Domestic fee-paying,12934152,123955,12810197
+2177,Swinburne University of Technology,2023,CPS,145655443,12268757,133175690
+2177,Swinburne University of Technology,2023,Domestic fee-paying,39864877,240476,39581553
+3033,The Australian National University,2023,CPS,94223835,11308158,82862233
+3033,The Australian National University,2023,Domestic fee-paying,16792920,521147,16236146
+3010,The University of Adelaide,2023,CPS,125489183,10349088,115140095
+3010,The University of Adelaide,2023,Domestic fee-paying,34057767,1073369,32982538
+3036,The University of Melbourne,2023,CPS,220690549,36895458,183795091
+3036,The University of Melbourne,2023,Domestic fee-paying,121497850,10214132,111283718
+3039,The University of New England,2023,CPS,72448212,9136048,63310094
+3039,The University of New England,2023,Domestic fee-paying,9095203,22817,9069594
+3014,The University of Newcastle,2023,CPS,138701992,7970698,130727511
+3014,The University of Newcastle,2023,Domestic fee-paying,18080751,86810,17993941
+3044,The University of Notre Dame Australia,2023,CPS,60864182,3712794,57146921
+3044,The University of Notre Dame Australia,2023,Domestic fee-paying,16154288,734326,15416087
+3019,The University of Queensland,2023,CPS,218347826,24363853,193967651
+3019,The University of Queensland,2023,Domestic fee-paying,24884821,1272439,23600108
+3040,The University of Sydney,2023,CPS,233098179,41479542,191618637
+3040,The University of Sydney,2023,Domestic fee-paying,72636169,793628,71621654
+1055,The University of Western Australia,2023,CPS,137567710,15875454,121605020
+1055,The University of Western Australia,2023,Domestic fee-paying,15145408,53237,15010890
+4449,Torrens University Australia,2023,CPS,106459,16133,90326
+4449,Torrens University Australia,2023,Domestic fee-paying,136724083,8736607,127946271
+2241,University of Canberra,2023,CPS,61642500,6372613,55257526
+2241,University of Canberra,2023,Domestic fee-paying,22662744,32539,22614646
+4331,University of Divinity,2023,CPS,29776,2288,27488
+4331,University of Divinity,2023,Domestic fee-paying,3956552,151299,3805253
+3013,University of New South Wales,2023,CPS,226073029,34645509,191427520
+3013,University of New South Wales,2023,Domestic fee-paying,57910510,725382,57185128
+3027,University of South Australia,2023,CPS,145969154,13604817,132360189
+3027,University of South Australia,2023,Domestic fee-paying,8431840,294615,8137225
+2201,University of Southern Queensland,2023,CPS,64457790,8157165,56107807
+2201,University of Southern Queensland,2023,Domestic fee-paying,7863610,10705,7829885
+3045,University of Tasmania,2023,CPS,100275362,32266623,67904459
+3045,University of Tasmania,2023,Domestic fee-paying,2034776,46282,1988494
+3016,University of Technology Sydney,2023,CPS,231427212,24129457,207288951
+3016,University of Technology Sydney,2023,Domestic fee-paying,68175379,2364980,65779821
+1058,University of Wollongong,2023,CPS,117026040,10996567,106013113
+1058,University of Wollongong,2023,Domestic fee-paying,557043,50266,505923
+3043,University of the Sunshine Coast,2023,CPS,78301384,4984790,73316594
+3043,University of the Sunshine Coast,2023,Domestic fee-paying,926576,94178,832398
+3007,Victoria University,2023,CPS,97738056,14284708,83429680
+3007,Victoria University,2023,Domestic fee-paying,19849364,644937,19151436
+3004,Western Sydney University,2023,CPS,216190983,12886338,203130850
+3004,Western Sydney University,2023,Domestic fee-paying,19213755,144239,19047322
+3006,Australian Catholic University,2022,CPS,134723956,9984263,123925579
+3006,Australian Catholic University,2022,Domestic fee-paying,16380141,3826941,12547701
+3003,Bond University,2022,CPS,0,0,0
+3003,Bond University,2022,Domestic fee-paying,84990645,10204982,74780451
+2200,CQUniversity,2022,CPS,63088062,4790050,57902819
+2200,CQUniversity,2022,Domestic fee-paying,11171382,45654,11100762
+3001,Charles Darwin University,2022,CPS,36017135,4935725,30768971
+3001,Charles Darwin University,2022,Domestic fee-paying,3088226,219527,2868699
+3005,Charles Sturt University,2022,CPS,99363692,9336323,89161682
+3005,Charles Sturt University,2022,Domestic fee-paying,35210697,388153,34806640
+2236,Curtin University,2022,CPS,176746335,16310109,159291071
+2236,Curtin University,2022,Domestic fee-paying,25396532,180956,25215576
+3030,Deakin University,2022,CPS,230843497,18061378,211487713
+3030,Deakin University,2022,Domestic fee-paying,64022259,2851344,61076980
+2235,Edith Cowan University,2022,CPS,79040803,6772833,71803275
+2235,Edith Cowan University,2022,Domestic fee-paying,27208440,132455,27075985
+2154,Federation University Australia,2022,CPS,31385188,3443474,27732883
+2154,Federation University Australia,2022,Domestic fee-paying,469788,247904,221884
+3029,Flinders University,2022,CPS,96288176,8972097,86811776
+3029,Flinders University,2022,Domestic fee-paying,14898160,1168128,13698183
+3032,Griffith University,2022,CPS,215220448,13907056,200535556
+3032,Griffith University,2022,Domestic fee-paying,36980170,434848,36545322
+1019,James Cook University,2022,CPS,61015709,5560236,55017376
+1019,James Cook University,2022,Domestic fee-paying,15181940,45837,15136103
+3020,La Trobe University,2022,CPS,146174904,9991591,135556099
+3020,La Trobe University,2022,Domestic fee-paying,25946350,1209134,24732022
+3025,Macquarie University,2022,CPS,222302176,21872762,198647640
+3025,Macquarie University,2022,Domestic fee-paying,44403890,1635833,42768057
+3035,Monash University,2022,CPS,263892190,23611250,238982737
+3035,Monash University,2022,Domestic fee-paying,106135027,1436141,104694029
+1034,Murdoch University,2022,CPS,60550513,4110310,56161381
+1034,Murdoch University,2022,Domestic fee-paying,7626833,23371,7595632
+3042,Queensland University of Technology,2022,CPS,237472296,20741820,215159955
+3042,Queensland University of Technology,2022,Domestic fee-paying,26264516,186725,26076065
+3034,RMIT University,2022,CPS,226964144,21799358,203942495
+3034,RMIT University,2022,Domestic fee-paying,64209240,293628,63915612
+3038,Southern Cross University,2022,CPS,46197440,2893743,43085587
+3038,Southern Cross University,2022,Domestic fee-paying,15283220,140265,15138529
+2177,Swinburne University of Technology,2022,CPS,132875759,10984126,120977353
+2177,Swinburne University of Technology,2022,Domestic fee-paying,31790729,1404811,30275863
+3033,The Australian National University,2022,CPS,87569703,10432305,76160290
+3033,The Australian National University,2022,Domestic fee-paying,21288135,366432,20911815
+3010,The University of Adelaide,2022,CPS,120569344,9191311,110749197
+3010,The University of Adelaide,2022,Domestic fee-paying,30439008,1062766,29302268
+3036,The University of Melbourne,2022,CPS,205014913,33762249,169405216
+3036,The University of Melbourne,2022,Domestic fee-paying,128923167,12454419,116447680
+3039,The University of New England,2022,CPS,73554562,8070348,64730003
+3039,The University of New England,2022,Domestic fee-paying,11521286,34348,11447676
+3014,The University of Newcastle,2022,CPS,138649734,7087729,130907023
+3014,The University of Newcastle,2022,Domestic fee-paying,18913337,110594,18790987
+3044,The University of Notre Dame Australia,2022,CPS,62542350,3818499,58363220
+3044,The University of Notre Dame Australia,2022,Domestic fee-paying,17592970,1554149,16009566
+3019,The University of Queensland,2022,CPS,201555904,20234705,179828659
+3019,The University of Queensland,2022,Domestic fee-paying,28651698,1139830,27511868
+3040,The University of Sydney,2022,CPS,219120352,35967878,180452902
+3040,The University of Sydney,2022,Domestic fee-paying,86169676,733697,85285163
+1055,The University of Western Australia,2022,CPS,131256945,14698604,115447231
+1055,The University of Western Australia,2022,Domestic fee-paying,14994830,23100,14878019
+4449,Torrens University Australia,2022,CPS,0,0,0
+4449,Torrens University Australia,2022,Domestic fee-paying,126628454,6496196,119877452
+2241,University of Canberra,2022,CPS,62661601,6090422,56095042
+2241,University of Canberra,2022,Domestic fee-paying,13606646,33745,13572901
+4331,University of Divinity,2022,CPS,0,0,0
+4331,University of Divinity,2022,Domestic fee-paying,4409335,177430,4231119
+3013,University of New South Wales,2022,CPS,208148086,30168321,175677562
+3013,University of New South Wales,2022,Domestic fee-paying,62027715,972949,61054766
+3027,University of South Australia,2022,CPS,149071294,12884483,135172484
+3027,University of South Australia,2022,Domestic fee-paying,8377204,116753,8251451
+2201,University of Southern Queensland,2022,CPS,68104922,7926098,59338977
+2201,University of Southern Queensland,2022,Domestic fee-paying,9949514,22105,9913203
+3045,University of Tasmania,2022,CPS,103132823,33503566,66481939
+3045,University of Tasmania,2022,Domestic fee-paying,2562116,83605,2477840
+3016,University of Technology Sydney,2022,CPS,203701398,20062184,181978807
+3016,University of Technology Sydney,2022,Domestic fee-paying,62926413,2522400,60289432
+1058,University of Wollongong,2022,CPS,112830840,9818909,102124294
+1058,University of Wollongong,2022,Domestic fee-paying,1431015,77751,1353264
+3043,University of the Sunshine Coast,2022,CPS,75035363,4219068,70547319
+3043,University of the Sunshine Coast,2022,Domestic fee-paying,1291710,14326,1277384
+3007,Victoria University,2022,CPS,86292337,6711538,79088880
+3007,Victoria University,2022,Domestic fee-paying,17045085,490956,16482567
+3004,Western Sydney University,2022,CPS,217469163,11251278,205488767
+3004,Western Sydney University,2022,Domestic fee-paying,20267421,54843,20155608
+3006,Australian Catholic University,2021,CPS,134141150,8718323,124748425
+3006,Australian Catholic University,2021,Domestic fee-paying,16010258,3263237,12737958
+3003,Bond University,2021,CPS,0,0,0
+3003,Bond University,2021,Domestic fee-paying,81219646,8739259,72455009
+2200,CQUniversity,2021,CPS,67487283,4709664,62408818
+2200,CQUniversity,2021,Domestic fee-paying,12659294,40018,12610920
+3001,Charles Darwin University,2021,CPS,36915140,5131315,31486742
+3001,Charles Darwin University,2021,Domestic fee-paying,1603200,3000,1600200
+3005,Charles Sturt University,2021,CPS,99222865,8486155,89802773
+3005,Charles Sturt University,2021,Domestic fee-paying,44399920,106571,44257278
+2236,Curtin University,2021,CPS,177434177,16153851,160237697
+2236,Curtin University,2021,Domestic fee-paying,27337800,270235,27067565
+3030,Deakin University,2021,CPS,244291782,18698221,224007396
+3030,Deakin University,2021,Domestic fee-paying,70471025,3504676,66797408
+2235,Edith Cowan University,2021,CPS,82470350,6460807,75604614
+2235,Edith Cowan University,2021,Domestic fee-paying,25692695,31222,25656715
+2154,Federation University Australia,2021,CPS,33011954,3421580,29362448
+2154,Federation University Australia,2021,Domestic fee-paying,938150,450387,485801
+3029,Flinders University,2021,CPS,95806233,6032075,89241158
+3029,Flinders University,2021,Domestic fee-paying,15846294,71118,15707873
+3032,Griffith University,2021,CPS,227159524,14661113,211719753
+3032,Griffith University,2021,Domestic fee-paying,41136401,458587,40677814
+1019,James Cook University,2021,CPS,63845261,5406603,58013704
+1019,James Cook University,2021,Domestic fee-paying,17616820,31874,17570166
+3020,La Trobe University,2021,CPS,150777992,9210366,140910343
+3020,La Trobe University,2021,Domestic fee-paying,25568825,1439521,24108457
+3025,Macquarie University,2021,CPS,209495996,20637013,187305140
+3025,Macquarie University,2021,Domestic fee-paying,48472605,1761254,46692699
+3035,Monash University,2021,CPS,262503487,25478667,235465382
+3035,Monash University,2021,Domestic fee-paying,106658568,1964227,104683153
+1034,Murdoch University,2021,CPS,64300568,4143518,59907227
+1034,Murdoch University,2021,Domestic fee-paying,9624480,34667,9582659
+3042,Queensland University of Technology,2021,CPS,237399829,19266555,216722024
+3042,Queensland University of Technology,2021,Domestic fee-paying,34948995,229748,34708255
+3034,RMIT University,2021,CPS,226132393,20674093,204290769
+3034,RMIT University,2021,Domestic fee-paying,78863100,422797,78411140
+3038,Southern Cross University,2021,CPS,50981032,2405550,48374887
+3038,Southern Cross University,2021,Domestic fee-paying,18551596,203115,18232675
+2177,Swinburne University of Technology,2021,CPS,139744145,11358498,127352290
+2177,Swinburne University of Technology,2021,Domestic fee-paying,32346075,926364,31168641
+3033,The Australian National University,2021,CPS,81193661,9391449,70952319
+3033,The Australian National University,2021,Domestic fee-paying,22839531,354201,22416514
+3010,The University of Adelaide,2021,CPS,120600507,8495773,111528095
+3010,The University of Adelaide,2021,Domestic fee-paying,24485934,1066895,23223257
+3036,The University of Melbourne,2021,CPS,201642732,32793065,166873546
+3036,The University of Melbourne,2021,Domestic fee-paying,139381570,13338562,124996748
+3039,The University of New England,2021,CPS,77655149,7964862,68803817
+3039,The University of New England,2021,Domestic fee-paying,13137215,80703,13034241
+3014,The University of Newcastle,2021,CPS,140430058,5946991,133825925
+3014,The University of Newcastle,2021,Domestic fee-paying,23140140,121552,22921993
+3044,The University of Notre Dame Australia,2021,CPS,64708590,4034574,60267756
+3044,The University of Notre Dame Australia,2021,Domestic fee-paying,17018617,620133,16381827
+3019,The University of Queensland,2021,CPS,196283397,17878288,177139125
+3019,The University of Queensland,2021,Domestic fee-paying,33595232,243864,33306438
+3040,The University of Sydney,2021,CPS,218557191,33776376,182329083
+3040,The University of Sydney,2021,Domestic fee-paying,87876510,913230,86925917
+1055,The University of Western Australia,2021,CPS,122818743,12897679,109002260
+1055,The University of Western Australia,2021,Domestic fee-paying,14498533,53688,14429819
+4449,Torrens University Australia,2021,CPS,0,0,0
+4449,Torrens University Australia,2021,Domestic fee-paying,114085941,5591595,107836479
+2241,University of Canberra,2021,CPS,64611259,6144274,57988786
+2241,University of Canberra,2021,Domestic fee-paying,4643041,49972,4556669
+4331,University of Divinity,2021,CPS,0,0,0
+4331,University of Divinity,2021,Domestic fee-paying,5120068,99522,5016001
+3013,University of New South Wales,2021,CPS,203497390,27844836,173520445
+3013,University of New South Wales,2021,Domestic fee-paying,62779360,728857,62005909
+3027,University of South Australia,2021,CPS,154087397,12500857,140598927
+3027,University of South Australia,2021,Domestic fee-paying,10310356,46759,10263598
+2201,University of Southern Queensland,2021,CPS,69494703,6519854,61808006
+2201,University of Southern Queensland,2021,Domestic fee-paying,11877180,11796,11758872
+3045,University of Tasmania,2021,CPS,108389603,38604662,65820174
+3045,University of Tasmania,2021,Domestic fee-paying,2647101,144023,2494006
+3016,University of Technology Sydney,2021,CPS,192070054,17702415,172859274
+3016,University of Technology Sydney,2021,Domestic fee-paying,60557064,2248153,58170600
+1058,University of Wollongong,2021,CPS,112952810,8555941,103632635
+1058,University of Wollongong,2021,Domestic fee-paying,3336530,86089,3245287
+3043,University of the Sunshine Coast,2021,CPS,75063982,3939641,70879058
+3043,University of the Sunshine Coast,2021,Domestic fee-paying,1748950,8186,1740764
+3007,Victoria University,2021,CPS,88275012,5875988,82488099
+3007,Victoria University,2021,Domestic fee-paying,14736914,1037738,13459598
+3004,Western Sydney University,2021,CPS,225742162,12298744,211490867
+3004,Western Sydney University,2021,Domestic fee-paying,22962870,85308,22633219
+3006,Australian Catholic University,2020,CPS,157185583,9558746,147626838
+3006,Australian Catholic University,2020,Domestic fee-paying,15284029,3343339,11940690
+3003,Bond University,2020,CPS,0,0,0
+3003,Bond University,2020,Domestic fee-paying,73525940,15352736,58173204
+2200,CQUniversity,2020,CPS,79398563,5372481,74026082
+2200,CQUniversity,2020,Domestic fee-paying,13010809,27460,12983349
+3001,Charles Darwin University,2020,CPS,41586919,6571492,35014614
+3001,Charles Darwin University,2020,Domestic fee-paying,821270,0,821270
+3005,Charles Sturt University,2020,CPS,108245656,8394345,99851311
+3005,Charles Sturt University,2020,Domestic fee-paying,46930284,99084,46831200
+2236,Curtin University,2020,CPS,195517980,18170426,177347554
+2236,Curtin University,2020,Domestic fee-paying,25554425,172856,25381569
+3030,Deakin University,2020,CPS,245139886,18143960,226993624
+3030,Deakin University,2020,Domestic fee-paying,68400786,2808097,65587716
+2235,Edith Cowan University,2020,CPS,99505381,7870039,91635342
+2235,Edith Cowan University,2020,Domestic fee-paying,18497869,24190,18473679
+2154,Federation University Australia,2020,CPS,40677637,2936395,37741243
+2154,Federation University Australia,2020,Domestic fee-paying,1487692,202301,1285391
+3029,Flinders University,2020,CPS,102687595,6679557,96008038
+3029,Flinders University,2020,Domestic fee-paying,16186100,54004,16132097
+3032,Griffith University,2020,CPS,232073714,15167924,216905790
+3032,Griffith University,2020,Domestic fee-paying,41337856,339070,40998786
+1019,James Cook University,2020,CPS,69719821,5294062,64424594
+1019,James Cook University,2020,Domestic fee-paying,14937310,19995,14917315
+3020,La Trobe University,2020,CPS,164778957,9447029,155331928
+3020,La Trobe University,2020,Domestic fee-paying,23950850,1773806,22177044
+3025,Macquarie University,2020,CPS,191763749,17538068,174225681
+3025,Macquarie University,2020,Domestic fee-paying,43343084,1116867,42225087
+3035,Monash University,2020,CPS,270347093,25153298,245193795
+3035,Monash University,2020,Domestic fee-paying,92228498,1911901,90316597
+1034,Murdoch University,2020,CPS,75888501,5237512,70650989
+1034,Murdoch University,2020,Domestic fee-paying,9183353,1715,9181639
+3042,Queensland University of Technology,2020,CPS,247561589,19490206,228071383
+3042,Queensland University of Technology,2020,Domestic fee-paying,33395072,507525,32887547
+3034,RMIT University,2020,CPS,226860587,20453688,206406899
+3034,RMIT University,2020,Domestic fee-paying,73902699,178114,73722933
+3038,Southern Cross University,2020,CPS,57454729,2527820,54922098
+3038,Southern Cross University,2020,Domestic fee-paying,18540107,64510,18468748
+2177,Swinburne University of Technology,2020,CPS,143624262,11251030,132373232
+2177,Swinburne University of Technology,2020,Domestic fee-paying,30828868,361170,30467698
+3033,The Australian National University,2020,CPS,72355187,7883467,64471720
+3033,The Australian National University,2020,Domestic fee-paying,22685084,447300,22215816
+3010,The University of Adelaide,2020,CPS,124525047,8503821,116021226
+3010,The University of Adelaide,2020,Domestic fee-paying,15314874,184631,15096047
+3036,The University of Melbourne,2020,CPS,204788510,33134411,171654099
+3036,The University of Melbourne,2020,Domestic fee-paying,132530185,10961011,121569174
+3039,The University of New England,2020,CPS,91326826,9711220,81412076
+3039,The University of New England,2020,Domestic fee-paying,11962349,48823,11885529
+3014,The University of Newcastle,2020,CPS,152709222,5886480,146821791
+3014,The University of Newcastle,2020,Domestic fee-paying,22192522,96442,22096081
+3044,The University of Notre Dame Australia,2020,CPS,44023861,3185836,40838024
+3044,The University of Notre Dame Australia,2020,Domestic fee-paying,43506963,249925,43233822
+3019,The University of Queensland,2020,CPS,212882902,19688339,193191434
+3019,The University of Queensland,2020,Domestic fee-paying,32820490,253342,32567148
+3040,The University of Sydney,2020,CPS,223996710,33801698,190195013
+3040,The University of Sydney,2020,Domestic fee-paying,72509197,417115,72092082
+1055,The University of Western Australia,2020,CPS,116104614,13401622,102701971
+1055,The University of Western Australia,2020,Domestic fee-paying,16744534,60671,16652005
+4449,Torrens University Australia,2020,CPS,0,0,0
+4449,Torrens University Australia,2020,Domestic fee-paying,105672258,4033265,101626285
+2241,University of Canberra,2020,CPS,69716249,6384611,63325606
+2241,University of Canberra,2020,Domestic fee-paying,5604176,437866,5166310
+4331,University of Divinity,2020,CPS,0,0,0
+4331,University of Divinity,2020,Domestic fee-paying,5412384,75449,5336935
+3013,University of New South Wales,2020,CPS,216725839,26103314,190622526
+3013,University of New South Wales,2020,Domestic fee-paying,50051730,656579,49391029
+3027,University of South Australia,2020,CPS,161666376,14098286,147568090
+3027,University of South Australia,2020,Domestic fee-paying,10254047,30494,10223553
+2201,University of Southern Queensland,2020,CPS,81504357,8222430,73281923
+2201,University of Southern Queensland,2020,Domestic fee-paying,11622683,11932,11607436
+3045,University of Tasmania,2020,CPS,123766715,51789230,71977485
+3045,University of Tasmania,2020,Domestic fee-paying,3117709,178386,2939323
+3016,University of Technology Sydney,2020,CPS,204023135,18612251,185410884
+3016,University of Technology Sydney,2020,Domestic fee-paying,55003097,1883801,53119296
+1058,University of Wollongong,2020,CPS,116194754,8166665,108027412
+1058,University of Wollongong,2020,Domestic fee-paying,5969549,3465,5966084
+3043,University of the Sunshine Coast,2020,CPS,74841852,3654007,71187845
+3043,University of the Sunshine Coast,2020,Domestic fee-paying,1801725,2918,1796390
+3007,Victoria University,2020,CPS,100179884,6433774,93745344
+3007,Victoria University,2020,Domestic fee-paying,12784858,77945,12706913
+3004,Western Sydney University,2020,CPS,239676410,14061927,225614226
+3004,Western Sydney University,2020,Domestic fee-paying,21108138,75968,21017612
+3006,Australian Catholic University,2019,CPS,153237680,9900756,143336924
+3006,Australian Catholic University,2019,Domestic fee-paying,13382513,3676342,9706171
+3003,Bond University,2019,CPS,0,0,0
+3003,Bond University,2019,Domestic fee-paying,64005536,8066001,55939535
+2200,CQUniversity,2019,CPS,74035673,4702064,69333609
+2200,CQUniversity,2019,Domestic fee-paying,9633964,13838,9619242
+3001,Charles Darwin University,2019,CPS,35075101,5416217,29658884
+3001,Charles Darwin University,2019,Domestic fee-paying,507380,0,507380
+3005,Charles Sturt University,2019,CPS,104169978,8327055,95842923
+3005,Charles Sturt University,2019,Domestic fee-paying,42003484,67138,41931430
+2236,Curtin University,2019,CPS,188491712,19028362,169463350
+2236,Curtin University,2019,Domestic fee-paying,24332738,283153,24049585
+3030,Deakin University,2019,CPS,232421240,16728234,215693006
+3030,Deakin University,2019,Domestic fee-paying,54599442,2173838,52401446
+2235,Edith Cowan University,2019,CPS,94977611,7814152,87163459
+2235,Edith Cowan University,2019,Domestic fee-paying,14714544,84062,14630482
+2154,Federation University Australia,2019,CPS,42332136,2661535,39670602
+2154,Federation University Australia,2019,Domestic fee-paying,2647305,45998,2601307
+3029,Flinders University,2019,CPS,100910354,7162654,93747700
+3029,Flinders University,2019,Domestic fee-paying,12167637,57186,12110451
+3032,Griffith University,2019,CPS,228901928,15552512,213349416
+3032,Griffith University,2019,Domestic fee-paying,36095020,284888,35810131
+1019,James Cook University,2019,CPS,76470884,5374823,71096061
+1019,James Cook University,2019,Domestic fee-paying,10486382,26937,10459445
+3020,La Trobe University,2019,CPS,166210551,9089439,157121112
+3020,La Trobe University,2019,Domestic fee-paying,26224908,2065342,24159566
+3025,Macquarie University,2019,CPS,187073006,18295415,168777591
+3025,Macquarie University,2019,Domestic fee-paying,37091107,611026,36476260
+3035,Monash University,2019,CPS,268918938,27352737,241566200
+3035,Monash University,2019,Domestic fee-paying,78956236,1729926,77226310
+1034,Murdoch University,2019,CPS,71977548,5591707,66385841
+1034,Murdoch University,2019,Domestic fee-paying,9186610,2424,9181321
+3042,Queensland University of Technology,2019,CPS,248575370,20103733,228471637
+3042,Queensland University of Technology,2019,Domestic fee-paying,25764196,134753,25626819
+3034,RMIT University,2019,CPS,222917022,20564722,202352300
+3034,RMIT University,2019,Domestic fee-paying,57747188,200330,57546858
+3038,Southern Cross University,2019,CPS,51954158,2138342,49815816
+3038,Southern Cross University,2019,Domestic fee-paying,15857606,48109,15805588
+2177,Swinburne University of Technology,2019,CPS,140116953,10434690,129682263
+2177,Swinburne University of Technology,2019,Domestic fee-paying,26165775,250280,25861525
+3033,The Australian National University,2019,CPS,74097347,8700433,65396914
+3033,The Australian National University,2019,Domestic fee-paying,23692684,338172,23335644
+3010,The University of Adelaide,2019,CPS,118352643,9093790,109258853
+3010,The University of Adelaide,2019,Domestic fee-paying,10147425,194405,9915996
+3036,The University of Melbourne,2019,CPS,198896288,32474918,166421370
+3036,The University of Melbourne,2019,Domestic fee-paying,128003019,8616076,119386942
+3039,The University of New England,2019,CPS,88143325,8414668,79728657
+3039,The University of New England,2019,Domestic fee-paying,8475029,44355,8428555
+3014,The University of Newcastle,2019,CPS,144752086,5291948,139460138
+3014,The University of Newcastle,2019,Domestic fee-paying,18983703,63716,18917992
+3044,The University of Notre Dame Australia,2019,CPS,41462650,3528741,37933909
+3044,The University of Notre Dame Australia,2019,Domestic fee-paying,39810308,182336,39627972
+3019,The University of Queensland,2019,CPS,211218994,21009640,190209354
+3019,The University of Queensland,2019,Domestic fee-paying,30570040,258003,30309743
+3040,The University of Sydney,2019,CPS,217061833,33248661,183813172
+3040,The University of Sydney,2019,Domestic fee-paying,70794560,591558,70203002
+1055,The University of Western Australia,2019,CPS,112461953,14098621,98363333
+1055,The University of Western Australia,2019,Domestic fee-paying,18713817,92608,18601495
+4449,Torrens University Australia,2019,CPS,0,0,0
+4449,Torrens University Australia,2019,Domestic fee-paying,82035554,4268973,77766187
+2241,University of Canberra,2019,CPS,67279656,6117160,61162496
+2241,University of Canberra,2019,Domestic fee-paying,8003342,1045679,6957663
+4331,University of Divinity,2019,CPS,0,0,0
+4331,University of Divinity,2019,Domestic fee-paying,4846176,57548,4788628
+3013,University of New South Wales,2019,CPS,220145428,28291963,191853465
+3013,University of New South Wales,2019,Domestic fee-paying,36917400,720281,36197119
+3027,University of South Australia,2019,CPS,149045740,10355803,138689937
+3027,University of South Australia,2019,Domestic fee-paying,7969289,52029,7909492
+2201,University of Southern Queensland,2019,CPS,78317247,7397156,70920091
+2201,University of Southern Queensland,2019,Domestic fee-paying,10546130,5770,10540360
+3045,University of Tasmania,2019,CPS,107431665,38264564,69167101
+3045,University of Tasmania,2019,Domestic fee-paying,2757147,140157,2616990
+3016,University of Technology Sydney,2019,CPS,189490980,18861793,170629187
+3016,University of Technology Sydney,2019,Domestic fee-paying,47100055,1595103,45504779
+1058,University of Wollongong,2019,CPS,113837060,8051861,105785199
+1058,University of Wollongong,2019,Domestic fee-paying,5479993,12012,5464950
+3043,University of the Sunshine Coast,2019,CPS,67758611,3488964,64269647
+3043,University of the Sunshine Coast,2019,Domestic fee-paying,1759263,15404,1743859
+3007,Victoria University,2019,CPS,91226592,5070369,86156223
+3007,Victoria University,2019,Domestic fee-paying,10857125,25510,10830601
+3004,Western Sydney University,2019,CPS,232088397,14492397,217596000
+3004,Western Sydney University,2019,Domestic fee-paying,19932599,75598,19850687
+3006,Australian Catholic University,2018,CPS,153289661,10241203,143048458
+3006,Australian Catholic University,2018,Domestic fee-paying,14048682,2184278,11864404
+3003,Bond University,2018,CPS,0,0,0
+3003,Bond University,2018,Domestic fee-paying,53660107,7398626,46261481
+2200,CQUniversity,2018,CPS,72778568,4611891,68166677
+2200,CQUniversity,2018,Domestic fee-paying,6284208,10803,6272480
+3001,Charles Darwin University,2018,CPS,30849878,5183464,25666414
+3001,Charles Darwin University,2018,Domestic fee-paying,369742,800,368942
+3005,Charles Sturt University,2018,CPS,102845075,9099193,93745882
+3005,Charles Sturt University,2018,Domestic fee-paying,41599627,70898,41527777
+2236,Curtin University,2018,CPS,182326172,19775867,162550305
+2236,Curtin University,2018,Domestic fee-paying,23505425,822443,22682982
+3030,Deakin University,2018,CPS,226190410,16786433,209403977
+3030,Deakin University,2018,Domestic fee-paying,47214700,1773251,45439111
+2235,Edith Cowan University,2018,CPS,94711964,8055106,86656858
+2235,Edith Cowan University,2018,Domestic fee-paying,12096774,69276,12027498
+2154,Federation University Australia,2018,CPS,43700918,2460325,41240593
+2154,Federation University Australia,2018,Domestic fee-paying,2254627,42165,2212463
+3029,Flinders University,2018,CPS,99964750,7277460,92687290
+3029,Flinders University,2018,Domestic fee-paying,10558158,34532,10523627
+3032,Griffith University,2018,CPS,219263222,14884765,204378457
+3032,Griffith University,2018,Domestic fee-paying,35317431,300210,35010113
+1019,James Cook University,2018,CPS,80369301,6230079,74139222
+1019,James Cook University,2018,Domestic fee-paying,6822075,45626,6776448
+3020,La Trobe University,2018,CPS,166967293,9176813,157790480
+3020,La Trobe University,2018,Domestic fee-paying,26357425,1998381,24356570
+3025,Macquarie University,2018,CPS,181084272,18147650,162936622
+3025,Macquarie University,2018,Domestic fee-paying,36304041,324318,35979723
+3035,Monash University,2018,CPS,261164473,28984213,232180260
+3035,Monash University,2018,Domestic fee-paying,72206843,1225739,70981104
+1034,Murdoch University,2018,CPS,67130947,5638649,61492297
+1034,Murdoch University,2018,Domestic fee-paying,9471525,6108,9465235
+3042,Queensland University of Technology,2018,CPS,242254149,20091865,222162284
+3042,Queensland University of Technology,2018,Domestic fee-paying,23978628,71798,23906830
+3034,RMIT University,2018,CPS,214471162,20303594,194167568
+3034,RMIT University,2018,Domestic fee-paying,49390800,215198,49165840
+3038,Southern Cross University,2018,CPS,50581422,1996666,48584756
+3038,Southern Cross University,2018,Domestic fee-paying,12699413,32238,12665553
+2177,Swinburne University of Technology,2018,CPS,141210178,11169226,130040952
+2177,Swinburne University of Technology,2018,Domestic fee-paying,24925129,215151,24694355
+3033,The Australian National University,2018,CPS,71481469,9427418,62054051
+3033,The Australian National University,2018,Domestic fee-paying,25544735,261604,25272310
+3010,The University of Adelaide,2018,CPS,115107622,9679729,105427893
+3010,The University of Adelaide,2018,Domestic fee-paying,10557650,252168,10220604
+3036,The University of Melbourne,2018,CPS,191203224,30779999,160423225
+3036,The University of Melbourne,2018,Domestic fee-paying,123976257,9617592,114358665
+3039,The University of New England,2018,CPS,83241683,8535823,74705860
+3039,The University of New England,2018,Domestic fee-paying,6089116,39079,6050037
+3014,The University of Newcastle,2018,CPS,140016637,5270856,134745781
+3014,The University of Newcastle,2018,Domestic fee-paying,17033294,113100,16920194
+3044,The University of Notre Dame Australia,2018,CPS,39831800,3751460,36080340
+3044,The University of Notre Dame Australia,2018,Domestic fee-paying,36912857,613004,36297452
+3019,The University of Queensland,2018,CPS,210112258,22242383,187869875
+3019,The University of Queensland,2018,Domestic fee-paying,30124910,339632,29782121
+3040,The University of Sydney,2018,CPS,214832256,33581904,181250352
+3040,The University of Sydney,2018,Domestic fee-paying,73477341,573855,72903486
+1055,The University of Western Australia,2018,CPS,111380248,15474433,95905815
+1055,The University of Western Australia,2018,Domestic fee-paying,19661591,96252,19565339
+4449,Torrens University Australia,2018,CPS,0,0,0
+4449,Torrens University Australia,2018,Domestic fee-paying,70164477,3535035,66618802
+2241,University of Canberra,2018,CPS,66908031,5945591,60962440
+2241,University of Canberra,2018,Domestic fee-paying,5962206,146804,5801915
+4331,University of Divinity,2018,CPS,0,0,0
+4331,University of Divinity,2018,Domestic fee-paying,5380254,57017,5323237
+3013,University of New South Wales,2018,CPS,207172782,27724318,179448464
+3013,University of New South Wales,2018,Domestic fee-paying,34265505,664661,33600844
+3027,University of South Australia,2018,CPS,140646744,10044394,130602350
+3027,University of South Australia,2018,Domestic fee-paying,8587593,37199,8525255
+2201,University of Southern Queensland,2018,CPS,78833570,7915163,70918407
+2201,University of Southern Queensland,2018,Domestic fee-paying,9540400,3110,9537290
+3045,University of Tasmania,2018,CPS,107759364,38939187,68820177
+3045,University of Tasmania,2018,Domestic fee-paying,2473169,74079,2399090
+3016,University of Technology Sydney,2018,CPS,182824070,20172482,162651588
+3016,University of Technology Sydney,2018,Domestic fee-paying,45489399,1536600,43952796
+1058,University of Wollongong,2018,CPS,113205041,8656255,104548786
+1058,University of Wollongong,2018,Domestic fee-paying,5988795,26073,5962722
+3043,University of the Sunshine Coast,2018,CPS,65747349,3477315,62270034
+3043,University of the Sunshine Coast,2018,Domestic fee-paying,2089482,43,2089439
+3007,Victoria University,2018,CPS,89085154,4928858,84156296
+3007,Victoria University,2018,Domestic fee-paying,8966015,25733,8940282
+3004,Western Sydney University,2018,CPS,227973810,14226011,213747799
+3004,Western Sydney University,2018,Domestic fee-paying,16148436,43652,16104784
+3006,Australian Catholic University,2017,CPS,153928422,11328685,142599737
+3006,Australian Catholic University,2017,Domestic fee-paying,13297350,501930,12795420
+2246,Batchelor Institute of Indigenous Tertiary Education,2017,CPS,0,0,0
+2246,Batchelor Institute of Indigenous Tertiary Education,2017,Domestic fee-paying,0,0,0
+3003,Bond University,2017,CPS,0,0,0
+3003,Bond University,2017,Domestic fee-paying,58560343,8847943,49709218
+2200,CQUniversity,2017,CPS,71522064,4692953,66829111
+2200,CQUniversity,2017,Domestic fee-paying,4331490,7099,4324391
+3001,Charles Darwin University,2017,CPS,29403321,5214981,24188340
+3001,Charles Darwin University,2017,Domestic fee-paying,336544,0,336544
+3005,Charles Sturt University,2017,CPS,104171614,9908995,94262619
+3005,Charles Sturt University,2017,Domestic fee-paying,37407101,155342,37241087
+2236,Curtin University,2017,CPS,177322043,20971682,156350361
+2236,Curtin University,2017,Domestic fee-paying,24205225,233554,23971671
+3030,Deakin University,2017,CPS,222653214,17605291,205047923
+3030,Deakin University,2017,Domestic fee-paying,47297423,1681070,45616158
+2235,Edith Cowan University,2017,CPS,92696959,8880967,83815992
+2235,Edith Cowan University,2017,Domestic fee-paying,11031655,14881,11016774
+2154,Federation University Australia,2017,CPS,41145551,2134747,39010804
+2154,Federation University Australia,2017,Domestic fee-paying,2481249,6309,2472454
+3029,Flinders University,2017,CPS,97795257,7046033,90749224
+3029,Flinders University,2017,Domestic fee-paying,9911301,44052,9867249
+3032,Griffith University,2017,CPS,213811524,15815011,197996513
+3032,Griffith University,2017,Domestic fee-paying,33908865,259633,33649232
+1019,James Cook University,2017,CPS,81866930,6765146,75101784
+1019,James Cook University,2017,Domestic fee-paying,3439463,15743,3423721
+3020,La Trobe University,2017,CPS,164961371,9437797,155523574
+3020,La Trobe University,2017,Domestic fee-paying,23305719,1944259,21361460
+3025,Macquarie University,2017,CPS,182409481,18915745,163493736
+3025,Macquarie University,2017,Domestic fee-paying,35128069,150464,34977605
+3035,Monash University,2017,CPS,252754632,30031505,222723127
+3035,Monash University,2017,Domestic fee-paying,69610729,808629,68802100
+1034,Murdoch University,2017,CPS,63256674,5695273,57561401
+1034,Murdoch University,2017,Domestic fee-paying,9336655,2970,9331220
+3042,Queensland University of Technology,2017,CPS,237133414,21666120,215467294
+3042,Queensland University of Technology,2017,Domestic fee-paying,25315823,72479,25243344
+3034,RMIT University,2017,CPS,204674442,19002445,185671997
+3034,RMIT University,2017,Domestic fee-paying,44125080,207588,43912009
+3038,Southern Cross University,2017,CPS,49976562,1952509,48024053
+3038,Southern Cross University,2017,Domestic fee-paying,10150042,24602,10125440
+2177,Swinburne University of Technology,2017,CPS,137841898,11416594,126425304
+2177,Swinburne University of Technology,2017,Domestic fee-paying,22876049,213991,22635639
+3033,The Australian National University,2017,CPS,68302368,9669814,58632554
+3033,The Australian National University,2017,Domestic fee-paying,26765561,133951,26626141
+3010,The University of Adelaide,2017,CPS,114308371,10430698,103877673
+3010,The University of Adelaide,2017,Domestic fee-paying,10935983,225607,10710376
+3036,The University of Melbourne,2017,CPS,186772722,30247312,156525410
+3036,The University of Melbourne,2017,Domestic fee-paying,121191434,9427120,111764314
+3039,The University of New England,2017,CPS,81795711,8676797,73118914
+3039,The University of New England,2017,Domestic fee-paying,5572841,4802,5566996
+3014,The University of Newcastle,2017,CPS,132475056,5976514,126498542
+3014,The University of Newcastle,2017,Domestic fee-paying,16217800,115471,16101600
+3044,The University of Notre Dame Australia,2017,CPS,38469583,4502327,33967256
+3044,The University of Notre Dame Australia,2017,Domestic fee-paying,36011298,510482,35488481
+3019,The University of Queensland,2017,CPS,213202770,25170807,188031963
+3019,The University of Queensland,2017,Domestic fee-paying,29797742,286601,29511141
+3040,The University of Sydney,2017,CPS,210704011,34368721,176335290
+3040,The University of Sydney,2017,Domestic fee-paying,81795731,754091,81035457
+1055,The University of Western Australia,2017,CPS,112966097,17731755,95234342
+1055,The University of Western Australia,2017,Domestic fee-paying,19762264,65362,19696902
+4449,Torrens University Australia,2017,CPS,0,0,0
+4449,Torrens University Australia,2017,Domestic fee-paying,54768785,2214939,52545665
+2241,University of Canberra,2017,CPS,65153998,6073480,59080518
+2241,University of Canberra,2017,Domestic fee-paying,5330750,186025,5141479
+4331,University of Divinity,2017,CPS,0,0,0
+4331,University of Divinity,2017,Domestic fee-paying,5263216,63277,5199057
+3013,University of New South Wales,2017,CPS,204126884,29618236,174508648
+3013,University of New South Wales,2017,Domestic fee-paying,35416045,486902,34913041
+3027,University of South Australia,2017,CPS,133564451,10246640,123317811
+3027,University of South Australia,2017,Domestic fee-paying,9106160,10347,9095812
+2201,University of Southern Queensland,2017,CPS,80280595,8531533,71749062
+2201,University of Southern Queensland,2017,Domestic fee-paying,8151770,4510,8147260
+3045,University of Tasmania,2017,CPS,113667057,44750312,68916745
+3045,University of Tasmania,2017,Domestic fee-paying,2989840,84767,2891685
+3016,University of Technology Sydney,2017,CPS,174651065,21252455,153398610
+3016,University of Technology Sydney,2017,Domestic fee-paying,44158146,1489299,42662112
+1058,University of Wollongong,2017,CPS,113147813,9161229,103986584
+1058,University of Wollongong,2017,Domestic fee-paying,6049386,16344,6033042
+3043,University of the Sunshine Coast,2017,CPS,62284059,3428447,58855612
+3043,University of the Sunshine Coast,2017,Domestic fee-paying,2395591,5291,2390300
+3007,Victoria University,2017,CPS,87410323,5060816,82349507
+3007,Victoria University,2017,Domestic fee-paying,10991079,31033,10958560
+3004,Western Sydney University,2017,CPS,214863914,13634123,201229791
+3004,Western Sydney University,2017,Domestic fee-paying,12475363,20442,12454921
+3006,Australian Catholic University,2016,CPS,147544747,11709081,134853861
+3006,Australian Catholic University,2016,Domestic fee-paying,11335495,276781,11058714
+3003,Bond University,2016,CPS,0,0,0
+3003,Bond University,2016,Domestic fee-paying,62152045,11028103,51120655
+2200,CQUniversity,2016,CPS,69408840,5161440,63858811
+2200,CQUniversity,2016,Domestic fee-paying,3252687,74179,3178508
+3001,Charles Darwin University,2016,CPS,29217863,5408620,23431569
+3001,Charles Darwin University,2016,Domestic fee-paying,422122,1221,420902
+3005,Charles Sturt University,2016,CPS,105370166,11033930,93305890
+3005,Charles Sturt University,2016,Domestic fee-paying,35627069,709487,34914212
+2236,Curtin University,2016,CPS,170878217,22978895,146293137
+2236,Curtin University,2016,Domestic fee-paying,25341025,201251,25139774
+3030,Deakin University,2016,CPS,215830188,18204735,196137344
+3030,Deakin University,2016,Domestic fee-paying,43855174,1297794,42553941
+2235,Edith Cowan University,2016,CPS,90065063,9751332,79671016
+2235,Edith Cowan University,2016,Domestic fee-paying,10227210,22009,10205201
+2154,Federation University Australia,2016,CPS,39548764,2206317,37177852
+2154,Federation University Australia,2016,Domestic fee-paying,3437640,3737,3433903
+3029,Flinders University,2016,CPS,95478609,7669981,87278381
+3029,Flinders University,2016,Domestic fee-paying,9361822,65465,9296357
+3032,Griffith University,2016,CPS,197406307,15809671,180660513
+3032,Griffith University,2016,Domestic fee-paying,33723415,278486,33436542
+1019,James Cook University,2016,CPS,83264046,7356571,75339150
+1019,James Cook University,2016,Domestic fee-paying,2872872,19709,2853163
+3020,La Trobe University,2016,CPS,163859550,10165036,152907393
+3020,La Trobe University,2016,Domestic fee-paying,19186121,913708,18272413
+3025,Macquarie University,2016,CPS,174290490,18940920,153826711
+3025,Macquarie University,2016,Domestic fee-paying,37516898,129408,37378566
+3035,Monash University,2016,CPS,247067712,32612754,211960708
+3035,Monash University,2016,Domestic fee-paying,62855242,580639,62274603
+1034,Murdoch University,2016,CPS,58719937,5640987,52736902
+1034,Murdoch University,2016,Domestic fee-paying,9650194,8166,9642028
+3042,Queensland University of Technology,2016,CPS,227356895,22969954,202543965
+3042,Queensland University of Technology,2016,Domestic fee-paying,25982851,71723,25911128
+3034,RMIT University,2016,CPS,194921649,19213284,174424788
+3034,RMIT University,2016,Domestic fee-paying,38370699,232464,38137980
+3038,Southern Cross University,2016,CPS,49423561,2238221,47004756
+3038,Southern Cross University,2016,Domestic fee-paying,8320798,9381,8311417
+2177,Swinburne University of Technology,2016,CPS,125454236,11042004,113589671
+2177,Swinburne University of Technology,2016,Domestic fee-paying,23625447,120525,23279253
+3033,The Australian National University,2016,CPS,63254404,11321667,51011612
+3033,The Australian National University,2016,Domestic fee-paying,25648952,129428,25512254
+3010,The University of Adelaide,2016,CPS,116463702,12601383,102880385
+3010,The University of Adelaide,2016,Domestic fee-paying,11849660,111197,11726692
+3036,The University of Melbourne,2016,CPS,184012437,30897283,151031357
+3036,The University of Melbourne,2016,Domestic fee-paying,116963296,8018392,108944903
+3039,The University of New England,2016,CPS,74275404,8470722,64974535
+3039,The University of New England,2016,Domestic fee-paying,5941063,12144,5927549
+3014,The University of Newcastle,2016,CPS,129397867,7094777,121700597
+3014,The University of Newcastle,2016,Domestic fee-paying,15509319,62154,15444994
+3044,The University of Notre Dame Australia,2016,CPS,37197755,4905862,31839369
+3044,The University of Notre Dame Australia,2016,Domestic fee-paying,35209098,637643,34564104
+3019,The University of Queensland,2016,CPS,215763590,27157540,186485843
+3019,The University of Queensland,2016,Domestic fee-paying,28868990,236978,28620232
+3040,The University of Sydney,2016,CPS,205747695,34776236,168141919
+3040,The University of Sydney,2016,Domestic fee-paying,87223443,457523,86650777
+1055,The University of Western Australia,2016,CPS,115498273,19962760,94067148
+1055,The University of Western Australia,2016,Domestic fee-paying,17624396,99301,17525095
+4449,Torrens University Australia,2016,CPS,0,0,0
+4449,Torrens University Australia,2016,Domestic fee-paying,21332878,1293347,20036015
+2241,University of Canberra,2016,CPS,62656315,6111623,56012591
+2241,University of Canberra,2016,Domestic fee-paying,5330861,324113,5006748
+4331,University of Divinity,2016,CPS,0,0,0
+4331,University of Divinity,2016,Domestic fee-paying,4891041,9000,4882041
+3013,University of New South Wales,2016,CPS,197577963,31106167,163891967
+3013,University of New South Wales,2016,Domestic fee-paying,35500925,406305,35094617
+3027,University of South Australia,2016,CPS,130142547,10695963,118616808
+3027,University of South Australia,2016,Domestic fee-paying,9262122,23355,9229684
+2201,University of Southern Queensland,2016,CPS,80583462,9070646,70720062
+2201,University of Southern Queensland,2016,Domestic fee-paying,8202340,4636,8197205
+3045,University of Tasmania,2016,CPS,110882780,41964575,68041974
+3045,University of Tasmania,2016,Domestic fee-paying,3403075,76019,3327055
+3016,University of Technology Sydney,2016,CPS,166182178,21260220,143149691
+3016,University of Technology Sydney,2016,Domestic fee-paying,44202051,107210,44091668
+1058,University of Wollongong,2016,CPS,111318050,9248022,101182421
+1058,University of Wollongong,2016,Domestic fee-paying,5860386,19174,5841212
+3043,University of the Sunshine Coast,2016,CPS,56786038,3277113,53290081
+3043,University of the Sunshine Coast,2016,Domestic fee-paying,1925326,3914,1921412
+3007,Victoria University,2016,CPS,91897060,5755513,85784722
+3007,Victoria University,2016,Domestic fee-paying,10044626,21681,10020401
+3004,Western Sydney University,2016,CPS,220062938,14926559,204135923
+3004,Western Sydney University,2016,Domestic fee-paying,12012240,32182,11980058
+3006,Australian Catholic University,2015,CPS,137122788,12331800,123740353
+3006,Australian Catholic University,2015,Domestic fee-paying,9498200,72983,9425217
+2246,Batchelor Institute of Indigenous Tertiary Education,2015,CPS,0,0,0
+2246,Batchelor Institute of Indigenous Tertiary Education,2015,Domestic fee-paying,0,0,0
+3003,Bond University,2015,CPS,0,0,0
+3003,Bond University,2015,Domestic fee-paying,61845826,10836453,50996351
+2200,CQUniversity,2015,CPS,63436555,5774207,57212781
+2200,CQUniversity,2015,Domestic fee-paying,3227452,142943,3084509
+3001,Charles Darwin University,2015,CPS,29479716,5615306,23458052
+3001,Charles Darwin University,2015,Domestic fee-paying,349040,0,349040
+3005,Charles Sturt University,2015,CPS,105463862,11596360,92771114
+3005,Charles Sturt University,2015,Domestic fee-paying,27158781,274212,26882889
+2236,Curtin University,2015,CPS,165071493,23433898,139978647
+2236,Curtin University,2015,Domestic fee-paying,25941901,310230,25631671
+3030,Deakin University,2015,CPS,212485325,19760643,191054420
+3030,Deakin University,2015,Domestic fee-paying,42161254,771136,41388001
+2235,Edith Cowan University,2015,CPS,86668981,10256778,75722366
+2235,Edith Cowan University,2015,Domestic fee-paying,10928651,47714,10880937
+2154,Federation University Australia,2015,CPS,37411608,2503019,34720302
+2154,Federation University Australia,2015,Domestic fee-paying,3031904,2916,3028988
+3029,Flinders University,2015,CPS,92571825,7966466,84016297
+3029,Flinders University,2015,Domestic fee-paying,7634711,77157,7557554
+3032,Griffith University,2015,CPS,196609476,17482855,178110412
+3032,Griffith University,2015,Domestic fee-paying,29707188,273292,29433895
+1019,James Cook University,2015,CPS,81402526,7941125,72838808
+1019,James Cook University,2015,Domestic fee-paying,2768838,38876,2729962
+3020,La Trobe University,2015,CPS,159043228,11036186,147160750
+3020,La Trobe University,2015,Domestic fee-paying,16748670,353913,16394757
+3025,Macquarie University,2015,CPS,161502603,19436119,140484170
+3025,Macquarie University,2015,Domestic fee-paying,37133194,130111,36994753
+3035,Monash University,2015,CPS,239697272,33227209,203839866
+3035,Monash University,2015,Domestic fee-paying,52225842,565447,51660395
+1034,Murdoch University,2015,CPS,57663753,6337871,50910693
+1034,Murdoch University,2015,Domestic fee-paying,7764426,13485,7750941
+3042,Queensland University of Technology,2015,CPS,216203630,23191157,191171472
+3042,Queensland University of Technology,2015,Domestic fee-paying,25508004,58225,25449779
+3034,RMIT University,2015,CPS,185251611,17429727,166700982
+3034,RMIT University,2015,Domestic fee-paying,40864967,345634,40516740
+3038,Southern Cross University,2015,CPS,48023898,2546281,45262328
+3038,Southern Cross University,2015,Domestic fee-paying,6036082,8945,6022816
+2177,Swinburne University of Technology,2015,CPS,115825363,10207696,104865789
+2177,Swinburne University of Technology,2015,Domestic fee-paying,24962394,115336,24710563
+3033,The Australian National University,2015,CPS,59330772,11334083,47067978
+3033,The Australian National University,2015,Domestic fee-paying,25765554,137550,25620698
+3010,The University of Adelaide,2015,CPS,114894160,13013879,100846528
+3010,The University of Adelaide,2015,Domestic fee-paying,10714482,116531,10597951
+3036,The University of Melbourne,2015,CPS,178828314,31119003,145548178
+3036,The University of Melbourne,2015,Domestic fee-paying,107251427,5486368,101765059
+3039,The University of New England,2015,CPS,73610878,8505631,64277510
+3039,The University of New England,2015,Domestic fee-paying,7674644,6332,7664116
+3014,The University of Newcastle,2015,CPS,130431500,7702436,122061670
+3014,The University of Newcastle,2015,Domestic fee-paying,17163761,88352,17074359
+3044,The University of Notre Dame Australia,2015,CPS,36656648,5273615,30908862
+3044,The University of Notre Dame Australia,2015,Domestic fee-paying,33245709,504427,32741281
+3019,The University of Queensland,2015,CPS,216388833,28935610,185192381
+3019,The University of Queensland,2015,Domestic fee-paying,28231940,306070,27922312
+3040,The University of Sydney,2015,CPS,205575775,33131426,169776451
+3040,The University of Sydney,2015,Domestic fee-paying,84123754,448327,83661435
+1055,The University of Western Australia,2015,CPS,117273266,22071701,93500544
+1055,The University of Western Australia,2015,Domestic fee-paying,12870101,85493,12784608
+4449,Torrens University Australia,2015,CPS,0,0,0
+4449,Torrens University Australia,2015,Domestic fee-paying,2368484,352975,2015509
+2241,University of Canberra,2015,CPS,60499626,6543234,53376354
+2241,University of Canberra,2015,Domestic fee-paying,4722946,412259,4310687
+4331,University of Divinity,2015,CPS,0,0,0
+4331,University of Divinity,2015,Domestic fee-paying,4403359,10569,4392790
+3013,University of New South Wales,2015,CPS,192960231,31493425,158848070
+3013,University of New South Wales,2015,Domestic fee-paying,40134625,317513,39811496
+3027,University of South Australia,2015,CPS,127637415,11712776,115015704
+3027,University of South Australia,2015,Domestic fee-paying,8727222,5824,8721398
+2201,University of Southern Queensland,2015,CPS,77680524,9729115,67095823
+2201,University of Southern Queensland,2015,Domestic fee-paying,8555690,11242,8543976
+3045,University of Tasmania,2015,CPS,104888055,36407702,67568370
+3045,University of Tasmania,2015,Domestic fee-paying,4271562,92715,4175702
+3016,University of Technology Sydney,2015,CPS,150087281,20724393,127613832
+3016,University of Technology Sydney,2015,Domestic fee-paying,40205070,100018,40105049
+1058,University of Wollongong,2015,CPS,104929453,9996641,93962657
+1058,University of Wollongong,2015,Domestic fee-paying,4358387,21499,4336888
+3043,University of the Sunshine Coast,2015,CPS,52294183,3708708,48336937
+3043,University of the Sunshine Coast,2015,Domestic fee-paying,1661348,112,1661236
+3007,Victoria University,2015,CPS,89563097,5951354,83230979
+3007,Victoria University,2015,Domestic fee-paying,8892753,31331,8861422
+3004,Western Sydney University,2015,CPS,222609820,15148678,206402349
+3004,Western Sydney University,2015,Domestic fee-paying,9387645,31652,9355993

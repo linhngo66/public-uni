@@ -1,0 +1,5 @@
+category_code,category_name,description
+1,Australian competitive grant R&D income,"Income from competitive research grant schemes, e.g. ARC, NHMRC, MRFF."
+2,Other public sector R&D income,Income from Australian government bodies that is not a competitive grant.
+3,Industry and other R&D income,"Income from businesses, not-for-profits, philanthropy and international sources."
+4,CRC R&D income,Income received through participation in Cooperative Research Centres.

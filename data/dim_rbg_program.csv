@@ -1,0 +1,12 @@
+program_code,program_name,first_year,last_year,is_current,replaced_by,current_program
+RSP,Research Support Program,2017,,TRUE,,RSP
+RTP,Research Training Program,2017,,TRUE,,RTP
+APA,Australian Postgraduate Awards,1990,2016,FALSE,RTP,RTP
+IPRS,International Postgraduate Research Scholarships,1990,2016,FALSE,RTP,RTP
+CTS,Commercialisation Training Scheme,2007,2011,FALSE,,
+IGS,Institutional Grants Scheme,2001,2009,FALSE,JRE,RSP
+RIBG,Research Infrastructure Block Grant,1975,2016,FALSE,RSP,RSP
+RPS,Regional Protection Scheme,2001,2008,FALSE,,
+RTS,Research Training Scheme,2001,2016,FALSE,RTP,RTP
+JRE,Joint Research Engagement,2010,2016,FALSE,RSP,RSP
+SRE,Sustainable Research Excellence,2010,2016,FALSE,RSP,RSP

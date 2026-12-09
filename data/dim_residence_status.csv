@@ -1,0 +1,9 @@
+residence_status,citizenship,first_year,last_year
+Australian citizen,Domestic,2015,
+New Zealand citizen,Domestic,2015,
+Other domestic,Domestic,2015,2020
+Permanent resident,Domestic,2021,
+Permanent humanitarian visa,Domestic,2021,
+Temporary entry permit,Overseas,2015,
+Other overseas,Overseas,2015,
+Not provided,Not provided,2021,2023

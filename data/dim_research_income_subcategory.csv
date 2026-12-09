@@ -1,0 +1,38 @@
+subcategory_code,category_code,subcategory_name,first_year,last_year,is_current,comparable_group
+C1_NHMRC,1,Commonwealth National Health and Medical Research Council,1992,2024,TRUE,C1 NHMRC
+C1_ARC,1,Commonwealth Australian Research Council,1992,2024,TRUE,C1 ARC
+C1_RURAL,1,Commonwealth Rural R&D,1992,2024,TRUE,C1 Rural R&D
+C1_CWLTH_OTHER,1,Commonwealth other,1992,2024,TRUE,C1 Commonwealth other
+C1_OTHER_ACG,1,Other Australian Competitive Grants,1992,2024,TRUE,C1 Other competitive grants
+C1_STATE,1,State/Territory Government,2010,2024,TRUE,C1 State/Territory
+C1_MRFF,1,Medical Research Future Fund,2017,2024,TRUE,C1 MRFF
+C2_CWLTH_OWN,2,Commonwealth (own purpose),2017,2024,TRUE,C2 Commonwealth
+C2_CWLTH_OTHER,2,Commonwealth (other),2017,2024,TRUE,C2 Commonwealth
+C2_CWLTH_GOV,2,Commonwealth Government,1992,2016,FALSE,C2 Commonwealth
+C2_STL_OWN,2,State/Territory/Local (own purpose),2017,2024,TRUE,C2 State and local
+C2_STL_OTHER,2,State/Territory/Local (other),2017,2024,TRUE,C2 State and local
+C2_STATE_GOV,2,State Government,1992,2016,FALSE,C2 State and local
+C2_LOCAL_GOV,2,Local Government,1992,2016,FALSE,C2 State and local
+C3_AU_FORPROFIT,3,Australian for-profit organisations,2017,2024,TRUE,C3 Category total
+C3_AU_NFP,3,Australian not-for profit organisations,2017,2024,TRUE,C3 Category total
+C3_AU_PHIL,3,Australian philanthropy,2017,2024,TRUE,C3 Category total
+C3_INTL_FORPROFIT,3,International for-profit organisations,2017,2024,TRUE,C3 Category total
+C3_INTL_NFP,3,International not-for profit organisations,2017,2024,TRUE,C3 Category total
+C3_INTL_PHIL,3,International philanthropy,2017,2024,TRUE,C3 Category total
+C3_INTL_GOV_OWN,3,International government (own purpose),2017,2024,TRUE,C3 Category total
+C3_INTL_GOV_OTHER,3,International government (other),2017,2024,TRUE,C3 Category total
+C3_AU_CONTRACTS,3,Australian Contracts,1992,2016,FALSE,C3 Category total
+C3_AU_GRANTS,3,Australian Grants,1992,2016,FALSE,C3 Category total
+C3_AU_DONATIONS,3,Australian Donations Bequests and Foundations,1992,2016,FALSE,C3 Category total
+C3_INTL_COMP,3,International Competitive,2007,2016,FALSE,C3 Category total
+C3_INTL_OTHER,3,International other,2007,2016,FALSE,C3 Category total
+C3_AU_HDR_FEES,3,Australian Domestic HDR Fees,2011,2016,FALSE,C3 Category total
+C3_INTL_HDR_FEES,3,International HDR fees,2011,2016,FALSE,C3 Category total
+C3_INTL_UNCLASS,3,International Unclassified,1992,2006,FALSE,C3 Category total
+C3_SYNDICATED,3,Syndicated Research and Development,1995,2003,FALSE,C3 Category total
+C3_OTHER,3,Other Category 3 Funding,1992,1993,FALSE,C3 Category total
+C4_CRC_GOV,4,CRC Australian Government Funding,2000,2024,TRUE,C4 CRC Australian Government
+C4_CRC_PRIVATE,4,CRC private industry income,2017,2024,TRUE,C4 CRC other sources
+C4_CRC_OTHER,4,CRC other income,2017,2024,TRUE,C4 CRC other sources
+C4_CRC_PARTNER,4,CRC Partner Funding,2000,2016,FALSE,C4 CRC other sources
+C4_CRC_NONPARTNER,4,CRC Non-partner Funding,2000,2016,FALSE,C4 CRC other sources
