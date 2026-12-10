@@ -1,0 +1,171 @@
+# Shared reference data + institution codes.
+source("R/utils/utils_text.R")
+
+# ---- Institutions ----
+
+# TCSI master list: HEP Table A/B, plus retired CMU 4374.
+read_tcsi_providers <- function(path = "data-raw/source/tcsi-provider-codes.xlsx") {
+  read_sheet <- function(sheet) {
+    d <- readxl::read_excel(path, sheet = sheet, col_types = "text")
+    names(d) <- squish(names(d))   # "Retired codes" headers contain line breaks
+    d
+  }
+  active <- read_sheet("Active codes") |>
+    dplyr::filter(`Provider Type` == "HEP", `HEP Type` %in% c("Table A", "Table B"))
+  cmu <- read_sheet("Retired codes") |>
+    dplyr::filter(`Provider Type` == "HEP", `Provider Code` == "4374")
+  if (anyDuplicated(active$`Provider Code`)) stop("TCSI: duplicated provider codes in Active codes", call. = FALSE)
+  if (nrow(cmu) != 1) stop("TCSI: expected one Retired codes row for 4374 (Carnegie Mellon)", call. = FALSE)
+
+  dplyr::bind_rows(active, cmu) |>
+    dplyr::transmute(
+      institution_code = `Provider Code`,
+      institution      = squish(`Trading Name`),
+      legal_name       = squish(`Legal Name`),
+      abbreviation     = `Abbr.`,
+      provider_table   = sub("^Table ", "", `HEP Type`),
+      state            = State
+    )
+}
+
+# Old names not in TCSI.
+institution_aliases <- tibble::tribble(
+  ~name,                                   ~institution_code,
+  "Avondale College of Higher Education",  "2252",
+  "Avondale University College",           "2252",
+  "Central Queensland University",         "2200",
+  "Curtin University of Technology",       "2236",
+  "MCD University of Divinity",            "4331",
+  "The University of New South Wales",     "3013",
+  "Torrens University Australia Limited",  "4449",
+  "University of Ballarat",                "2154",
+  "University of New England",             "3039",
+  "University of Newcastle",               "3014",
+  "University of Sydney",                  "3040",
+  "University of Technology, Sydney",      "3016",
+  "University of Western Sydney",          "3004"
+)
+
+# Non-institution aggregate rows (pivot facts). Years overlap, so one code each.
+institution_placeholders <- tibble::tribble(
+  ~name,                                                                ~institution_code,
+  "Non-University Higher Education Providers",                          "NUHEP",
+  "Non-University Higher Education Providers (excluding Avondale)",     "NUHEP_EXCL_AVONDALE",
+  "Private Universities and Non-University Higher Education Providers", "PRIVATE_UNI_NUHEP"
+)
+
+# Add institution_code + institution from `name_col`.
+# Code order: printed "(3035)" -> `code_col` -> name lookup (TCSI, aliases, placeholders).
+# Errors on unmatched name, name with 2 codes, or code not in TCSI.
+# name: "latest" = newest printed name per code (needs `year`); "as_printed" = row's own name.
+add_institution_code <- function(df, name_col = "institution_raw", code_col = NULL,
+                                 name = c("latest", "as_printed")) {
+  name <- match.arg(name)
+  tcsi <- read_tcsi_providers()
+
+  printed <- split_institution_code(df[[name_col]])
+  code <- printed$institution_code
+  if (!is.null(code_col)) code <- dplyr::coalesce(code, df[[code_col]])
+
+  lookup <- dplyr::bind_rows(
+    tibble::tibble(name = printed$institution, institution_code = code)[!is.na(code), ],
+    dplyr::select(tcsi, name = institution, institution_code),
+    dplyr::select(tcsi, name = legal_name, institution_code),
+    institution_aliases,
+    institution_placeholders
+  ) |>
+    dplyr::distinct()
+  dup <- unique(lookup$name[duplicated(lookup$name)])
+  if (length(dup)) stop("Name maps to more than one code: ", paste(dup, collapse = "; "), call. = FALSE)
+
+  code <- dplyr::coalesce(code, lookup$institution_code[match(printed$institution, lookup$name)])
+  missing <- unique(printed$institution[is.na(code)])
+  if (length(missing)) stop("No institution code for: ", paste(missing, collapse = "; "), call. = FALSE)
+  unknown <- setdiff(code, c(tcsi$institution_code, institution_placeholders$institution_code))
+  if (length(unknown)) stop("Codes not in the TCSI provider list: ", paste(unknown, collapse = "; "), call. = FALSE)
+
+  institution <- switch(name,
+    as_printed = printed$institution,
+    latest = {
+      latest <- tibble::tibble(institution_code = code, institution = printed$institution, year = df$year) |>
+        dplyr::arrange(dplyr::desc(year)) |>
+        dplyr::distinct(institution_code, .keep_all = TRUE)
+      latest$institution[match(code, latest$institution_code)]
+    }
+  )
+
+  if (name_col != "institution") df[[name_col]] <- NULL
+  df$institution_code <- code
+  df$institution <- institution
+  df
+}
+
+# ---- Staff org units ----
+
+# Staff sheet label -> broad / detailed org unit. "Academic OUs" = parent total.
+org_unit_labels <- tibble::tribble(
+  ~label,                                                                 ~broad_org_unit,                       ~detailed_org_unit,
+  "Academic OUs",                                                         "Academic Organisational Units",       NA,
+  "Natural and Physical Sciences",                                        "Academic Organisational Units",       "Natural and Physical Sciences",
+  "Information Technology",                                               "Academic Organisational Units",       "Information Technology",
+  "Engineering and Related Technologies",                                 "Academic Organisational Units",       "Engineering and Related Technologies",
+  "Architecture and Building",                                            "Academic Organisational Units",       "Architecture and Building",
+  "Agriculture, Environmental and Related Studies",                       "Academic Organisational Units",       "Agriculture, Environmental and Related Studies",
+  "Health",                                                               "Academic Organisational Units",       "Health",
+  "Education",                                                            "Academic Organisational Units",       "Education",
+  "Management and Commerce",                                              "Academic Organisational Units",       "Management and Commerce",
+  "Society and Culture",                                                  "Academic Organisational Units",       "Society and Culture",
+  "Creative Arts",                                                        "Academic Organisational Units",       "Creative Arts",
+  "Mixed Field Programmes",                                               "Academic Organisational Units",       "Mixed Field Programmes",
+  "No info. On AOU Group",                                                "Academic Organisational Units",       "No info on AOU Group",
+  "Staff with \"Research Only\" or \"Other\" function in AOU",            "Academic Organisational Units",       "Research Only or Other function",
+  "Academic Support OUs",                                                 "Non-Academic Organisational Units",   "Academic Support",
+  "Student Services OUs",                                                 "Non-Academic Organisational Units",   "Student Services",
+  "Public Services OUs",                                                  "Non-Academic Organisational Units",   "Public Services",
+  "General Institution Services and Institution Overhead Services OUs",   "Non-Academic Organisational Units",   "General Institution Services and Institution Overhead Services",
+  "CRC (Cooperative Research Centres)",                                   "CRC (Cooperative Research Centres)",  "Cooperative Research Centres"
+)
+
+# ---- Research income ----
+
+# HERDC subcategories. subcategory_name = source "Sub-Category" label, exact.
+research_income_subcategory <- tibble::tribble(
+  ~subcategory_code, ~category_code, ~subcategory_name, ~first_year, ~last_year, ~is_current, ~comparable_group,
+  "C1_NHMRC",          1L, "Commonwealth National Health and Medical Research Council", 1992L, 2024L, TRUE,  "C1 NHMRC",
+  "C1_ARC",            1L, "Commonwealth Australian Research Council",                  1992L, 2024L, TRUE,  "C1 ARC",
+  "C1_RURAL",          1L, "Commonwealth Rural R&D",                                    1992L, 2024L, TRUE,  "C1 Rural R&D",
+  "C1_CWLTH_OTHER",    1L, "Commonwealth other",                                        1992L, 2024L, TRUE,  "C1 Commonwealth other",
+  "C1_OTHER_ACG",      1L, "Other Australian Competitive Grants",                       1992L, 2024L, TRUE,  "C1 Other competitive grants",
+  "C1_STATE",          1L, "State/Territory Government",                                2010L, 2024L, TRUE,  "C1 State/Territory",
+  "C1_MRFF",           1L, "Medical Research Future Fund",                              2017L, 2024L, TRUE,  "C1 MRFF",
+  "C2_CWLTH_OWN",      2L, "Commonwealth (own purpose)",                                2017L, 2024L, TRUE,  "C2 Commonwealth",
+  "C2_CWLTH_OTHER",    2L, "Commonwealth (other)",                                      2017L, 2024L, TRUE,  "C2 Commonwealth",
+  "C2_CWLTH_GOV",      2L, "Commonwealth Government",                                   1992L, 2016L, FALSE, "C2 Commonwealth",
+  "C2_STL_OWN",        2L, "State/Territory/Local (own purpose)",                       2017L, 2024L, TRUE,  "C2 State and local",
+  "C2_STL_OTHER",      2L, "State/Territory/Local (other)",                             2017L, 2024L, TRUE,  "C2 State and local",
+  "C2_STATE_GOV",      2L, "State Government",                                          1992L, 2016L, FALSE, "C2 State and local",
+  "C2_LOCAL_GOV",      2L, "Local Government",                                          1992L, 2016L, FALSE, "C2 State and local",
+  "C3_AU_FORPROFIT",   3L, "Australian for-profit organisations",                       2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_AU_NFP",         3L, "Australian not-for profit organisations",                   2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_AU_PHIL",        3L, "Australian philanthropy",                                   2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_INTL_FORPROFIT", 3L, "International for-profit organisations",                    2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_INTL_NFP",       3L, "International not-for profit organisations",                2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_INTL_PHIL",      3L, "International philanthropy",                                2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_INTL_GOV_OWN",   3L, "International government (own purpose)",                    2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_INTL_GOV_OTHER", 3L, "International government (other)",                          2017L, 2024L, TRUE,  "C3 Category total",
+  "C3_AU_CONTRACTS",   3L, "Australian Contracts",                                      1992L, 2016L, FALSE, "C3 Category total",
+  "C3_AU_GRANTS",      3L, "Australian Grants",                                         1992L, 2016L, FALSE, "C3 Category total",
+  "C3_AU_DONATIONS",   3L, "Australian Donations Bequests and Foundations",             1992L, 2016L, FALSE, "C3 Category total",
+  "C3_INTL_COMP",      3L, "International Competitive",                                 2007L, 2016L, FALSE, "C3 Category total",
+  "C3_INTL_OTHER",     3L, "International other",                                       2007L, 2016L, FALSE, "C3 Category total",
+  "C3_AU_HDR_FEES",    3L, "Australian Domestic HDR Fees",                              2011L, 2016L, FALSE, "C3 Category total",
+  "C3_INTL_HDR_FEES",  3L, "International HDR fees",                                    2011L, 2016L, FALSE, "C3 Category total",
+  "C3_INTL_UNCLASS",   3L, "International Unclassified",                                1992L, 2006L, FALSE, "C3 Category total",
+  "C3_SYNDICATED",     3L, "Syndicated Research and Development",                       1995L, 2003L, FALSE, "C3 Category total",
+  "C3_OTHER",          3L, "Other Category 3 Funding",                                  1992L, 1993L, FALSE, "C3 Category total",
+  "C4_CRC_GOV",        4L, "CRC Australian Government Funding",                         2000L, 2024L, TRUE,  "C4 CRC Australian Government",
+  "C4_CRC_PRIVATE",    4L, "CRC private industry income",                               2017L, 2024L, TRUE,  "C4 CRC other sources",
+  "C4_CRC_OTHER",      4L, "CRC other income",                                          2017L, 2024L, TRUE,  "C4 CRC other sources",
+  "C4_CRC_PARTNER",    4L, "CRC Partner Funding",                                       2000L, 2016L, FALSE, "C4 CRC other sources",
+  "C4_CRC_NONPARTNER", 4L, "CRC Non-partner Funding",                                   2000L, 2016L, FALSE, "C4 CRC other sources"
+)
