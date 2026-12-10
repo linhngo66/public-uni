@@ -1,4 +1,3 @@
-# Shared reference data + institution codes.
 source("R/utils/utils_text.R")
 
 # ---- Institutions ----

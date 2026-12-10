@@ -1,4 +1,3 @@
-# Parsing helpers.
 source("R/utils/utils_text.R")
 
 # Text -> number. "np", "< 5", "-" become NA; other non-numbers error.

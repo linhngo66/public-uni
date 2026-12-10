@@ -1,5 +1,3 @@
-# Dim helpers.
-
 # Distinct values of `cols` in each fact CSV (as text), plus `source` file name.
 fact_column_values <- function(cols, files = list.files("data", pattern = "^fct_.*\\.csv$", full.names = TRUE)) {
   purrr::map(files, function(f) {

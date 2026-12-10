@@ -1,4 +1,3 @@
-# Excel helpers.
 source("R/utils/utils_text.R")
 
 # Last standalone 4-digit number in a title.

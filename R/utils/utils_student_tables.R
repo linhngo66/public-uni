@@ -1,4 +1,3 @@
-# Helpers for the yearly student workbooks (Sections 1-17).
 source("R/utils/utils_text.R")
 source("R/utils/utils_excel.R")
 source("R/utils/utils_parse.R")

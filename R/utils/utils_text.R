@@ -1,5 +1,3 @@
-# Text helpers.
-
 # Collapse whitespace (incl. line breaks in cells) and trim.
 squish <- function(x) trimws(gsub("[[:space:]]+", " ", x))
 
