@@ -1,0 +1,21 @@
+# fct_student_load: equivalent full-time student load (EFTSL).
+# Grain: year x institution x citizenship x course level x field x gender x liability status x commencing.
+# Source: student load pivot tables, 2021 edition (2016-2021) + 2025 edition (2021-2025).
+source("R/utils/utils_pivot_cache.R")
+
+# ==== BRONZE: read pivot caches, stack editions ====
+bronze <- read_pivot_editions(c(
+  "data-raw/source/student/pivot-student-load/2021_Pivot_Table_Student_Load.xlsx",
+  "data-raw/source/student/pivot-student-load/Student_Load_Pivot_Table_2025.xlsx"
+))
+
+# ==== SILVER: trim text, blank -> NA ====
+silver <- bronze |>
+  dplyr::mutate(dplyr::across(dplyr::where(is.character), \(x) dplyr::na_if(trimws(x), "")))
+
+# ==== GOLD ====
+fct_student_load <- silver |>
+  dplyr::rename(field_of_education = discipline, broad_liability_status = liability_status) |>
+  dplyr::select(-state)
+
+readr::write_csv(fct_student_load, "data/fct_student_load.csv")
