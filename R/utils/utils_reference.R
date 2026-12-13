@@ -53,13 +53,10 @@ institution_placeholders <- tibble::tribble(
   "Private Universities and Non-University Higher Education Providers", "PRIVATE_UNI_NUHEP"
 )
 
-# Add institution_code + institution from `name_col`.
+# Add institution_code + institution (TCSI trading name) from `name_col`.
 # Code order: printed "(3035)" -> `code_col` -> name lookup (TCSI, aliases, placeholders).
 # Errors on unmatched name, name with 2 codes, or code not in TCSI.
-# name: "latest" = newest printed name per code (needs `year`); "as_printed" = row's own name.
-add_institution_code <- function(df, name_col = "institution_raw", code_col = NULL,
-                                 name = c("latest", "as_printed")) {
-  name <- match.arg(name)
+add_institution_code <- function(df, name_col = "institution_raw", code_col = NULL) {
   tcsi <- read_tcsi_providers()
 
   printed <- split_institution_code(df[[name_col]])
@@ -83,19 +80,14 @@ add_institution_code <- function(df, name_col = "institution_raw", code_col = NU
   unknown <- setdiff(code, c(tcsi$institution_code, institution_placeholders$institution_code))
   if (length(unknown)) stop("Codes not in the TCSI provider list: ", paste(unknown, collapse = "; "), call. = FALSE)
 
-  institution <- switch(name,
-    as_printed = printed$institution,
-    latest = {
-      latest <- tibble::tibble(institution_code = code, institution = printed$institution, year = df$year) |>
-        dplyr::arrange(dplyr::desc(year)) |>
-        dplyr::distinct(institution_code, .keep_all = TRUE)
-      latest$institution[match(code, latest$institution_code)]
-    }
+  names_by_code <- dplyr::bind_rows(
+    dplyr::select(tcsi, institution_code, institution),
+    dplyr::select(institution_placeholders, institution_code, institution = name)
   )
 
   if (name_col != "institution") df[[name_col]] <- NULL
   df$institution_code <- code
-  df$institution <- institution
+  df$institution <- names_by_code$institution[match(code, names_by_code$institution_code)]
   df
 }
 

@@ -20,7 +20,7 @@ silver <- bronze |>
   dplyr::filter(!is.na(amount_aud)) |>
   dplyr::left_join(dplyr::select(research_income_subcategory, category_code, subcategory_name, subcategory_code),
                    by = c("category_code", "subcategory_name"), relationship = "many-to-one") |>
-  add_institution_code(name_col = "institution", code_col = "institution_code", name = "as_printed")
+  add_institution_code(name_col = "institution", code_col = "institution_code")
 
 unknown <- unique(silver$subcategory_name[is.na(silver$subcategory_code)])
 if (length(unknown)) stop("Unknown research income subcategories: ", paste(unknown, collapse = "; "))

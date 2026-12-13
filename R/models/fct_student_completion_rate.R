@@ -65,7 +65,7 @@ silver <- bronze |>
     equity_group = standardise_equity_group(label),
     dplyr::across(dplyr::starts_with("pct_"), parse_value)
   ) |>
-  add_institution_code(name_col = "institution", name = "as_printed")
+  add_institution_code(name_col = "institution")
 
 # ==== GOLD ====
 fct_student_completion_rate <- silver |>

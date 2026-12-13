@@ -39,7 +39,7 @@ silver <- to_wide(bronze_load) |>
   dplyr::select(-staff_fte) |>
   dplyr::full_join(dplyr::select(to_wide(bronze_ratio), -institution),
                    by = c("institution_code", "year"), relationship = "one-to-one") |>
-  add_institution_code(name_col = "institution", code_col = "institution_code", name = "as_printed")
+  add_institution_code(name_col = "institution", code_col = "institution_code")
 
 # ==== GOLD ====
 fct_student_staff_ratio <- silver |>

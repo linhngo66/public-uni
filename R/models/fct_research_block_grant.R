@@ -16,7 +16,7 @@ silver <- bronze |>
     program_code     = Program,
     amount_aud       = as.numeric(Amount)
   ) |>
-  add_institution_code(name_col = "institution", code_col = "institution_code", name = "as_printed")
+  add_institution_code(name_col = "institution", code_col = "institution_code")
 
 # ==== GOLD ====
 fct_research_block_grant <- silver |>

@@ -57,11 +57,11 @@ files <- list.files("data-raw/source/staff/actual-staff", pattern = "\\.(xls|xls
 bronze <- purrr::map(files, read_ou_workbook) |> purrr::list_rbind()
 
 # ==== SILVER: parse, map org units, add codes ====
-# Codes printed from 2023; earlier years matched by name. Names kept as printed each year.
+# Codes printed from 2023; earlier years matched by name.
 silver <- bronze |>
   dplyr::mutate(dplyr::across(c(staff_fte, staff_fte_casual), parse_value)) |>
   dplyr::left_join(org_unit_labels, by = "label", relationship = "many-to-one") |>
-  add_institution_code(name_col = "institution", code_col = "institution_code", name = "as_printed")
+  add_institution_code(name_col = "institution", code_col = "institution_code")
 
 # ==== GOLD ====
 # "Academic OUs" parent total dropped (detailed_org_unit = NA).

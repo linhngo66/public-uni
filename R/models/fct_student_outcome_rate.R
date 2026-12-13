@@ -66,7 +66,7 @@ silver <- bronze |>
     equity_group = standardise_equity_group(label),
     value = parse_value(value_raw)
   ) |>
-  add_institution_code(name_col = "institution", name = "as_printed")
+  add_institution_code(name_col = "institution")
 
 # ==== GOLD ====
 fct_student_outcome_rate <- silver |>
