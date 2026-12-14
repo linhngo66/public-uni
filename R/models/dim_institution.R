@@ -1,10 +1,8 @@
 # dim_institution: one row per university, plus one placeholder row per state for
 #   the pivot tables' "Non-University HEPs" groups.
 # Grain: institution_code.
-# Source: TCSI provider codes, Active codes sheet, HEP Table A/B (data-raw/source/tcsi-provider-codes.xlsx);
-#   active_from / active_to = TCSI effective dates of the code's current status;
-#   university_group from rbg.xlsx; short_name hard-coded;
-#   placeholders from institution_placeholders (utils_reference.R).
+# Source: TCSI provider codes, Active codes HEP Table A/B + retired CMU 4374 (data-raw/source/tcsi-provider-codes.xlsx);
+
 source("R/utils/utils_excel.R")
 source("R/utils/utils_reference.R")
 
@@ -12,11 +10,7 @@ source("R/utils/utils_reference.R")
 bronze_tcsi <- read_tcsi_providers()
 bronze_rbg  <- read_hep_table("data-raw/source/rbg.xlsx", "Table 2")
 
-# ==== SILVER: universities, attributes ====
-universities <- bronze_tcsi |>
-  dplyr::filter(provider_table %in% c("A", "B"))
-
-# RBG applies each university's current cohort to all years.
+# ==== SILVER: attributes ====
 rbg_attributes <- bronze_rbg |>
   dplyr::distinct(institution_code = `HEP Code`, university_group = Cohort)
 
@@ -64,6 +58,7 @@ short_names <- tibble::tribble(
   "3044",            "Notre Dame",
   "3045",            "UTAS",
   "4331",            "Divinity",
+  "4374",            "CMU",
   "4449",            "Torrens",
   "6102",            "Adelaide Uni"
 )
@@ -72,7 +67,7 @@ short_names <- tibble::tribble(
 placeholders <- institution_placeholders |>
   dplyr::mutate(provider_table = "Non-university", is_university = FALSE)
 
-dim_institution <- universities |>
+dim_institution <- bronze_tcsi |>
   dplyr::left_join(short_names, by = "institution_code", relationship = "one-to-one") |>
   dplyr::left_join(rbg_attributes, by = "institution_code", relationship = "one-to-one") |>
   dplyr::mutate(is_university = TRUE) |>

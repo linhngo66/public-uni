@@ -58,8 +58,8 @@ Table dim_institution [headercolor: #374151] {
   abbreviation varchar [note: 'TCSI abbreviation, e.g. MON for Monash. Empty for placeholder rows.']
   short_name varchar [note: 'Common short name, e.g. UniMelb.']
   state varchar [note: 'From TCSI. MUL = multi-state.']
-  provider_table varchar [note: 'A or B: TCSI HEP type, the list the university belongs to under the Higher Education Support Act. Non-university for placeholder rows.']
-  is_university boolean [not null, note: 'TRUE for universities (Table A/B). FALSE for placeholder rows.']
+  provider_table varchar [note: 'A, B or C: TCSI HEP type, the list the university belongs to under the Higher Education Support Act. Non-university for placeholder rows.']
+  is_university boolean [not null, note: 'TRUE for universities (Table A/B/C). FALSE for placeholder rows.']
   university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Today\'s network, applied to all years.']
   active_from date [note: 'TCSI effective from date of the code\'s current status, e.g. 2023 for Avondale (became Table B). 1987 = start of the code system. Not the university\'s founding date.']
   active_to date [note: 'TCSI effective to date. Empty if the code is still active.']
@@ -68,7 +68,9 @@ Table dim_institution [headercolor: #374151] {
   **Universities.** One row per university: TCSI provider codes, Active codes sheet, HEP Table A and B.
   Use it to add state, Table A/B or university network to any table, or to list universities.
 
-  **Placeholder rows** (`is_university = FALSE`): one per state, for the pivot tables' "Non-University Higher Education Providers" group, i.e. the non-university providers in that state not listed by name. Not TCSI codes. Filter on `is_university` to list universities only.
+  **Carnegie Mellon University Australia** (4374): Table C, code retired in TCSI. Kept because it appears in the student pivot tables.
+
+  **Placeholder rows** (`is_university = FALSE`): one per state, for the pivot tables' "Non-University Higher Education Providers" group, i.e. the non-university providers in that state not listed by name. Not TCSI codes. Older labels map to the same state code: NSW "(excluding Avondale)" and SA "Private Universities and ..." (2016-2020; SA then also included private universities). Filter on `is_university` to list universities only.
   '''
 }
 

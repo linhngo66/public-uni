@@ -32,26 +32,7 @@ read_tcsi_providers <- function(path = "data-raw/source/tcsi-provider-codes.xlsx
     )
 }
 
-# Old names not in TCSI.
-institution_aliases <- tibble::tribble(
-  ~name,                                   ~institution_code,
-  "Avondale College of Higher Education",  "2252",
-  "Avondale University College",           "2252",
-  "Central Queensland University",         "2200",
-  "Curtin University of Technology",       "2236",
-  "MCD University of Divinity",            "4331",
-  "The University of New South Wales",     "3013",
-  "Torrens University Australia Limited",  "4449",
-  "University of Ballarat",                "2154",
-  "University of New England",             "3039",
-  "University of Newcastle",               "3014",
-  "University of Sydney",                  "3040",
-  "University of Technology, Sydney",      "3016",
-  "University of Western Sydney",          "3004"
-)
-
-# Pivot tables: one "Non-University HEPs" row per state (unlisted non-university providers).
-# Not TCSI codes. Older labels: NSW "(excluding Avondale)", SA "Private Universities and ...".
+# Pivot "Non-University HEPs" rows: one code per state. Not TCSI codes.
 institution_placeholders <- tibble::tribble(
   ~institution_code, ~state, ~institution,                                          ~short_name,
   "NUHEP_ACT",       "ACT",  "Non-University Higher Education Providers (ACT)",     "NUHEPs ACT",
@@ -64,36 +45,68 @@ institution_placeholders <- tibble::tribble(
   "NUHEP_WA",        "WA",   "Non-University Higher Education Providers (WA)",      "NUHEPs WA"
 )
 
-# Add institution_code + institution (TCSI trading name) from `name_col`.
-# Code order: printed "(3035)" -> `code_col` -> name lookup (TCSI, aliases).
-# Errors on unmatched name, name with 2 codes, or code not in TCSI.
-add_institution_code <- function(df, name_col = "institution_raw", code_col = NULL) {
-  tcsi <- read_tcsi_providers()
+# Add institution_code and institution (TCSI trading name).
+add_institution_code <- function(df, name_col = "institution_raw", code_col = NULL, state_col = NULL) {
+  # Old names not in TCSI
+  aliases <- tibble::tribble(
+    ~name,                                   ~institution_code,
+    "Avondale College of Higher Education",  "2252",
+    "Avondale University College",           "2252",
+    "Central Queensland University",         "2200",
+    "Curtin University of Technology",       "2236",
+    "MCD University of Divinity",            "4331",
+    "The University of New South Wales",     "3013",
+    "Torrens University Australia Limited",  "4449",
+    "University of Ballarat",                "2154",
+    "University of New England",             "3039",
+    "University of Newcastle",               "3014",
+    "University of Sydney",                  "3040",
+    "University of Technology, Sydney",      "3016",
+    "University of Western Sydney",          "3004"
+  )
+  # Pivot state -> state code
+  state_codes <- c(
+    "Australian Capital Territory" = "ACT", "Multi-State" = "MUL", "New South Wales" = "NSW",
+    "Northern Territory" = "NT", "Queensland" = "QLD", "South Australia" = "SA",
+    "Tasmania" = "TAS", "Victoria" = "VIC", "Western Australia" = "WA"
+  )
+  stop_if <- function(x, msg) if (length(x)) stop(msg, paste(x, collapse = "; "), call. = FALSE)
 
-  printed <- split_institution_code(df[[name_col]])
-  code <- printed$institution_code
+  tcsi <- read_tcsi_providers()
+  raw  <- split_institution_code(df[[name_col]])
+  name <- raw$institution
+
+  # 1. Code printed in name "(3035)", else code column
+  code <- raw$institution_code
   if (!is.null(code_col)) code <- dplyr::coalesce(code, df[[code_col]])
 
+  # Name -> code: names seen with a code, TCSI names, aliases
   lookup <- dplyr::bind_rows(
-    tibble::tibble(name = printed$institution, institution_code = code)[!is.na(code), ],
+    tibble::tibble(name, institution_code = code)[!is.na(code), ],
     dplyr::select(tcsi, name = institution, institution_code),
     dplyr::select(tcsi, name = legal_name, institution_code),
-    institution_aliases
+    aliases
   ) |>
     dplyr::distinct()
-  dup <- unique(lookup$name[duplicated(lookup$name)])
-  if (length(dup)) stop("Name maps to more than one code: ", paste(dup, collapse = "; "), call. = FALSE)
+  stop_if(unique(lookup$name[duplicated(lookup$name)]), "Name maps to more than one code: ")
 
-  code <- dplyr::coalesce(code, lookup$institution_code[match(printed$institution, lookup$name)])
-  missing <- unique(printed$institution[is.na(code)])
-  if (length(missing)) stop("No institution code for: ", paste(missing, collapse = "; "), call. = FALSE)
-  unknown <- setdiff(code, c(tcsi$institution_code, institution_placeholders$institution_code))
-  if (length(unknown)) stop("Codes not in the TCSI provider list: ", paste(unknown, collapse = "; "), call. = FALSE)
+  # 2. NUHEP rows (old NSW/SA labels too): code from state
+  nuhep <- is.na(code) & grepl("Non-University Higher Education Providers", name, fixed = TRUE)
+  if (any(nuhep)) {
+    if (is.null(state_col)) stop("NUHEP rows need `state_col`", call. = FALSE)
+    state <- df[[state_col]][nuhep]
+    stop_if(setdiff(state, names(state_codes)), "Unknown state: ")
+    code[nuhep] <- paste0("NUHEP_", state_codes[state])
+  }
 
-  names_by_code <- dplyr::bind_rows(
-    dplyr::select(tcsi, institution_code, institution),
-    dplyr::select(institution_placeholders, institution_code, institution)
-  )
+  # 3. Rest: by name
+  code <- dplyr::coalesce(code, lookup$institution_code[match(name, lookup$name)])
+  stop_if(unique(name[is.na(code)]), "No institution code for: ")
+
+  # Name from code: TCSI trading name or placeholder name
+  names_by_code <- dplyr::bind_rows(tcsi, institution_placeholders) |>
+    dplyr::select(institution_code, institution)
+  stop_if(setdiff(code, names_by_code$institution_code), "Codes not in TCSI: ")
 
   if (name_col != "institution") df[[name_col]] <- NULL
   df$institution_code <- code
