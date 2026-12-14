@@ -18,4 +18,4 @@ fct_staff_fte <- silver |>
   dplyr::rename(staff_fte = fte_staff_count, broad_org_unit = organisational_unit) |>
   dplyr::select(-state)
 
-readr::write_csv(fct_staff_fte, "data/fct_staff_fte.csv")
+readr::write_csv(fct_staff_fte, "data/fct_staff_fte.csv", na = "")

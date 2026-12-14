@@ -18,4 +18,4 @@ silver <- bronze |>
 fct_award_course_completion <- silver |>
   dplyr::select(-state)
 
-readr::write_csv(fct_award_course_completion, "data/fct_award_course_completion.csv")
+readr::write_csv(fct_award_course_completion, "data/fct_award_course_completion.csv", na = "")

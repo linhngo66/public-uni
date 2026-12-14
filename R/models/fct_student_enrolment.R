@@ -19,4 +19,4 @@ fct_student_enrolment <- silver |>
   dplyr::rename(student_enrolment = enrolment_count) |>
   dplyr::select(-state)
 
-readr::write_csv(fct_student_enrolment, "data/fct_student_enrolment.csv")
+readr::write_csv(fct_student_enrolment, "data/fct_student_enrolment.csv", na = "")

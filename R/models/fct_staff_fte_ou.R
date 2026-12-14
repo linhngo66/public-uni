@@ -71,4 +71,4 @@ fct_staff_fte_ou <- silver |>
                 staff_fte, staff_fte_casual) |>
   dplyr::arrange(year, institution_code, broad_org_unit, detailed_org_unit)
 
-readr::write_csv(fct_staff_fte_ou, "data/fct_staff_fte_ou.csv")
+readr::write_csv(fct_staff_fte_ou, "data/fct_staff_fte_ou.csv", na = "")
