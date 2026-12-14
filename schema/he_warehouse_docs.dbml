@@ -1,5 +1,5 @@
 // Australian Higher Education Statistics Warehouse
-// Tables: fct_ = facts you query | agg_ = pre-built totals | dim_ = lookup lists | map_ = background mappings
+// Tables: fct_ = facts you query | agg_ = pre-built totals | dim_ = lookup lists
 
 Project "he_statistics_warehouse" {
   database_type: 'DuckDB / Parquet'
@@ -37,7 +37,7 @@ Project "he_statistics_warehouse" {
     ## Before you analyse
     - **Small differences in totals:** detailed student counts are slightly adjusted by the Department to protect privacy, so their sums can differ a little from summary tables.
     - **2025 staff:** casual staff are published a year late, so 2025 staff totals exclude them.
-    - **Mergers:** each university keeps its own code across years; `map_institution_lineage` shows which universities merged.
+    - **Mergers:** each university keeps its own code across years.
     - **Research funding:** amounts are in dollars as reported or allocated, not adjusted for inflation. The research files also cover some providers outside Table A; filter on `dim_institution.provider_table` for Table A only.
       
     ## Get access to the data
@@ -680,41 +680,6 @@ Records dim_rbg_program(program_code, program_name, first_year, last_year, is_cu
 // }
 
 //////////////////////////////////////////////////////////////////
-// BACKGROUND
-//////////////////////////////////////////////////////////////////
-
-Table map_institution_alias [headercolor: #9CA3AF] {
-  alias varchar [not null, note: 'A university name exactly as it appears in a published file.']
-  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code the name maps to.']
-  context varchar [not null, note: 'Collection this spelling appears in, e.g. Student or Staff.']
-  valid_from integer [note: 'First year this spelling applies.']
-  valid_to integer [note: 'Last year this spelling applies.']
-
-  indexes {
-    (alias, context) [pk]
-  }
-  Note: '''
-  **University name variants.** Background — used to build the warehouse.
-  Maps every spelling of a university name (e.g. "The University of New South Wales", "UNSW Sydney") to one code.
-  '''
-}
-
-Table map_institution_lineage [headercolor: #9CA3AF] {
-  predecessor_code varchar [not null, ref: > dim_institution.institution_code, note: 'University before the change.']
-  successor_code varchar [not null, ref: > dim_institution.institution_code, note: 'University after the change.']
-  effective_year integer [not null, note: 'First year under the successor.']
-  event_type varchar [not null, note: 'merger, rename or split.']
-
-  indexes {
-    (predecessor_code, successor_code) [pk]
-  }
-  Note: '''
-  **University mergers.** Background.
-  Use it to combine earlier years of merged universities into one continuous series, e.g. University of Adelaide + University of South Australia -> Adelaide University.
-  '''
-}
-
-//////////////////////////////////////////////////////////////////
 // TABLE GROUPS
 //////////////////////////////////////////////////////////////////
 
@@ -789,12 +754,6 @@ TableGroup research_attributes [color: #9B6FD0] {
   dim_research_income_subcategory
   dim_rbg_program
   Note: '**Research lookup lists**: income categories and sub-categories (with groups for comparing across 2017), and block grant programs (with their current program).'
-}
-
-TableGroup background_mappings [color: #9CA3AF] {
-  map_institution_alias
-  map_institution_lineage
-  Note: '**Background**: name variants and mergers. Most users never need these.'
 }
 
 //////////////////////////////////////////////////////////////////
