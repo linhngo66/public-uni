@@ -68091,7 +68091,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Bachelor,Architecture and Building,Female,Domestic fee-paying students,Continuing,29.934
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Postgraduate,Postgraduate other,Education,Male,Domestic fee-paying students,Continuing,25.5265
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Overseas,Postgraduate,Postgraduate research,Society and Culture,Male,Overseas fee-paying students,Continuing,8.04
-2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Bachelor,Society and Culture,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Continuing,0
+2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Bachelor,Society and Culture,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Continuing,3.064
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Bachelor,Society and Culture,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,0
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Postgraduate,Postgraduate research,Management and Commerce,Male,Domestic fee-paying students,Continuing,1.426
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Bachelor,Information Technology,Male,Domestic fee-paying students,Continuing,127.888
@@ -68198,7 +68198,6 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Non-Award,Non-Award,Society and Culture,Female,Domestic fee-paying students,Commencing,44.291
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Undergraduate other,Education,Male,Domestic fee-paying students,Commencing,5.869663
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Undergraduate other,Management and Commerce,Male,Domestic fee-paying students,Commencing,173.6716
-2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Bachelor,Society and Culture,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Continuing,3.064
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Undergraduate other,Society and Culture,Female,Other domestic students,Commencing,1.215
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Overseas,Postgraduate,Postgraduate other,Health,Male,Overseas fee-paying students,Commencing,3.166
 2020,NUHEP_NSW,Non-University Higher Education Providers (NSW),Domestic,Undergraduate,Undergraduate other,Health,Male,Domestic fee-paying students,Continuing,1.419
@@ -76656,10 +76655,10 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2020,4449,Torrens University Australia,Domestic,Postgraduate,Postgraduate other,Creative Arts,Female,Domestic fee-paying students,Commencing,19.74809
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,6.317
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Food Hospitality and Personal Services,Male,Domestic fee-paying students,Commencing,5.089769
-2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Health,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,1.47
+2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Health,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,2.307
 2020,4449,Torrens University Australia,Domestic,Postgraduate,Postgraduate other,Education,Male,Domestic fee-paying students,Continuing,2.062
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Undergraduate other,Information Technology,Female,Overseas fee-paying students,Commencing,0
-2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Creative Arts,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,1.722
+2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Creative Arts,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,3.745
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Society and Culture,Female,Domestic fee-paying students,Commencing,54.79723
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Management and Commerce,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,1.926
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Health,Male,Domestic fee-paying students,Commencing,107.1102
@@ -76704,7 +76703,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,0.746
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Food Hospitality and Personal Services,Female,Overseas fee-paying students,Commencing,0.535
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Creative Arts,Male,Domestic fee-paying students,Commencing,81.50636
-2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Health,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,0
+2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Health,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,2.205
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate research,Education,Female,Overseas fee-paying students,Continuing,0
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Creative Arts,Female,Overseas fee-paying students,Continuing,14.741
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate research,Health,Male,Overseas fee-paying students,Continuing,0
@@ -76712,7 +76711,6 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Society and Culture,Female,Domestic fee-paying students,Commencing,43.703
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Information Technology,Female,Overseas fee-paying students,Commencing,13.703
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,1.449
-2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Health,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,2.205
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Health,Female,Domestic fee-paying students,Continuing,168.2673
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Creative Arts,Male,Overseas fee-paying students,Commencing,4.444
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Bachelor,Architecture and Building,Female,Overseas fee-paying students,Continuing,18.342
@@ -76741,11 +76739,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Information Technology,Male,Overseas fee-paying students,Continuing,0
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Bachelor,Information Technology,Female,Overseas fee-paying students,Commencing,37.341
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Bachelor,Society and Culture,Female,Overseas fee-paying students,Commencing,96.68977
-2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Creative Arts,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,2.023
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Bachelor,Society and Culture,Male,Overseas fee-paying students,Commencing,53.40046
 2020,4449,Torrens University Australia,Domestic,Undergraduate,Undergraduate other,Health,Male,Domestic fee-paying students,Continuing,31.93289
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Creative Arts,Female,Overseas fee-paying students,Commencing,7.858
-2020,4449,Torrens University Australia,Domestic,Undergraduate,Bachelor,Health,Indeterminate/Intersex/Unspecified,Domestic fee-paying students,Commencing,0.837
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Bachelor,Information Technology,Male,Overseas fee-paying students,Commencing,125.512
 2020,4449,Torrens University Australia,Overseas,Undergraduate,Bachelor,Creative Arts,Male,Overseas fee-paying students,Commencing,43.216
 2020,4449,Torrens University Australia,Overseas,Postgraduate,Postgraduate other,Management and Commerce,Male,Overseas fee-paying students,Continuing,1071.257
@@ -137836,11 +137832,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,0
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Continuing,1.893
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Other Genders,Domestic fee-paying students,Continuing,0
-2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,16.63
-2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,26.37
+2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,43
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,4.684
-2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,1.74
-2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0.74
+2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,2.48
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Continuing,0.684
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Other Genders,Domestic fee-paying students,Commencing,0
 2024,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,32.615
@@ -138676,8 +138670,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3001,Charles Darwin University,Domestic,Enabling,Enabling,Society and Culture,Male,Commonwealth supported students,Continuing,4.284
 2024,3001,Charles Darwin University,Domestic,Enabling,Enabling,Society and Culture,Other Genders,Commonwealth supported students,Continuing,1.193
 2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Female,Domestic fee-paying students,Commencing,0
-2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,2.193
-2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,1.932
+2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,4.125
 2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,1.193
 2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,1.159
 2024,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
@@ -138979,11 +138972,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Female,Domestic fee-paying students,Continuing,0
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,2.1723
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,1.258
-2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,2.891
-2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,3.258
+2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,6.149
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,1.383
-2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,2.141
-2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0.742
+2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,2.883
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,1.133
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,0
 2024,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Continuing,0
@@ -139396,11 +139387,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,3.288
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,0
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Continuing,0
-2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,2.826
-2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,1.962
+2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,4.788
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Continuing,1.913
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,1.087
-2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,0
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Continuing,1.663
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,7.424
 2024,2200,CQUniversity,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Continuing,3.288
@@ -142696,9 +142685,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Continuing,0
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Other Genders,Domestic fee-paying students,Commencing,1.323
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,5.177
-2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,0
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.396
-2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,0
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Other domestic students,Commencing,1.823
 2024,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
@@ -146774,10 +146761,8 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3038,Southern Cross University,Domestic,Enabling,Enabling,Natural and Physical Sciences,Other Genders,Commonwealth supported students,Continuing,0
 2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,"Agriculture, Environmental and Related Studies",Male,Domestic fee-paying students,Commencing,0
 2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Female,Domestic fee-paying students,Commencing,0
-2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,2.015
-2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,5.015
+2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,7.029999999999999
 2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,4.03
-2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0
 2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,2.36
 2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,2.655
 2024,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,1.14
@@ -151107,11 +151092,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
 2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,0
 2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,0
-2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,1.448
-2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,21.599
+2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,23.047
 2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Continuing,1.224
-2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,2.349
-2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,7.65
+2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,9.999
 2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,1.599
 2024,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Male,Domestic fee-paying students,Commencing,1.698
 2024,1055,The University of Western Australia,Domestic,Postgraduate,Postgraduate other,"Agriculture, Environmental and Related Studies",Female,Commonwealth supported students,Commencing,12.473
@@ -152908,10 +152891,8 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.313
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,0
-2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.563
-2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.563
+2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,3.126
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0.062
-2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,1.124
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Continuing,0
 2024,3027,University of South Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,5.562
@@ -153379,10 +153360,8 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,3.801
 2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,0.449
 2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0
-2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,3.477
-2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,3.852
-2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,7.551
-2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,5.023
+2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,7.329
+2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,12.574
 2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,0
 2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,4.801
 2024,2201,University of Southern Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,1.227
@@ -153763,15 +153742,11 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,1.316
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,1.191
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,5.066
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,0
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,2.007
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,14.184
+2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,16.191
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,1.316
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,3.2955
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,13.316
+2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,16.6115
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,2.691
-2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,5.434
+2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,8.125
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,0
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,0
 2024,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,0
@@ -154678,11 +154653,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,1.553
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,3.981
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,0
-2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.731
-2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,10.446
+2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,12.177
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Continuing,1.428
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,3.304
-2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Continuing,2.053
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Other Genders,Domestic fee-paying students,Commencing,0
 2024,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,1.894
@@ -155904,11 +155877,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,0
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,3.843
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,1.157
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,14.032
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,15.436
+2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,29.468
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,3.157
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,5.814
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0.686
+2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,6.5
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,0
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.439
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,1.218
@@ -155918,11 +155889,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,2.782
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Continuing,0
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Mixed Field Programmes,Female,Domestic fee-paying students,Commencing,1.2195
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,6.343
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,16.436
+2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,22.779
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Continuing,1.189
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,5.689
-2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,8.564
+2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,14.253
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Continuing,1.189
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Other Genders,Domestic fee-paying students,Commencing,1.282
 2024,3004,Western Sydney University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,5.436
@@ -156366,11 +156335,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,1.38
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Continuing,1.255
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,20.38
-2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,12.385
-2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,10.865
+2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,23.25
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,5.88
-2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Continuing,3.885
-2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Continuing,1.995
+2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Continuing,5.88
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Other Genders,Domestic fee-paying students,Commencing,1.13
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,0
 2025,3006,Australian Catholic University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,1.755
@@ -157189,7 +157156,6 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3001,Charles Darwin University,Domestic,Enabling,Enabling,Society and Culture,Other Genders,Commonwealth supported students,Continuing,1.159
 2025,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,2.034
 2025,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,0
-2025,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,0
 2025,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,1.284
 2025,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,1.909
 2025,3001,Charles Darwin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
@@ -157493,9 +157459,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3005,Charles Sturt University,Domestic,Enabling,Enabling,Natural and Physical Sciences,Male,Commonwealth supported students,Continuing,2.0393
 2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,"Agriculture, Environmental and Related Studies",Female,Domestic fee-paying students,Commencing,0
 2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,"Agriculture, Environmental and Related Studies",Male,Domestic fee-paying students,Commencing,2.141
-2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,1.133
-2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,2.492
-2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0
+2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,3.625
 2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0.242
 2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,2.766
 2025,3005,Charles Sturt University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0
@@ -158803,9 +158767,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.056
 2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,1.444
 2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.112
-2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,0
-2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,4.638
-2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0.862
+2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,5.5
 2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,9.888
 2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Continuing,1.263
 2025,3030,Deakin University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,3.737
@@ -159961,29 +159923,22 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Continuing,0
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,2.819
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,0
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,8.056
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,19.681
+2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,27.737000000000002
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,12.556
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.61
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,3.056
+2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,4.666
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Continuing,0
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0.013
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,10.931
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,9.612
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Continuing,1.181
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Mixed Field Programmes,Female,Domestic fee-paying students,Commencing,0
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Mixed Field Programmes,Male,Domestic fee-paying students,Commencing,1.487
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,14.985
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,9.056
+2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,24.040999999999997
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Continuing,0
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,13.694
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,2.888
+2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,16.582
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Continuing,0
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Other Genders,Domestic fee-paying students,Commencing,1.362
-2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Other Genders,Domestic fee-paying students,Commencing,1.237
+2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Other Genders,Domestic fee-paying students,Commencing,2.599
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,37.513
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Continuing,0
 2025,3029,Flinders University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Male,Domestic fee-paying students,Commencing,17.138
@@ -160397,13 +160352,10 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,0
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,0
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,0
-2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,5.04
-2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,15.71
+2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,20.75
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0.96
-2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,2.83
-2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.58
-2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,1.705
-2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,1.29
+2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,4.41
+2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,2.995
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.205
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Continuing,1.205
 2025,3032,Griffith University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
@@ -161287,14 +161239,10 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Continuing,0
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,0
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,8.646
-2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,0
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.646
-2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,4.219
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,5.177
-2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,0
-2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,4.396
-2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,1.823
+2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,6.218999999999999
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Other Genders,Domestic fee-paying students,Commencing,1.323
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,1.646
 2025,3020,La Trobe University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Male,Domestic fee-paying students,Commencing,1.323
@@ -162234,10 +162182,8 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3035,Monash University,Domestic,Enabling,Enabling,Society and Culture,Female,Commonwealth supported students,Commencing,0
 2025,3035,Monash University,Domestic,Enabling,Enabling,Society and Culture,Male,Commonwealth supported students,Commencing,0
 2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,0
-2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,35.674
-2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,1.098
-2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.402
-2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,8.402
+2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,36.772
+2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,9.803999999999998
 2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,0
 2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
 2025,3035,Monash University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,22.527
@@ -164480,8 +164426,6 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Female,Domestic fee-paying students,Commencing,0.329
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,0
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,14.046
-2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,0
-2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,0
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Other Genders,Domestic fee-paying students,Commencing,2.092
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,4.171
@@ -164489,10 +164433,8 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,1.671
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Other Genders,Domestic fee-paying students,Commencing,1.217
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,2.954
-2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,0
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,1.217
-2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.967
-2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.421
+2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,3.388
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Other Genders,Domestic fee-paying students,Commencing,1.421
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.204
 2025,3042,Queensland University of Technology,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Continuing,1.217
@@ -165523,9 +165465,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3038,Southern Cross University,Domestic,Enabling,Enabling,Natural and Physical Sciences,Male,Commonwealth supported students,Continuing,6.595
 2025,3038,Southern Cross University,Domestic,Enabling,Enabling,Natural and Physical Sciences,Other Genders,Commonwealth supported students,Commencing,2.28
 2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,3.485
-2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,0
-2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,3.155
-2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,3.53
+2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,6.685
 2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,2.155
 2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,5.265
 2025,3038,Southern Cross University,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
@@ -168875,9 +168815,7 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,"Agriculture, Environmental and Related Studies",Female,Domestic fee-paying students,Continuing,1.299
 2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,1.299
 2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,1.473
-2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,0
-2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,1.598
-2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,2.549
+2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,4.147
 2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,2.049
 2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0
 2025,3019,The University of Queensland,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.549
@@ -169880,26 +169818,19 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Continuing,1.448
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,6.948
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,6.651
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,2.198
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,27.599
+2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,29.797
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,0
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,6.802
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Continuing,1.224
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,14.599
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Commencing,0
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Continuing,0
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Female,Domestic fee-paying students,Continuing,0
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,0
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Commencing,6.302
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Male,Domestic fee-paying students,Continuing,1.474
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Natural and Physical Sciences,Other Genders,Domestic fee-paying students,Commencing,0
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,18.948
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,1.599
+2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Commencing,20.547
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Female,Domestic fee-paying students,Continuing,0
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Male,Domestic fee-paying students,Commencing,3.349
-2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Male,Domestic fee-paying students,Commencing,0
 2025,1055,The University of Western Australia,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Society and Culture,Male,Domestic fee-paying students,Continuing,0
 2025,1055,The University of Western Australia,Domestic,Postgraduate,Postgraduate other,"Agriculture, Environmental and Related Studies",Female,Commonwealth supported students,Commencing,2.304
 2025,1055,The University of Western Australia,Domestic,Postgraduate,Postgraduate other,"Agriculture, Environmental and Related Studies",Female,Commonwealth supported students,Continuing,17.071
@@ -171106,10 +171037,8 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Female,Domestic fee-paying students,Commencing,0
 2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Creative Arts,Male,Domestic fee-paying students,Commencing,0
 2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,1.175
-2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,1.8
-2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,1.225
-2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,21.55
-2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,5.35
+2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,3.0250000000000004
+2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,26.9
 2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,1.4
 2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,1.3
 2025,3013,University of New South Wales,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,0
@@ -172536,17 +172465,12 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Commencing,0
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Female,Domestic fee-paying students,Continuing,0
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Education,Male,Domestic fee-paying students,Commencing,1.257
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,1.441
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,1.184
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,3.7805
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,4.618
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,0
+2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Female,Domestic fee-paying students,Commencing,2.625
+2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Commencing,8.3985
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Engineering and Related Technologies,Male,Domestic fee-paying students,Continuing,4.1115
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,5.566
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,9.118
+2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Commencing,14.684000000000001
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,1.507
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,4.566
-2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,1.572
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,3.066
 2025,3045,University of Tasmania,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,4.868
@@ -173445,11 +173369,9 @@ year,institution_code,institution,citizenship,broad_course_level,detailed_course
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Female,Domestic fee-paying students,Continuing,2.928
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Commencing,0
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Health,Male,Domestic fee-paying students,Continuing,1.856
-2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.428
-2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,1.144
+2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Commencing,2.572
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Female,Domestic fee-paying students,Continuing,1.553
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,3.981
-2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Commencing,0
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Information Technology,Male,Domestic fee-paying students,Continuing,1.428
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Commencing,2.072
 2025,3043,University of the Sunshine Coast,Domestic,Non-Award/Microcredentials,Non-Award/Microcredentials,Management and Commerce,Female,Domestic fee-paying students,Continuing,0

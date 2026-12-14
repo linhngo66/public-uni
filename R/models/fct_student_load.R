@@ -11,15 +11,15 @@ bronze <- read_pivot_editions(c(
 ))
 
 # ==== SILVER: trim text, blank -> NA, add institution code ====
-# state only picks the NUHEP_<state> code; dropped in gold.
 silver <- bronze |>
   dplyr::mutate(dplyr::across(dplyr::where(is.character), \(x) dplyr::na_if(trimws(x), ""))) |>
-  add_institution_code(name_col = "institution", state_col = "state")
+  add_institution_code(name_col = "institution", state_col = "state") |>
+  dplyr::select(-state) |>
+  dplyr::summarise(student_load = sum(student_load), .by = -student_load)
 
 # ==== GOLD ====
 fct_student_load <- silver |>
   dplyr::rename(field_of_education = discipline, broad_liability_status = liability_status) |>
-  dplyr::relocate(institution_code, .after = year) |>
-  dplyr::select(-state)
+  dplyr::relocate(institution_code, .after = year)
 
 readr::write_csv(fct_student_load, "data/fct_student_load.csv", na = "")
