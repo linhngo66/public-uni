@@ -107,24 +107,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2177,Swinburne University of Technology,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,522,74
 2177,Swinburne University of Technology,2014,Non-Academic Organisational Units,Public Services,0,0
 2177,Swinburne University of Technology,2014,Non-Academic Organisational Units,Student Services,18,0
-2200,Central Queensland University,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Architecture and Building,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Creative Arts,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Education,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Engineering and Related Technologies,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Health,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Information Technology,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Management and Commerce,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Mixed Field Programmes,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,Natural and Physical Sciences,0,0
-2200,Central Queensland University,2014,Academic Organisational Units,No info on AOU Group,449,118
-2200,Central Queensland University,2014,Academic Organisational Units,Research Only or Other function,200,23
-2200,Central Queensland University,2014,Academic Organisational Units,Society and Culture,0,0
-2200,Central Queensland University,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2200,Central Queensland University,2014,Non-Academic Organisational Units,Academic Support,183,14
-2200,Central Queensland University,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,333,16
-2200,Central Queensland University,2014,Non-Academic Organisational Units,Public Services,0,0
-2200,Central Queensland University,2014,Non-Academic Organisational Units,Student Services,48,7
+2200,CQUniversity,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2200,CQUniversity,2014,Academic Organisational Units,Architecture and Building,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Creative Arts,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Education,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Engineering and Related Technologies,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Health,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Information Technology,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Management and Commerce,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Mixed Field Programmes,0,0
+2200,CQUniversity,2014,Academic Organisational Units,Natural and Physical Sciences,0,0
+2200,CQUniversity,2014,Academic Organisational Units,No info on AOU Group,449,118
+2200,CQUniversity,2014,Academic Organisational Units,Research Only or Other function,200,23
+2200,CQUniversity,2014,Academic Organisational Units,Society and Culture,0,0
+2200,CQUniversity,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2200,CQUniversity,2014,Non-Academic Organisational Units,Academic Support,183,14
+2200,CQUniversity,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,333,16
+2200,CQUniversity,2014,Non-Academic Organisational Units,Public Services,0,0
+2200,CQUniversity,2014,Non-Academic Organisational Units,Student Services,48,7
 2201,University of Southern Queensland,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 2201,University of Southern Queensland,2014,Academic Organisational Units,Architecture and Building,0,0
 2201,University of Southern Queensland,2014,Academic Organisational Units,Creative Arts,98,22
@@ -161,24 +161,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2235,Edith Cowan University,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,370,6
 2235,Edith Cowan University,2014,Non-Academic Organisational Units,Public Services,23,16
 2235,Edith Cowan University,2014,Non-Academic Organisational Units,Student Services,117,12
-2236,Curtin University of Technology,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",21,4
-2236,Curtin University of Technology,2014,Academic Organisational Units,Architecture and Building,69,35
-2236,Curtin University of Technology,2014,Academic Organisational Units,Creative Arts,163,96
-2236,Curtin University of Technology,2014,Academic Organisational Units,Education,73,37
-2236,Curtin University of Technology,2014,Academic Organisational Units,Engineering and Related Technologies,125,22
-2236,Curtin University of Technology,2014,Academic Organisational Units,Health,231,74
-2236,Curtin University of Technology,2014,Academic Organisational Units,Information Technology,37,8
-2236,Curtin University of Technology,2014,Academic Organisational Units,Management and Commerce,169,51
-2236,Curtin University of Technology,2014,Academic Organisational Units,Mixed Field Programmes,0,0
-2236,Curtin University of Technology,2014,Academic Organisational Units,Natural and Physical Sciences,109,20
-2236,Curtin University of Technology,2014,Academic Organisational Units,No info on AOU Group,203,49
-2236,Curtin University of Technology,2014,Academic Organisational Units,Research Only or Other function,1404,175
-2236,Curtin University of Technology,2014,Academic Organisational Units,Society and Culture,133,37
-2236,Curtin University of Technology,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2236,Curtin University of Technology,2014,Non-Academic Organisational Units,Academic Support,392,49
-2236,Curtin University of Technology,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,657,49
-2236,Curtin University of Technology,2014,Non-Academic Organisational Units,Public Services,9,2
-2236,Curtin University of Technology,2014,Non-Academic Organisational Units,Student Services,192,46
+2236,Curtin University,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",21,4
+2236,Curtin University,2014,Academic Organisational Units,Architecture and Building,69,35
+2236,Curtin University,2014,Academic Organisational Units,Creative Arts,163,96
+2236,Curtin University,2014,Academic Organisational Units,Education,73,37
+2236,Curtin University,2014,Academic Organisational Units,Engineering and Related Technologies,125,22
+2236,Curtin University,2014,Academic Organisational Units,Health,231,74
+2236,Curtin University,2014,Academic Organisational Units,Information Technology,37,8
+2236,Curtin University,2014,Academic Organisational Units,Management and Commerce,169,51
+2236,Curtin University,2014,Academic Organisational Units,Mixed Field Programmes,0,0
+2236,Curtin University,2014,Academic Organisational Units,Natural and Physical Sciences,109,20
+2236,Curtin University,2014,Academic Organisational Units,No info on AOU Group,203,49
+2236,Curtin University,2014,Academic Organisational Units,Research Only or Other function,1404,175
+2236,Curtin University,2014,Academic Organisational Units,Society and Culture,133,37
+2236,Curtin University,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2236,Curtin University,2014,Non-Academic Organisational Units,Academic Support,392,49
+2236,Curtin University,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,657,49
+2236,Curtin University,2014,Non-Academic Organisational Units,Public Services,9,2
+2236,Curtin University,2014,Non-Academic Organisational Units,Student Services,192,46
 2241,University of Canberra,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 2241,University of Canberra,2014,Academic Organisational Units,Architecture and Building,24,9
 2241,University of Canberra,2014,Academic Organisational Units,Creative Arts,45,14
@@ -215,24 +215,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2014,Non-Academic Organisational Units,Public Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2014,Non-Academic Organisational Units,Student Services,1,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Education,27,6
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Health,17,6
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Management and Commerce,6,2
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Natural and Physical Sciences,8,2
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,No info on AOU Group,21,8
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Research Only or Other function,17,2
-2252,Avondale College of Higher Education,2014,Academic Organisational Units,Society and Culture,9,2
-2252,Avondale College of Higher Education,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,1,0
-2252,Avondale College of Higher Education,2014,Non-Academic Organisational Units,Academic Support,22,2
-2252,Avondale College of Higher Education,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,55,8
-2252,Avondale College of Higher Education,2014,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2014,Non-Academic Organisational Units,Student Services,19,4
+2252,Avondale University,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2014,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2014,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2014,Academic Organisational Units,Education,27,6
+2252,Avondale University,2014,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2014,Academic Organisational Units,Health,17,6
+2252,Avondale University,2014,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2014,Academic Organisational Units,Management and Commerce,6,2
+2252,Avondale University,2014,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2014,Academic Organisational Units,Natural and Physical Sciences,8,2
+2252,Avondale University,2014,Academic Organisational Units,No info on AOU Group,21,8
+2252,Avondale University,2014,Academic Organisational Units,Research Only or Other function,17,2
+2252,Avondale University,2014,Academic Organisational Units,Society and Culture,9,2
+2252,Avondale University,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,1,0
+2252,Avondale University,2014,Non-Academic Organisational Units,Academic Support,22,2
+2252,Avondale University,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,55,8
+2252,Avondale University,2014,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2014,Non-Academic Organisational Units,Student Services,19,4
 3001,Charles Darwin University,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3001,Charles Darwin University,2014,Academic Organisational Units,Architecture and Building,0,0
 3001,Charles Darwin University,2014,Academic Organisational Units,Creative Arts,20,5
@@ -269,24 +269,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 3003,Bond University,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,221,83
 3003,Bond University,2014,Non-Academic Organisational Units,Public Services,0,0
 3003,Bond University,2014,Non-Academic Organisational Units,Student Services,81,13
-3004,University of Western Sydney,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",24,0
-3004,University of Western Sydney,2014,Academic Organisational Units,Architecture and Building,0,0
-3004,University of Western Sydney,2014,Academic Organisational Units,Creative Arts,0,0
-3004,University of Western Sydney,2014,Academic Organisational Units,Education,152,101
-3004,University of Western Sydney,2014,Academic Organisational Units,Engineering and Related Technologies,117,31
-3004,University of Western Sydney,2014,Academic Organisational Units,Health,208,81
-3004,University of Western Sydney,2014,Academic Organisational Units,Information Technology,0,0
-3004,University of Western Sydney,2014,Academic Organisational Units,Management and Commerce,147,51
-3004,University of Western Sydney,2014,Academic Organisational Units,Mixed Field Programmes,0,0
-3004,University of Western Sydney,2014,Academic Organisational Units,Natural and Physical Sciences,175,62
-3004,University of Western Sydney,2014,Academic Organisational Units,No info on AOU Group,0,0
-3004,University of Western Sydney,2014,Academic Organisational Units,Research Only or Other function,823,89
-3004,University of Western Sydney,2014,Academic Organisational Units,Society and Culture,452,130
-3004,University of Western Sydney,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,2,2
-3004,University of Western Sydney,2014,Non-Academic Organisational Units,Academic Support,262,16
-3004,University of Western Sydney,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,728,49
-3004,University of Western Sydney,2014,Non-Academic Organisational Units,Public Services,0,0
-3004,University of Western Sydney,2014,Non-Academic Organisational Units,Student Services,259,40
+3004,Western Sydney University,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",24,0
+3004,Western Sydney University,2014,Academic Organisational Units,Architecture and Building,0,0
+3004,Western Sydney University,2014,Academic Organisational Units,Creative Arts,0,0
+3004,Western Sydney University,2014,Academic Organisational Units,Education,152,101
+3004,Western Sydney University,2014,Academic Organisational Units,Engineering and Related Technologies,117,31
+3004,Western Sydney University,2014,Academic Organisational Units,Health,208,81
+3004,Western Sydney University,2014,Academic Organisational Units,Information Technology,0,0
+3004,Western Sydney University,2014,Academic Organisational Units,Management and Commerce,147,51
+3004,Western Sydney University,2014,Academic Organisational Units,Mixed Field Programmes,0,0
+3004,Western Sydney University,2014,Academic Organisational Units,Natural and Physical Sciences,175,62
+3004,Western Sydney University,2014,Academic Organisational Units,No info on AOU Group,0,0
+3004,Western Sydney University,2014,Academic Organisational Units,Research Only or Other function,823,89
+3004,Western Sydney University,2014,Academic Organisational Units,Society and Culture,452,130
+3004,Western Sydney University,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,2,2
+3004,Western Sydney University,2014,Non-Academic Organisational Units,Academic Support,262,16
+3004,Western Sydney University,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,728,49
+3004,Western Sydney University,2014,Non-Academic Organisational Units,Public Services,0,0
+3004,Western Sydney University,2014,Non-Academic Organisational Units,Student Services,259,40
 3005,Charles Sturt University,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",62,10
 3005,Charles Sturt University,2014,Academic Organisational Units,Architecture and Building,0,0
 3005,Charles Sturt University,2014,Academic Organisational Units,Creative Arts,44,9
@@ -359,24 +359,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 3010,The University of Adelaide,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,597,22
 3010,The University of Adelaide,2014,Non-Academic Organisational Units,Public Services,75,24
 3010,The University of Adelaide,2014,Non-Academic Organisational Units,Student Services,126,18
-3013,The University of New South Wales,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",1,0
-3013,The University of New South Wales,2014,Academic Organisational Units,Architecture and Building,102,39
-3013,The University of New South Wales,2014,Academic Organisational Units,Creative Arts,181,54
-3013,The University of New South Wales,2014,Academic Organisational Units,Education,42,15
-3013,The University of New South Wales,2014,Academic Organisational Units,Engineering and Related Technologies,447,93
-3013,The University of New South Wales,2014,Academic Organisational Units,Health,346,12
-3013,The University of New South Wales,2014,Academic Organisational Units,Information Technology,93,27
-3013,The University of New South Wales,2014,Academic Organisational Units,Management and Commerce,170,20
-3013,The University of New South Wales,2014,Academic Organisational Units,Mixed Field Programmes,0,0
-3013,The University of New South Wales,2014,Academic Organisational Units,Natural and Physical Sciences,430,95
-3013,The University of New South Wales,2014,Academic Organisational Units,No info on AOU Group,290,32
-3013,The University of New South Wales,2014,Academic Organisational Units,Research Only or Other function,2972,249
-3013,The University of New South Wales,2014,Academic Organisational Units,Society and Culture,400,90
-3013,The University of New South Wales,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-3013,The University of New South Wales,2014,Non-Academic Organisational Units,Academic Support,363,30
-3013,The University of New South Wales,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1026,68
-3013,The University of New South Wales,2014,Non-Academic Organisational Units,Public Services,6,0
-3013,The University of New South Wales,2014,Non-Academic Organisational Units,Student Services,79,5
+3013,University of New South Wales,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",1,0
+3013,University of New South Wales,2014,Academic Organisational Units,Architecture and Building,102,39
+3013,University of New South Wales,2014,Academic Organisational Units,Creative Arts,181,54
+3013,University of New South Wales,2014,Academic Organisational Units,Education,42,15
+3013,University of New South Wales,2014,Academic Organisational Units,Engineering and Related Technologies,447,93
+3013,University of New South Wales,2014,Academic Organisational Units,Health,346,12
+3013,University of New South Wales,2014,Academic Organisational Units,Information Technology,93,27
+3013,University of New South Wales,2014,Academic Organisational Units,Management and Commerce,170,20
+3013,University of New South Wales,2014,Academic Organisational Units,Mixed Field Programmes,0,0
+3013,University of New South Wales,2014,Academic Organisational Units,Natural and Physical Sciences,430,95
+3013,University of New South Wales,2014,Academic Organisational Units,No info on AOU Group,290,32
+3013,University of New South Wales,2014,Academic Organisational Units,Research Only or Other function,2972,249
+3013,University of New South Wales,2014,Academic Organisational Units,Society and Culture,400,90
+3013,University of New South Wales,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+3013,University of New South Wales,2014,Non-Academic Organisational Units,Academic Support,363,30
+3013,University of New South Wales,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1026,68
+3013,University of New South Wales,2014,Non-Academic Organisational Units,Public Services,6,0
+3013,University of New South Wales,2014,Non-Academic Organisational Units,Student Services,79,5
 3014,The University of Newcastle,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3014,The University of Newcastle,2014,Academic Organisational Units,Architecture and Building,37,8
 3014,The University of Newcastle,2014,Academic Organisational Units,Creative Arts,85,18
@@ -395,24 +395,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 3014,The University of Newcastle,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,636,48
 3014,The University of Newcastle,2014,Non-Academic Organisational Units,Public Services,13,0
 3014,The University of Newcastle,2014,Non-Academic Organisational Units,Student Services,103,19
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Architecture and Building,42,0
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Creative Arts,161,60
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Education,34,15
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Engineering and Related Technologies,168,36
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Health,153,88
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Information Technology,34,8
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Management and Commerce,223,81
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Mixed Field Programmes,0,0
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Natural and Physical Sciences,145,33
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,No info on AOU Group,22,20
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Research Only or Other function,787,96
-3016,"University of Technology, Sydney",2014,Academic Organisational Units,Society and Culture,194,51
-3016,"University of Technology, Sydney",2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-3016,"University of Technology, Sydney",2014,Non-Academic Organisational Units,Academic Support,256,20
-3016,"University of Technology, Sydney",2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,780,78
-3016,"University of Technology, Sydney",2014,Non-Academic Organisational Units,Public Services,0,0
-3016,"University of Technology, Sydney",2014,Non-Academic Organisational Units,Student Services,107,36
+3016,University of Technology Sydney,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+3016,University of Technology Sydney,2014,Academic Organisational Units,Architecture and Building,42,0
+3016,University of Technology Sydney,2014,Academic Organisational Units,Creative Arts,161,60
+3016,University of Technology Sydney,2014,Academic Organisational Units,Education,34,15
+3016,University of Technology Sydney,2014,Academic Organisational Units,Engineering and Related Technologies,168,36
+3016,University of Technology Sydney,2014,Academic Organisational Units,Health,153,88
+3016,University of Technology Sydney,2014,Academic Organisational Units,Information Technology,34,8
+3016,University of Technology Sydney,2014,Academic Organisational Units,Management and Commerce,223,81
+3016,University of Technology Sydney,2014,Academic Organisational Units,Mixed Field Programmes,0,0
+3016,University of Technology Sydney,2014,Academic Organisational Units,Natural and Physical Sciences,145,33
+3016,University of Technology Sydney,2014,Academic Organisational Units,No info on AOU Group,22,20
+3016,University of Technology Sydney,2014,Academic Organisational Units,Research Only or Other function,787,96
+3016,University of Technology Sydney,2014,Academic Organisational Units,Society and Culture,194,51
+3016,University of Technology Sydney,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+3016,University of Technology Sydney,2014,Non-Academic Organisational Units,Academic Support,256,20
+3016,University of Technology Sydney,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,780,78
+3016,University of Technology Sydney,2014,Non-Academic Organisational Units,Public Services,0,0
+3016,University of Technology Sydney,2014,Non-Academic Organisational Units,Student Services,107,36
 3019,The University of Queensland,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",120,18
 3019,The University of Queensland,2014,Academic Organisational Units,Architecture and Building,25,8
 3019,The University of Queensland,2014,Academic Organisational Units,Creative Arts,87,15
@@ -647,24 +647,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 3039,The University of New England,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,356,32
 3039,The University of New England,2014,Non-Academic Organisational Units,Public Services,0,0
 3039,The University of New England,2014,Non-Academic Organisational Units,Student Services,76,4
-3040,University of Sydney,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",22,1
-3040,University of Sydney,2014,Academic Organisational Units,Architecture and Building,62,29
-3040,University of Sydney,2014,Academic Organisational Units,Creative Arts,167,43
-3040,University of Sydney,2014,Academic Organisational Units,Education,111,27
-3040,University of Sydney,2014,Academic Organisational Units,Engineering and Related Technologies,125,44
-3040,University of Sydney,2014,Academic Organisational Units,Health,635,95
-3040,University of Sydney,2014,Academic Organisational Units,Information Technology,57,22
-3040,University of Sydney,2014,Academic Organisational Units,Management and Commerce,196,72
-3040,University of Sydney,2014,Academic Organisational Units,Mixed Field Programmes,3,0
-3040,University of Sydney,2014,Academic Organisational Units,Natural and Physical Sciences,299,56
-3040,University of Sydney,2014,Academic Organisational Units,No info on AOU Group,100,44
-3040,University of Sydney,2014,Academic Organisational Units,Research Only or Other function,2939,395
-3040,University of Sydney,2014,Academic Organisational Units,Society and Culture,582,126
-3040,University of Sydney,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-3040,University of Sydney,2014,Non-Academic Organisational Units,Academic Support,323,29
-3040,University of Sydney,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1492,185
-3040,University of Sydney,2014,Non-Academic Organisational Units,Public Services,219,153
-3040,University of Sydney,2014,Non-Academic Organisational Units,Student Services,199,33
+3040,The University of Sydney,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",22,1
+3040,The University of Sydney,2014,Academic Organisational Units,Architecture and Building,62,29
+3040,The University of Sydney,2014,Academic Organisational Units,Creative Arts,167,43
+3040,The University of Sydney,2014,Academic Organisational Units,Education,111,27
+3040,The University of Sydney,2014,Academic Organisational Units,Engineering and Related Technologies,125,44
+3040,The University of Sydney,2014,Academic Organisational Units,Health,635,95
+3040,The University of Sydney,2014,Academic Organisational Units,Information Technology,57,22
+3040,The University of Sydney,2014,Academic Organisational Units,Management and Commerce,196,72
+3040,The University of Sydney,2014,Academic Organisational Units,Mixed Field Programmes,3,0
+3040,The University of Sydney,2014,Academic Organisational Units,Natural and Physical Sciences,299,56
+3040,The University of Sydney,2014,Academic Organisational Units,No info on AOU Group,100,44
+3040,The University of Sydney,2014,Academic Organisational Units,Research Only or Other function,2939,395
+3040,The University of Sydney,2014,Academic Organisational Units,Society and Culture,582,126
+3040,The University of Sydney,2014,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+3040,The University of Sydney,2014,Non-Academic Organisational Units,Academic Support,323,29
+3040,The University of Sydney,2014,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1492,185
+3040,The University of Sydney,2014,Non-Academic Organisational Units,Public Services,219,153
+3040,The University of Sydney,2014,Non-Academic Organisational Units,Student Services,199,33
 3042,Queensland University of Technology,2014,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3042,Queensland University of Technology,2014,Academic Organisational Units,Architecture and Building,100,39
 3042,Queensland University of Technology,2014,Academic Organisational Units,Creative Arts,217,89
@@ -863,24 +863,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2177,Swinburne University of Technology,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,394,45
 2177,Swinburne University of Technology,2015,Non-Academic Organisational Units,Public Services,0,0
 2177,Swinburne University of Technology,2015,Non-Academic Organisational Units,Student Services,31,0
-2200,Central Queensland University,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Architecture and Building,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Creative Arts,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Education,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Engineering and Related Technologies,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Health,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Information Technology,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Management and Commerce,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Mixed Field Programmes,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,Natural and Physical Sciences,0,0
-2200,Central Queensland University,2015,Academic Organisational Units,No info on AOU Group,555,196
-2200,Central Queensland University,2015,Academic Organisational Units,Research Only or Other function,211,20
-2200,Central Queensland University,2015,Academic Organisational Units,Society and Culture,0,0
-2200,Central Queensland University,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2200,Central Queensland University,2015,Non-Academic Organisational Units,Academic Support,191,15
-2200,Central Queensland University,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,439,16
-2200,Central Queensland University,2015,Non-Academic Organisational Units,Public Services,0,0
-2200,Central Queensland University,2015,Non-Academic Organisational Units,Student Services,52,5
+2200,CQUniversity,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2200,CQUniversity,2015,Academic Organisational Units,Architecture and Building,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Creative Arts,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Education,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Engineering and Related Technologies,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Health,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Information Technology,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Management and Commerce,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Mixed Field Programmes,0,0
+2200,CQUniversity,2015,Academic Organisational Units,Natural and Physical Sciences,0,0
+2200,CQUniversity,2015,Academic Organisational Units,No info on AOU Group,555,196
+2200,CQUniversity,2015,Academic Organisational Units,Research Only or Other function,211,20
+2200,CQUniversity,2015,Academic Organisational Units,Society and Culture,0,0
+2200,CQUniversity,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2200,CQUniversity,2015,Non-Academic Organisational Units,Academic Support,191,15
+2200,CQUniversity,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,439,16
+2200,CQUniversity,2015,Non-Academic Organisational Units,Public Services,0,0
+2200,CQUniversity,2015,Non-Academic Organisational Units,Student Services,52,5
 2201,University of Southern Queensland,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 2201,University of Southern Queensland,2015,Academic Organisational Units,Architecture and Building,0,0
 2201,University of Southern Queensland,2015,Academic Organisational Units,Creative Arts,98,20
@@ -917,24 +917,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2235,Edith Cowan University,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,318,10
 2235,Edith Cowan University,2015,Non-Academic Organisational Units,Public Services,20,16
 2235,Edith Cowan University,2015,Non-Academic Organisational Units,Student Services,165,14
-2236,Curtin University of Technology,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",23,3
-2236,Curtin University of Technology,2015,Academic Organisational Units,Architecture and Building,86,49
-2236,Curtin University of Technology,2015,Academic Organisational Units,Creative Arts,157,83
-2236,Curtin University of Technology,2015,Academic Organisational Units,Education,67,34
-2236,Curtin University of Technology,2015,Academic Organisational Units,Engineering and Related Technologies,160,40
-2236,Curtin University of Technology,2015,Academic Organisational Units,Health,221,82
-2236,Curtin University of Technology,2015,Academic Organisational Units,Information Technology,36,11
-2236,Curtin University of Technology,2015,Academic Organisational Units,Management and Commerce,112,50
-2236,Curtin University of Technology,2015,Academic Organisational Units,Mixed Field Programmes,0,0
-2236,Curtin University of Technology,2015,Academic Organisational Units,Natural and Physical Sciences,131,17
-2236,Curtin University of Technology,2015,Academic Organisational Units,No info on AOU Group,200,16
-2236,Curtin University of Technology,2015,Academic Organisational Units,Research Only or Other function,1168,162
-2236,Curtin University of Technology,2015,Academic Organisational Units,Society and Culture,131,42
-2236,Curtin University of Technology,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2236,Curtin University of Technology,2015,Non-Academic Organisational Units,Academic Support,368,53
-2236,Curtin University of Technology,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,735,33
-2236,Curtin University of Technology,2015,Non-Academic Organisational Units,Public Services,9,2
-2236,Curtin University of Technology,2015,Non-Academic Organisational Units,Student Services,374,52
+2236,Curtin University,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",23,3
+2236,Curtin University,2015,Academic Organisational Units,Architecture and Building,86,49
+2236,Curtin University,2015,Academic Organisational Units,Creative Arts,157,83
+2236,Curtin University,2015,Academic Organisational Units,Education,67,34
+2236,Curtin University,2015,Academic Organisational Units,Engineering and Related Technologies,160,40
+2236,Curtin University,2015,Academic Organisational Units,Health,221,82
+2236,Curtin University,2015,Academic Organisational Units,Information Technology,36,11
+2236,Curtin University,2015,Academic Organisational Units,Management and Commerce,112,50
+2236,Curtin University,2015,Academic Organisational Units,Mixed Field Programmes,0,0
+2236,Curtin University,2015,Academic Organisational Units,Natural and Physical Sciences,131,17
+2236,Curtin University,2015,Academic Organisational Units,No info on AOU Group,200,16
+2236,Curtin University,2015,Academic Organisational Units,Research Only or Other function,1168,162
+2236,Curtin University,2015,Academic Organisational Units,Society and Culture,131,42
+2236,Curtin University,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2236,Curtin University,2015,Non-Academic Organisational Units,Academic Support,368,53
+2236,Curtin University,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,735,33
+2236,Curtin University,2015,Non-Academic Organisational Units,Public Services,9,2
+2236,Curtin University,2015,Non-Academic Organisational Units,Student Services,374,52
 2241,University of Canberra,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 2241,University of Canberra,2015,Academic Organisational Units,Architecture and Building,22,7
 2241,University of Canberra,2015,Academic Organisational Units,Creative Arts,47,16
@@ -971,24 +971,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2015,Non-Academic Organisational Units,Public Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2015,Non-Academic Organisational Units,Student Services,1,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Education,26,5
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Health,18,7
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Management and Commerce,5,1
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Natural and Physical Sciences,8,4
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,No info on AOU Group,20,6
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Research Only or Other function,17,3
-2252,Avondale College of Higher Education,2015,Academic Organisational Units,Society and Culture,10,1
-2252,Avondale College of Higher Education,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,1,0
-2252,Avondale College of Higher Education,2015,Non-Academic Organisational Units,Academic Support,26,2
-2252,Avondale College of Higher Education,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,61,15
-2252,Avondale College of Higher Education,2015,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2015,Non-Academic Organisational Units,Student Services,23,8
+2252,Avondale University,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2015,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2015,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2015,Academic Organisational Units,Education,26,5
+2252,Avondale University,2015,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2015,Academic Organisational Units,Health,18,7
+2252,Avondale University,2015,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2015,Academic Organisational Units,Management and Commerce,5,1
+2252,Avondale University,2015,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2015,Academic Organisational Units,Natural and Physical Sciences,8,4
+2252,Avondale University,2015,Academic Organisational Units,No info on AOU Group,20,6
+2252,Avondale University,2015,Academic Organisational Units,Research Only or Other function,17,3
+2252,Avondale University,2015,Academic Organisational Units,Society and Culture,10,1
+2252,Avondale University,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,1,0
+2252,Avondale University,2015,Non-Academic Organisational Units,Academic Support,26,2
+2252,Avondale University,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,61,15
+2252,Avondale University,2015,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2015,Non-Academic Organisational Units,Student Services,23,8
 3001,Charles Darwin University,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3001,Charles Darwin University,2015,Academic Organisational Units,Architecture and Building,0,0
 3001,Charles Darwin University,2015,Academic Organisational Units,Creative Arts,20,6
@@ -1115,24 +1115,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 3010,The University of Adelaide,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,659,26
 3010,The University of Adelaide,2015,Non-Academic Organisational Units,Public Services,76,24
 3010,The University of Adelaide,2015,Non-Academic Organisational Units,Student Services,131,16
-3013,The University of New South Wales,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",11,1
-3013,The University of New South Wales,2015,Academic Organisational Units,Architecture and Building,101,44
-3013,The University of New South Wales,2015,Academic Organisational Units,Creative Arts,158,58
-3013,The University of New South Wales,2015,Academic Organisational Units,Education,41,18
-3013,The University of New South Wales,2015,Academic Organisational Units,Engineering and Related Technologies,470,97
-3013,The University of New South Wales,2015,Academic Organisational Units,Health,337,14
-3013,The University of New South Wales,2015,Academic Organisational Units,Information Technology,99,32
-3013,The University of New South Wales,2015,Academic Organisational Units,Management and Commerce,160,21
-3013,The University of New South Wales,2015,Academic Organisational Units,Mixed Field Programmes,0,0
-3013,The University of New South Wales,2015,Academic Organisational Units,Natural and Physical Sciences,437,90
-3013,The University of New South Wales,2015,Academic Organisational Units,No info on AOU Group,293,37
-3013,The University of New South Wales,2015,Academic Organisational Units,Research Only or Other function,2859,248
-3013,The University of New South Wales,2015,Academic Organisational Units,Society and Culture,413,118
-3013,The University of New South Wales,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-3013,The University of New South Wales,2015,Non-Academic Organisational Units,Academic Support,425,33
-3013,The University of New South Wales,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,991,77
-3013,The University of New South Wales,2015,Non-Academic Organisational Units,Public Services,6,0
-3013,The University of New South Wales,2015,Non-Academic Organisational Units,Student Services,86,5
+3013,University of New South Wales,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",11,1
+3013,University of New South Wales,2015,Academic Organisational Units,Architecture and Building,101,44
+3013,University of New South Wales,2015,Academic Organisational Units,Creative Arts,158,58
+3013,University of New South Wales,2015,Academic Organisational Units,Education,41,18
+3013,University of New South Wales,2015,Academic Organisational Units,Engineering and Related Technologies,470,97
+3013,University of New South Wales,2015,Academic Organisational Units,Health,337,14
+3013,University of New South Wales,2015,Academic Organisational Units,Information Technology,99,32
+3013,University of New South Wales,2015,Academic Organisational Units,Management and Commerce,160,21
+3013,University of New South Wales,2015,Academic Organisational Units,Mixed Field Programmes,0,0
+3013,University of New South Wales,2015,Academic Organisational Units,Natural and Physical Sciences,437,90
+3013,University of New South Wales,2015,Academic Organisational Units,No info on AOU Group,293,37
+3013,University of New South Wales,2015,Academic Organisational Units,Research Only or Other function,2859,248
+3013,University of New South Wales,2015,Academic Organisational Units,Society and Culture,413,118
+3013,University of New South Wales,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+3013,University of New South Wales,2015,Non-Academic Organisational Units,Academic Support,425,33
+3013,University of New South Wales,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,991,77
+3013,University of New South Wales,2015,Non-Academic Organisational Units,Public Services,6,0
+3013,University of New South Wales,2015,Non-Academic Organisational Units,Student Services,86,5
 3014,The University of Newcastle,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3014,The University of Newcastle,2015,Academic Organisational Units,Architecture and Building,38,6
 3014,The University of Newcastle,2015,Academic Organisational Units,Creative Arts,84,17
@@ -1403,24 +1403,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 3039,The University of New England,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,334,30
 3039,The University of New England,2015,Non-Academic Organisational Units,Public Services,0,0
 3039,The University of New England,2015,Non-Academic Organisational Units,Student Services,74,5
-3040,University of Sydney,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",31,9
-3040,University of Sydney,2015,Academic Organisational Units,Architecture and Building,66,29
-3040,University of Sydney,2015,Academic Organisational Units,Creative Arts,170,39
-3040,University of Sydney,2015,Academic Organisational Units,Education,112,27
-3040,University of Sydney,2015,Academic Organisational Units,Engineering and Related Technologies,133,49
-3040,University of Sydney,2015,Academic Organisational Units,Health,639,114
-3040,University of Sydney,2015,Academic Organisational Units,Information Technology,75,33
-3040,University of Sydney,2015,Academic Organisational Units,Management and Commerce,341,187
-3040,University of Sydney,2015,Academic Organisational Units,Mixed Field Programmes,0,0
-3040,University of Sydney,2015,Academic Organisational Units,Natural and Physical Sciences,342,87
-3040,University of Sydney,2015,Academic Organisational Units,No info on AOU Group,79,19
-3040,University of Sydney,2015,Academic Organisational Units,Research Only or Other function,2781,384
-3040,University of Sydney,2015,Academic Organisational Units,Society and Culture,589,150
-3040,University of Sydney,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-3040,University of Sydney,2015,Non-Academic Organisational Units,Academic Support,356,27
-3040,University of Sydney,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1525,194
-3040,University of Sydney,2015,Non-Academic Organisational Units,Public Services,179,107
-3040,University of Sydney,2015,Non-Academic Organisational Units,Student Services,208,31
+3040,The University of Sydney,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",31,9
+3040,The University of Sydney,2015,Academic Organisational Units,Architecture and Building,66,29
+3040,The University of Sydney,2015,Academic Organisational Units,Creative Arts,170,39
+3040,The University of Sydney,2015,Academic Organisational Units,Education,112,27
+3040,The University of Sydney,2015,Academic Organisational Units,Engineering and Related Technologies,133,49
+3040,The University of Sydney,2015,Academic Organisational Units,Health,639,114
+3040,The University of Sydney,2015,Academic Organisational Units,Information Technology,75,33
+3040,The University of Sydney,2015,Academic Organisational Units,Management and Commerce,341,187
+3040,The University of Sydney,2015,Academic Organisational Units,Mixed Field Programmes,0,0
+3040,The University of Sydney,2015,Academic Organisational Units,Natural and Physical Sciences,342,87
+3040,The University of Sydney,2015,Academic Organisational Units,No info on AOU Group,79,19
+3040,The University of Sydney,2015,Academic Organisational Units,Research Only or Other function,2781,384
+3040,The University of Sydney,2015,Academic Organisational Units,Society and Culture,589,150
+3040,The University of Sydney,2015,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+3040,The University of Sydney,2015,Non-Academic Organisational Units,Academic Support,356,27
+3040,The University of Sydney,2015,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1525,194
+3040,The University of Sydney,2015,Non-Academic Organisational Units,Public Services,179,107
+3040,The University of Sydney,2015,Non-Academic Organisational Units,Student Services,208,31
 3042,Queensland University of Technology,2015,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3042,Queensland University of Technology,2015,Academic Organisational Units,Architecture and Building,102,39
 3042,Queensland University of Technology,2015,Academic Organisational Units,Creative Arts,147,51
@@ -1673,24 +1673,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2235,Edith Cowan University,2016,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,349,16
 2235,Edith Cowan University,2016,Non-Academic Organisational Units,Public Services,20,16
 2235,Edith Cowan University,2016,Non-Academic Organisational Units,Student Services,198,15
-2236,Curtin University of Technology,2016,Academic Organisational Units,"Agriculture, Environmental and Related Studies",23,3
-2236,Curtin University of Technology,2016,Academic Organisational Units,Architecture and Building,87,49
-2236,Curtin University of Technology,2016,Academic Organisational Units,Creative Arts,150,78
-2236,Curtin University of Technology,2016,Academic Organisational Units,Education,70,34
-2236,Curtin University of Technology,2016,Academic Organisational Units,Engineering and Related Technologies,158,36
-2236,Curtin University of Technology,2016,Academic Organisational Units,Health,229,78
-2236,Curtin University of Technology,2016,Academic Organisational Units,Information Technology,38,11
-2236,Curtin University of Technology,2016,Academic Organisational Units,Management and Commerce,115,48
-2236,Curtin University of Technology,2016,Academic Organisational Units,Mixed Field Programmes,0,0
-2236,Curtin University of Technology,2016,Academic Organisational Units,Natural and Physical Sciences,114,16
-2236,Curtin University of Technology,2016,Academic Organisational Units,No info on AOU Group,209,26
-2236,Curtin University of Technology,2016,Academic Organisational Units,Research Only or Other function,1266,142
-2236,Curtin University of Technology,2016,Academic Organisational Units,Society and Culture,118,28
-2236,Curtin University of Technology,2016,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2236,Curtin University of Technology,2016,Non-Academic Organisational Units,Academic Support,344,46
-2236,Curtin University of Technology,2016,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,739,24
-2236,Curtin University of Technology,2016,Non-Academic Organisational Units,Public Services,9,1
-2236,Curtin University of Technology,2016,Non-Academic Organisational Units,Student Services,385,51
+2236,Curtin University,2016,Academic Organisational Units,"Agriculture, Environmental and Related Studies",23,3
+2236,Curtin University,2016,Academic Organisational Units,Architecture and Building,87,49
+2236,Curtin University,2016,Academic Organisational Units,Creative Arts,150,78
+2236,Curtin University,2016,Academic Organisational Units,Education,70,34
+2236,Curtin University,2016,Academic Organisational Units,Engineering and Related Technologies,158,36
+2236,Curtin University,2016,Academic Organisational Units,Health,229,78
+2236,Curtin University,2016,Academic Organisational Units,Information Technology,38,11
+2236,Curtin University,2016,Academic Organisational Units,Management and Commerce,115,48
+2236,Curtin University,2016,Academic Organisational Units,Mixed Field Programmes,0,0
+2236,Curtin University,2016,Academic Organisational Units,Natural and Physical Sciences,114,16
+2236,Curtin University,2016,Academic Organisational Units,No info on AOU Group,209,26
+2236,Curtin University,2016,Academic Organisational Units,Research Only or Other function,1266,142
+2236,Curtin University,2016,Academic Organisational Units,Society and Culture,118,28
+2236,Curtin University,2016,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2236,Curtin University,2016,Non-Academic Organisational Units,Academic Support,344,46
+2236,Curtin University,2016,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,739,24
+2236,Curtin University,2016,Non-Academic Organisational Units,Public Services,9,1
+2236,Curtin University,2016,Non-Academic Organisational Units,Student Services,385,51
 2241,University of Canberra,2016,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 2241,University of Canberra,2016,Academic Organisational Units,Architecture and Building,3,0
 2241,University of Canberra,2016,Academic Organisational Units,Creative Arts,81,26
@@ -1727,24 +1727,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2016,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2016,Non-Academic Organisational Units,Public Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2016,Non-Academic Organisational Units,Student Services,1,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Education,23,5
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Health,19,7
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Management and Commerce,6,2
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Natural and Physical Sciences,7,3
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,No info on AOU Group,20,7
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Research Only or Other function,15,2
-2252,Avondale College of Higher Education,2016,Academic Organisational Units,Society and Culture,7,1
-2252,Avondale College of Higher Education,2016,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2252,Avondale College of Higher Education,2016,Non-Academic Organisational Units,Academic Support,25,3
-2252,Avondale College of Higher Education,2016,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,58,14
-2252,Avondale College of Higher Education,2016,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2016,Non-Academic Organisational Units,Student Services,19,7
+2252,Avondale University,2016,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2016,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2016,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2016,Academic Organisational Units,Education,23,5
+2252,Avondale University,2016,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2016,Academic Organisational Units,Health,19,7
+2252,Avondale University,2016,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2016,Academic Organisational Units,Management and Commerce,6,2
+2252,Avondale University,2016,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2016,Academic Organisational Units,Natural and Physical Sciences,7,3
+2252,Avondale University,2016,Academic Organisational Units,No info on AOU Group,20,7
+2252,Avondale University,2016,Academic Organisational Units,Research Only or Other function,15,2
+2252,Avondale University,2016,Academic Organisational Units,Society and Culture,7,1
+2252,Avondale University,2016,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2252,Avondale University,2016,Non-Academic Organisational Units,Academic Support,25,3
+2252,Avondale University,2016,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,58,14
+2252,Avondale University,2016,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2016,Non-Academic Organisational Units,Student Services,19,7
 3001,Charles Darwin University,2016,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3001,Charles Darwin University,2016,Academic Organisational Units,Architecture and Building,0,0
 3001,Charles Darwin University,2016,Academic Organisational Units,Creative Arts,21,7
@@ -2501,24 +2501,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2017,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2017,Non-Academic Organisational Units,Public Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2017,Non-Academic Organisational Units,Student Services,1,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Education,25,5
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Health,19,7
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Management and Commerce,6,2
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Natural and Physical Sciences,7,3
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,No info on AOU Group,17,4
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Research Only or Other function,17,1
-2252,Avondale College of Higher Education,2017,Academic Organisational Units,Society and Culture,6,0
-2252,Avondale College of Higher Education,2017,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2252,Avondale College of Higher Education,2017,Non-Academic Organisational Units,Academic Support,28,7
-2252,Avondale College of Higher Education,2017,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,63,15
-2252,Avondale College of Higher Education,2017,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2017,Non-Academic Organisational Units,Student Services,19,7
+2252,Avondale University,2017,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2017,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2017,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2017,Academic Organisational Units,Education,25,5
+2252,Avondale University,2017,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2017,Academic Organisational Units,Health,19,7
+2252,Avondale University,2017,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2017,Academic Organisational Units,Management and Commerce,6,2
+2252,Avondale University,2017,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2017,Academic Organisational Units,Natural and Physical Sciences,7,3
+2252,Avondale University,2017,Academic Organisational Units,No info on AOU Group,17,4
+2252,Avondale University,2017,Academic Organisational Units,Research Only or Other function,17,1
+2252,Avondale University,2017,Academic Organisational Units,Society and Culture,6,0
+2252,Avondale University,2017,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2252,Avondale University,2017,Non-Academic Organisational Units,Academic Support,28,7
+2252,Avondale University,2017,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,63,15
+2252,Avondale University,2017,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2017,Non-Academic Organisational Units,Student Services,19,7
 3001,Charles Darwin University,2017,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3001,Charles Darwin University,2017,Academic Organisational Units,Architecture and Building,0,0
 3001,Charles Darwin University,2017,Academic Organisational Units,Creative Arts,19,4
@@ -3275,24 +3275,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2018,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2018,Non-Academic Organisational Units,Public Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2018,Non-Academic Organisational Units,Student Services,1,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Education,23,4
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Health,24,10
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Management and Commerce,5,2
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Natural and Physical Sciences,0,0
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,No info on AOU Group,16,3
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Research Only or Other function,18,2
-2252,Avondale College of Higher Education,2018,Academic Organisational Units,Society and Culture,10,4
-2252,Avondale College of Higher Education,2018,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2252,Avondale College of Higher Education,2018,Non-Academic Organisational Units,Academic Support,23,4
-2252,Avondale College of Higher Education,2018,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,55,12
-2252,Avondale College of Higher Education,2018,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2018,Non-Academic Organisational Units,Student Services,19,6
+2252,Avondale University,2018,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2018,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2018,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2018,Academic Organisational Units,Education,23,4
+2252,Avondale University,2018,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2018,Academic Organisational Units,Health,24,10
+2252,Avondale University,2018,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2018,Academic Organisational Units,Management and Commerce,5,2
+2252,Avondale University,2018,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2018,Academic Organisational Units,Natural and Physical Sciences,0,0
+2252,Avondale University,2018,Academic Organisational Units,No info on AOU Group,16,3
+2252,Avondale University,2018,Academic Organisational Units,Research Only or Other function,18,2
+2252,Avondale University,2018,Academic Organisational Units,Society and Culture,10,4
+2252,Avondale University,2018,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2252,Avondale University,2018,Non-Academic Organisational Units,Academic Support,23,4
+2252,Avondale University,2018,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,55,12
+2252,Avondale University,2018,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2018,Non-Academic Organisational Units,Student Services,19,6
 3001,Charles Darwin University,2018,Academic Organisational Units,"Agriculture, Environmental and Related Studies",1,0
 3001,Charles Darwin University,2018,Academic Organisational Units,Architecture and Building,4,0
 3001,Charles Darwin University,2018,Academic Organisational Units,Creative Arts,24,0
@@ -4049,24 +4049,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2019,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2019,Non-Academic Organisational Units,Public Services,0,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2019,Non-Academic Organisational Units,Student Services,0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Education,19,5
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Health,18,8
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Management and Commerce,5,1
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Natural and Physical Sciences,5,2
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,No info on AOU Group,15,5
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Research Only or Other function,14,2
-2252,Avondale College of Higher Education,2019,Academic Organisational Units,Society and Culture,8,1
-2252,Avondale College of Higher Education,2019,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2252,Avondale College of Higher Education,2019,Non-Academic Organisational Units,Academic Support,18,3
-2252,Avondale College of Higher Education,2019,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,60,11
-2252,Avondale College of Higher Education,2019,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2019,Non-Academic Organisational Units,Student Services,19,6
+2252,Avondale University,2019,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2019,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2019,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2019,Academic Organisational Units,Education,19,5
+2252,Avondale University,2019,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2019,Academic Organisational Units,Health,18,8
+2252,Avondale University,2019,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2019,Academic Organisational Units,Management and Commerce,5,1
+2252,Avondale University,2019,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2019,Academic Organisational Units,Natural and Physical Sciences,5,2
+2252,Avondale University,2019,Academic Organisational Units,No info on AOU Group,15,5
+2252,Avondale University,2019,Academic Organisational Units,Research Only or Other function,14,2
+2252,Avondale University,2019,Academic Organisational Units,Society and Culture,8,1
+2252,Avondale University,2019,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2252,Avondale University,2019,Non-Academic Organisational Units,Academic Support,18,3
+2252,Avondale University,2019,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,60,11
+2252,Avondale University,2019,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2019,Non-Academic Organisational Units,Student Services,19,6
 3001,Charles Darwin University,2019,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3001,Charles Darwin University,2019,Academic Organisational Units,Architecture and Building,4,0
 3001,Charles Darwin University,2019,Academic Organisational Units,Creative Arts,20,3
@@ -4823,24 +4823,24 @@ institution_code,institution,year,broad_org_unit,detailed_org_unit,staff_fte,sta
 2246,Batchelor Institute of Indigenous Tertiary Education,2020,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,1,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2020,Non-Academic Organisational Units,Public Services,1,0
 2246,Batchelor Institute of Indigenous Tertiary Education,2020,Non-Academic Organisational Units,Student Services,0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Architecture and Building,0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Creative Arts,0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Education,19,6
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Engineering and Related Technologies,0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Health,14,4
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Information Technology,0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Management and Commerce,4,1
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Mixed Field Programmes,0,0
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Natural and Physical Sciences,5,3
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,No info on AOU Group,13,3
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Research Only or Other function,20,6
-2252,Avondale College of Higher Education,2020,Academic Organisational Units,Society and Culture,7,1
-2252,Avondale College of Higher Education,2020,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
-2252,Avondale College of Higher Education,2020,Non-Academic Organisational Units,Academic Support,17,2
-2252,Avondale College of Higher Education,2020,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,61,8
-2252,Avondale College of Higher Education,2020,Non-Academic Organisational Units,Public Services,0,0
-2252,Avondale College of Higher Education,2020,Non-Academic Organisational Units,Student Services,15,2
+2252,Avondale University,2020,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
+2252,Avondale University,2020,Academic Organisational Units,Architecture and Building,0,0
+2252,Avondale University,2020,Academic Organisational Units,Creative Arts,0,0
+2252,Avondale University,2020,Academic Organisational Units,Education,19,6
+2252,Avondale University,2020,Academic Organisational Units,Engineering and Related Technologies,0,0
+2252,Avondale University,2020,Academic Organisational Units,Health,14,4
+2252,Avondale University,2020,Academic Organisational Units,Information Technology,0,0
+2252,Avondale University,2020,Academic Organisational Units,Management and Commerce,4,1
+2252,Avondale University,2020,Academic Organisational Units,Mixed Field Programmes,0,0
+2252,Avondale University,2020,Academic Organisational Units,Natural and Physical Sciences,5,3
+2252,Avondale University,2020,Academic Organisational Units,No info on AOU Group,13,3
+2252,Avondale University,2020,Academic Organisational Units,Research Only or Other function,20,6
+2252,Avondale University,2020,Academic Organisational Units,Society and Culture,7,1
+2252,Avondale University,2020,CRC (Cooperative Research Centres),Cooperative Research Centres,0,0
+2252,Avondale University,2020,Non-Academic Organisational Units,Academic Support,17,2
+2252,Avondale University,2020,Non-Academic Organisational Units,General Institution Services and Institution Overhead Services,61,8
+2252,Avondale University,2020,Non-Academic Organisational Units,Public Services,0,0
+2252,Avondale University,2020,Non-Academic Organisational Units,Student Services,15,2
 3001,Charles Darwin University,2020,Academic Organisational Units,"Agriculture, Environmental and Related Studies",0,0
 3001,Charles Darwin University,2020,Academic Organisational Units,Architecture and Building,0,0
 3001,Charles Darwin University,2020,Academic Organisational Units,Creative Arts,40,0

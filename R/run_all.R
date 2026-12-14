@@ -1,5 +1,5 @@
 # Build every model in R/models/ and write data/*.csv.
-# Facts first, then dims: dim_institution reads the fact CSVs.
+# Facts first, then dims.
 # Each model runs in its own environment so nothing leaks between files.
 
 models <- list.files("R/models", "\\.R$", full.names = TRUE)

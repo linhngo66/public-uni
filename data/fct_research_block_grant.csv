@@ -9,8 +9,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2026,RTP,443100
 3003,Bond University,2026,RSP,1139827
 3003,Bond University,2026,RTP,2298883
-2200,Central Queensland University,2026,RSP,4733157
-2200,Central Queensland University,2026,RTP,4985143
+2200,CQUniversity,2026,RSP,4733157
+2200,CQUniversity,2026,RTP,4985143
 3001,Charles Darwin University,2026,RSP,12248138
 3001,Charles Darwin University,2026,RTP,10023497
 3005,Charles Sturt University,2026,RSP,4784894
@@ -39,8 +39,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2026,RTP,12451476
 3042,Queensland University of Technology,2026,RSP,23328291
 3042,Queensland University of Technology,2026,RTP,34422945
-3034,Royal Melbourne Institute of Technology,2026,RSP,17313223
-3034,Royal Melbourne Institute of Technology,2026,RTP,34068909
+3034,RMIT University,2026,RSP,17313223
+3034,RMIT University,2026,RTP,34068909
 3038,Southern Cross University,2026,RSP,5209575
 3038,Southern Cross University,2026,RTP,5377591
 2177,Swinburne University of Technology,2026,RSP,7543350
@@ -49,6 +49,10 @@ institution_code,institution,year,program_code,amount_aud
 3033,The Australian National University,2026,RTP,64192557
 3036,The University of Melbourne,2026,RSP,123798137
 3036,The University of Melbourne,2026,RTP,122033532
+3039,The University of New England,2026,RSP,9145459
+3039,The University of New England,2026,RTP,9982139
+3014,The University of Newcastle,2026,RSP,25084794
+3014,The University of Newcastle,2026,RTP,26668642
 3044,The University of Notre Dame Australia,2026,RSP,1078458
 3044,The University of Notre Dame Australia,2026,RTP,1863846
 3019,The University of Queensland,2026,RSP,98793200
@@ -63,12 +67,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2026,RTP,5824045
 4331,University of Divinity,2026,RSP,422393
 4331,University of Divinity,2026,RTP,570943
-3039,University of New England,2026,RSP,9145459
-3039,University of New England,2026,RTP,9982139
 3013,University of New South Wales,2026,RSP,110517912
 3013,University of New South Wales,2026,RTP,110867696
-3014,University of Newcastle,2026,RSP,25084794
-3014,University of Newcastle,2026,RTP,26668642
 2201,University of Southern Queensland,2026,RSP,6402347
 2201,University of Southern Queensland,2026,RTP,10154710
 3045,University of Tasmania,2026,RSP,25338770
@@ -91,8 +91,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2025,RTP,323773
 3003,Bond University,2025,RSP,879125
 3003,Bond University,2025,RTP,1839820
-2200,Central Queensland University,2025,RSP,4550473
-2200,Central Queensland University,2025,RTP,4773010
+2200,CQUniversity,2025,RSP,4550473
+2200,CQUniversity,2025,RTP,4773010
 3001,Charles Darwin University,2025,RSP,12855701
 3001,Charles Darwin University,2025,RTP,10392998
 3005,Charles Sturt University,2025,RSP,4286701
@@ -121,8 +121,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2025,RTP,12683975
 3042,Queensland University of Technology,2025,RSP,22714866
 3042,Queensland University of Technology,2025,RTP,33086088
-3034,Royal Melbourne Institute of Technology,2025,RSP,18558554
-3034,Royal Melbourne Institute of Technology,2025,RTP,32798728
+3034,RMIT University,2025,RSP,18558554
+3034,RMIT University,2025,RTP,32798728
 3038,Southern Cross University,2025,RSP,4986088
 3038,Southern Cross University,2025,RTP,5075362
 2177,Swinburne University of Technology,2025,RSP,8840481
@@ -133,6 +133,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2025,RTP,51817206
 3036,The University of Melbourne,2025,RSP,126983898
 3036,The University of Melbourne,2025,RTP,121170874
+3039,The University of New England,2025,RSP,9059916
+3039,The University of New England,2025,RTP,10316412
+3014,The University of Newcastle,2025,RSP,25342886
+3014,The University of Newcastle,2025,RTP,29122866
 3044,The University of Notre Dame Australia,2025,RSP,975242
 3044,The University of Notre Dame Australia,2025,RTP,1727823
 3019,The University of Queensland,2025,RSP,91376822
@@ -147,12 +151,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2025,RTP,5405457
 4331,University of Divinity,2025,RSP,461026
 4331,University of Divinity,2025,RTP,588054
-3039,University of New England,2025,RSP,9059916
-3039,University of New England,2025,RTP,10316412
 3013,University of New South Wales,2025,RSP,104074021
 3013,University of New South Wales,2025,RTP,109174410
-3014,University of Newcastle,2025,RSP,25342886
-3014,University of Newcastle,2025,RTP,29122866
 3027,University of South Australia,2025,RSP,15888495
 3027,University of South Australia,2025,RTP,17109544
 2201,University of Southern Queensland,2025,RSP,6502921
@@ -177,8 +177,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2024,RTP,181933
 3003,Bond University,2024,RSP,1018393
 3003,Bond University,2024,RTP,2244753
-2200,Central Queensland University,2024,RSP,3649512
-2200,Central Queensland University,2024,RTP,4260945
+2200,CQUniversity,2024,RSP,3649512
+2200,CQUniversity,2024,RTP,4260945
 3001,Charles Darwin University,2024,RSP,12535658
 3001,Charles Darwin University,2024,RTP,10170682
 3005,Charles Sturt University,2024,RSP,3181092
@@ -207,8 +207,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2024,RTP,11561091
 3042,Queensland University of Technology,2024,RSP,22934769
 3042,Queensland University of Technology,2024,RTP,33921139
-3034,Royal Melbourne Institute of Technology,2024,RSP,18585164
-3034,Royal Melbourne Institute of Technology,2024,RTP,30396426
+3034,RMIT University,2024,RSP,18585164
+3034,RMIT University,2024,RTP,30396426
 3038,Southern Cross University,2024,RSP,4074020
 3038,Southern Cross University,2024,RTP,4997742
 2177,Swinburne University of Technology,2024,RSP,10636873
@@ -219,6 +219,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2024,RTP,53241854
 3036,The University of Melbourne,2024,RSP,126305288
 3036,The University of Melbourne,2024,RTP,117206808
+3039,The University of New England,2024,RSP,8303055
+3039,The University of New England,2024,RTP,10271411
+3014,The University of Newcastle,2024,RSP,24136894
+3014,The University of Newcastle,2024,RTP,31145614
 3044,The University of Notre Dame Australia,2024,RSP,727801
 3044,The University of Notre Dame Australia,2024,RTP,2116002
 3019,The University of Queensland,2024,RSP,85072108
@@ -233,12 +237,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2024,RTP,4673318
 4331,University of Divinity,2024,RSP,497673
 4331,University of Divinity,2024,RTP,673016
-3039,University of New England,2024,RSP,8303055
-3039,University of New England,2024,RTP,10271411
 3013,University of New South Wales,2024,RSP,99379239
 3013,University of New South Wales,2024,RTP,105060012
-3014,University of Newcastle,2024,RSP,24136894
-3014,University of Newcastle,2024,RTP,31145614
 3027,University of South Australia,2024,RSP,16576822
 3027,University of South Australia,2024,RTP,17306833
 2201,University of Southern Queensland,2024,RSP,5966075
@@ -261,8 +261,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2023,RTP,174602
 3003,Bond University,2023,RSP,909633
 3003,Bond University,2023,RTP,1864695
-2200,Central Queensland University,2023,RSP,3583297
-2200,Central Queensland University,2023,RTP,3840243
+2200,CQUniversity,2023,RSP,3583297
+2200,CQUniversity,2023,RTP,3840243
 3001,Charles Darwin University,2023,RSP,10695167
 3001,Charles Darwin University,2023,RTP,8539898
 3005,Charles Sturt University,2023,RSP,2504839
@@ -291,8 +291,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2023,RTP,9700041
 3042,Queensland University of Technology,2023,RSP,21093117
 3042,Queensland University of Technology,2023,RTP,31692976
-3034,Royal Melbourne Institute of Technology,2023,RSP,15209851
-3034,Royal Melbourne Institute of Technology,2023,RTP,27264714
+3034,RMIT University,2023,RSP,15209851
+3034,RMIT University,2023,RTP,27264714
 3038,Southern Cross University,2023,RSP,3008867
 3038,Southern Cross University,2023,RTP,4129550
 2177,Swinburne University of Technology,2023,RSP,9410130
@@ -303,6 +303,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2023,RTP,50193228
 3036,The University of Melbourne,2023,RSP,119891805
 3036,The University of Melbourne,2023,RTP,114471132
+3039,The University of New England,2023,RSP,7978371
+3039,The University of New England,2023,RTP,9929354
+3014,The University of Newcastle,2023,RSP,24288287
+3014,The University of Newcastle,2023,RTP,30662349
 3044,The University of Notre Dame Australia,2023,RSP,517655
 3044,The University of Notre Dame Australia,2023,RTP,2222326
 3019,The University of Queensland,2023,RSP,85741600
@@ -317,12 +321,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2023,RTP,4001021
 4331,University of Divinity,2023,RSP,460093
 4331,University of Divinity,2023,RTP,513984
-3039,University of New England,2023,RSP,7978371
-3039,University of New England,2023,RTP,9929354
 3013,University of New South Wales,2023,RSP,98232652
 3013,University of New South Wales,2023,RTP,97780933
-3014,University of Newcastle,2023,RSP,24288287
-3014,University of Newcastle,2023,RTP,30662349
 3027,University of South Australia,2023,RSP,16230114
 3027,University of South Australia,2023,RTP,16956684
 2201,University of Southern Queensland,2023,RSP,4496694
@@ -345,8 +345,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2022,RTP,209801
 3003,Bond University,2022,RSP,922642
 3003,Bond University,2022,RTP,1544813
-2200,Central Queensland University,2022,RSP,3186615
-2200,Central Queensland University,2022,RTP,3688488
+2200,CQUniversity,2022,RSP,3186615
+2200,CQUniversity,2022,RTP,3688488
 3001,Charles Darwin University,2022,RSP,10164121
 3001,Charles Darwin University,2022,RTP,8041855
 3005,Charles Sturt University,2022,RSP,2163952
@@ -375,8 +375,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2022,RTP,9827392
 3042,Queensland University of Technology,2022,RSP,19316131
 3042,Queensland University of Technology,2022,RTP,29068532
-3034,Royal Melbourne Institute of Technology,2022,RSP,13354848
-3034,Royal Melbourne Institute of Technology,2022,RTP,24817631
+3034,RMIT University,2022,RSP,13354848
+3034,RMIT University,2022,RTP,24817631
 3038,Southern Cross University,2022,RSP,2826644
 3038,Southern Cross University,2022,RTP,3326464
 2177,Swinburne University of Technology,2022,RSP,8544644
@@ -387,6 +387,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2022,RTP,46169968
 3036,The University of Melbourne,2022,RSP,111118253
 3036,The University of Melbourne,2022,RTP,111813256
+3039,The University of New England,2022,RSP,8147829
+3039,The University of New England,2022,RTP,9261262
+3014,The University of Newcastle,2022,RSP,23705205
+3014,The University of Newcastle,2022,RTP,27539140
 3044,The University of Notre Dame Australia,2022,RSP,480706
 3044,The University of Notre Dame Australia,2022,RTP,1702450
 3019,The University of Queensland,2022,RSP,91465589
@@ -401,12 +405,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2022,RTP,4366091
 4331,University of Divinity,2022,RSP,468926
 4331,University of Divinity,2022,RTP,636254
-3039,University of New England,2022,RSP,8147829
-3039,University of New England,2022,RTP,9261262
 3013,University of New South Wales,2022,RSP,97163618
 3013,University of New South Wales,2022,RTP,96402360
-3014,University of Newcastle,2022,RSP,23705205
-3014,University of Newcastle,2022,RTP,27539140
 3027,University of South Australia,2022,RSP,16033125
 3027,University of South Australia,2022,RTP,15858732
 2201,University of Southern Queensland,2022,RSP,4439353
@@ -429,8 +429,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2021,RTP,139526
 3003,Bond University,2021,RSP,2621800
 3003,Bond University,2021,RTP,1846509
-2200,Central Queensland University,2021,RSP,5848951
-2200,Central Queensland University,2021,RTP,3679941
+2200,CQUniversity,2021,RSP,5848951
+2200,CQUniversity,2021,RTP,3679941
 3001,Charles Darwin University,2021,RSP,21296809
 3001,Charles Darwin University,2021,RTP,7766524
 3005,Charles Sturt University,2021,RSP,6259674
@@ -459,8 +459,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2021,RTP,10246001
 3042,Queensland University of Technology,2021,RSP,42026223
 3042,Queensland University of Technology,2021,RTP,30830953
-3034,Royal Melbourne Institute of Technology,2021,RSP,25916058
-3034,Royal Melbourne Institute of Technology,2021,RTP,22010716
+3034,RMIT University,2021,RSP,25916058
+3034,RMIT University,2021,RTP,22010716
 3038,Southern Cross University,2021,RSP,5964630
 3038,Southern Cross University,2021,RTP,4119561
 2177,Swinburne University of Technology,2021,RSP,17513339
@@ -471,6 +471,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2021,RTP,46850222
 3036,The University of Melbourne,2021,RSP,214514060
 3036,The University of Melbourne,2021,RTP,106567611
+3039,The University of New England,2021,RSP,15640181
+3039,The University of New England,2021,RTP,9083459
+3014,The University of Newcastle,2021,RSP,48365335
+3014,The University of Newcastle,2021,RTP,25840587
 3044,The University of Notre Dame Australia,2021,RSP,1129812
 3044,The University of Notre Dame Australia,2021,RTP,1214150
 3019,The University of Queensland,2021,RSP,190500856
@@ -485,12 +489,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2021,RTP,5118839
 4331,University of Divinity,2021,RSP,1187746
 4331,University of Divinity,2021,RTP,819980
-3039,University of New England,2021,RSP,15640181
-3039,University of New England,2021,RTP,9083459
 3013,University of New South Wales,2021,RSP,192211278
 3013,University of New South Wales,2021,RTP,94094591
-3014,University of Newcastle,2021,RSP,48365335
-3014,University of Newcastle,2021,RTP,25840587
 3027,University of South Australia,2021,RSP,34821818
 3027,University of South Australia,2021,RTP,19005310
 2201,University of Southern Queensland,2021,RSP,9431967
@@ -513,8 +513,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2020,RTP,122078
 3003,Bond University,2020,RSP,1747312
 3003,Bond University,2020,RTP,1879535
-2200,Central Queensland University,2020,RSP,2637762
-2200,Central Queensland University,2020,RTP,3670417
+2200,CQUniversity,2020,RSP,2637762
+2200,CQUniversity,2020,RTP,3670417
 3001,Charles Darwin University,2020,RSP,10651336
 3001,Charles Darwin University,2020,RTP,7646784
 3005,Charles Sturt University,2020,RSP,3305904
@@ -543,8 +543,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2020,RTP,9976344
 3042,Queensland University of Technology,2020,RSP,21570609
 3042,Queensland University of Technology,2020,RTP,30903416
-3034,Royal Melbourne Institute of Technology,2020,RSP,11899488
-3034,Royal Melbourne Institute of Technology,2020,RTP,21525865
+3034,RMIT University,2020,RSP,11899488
+3034,RMIT University,2020,RTP,21525865
 3038,Southern Cross University,2020,RSP,2904809
 3038,Southern Cross University,2020,RTP,4204354
 2177,Swinburne University of Technology,2020,RSP,7282495
@@ -555,6 +555,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2020,RTP,46680414
 3036,The University of Melbourne,2020,RSP,106971353
 3036,The University of Melbourne,2020,RTP,103597249
+3039,The University of New England,2020,RSP,7547147
+3039,The University of New England,2020,RTP,9114384
+3014,The University of Newcastle,2020,RSP,23147160
+3014,The University of Newcastle,2020,RTP,25194502
 3044,The University of Notre Dame Australia,2020,RSP,662587
 3044,The University of Notre Dame Australia,2020,RTP,1052269
 3019,The University of Queensland,2020,RSP,87536099
@@ -569,12 +573,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2020,RTP,5022127
 4331,University of Divinity,2020,RSP,649488
 4331,University of Divinity,2020,RTP,831669
-3039,University of New England,2020,RSP,7547147
-3039,University of New England,2020,RTP,9114384
 3013,University of New South Wales,2020,RSP,86796052
 3013,University of New South Wales,2020,RTP,91086046
-3014,University of Newcastle,2020,RSP,23147160
-3014,University of Newcastle,2020,RTP,25194502
 3027,University of South Australia,2020,RSP,16903308
 3027,University of South Australia,2020,RTP,19622443
 2201,University of Southern Queensland,2020,RSP,3705175
@@ -597,8 +597,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2019,RTP,127117
 3003,Bond University,2019,RSP,1806754
 3003,Bond University,2019,RTP,1882409
-2200,Central Queensland University,2019,RSP,2447793
-2200,Central Queensland University,2019,RTP,3600656
+2200,CQUniversity,2019,RSP,2447793
+2200,CQUniversity,2019,RTP,3600656
 3001,Charles Darwin University,2019,RSP,10746727
 3001,Charles Darwin University,2019,RTP,7496422
 3005,Charles Sturt University,2019,RSP,3418368
@@ -627,8 +627,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2019,RTP,9741486
 3042,Queensland University of Technology,2019,RSP,21988706
 3042,Queensland University of Technology,2019,RTP,30583173
-3034,Royal Melbourne Institute of Technology,2019,RSP,12292865
-3034,Royal Melbourne Institute of Technology,2019,RTP,21145932
+3034,RMIT University,2019,RSP,12292865
+3034,RMIT University,2019,RTP,21145932
 3038,Southern Cross University,2019,RSP,3003628
 3038,Southern Cross University,2019,RTP,4241145
 2177,Swinburne University of Technology,2019,RSP,6600469
@@ -639,6 +639,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2019,RTP,46227219
 3036,The University of Melbourne,2019,RSP,104591926
 3036,The University of Melbourne,2019,RTP,99880895
+3039,The University of New England,2019,RSP,7363977
+3039,The University of New England,2019,RTP,9093954
+3014,The University of Newcastle,2019,RSP,22658494
+3014,The University of Newcastle,2019,RTP,24388898
 3044,The University of Notre Dame Australia,2019,RSP,685128
 3044,The University of Notre Dame Australia,2019,RTP,862242
 3019,The University of Queensland,2019,RSP,86477868
@@ -653,12 +657,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2019,RTP,5031575
 4331,University of Divinity,2019,RSP,671583
 4331,University of Divinity,2019,RTP,888184
-3039,University of New England,2019,RSP,7363977
-3039,University of New England,2019,RTP,9093954
 3013,University of New South Wales,2019,RSP,82834562
 3013,University of New South Wales,2019,RTP,88663435
-3014,University of Newcastle,2019,RSP,22658494
-3014,University of Newcastle,2019,RTP,24388898
 3027,University of South Australia,2019,RSP,15997864
 3027,University of South Australia,2019,RTP,19633827
 2201,University of Southern Queensland,2019,RSP,3307018
@@ -681,8 +681,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2018,RTP,148107
 3003,Bond University,2018,RSP,1901846
 3003,Bond University,2018,RTP,1892995
-2200,Central Queensland University,2018,RSP,2377497
-2200,Central Queensland University,2018,RTP,3404329
+2200,CQUniversity,2018,RSP,2377497
+2200,CQUniversity,2018,RTP,3404329
 3001,Charles Darwin University,2018,RSP,9899338
 3001,Charles Darwin University,2018,RTP,7267253
 3005,Charles Sturt University,2018,RSP,3598282
@@ -711,8 +711,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2018,RTP,9848575
 3042,Queensland University of Technology,2018,RSP,22596657
 3042,Queensland University of Technology,2018,RTP,30990812
-3034,Royal Melbourne Institute of Technology,2018,RSP,12939858
-3034,Royal Melbourne Institute of Technology,2018,RTP,21264947
+3034,RMIT University,2018,RSP,12939858
+3034,RMIT University,2018,RTP,21264947
 3038,Southern Cross University,2018,RSP,3161714
 3038,Southern Cross University,2018,RTP,4356094
 2177,Swinburne University of Technology,2018,RSP,6578598
@@ -723,6 +723,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2018,RTP,46864184
 3036,The University of Melbourne,2018,RSP,99177690
 3036,The University of Melbourne,2018,RTP,98127748
+3039,The University of New England,2018,RSP,7272094
+3039,The University of New England,2018,RTP,9072274
+3014,The University of Newcastle,2018,RSP,22159482
+3014,The University of Newcastle,2018,RTP,24081639
 3044,The University of Notre Dame Australia,2018,RSP,721187
 3044,The University of Notre Dame Australia,2018,RTP,829351
 3019,The University of Queensland,2018,RSP,90585215
@@ -737,12 +741,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2018,RTP,5140501
 4331,University of Divinity,2018,RSP,665961
 4331,University of Divinity,2018,RTP,909458
-3039,University of New England,2018,RSP,7272094
-3039,University of New England,2018,RTP,9072274
 3013,University of New South Wales,2018,RSP,79763515
 3013,University of New South Wales,2018,RTP,89661819
-3014,University of Newcastle,2018,RSP,22159482
-3014,University of Newcastle,2018,RTP,24081639
 3027,University of South Australia,2018,RSP,15314195
 3027,University of South Australia,2018,RTP,19756278
 2201,University of Southern Queensland,2018,RSP,3282131
@@ -765,8 +765,8 @@ institution_code,institution,year,program_code,amount_aud
 2246,Batchelor Institute of Indigenous Tertiary Education,2017,RTP,185163
 3003,Bond University,2017,RSP,1968131
 3003,Bond University,2017,RTP,1850761
-2200,Central Queensland University,2017,RSP,2460360
-2200,Central Queensland University,2017,RTP,3344697
+2200,CQUniversity,2017,RSP,2460360
+2200,CQUniversity,2017,RTP,3344697
 3001,Charles Darwin University,2017,RSP,9228297
 3001,Charles Darwin University,2017,RTP,6968693
 3005,Charles Sturt University,2017,RSP,3723693
@@ -795,8 +795,8 @@ institution_code,institution,year,program_code,amount_aud
 1034,Murdoch University,2017,RTP,10039304
 3042,Queensland University of Technology,2017,RSP,21898265
 3042,Queensland University of Technology,2017,RTP,30847741
-3034,Royal Melbourne Institute of Technology,2017,RSP,13390851
-3034,Royal Melbourne Institute of Technology,2017,RTP,21285641
+3034,RMIT University,2017,RSP,13390851
+3034,RMIT University,2017,RTP,21285641
 3038,Southern Cross University,2017,RSP,3271909
 3038,Southern Cross University,2017,RTP,4416941
 2177,Swinburne University of Technology,2017,RSP,6807882
@@ -807,6 +807,10 @@ institution_code,institution,year,program_code,amount_aud
 3010,The University of Adelaide,2017,RTP,46569225
 3036,The University of Melbourne,2017,RSP,95494543
 3036,The University of Melbourne,2017,RTP,95762452
+3039,The University of New England,2017,RSP,7425039
+3039,The University of New England,2017,RTP,8913576
+3014,The University of Newcastle,2017,RSP,21052892
+3014,The University of Newcastle,2017,RTP,23386843
 3044,The University of Notre Dame Australia,2017,RSP,746323
 3044,The University of Notre Dame Australia,2017,RTP,819367
 3019,The University of Queensland,2017,RSP,89973213
@@ -821,12 +825,8 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2017,RTP,5145247
 4331,University of Divinity,2017,RSP,580418
 4331,University of Divinity,2017,RTP,934113
-3039,University of New England,2017,RSP,7425039
-3039,University of New England,2017,RTP,8913576
 3013,University of New South Wales,2017,RSP,78445698
 3013,University of New South Wales,2017,RTP,90616087
-3014,University of Newcastle,2017,RSP,21052892
-3014,University of Newcastle,2017,RTP,23386843
 3027,University of South Australia,2017,RSP,15847940
 3027,University of South Australia,2017,RTP,19846932
 2201,University of Southern Queensland,2017,RSP,3068354
@@ -860,12 +860,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2016,RIBG,372228
 3003,Bond University,2016,RTS,1251405
 3003,Bond University,2016,SRE,803182
-2200,Central Queensland University,2016,APA,1107364
-2200,Central Queensland University,2016,IPRS,68599
-2200,Central Queensland University,2016,JRE,1692877
-2200,Central Queensland University,2016,RIBG,219641
-2200,Central Queensland University,2016,RTS,2367055
-2200,Central Queensland University,2016,SRE,495936
+2200,CQUniversity,2016,APA,1107364
+2200,CQUniversity,2016,IPRS,68599
+2200,CQUniversity,2016,JRE,1692877
+2200,CQUniversity,2016,RIBG,219641
+2200,CQUniversity,2016,RTS,2367055
+2200,CQUniversity,2016,SRE,495936
 3001,Charles Darwin University,2016,APA,1873537
 3001,Charles Darwin University,2016,IPRS,137197
 3001,Charles Darwin University,2016,JRE,3250168
@@ -950,12 +950,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2016,RIBG,5088136
 3042,Queensland University of Technology,2016,RTS,20739476
 3042,Queensland University of Technology,2016,SRE,3843336
-3034,Royal Melbourne Institute of Technology,2016,APA,6442687
-3034,Royal Melbourne Institute of Technology,2016,IPRS,499565
-3034,Royal Melbourne Institute of Technology,2016,JRE,7926700
-3034,Royal Melbourne Institute of Technology,2016,RIBG,2274503
-3034,Royal Melbourne Institute of Technology,2016,RTS,14147870
-3034,Royal Melbourne Institute of Technology,2016,SRE,2086954
+3034,RMIT University,2016,APA,6442687
+3034,RMIT University,2016,IPRS,499565
+3034,RMIT University,2016,JRE,7926700
+3034,RMIT University,2016,RIBG,2274503
+3034,RMIT University,2016,RTS,14147870
+3034,RMIT University,2016,SRE,2086954
 3038,Southern Cross University,2016,APA,1390554
 3038,Southern Cross University,2016,IPRS,117822
 3038,Southern Cross University,2016,JRE,1767920
@@ -986,6 +986,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2016,RIBG,30262551
 3036,The University of Melbourne,2016,RTS,66016100
 3036,The University of Melbourne,2016,SRE,27049701
+3039,The University of New England,2016,APA,2601949
+3039,The University of New England,2016,IPRS,205796
+3039,The University of New England,2016,JRE,3603189
+3039,The University of New England,2016,RIBG,1685451
+3039,The University of New England,2016,RTS,6102945
+3039,The University of New England,2016,SRE,1578568
+3014,The University of Newcastle,2016,APA,6621639
+3014,The University of Newcastle,2016,IPRS,518940
+3014,The University of Newcastle,2016,JRE,9022292
+3014,The University of Newcastle,2016,RIBG,5296773
+3014,The University of Newcastle,2016,RTS,15663458
+3014,The University of Newcastle,2016,SRE,4202705
 3044,The University of Notre Dame Australia,2016,APA,250880
 3044,The University of Notre Dame Australia,2016,IPRS,68598
 3044,The University of Notre Dame Australia,2016,JRE,582782
@@ -1024,24 +1036,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2016,IPRS,68598
 4331,University of Divinity,2016,JRE,471622
 4331,University of Divinity,2016,RTS,674221
-3039,University of New England,2016,APA,2601949
-3039,University of New England,2016,IPRS,205796
-3039,University of New England,2016,JRE,3603189
-3039,University of New England,2016,RIBG,1685451
-3039,University of New England,2016,RTS,6102945
-3039,University of New England,2016,SRE,1578568
 3013,University of New South Wales,2016,APA,24727726
 3013,University of New South Wales,2016,IPRS,1969983
 3013,University of New South Wales,2016,JRE,33202018
 3013,University of New South Wales,2016,RIBG,21900302
 3013,University of New South Wales,2016,RTS,63978996
 3013,University of New South Wales,2016,SRE,18302761
-3014,University of Newcastle,2016,APA,6621639
-3014,University of Newcastle,2016,IPRS,518940
-3014,University of Newcastle,2016,JRE,9022292
-3014,University of Newcastle,2016,RIBG,5296773
-3014,University of Newcastle,2016,RTS,15663458
-3014,University of Newcastle,2016,SRE,4202705
 3027,University of South Australia,2016,APA,5973458
 3027,University of South Australia,2016,IPRS,480190
 3027,University of South Australia,2016,JRE,8194785
@@ -1107,12 +1107,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2015,RIBG,258915
 3003,Bond University,2015,RTS,1164703
 3003,Bond University,2015,SRE,527308
-2200,Central Queensland University,2015,APA,1054738
-2200,Central Queensland University,2015,IPRS,67452
-2200,Central Queensland University,2015,JRE,1620389
-2200,Central Queensland University,2015,RIBG,246391
-2200,Central Queensland University,2015,RTS,2247768
-2200,Central Queensland University,2015,SRE,501803
+2200,CQUniversity,2015,APA,1054738
+2200,CQUniversity,2015,IPRS,67452
+2200,CQUniversity,2015,JRE,1620389
+2200,CQUniversity,2015,RIBG,246391
+2200,CQUniversity,2015,RTS,2247768
+2200,CQUniversity,2015,SRE,501803
 3001,Charles Darwin University,2015,APA,1841681
 3001,Charles Darwin University,2015,IPRS,134904
 3001,Charles Darwin University,2015,JRE,3320017
@@ -1197,12 +1197,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2015,RIBG,4278314
 3042,Queensland University of Technology,2015,RTS,19996578
 3042,Queensland University of Technology,2015,SRE,3004291
-3034,Royal Melbourne Institute of Technology,2015,APA,5920208
-3034,Royal Melbourne Institute of Technology,2015,IPRS,445388
-3034,Royal Melbourne Institute of Technology,2015,JRE,7430482
-3034,Royal Melbourne Institute of Technology,2015,RIBG,2063995
-3034,Royal Melbourne Institute of Technology,2015,RTS,13567994
-3034,Royal Melbourne Institute of Technology,2015,SRE,1827429
+3034,RMIT University,2015,APA,5920208
+3034,RMIT University,2015,IPRS,445388
+3034,RMIT University,2015,JRE,7430482
+3034,RMIT University,2015,RIBG,2063995
+3034,RMIT University,2015,RTS,13567994
+3034,RMIT University,2015,SRE,1827429
 3038,Southern Cross University,2015,APA,1471671
 3038,Southern Cross University,2015,IPRS,134904
 3038,Southern Cross University,2015,JRE,1797522
@@ -1233,6 +1233,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2015,RIBG,30564109
 3036,The University of Melbourne,2015,RTS,68097803
 3036,The University of Melbourne,2015,SRE,24611960
+3039,The University of New England,2015,APA,2581229
+3039,The University of New England,2015,IPRS,202355
+3039,The University of New England,2015,JRE,3390995
+3039,The University of New England,2015,RIBG,1507287
+3039,The University of New England,2015,RTS,6307302
+3039,The University of New England,2015,SRE,1265564
+3014,The University of Newcastle,2015,APA,6378418
+3014,The University of Newcastle,2015,IPRS,504602
+3014,The University of Newcastle,2015,JRE,8845269
+3014,The University of Newcastle,2015,RIBG,5629425
+3014,The University of Newcastle,2015,RTS,15295460
+3014,The University of Newcastle,2015,SRE,4440660
 3044,The University of Notre Dame Australia,2015,APA,216646
 3044,The University of Notre Dame Australia,2015,IPRS,67452
 3044,The University of Notre Dame Australia,2015,JRE,443696
@@ -1267,24 +1279,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2015,IPRS,67452
 4331,University of Divinity,2015,JRE,446675
 4331,University of Divinity,2015,RTS,697843
-3039,University of New England,2015,APA,2581229
-3039,University of New England,2015,IPRS,202355
-3039,University of New England,2015,JRE,3390995
-3039,University of New England,2015,RIBG,1507287
-3039,University of New England,2015,RTS,6307302
-3039,University of New England,2015,SRE,1265564
 3013,University of New South Wales,2015,APA,24507710
 3013,University of New South Wales,2015,IPRS,1969492
 3013,University of New South Wales,2015,JRE,32932456
 3013,University of New South Wales,2015,RIBG,22034195
 3013,University of New South Wales,2015,RTS,63429845
 3013,University of New South Wales,2015,SRE,17434829
-3014,University of Newcastle,2015,APA,6378418
-3014,University of Newcastle,2015,IPRS,504602
-3014,University of Newcastle,2015,JRE,8845269
-3014,University of Newcastle,2015,RIBG,5629425
-3014,University of Newcastle,2015,RTS,15295460
-3014,University of Newcastle,2015,SRE,4440660
 3027,University of South Australia,2015,APA,5932213
 3027,University of South Australia,2015,IPRS,472163
 3027,University of South Australia,2015,JRE,7983519
@@ -1350,12 +1350,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2014,RIBG,259682
 3003,Bond University,2014,RTS,1017825
 3003,Bond University,2014,SRE,472372
-2200,Central Queensland University,2014,APA,980623
-2200,Central Queensland University,2014,IPRS,67098
-2200,Central Queensland University,2014,JRE,1497091
-2200,Central Queensland University,2014,RIBG,224146
-2200,Central Queensland University,2014,RTS,2196218
-2200,Central Queensland University,2014,SRE,407730
+2200,CQUniversity,2014,APA,980623
+2200,CQUniversity,2014,IPRS,67098
+2200,CQUniversity,2014,JRE,1497091
+2200,CQUniversity,2014,RIBG,224146
+2200,CQUniversity,2014,RTS,2196218
+2200,CQUniversity,2014,SRE,407730
 3001,Charles Darwin University,2014,APA,1829860
 3001,Charles Darwin University,2014,IPRS,134196
 3001,Charles Darwin University,2014,JRE,3379693
@@ -1440,12 +1440,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2014,RIBG,3594946
 3042,Queensland University of Technology,2014,RTS,19387921
 3042,Queensland University of Technology,2014,SRE,2425824
-3034,Royal Melbourne Institute of Technology,2014,APA,5277581
-3034,Royal Melbourne Institute of Technology,2014,IPRS,411295
-3034,Royal Melbourne Institute of Technology,2014,JRE,7031155
-3034,Royal Melbourne Institute of Technology,2014,RIBG,2047986
-3034,Royal Melbourne Institute of Technology,2014,RTS,13389577
-3034,Royal Melbourne Institute of Technology,2014,SRE,1678073
+3034,RMIT University,2014,APA,5277581
+3034,RMIT University,2014,IPRS,411295
+3034,RMIT University,2014,JRE,7031155
+3034,RMIT University,2014,RIBG,2047986
+3034,RMIT University,2014,RTS,13389577
+3034,RMIT University,2014,SRE,1678073
 3038,Southern Cross University,2014,APA,1527476
 3038,Southern Cross University,2014,IPRS,134196
 3038,Southern Cross University,2014,JRE,1728083
@@ -1476,6 +1476,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2014,RIBG,30688042
 3036,The University of Melbourne,2014,RTS,70935044
 3036,The University of Melbourne,2014,SRE,22921733
+3039,The University of New England,2014,APA,2563441
+3039,The University of New England,2014,IPRS,201294
+3039,The University of New England,2014,JRE,3135988
+3039,The University of New England,2014,RIBG,1091903
+3039,The University of New England,2014,RTS,6604427
+3039,The University of New England,2014,SRE,992574
+3014,The University of Newcastle,2014,APA,6110420
+3014,The University of Newcastle,2014,IPRS,498881
+3014,The University of Newcastle,2014,JRE,8883731
+3014,The University of Newcastle,2014,RIBG,5736912
+3014,The University of Newcastle,2014,RTS,15181831
+3014,The University of Newcastle,2014,SRE,4111284
 3044,The University of Notre Dame Australia,2014,APA,199049
 3044,The University of Notre Dame Australia,2014,IPRS,67098
 3044,The University of Notre Dame Australia,2014,JRE,327279
@@ -1510,24 +1522,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2014,IPRS,67098
 4331,University of Divinity,2014,JRE,386354
 4331,University of Divinity,2014,RTS,729689
-3039,University of New England,2014,APA,2563441
-3039,University of New England,2014,IPRS,201294
-3039,University of New England,2014,JRE,3135988
-3039,University of New England,2014,RIBG,1091903
-3039,University of New England,2014,RTS,6604427
-3039,University of New England,2014,SRE,992574
 3013,University of New South Wales,2014,APA,23897334
 3013,University of New South Wales,2014,IPRS,1961718
 3013,University of New South Wales,2014,JRE,31383748
 3013,University of New South Wales,2014,RIBG,20699009
 3013,University of New South Wales,2014,RTS,63037132
 3013,University of New South Wales,2014,SRE,15219234
-3014,University of Newcastle,2014,APA,6110420
-3014,University of Newcastle,2014,IPRS,498881
-3014,University of Newcastle,2014,JRE,8883731
-3014,University of Newcastle,2014,RIBG,5736912
-3014,University of Newcastle,2014,RTS,15181831
-3014,University of Newcastle,2014,SRE,4111284
 3027,University of South Australia,2014,APA,5770517
 3027,University of South Australia,2014,IPRS,469685
 3027,University of South Australia,2014,JRE,7587462
@@ -1593,12 +1593,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2013,RIBG,246565
 3003,Bond University,2013,RTS,898939
 3003,Bond University,2013,SRE,428067
-2200,Central Queensland University,2013,APA,907014
-2200,Central Queensland University,2013,IPRS,66473
-2200,Central Queensland University,2013,JRE,1317212
-2200,Central Queensland University,2013,RIBG,210936
-2200,Central Queensland University,2013,RTS,2219206
-2200,Central Queensland University,2013,SRE,366210
+2200,CQUniversity,2013,APA,907014
+2200,CQUniversity,2013,IPRS,66473
+2200,CQUniversity,2013,JRE,1317212
+2200,CQUniversity,2013,RIBG,210936
+2200,CQUniversity,2013,RTS,2219206
+2200,CQUniversity,2013,SRE,366210
 3001,Charles Darwin University,2013,APA,1682617
 3001,Charles Darwin University,2013,IPRS,132946
 3001,Charles Darwin University,2013,JRE,2969486
@@ -1683,12 +1683,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2013,RIBG,3370204
 3042,Queensland University of Technology,2013,RTS,18734018
 3042,Queensland University of Technology,2013,SRE,2362689
-3034,Royal Melbourne Institute of Technology,2013,APA,4835781
-3034,Royal Melbourne Institute of Technology,2013,IPRS,409495
-3034,Royal Melbourne Institute of Technology,2013,JRE,6190061
-3034,Royal Melbourne Institute of Technology,2013,RIBG,1887048
-3034,Royal Melbourne Institute of Technology,2013,RTS,13511669
-3034,Royal Melbourne Institute of Technology,2013,SRE,1601525
+3034,RMIT University,2013,APA,4835781
+3034,RMIT University,2013,IPRS,409495
+3034,RMIT University,2013,JRE,6190061
+3034,RMIT University,2013,RIBG,1887048
+3034,RMIT University,2013,RTS,13511669
+3034,RMIT University,2013,SRE,1601525
 3038,Southern Cross University,2013,APA,1580415
 3038,Southern Cross University,2013,IPRS,132946
 3038,Southern Cross University,2013,JRE,1553398
@@ -1719,6 +1719,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2013,RIBG,29530815
 3036,The University of Melbourne,2013,RTS,72824435
 3036,The University of Melbourne,2013,SRE,22780954
+3039,The University of New England,2013,APA,2557476
+3039,The University of New England,2013,IPRS,212612
+3039,The University of New England,2013,JRE,2886161
+3039,The University of New England,2013,RIBG,808809
+3039,The University of New England,2013,RTS,6887288
+3039,The University of New England,2013,SRE,877296
+3014,The University of Newcastle,2013,APA,5918530
+3014,The University of Newcastle,2013,IPRS,513010
+3014,The University of Newcastle,2013,JRE,8400132
+3014,The University of Newcastle,2013,RIBG,5521631
+3014,The University of Newcastle,2013,RTS,15291554
+3014,The University of Newcastle,2013,SRE,4068098
 3044,The University of Notre Dame Australia,2013,APA,201029
 3044,The University of Notre Dame Australia,2013,IPRS,66473
 3044,The University of Notre Dame Australia,2013,JRE,240706
@@ -1753,24 +1765,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2013,IPRS,66473
 4331,University of Divinity,2013,JRE,327139
 4331,University of Divinity,2013,RTS,752211
-3039,University of New England,2013,APA,2557476
-3039,University of New England,2013,IPRS,212612
-3039,University of New England,2013,JRE,2886161
-3039,University of New England,2013,RIBG,808809
-3039,University of New England,2013,RTS,6887288
-3039,University of New England,2013,SRE,877296
 3013,University of New South Wales,2013,APA,22890209
 3013,University of New South Wales,2013,IPRS,1933301
 3013,University of New South Wales,2013,JRE,30217293
 3013,University of New South Wales,2013,RIBG,19906517
 3013,University of New South Wales,2013,RTS,62198669
 3013,University of New South Wales,2013,SRE,15147944
-3014,University of Newcastle,2013,APA,5918530
-3014,University of Newcastle,2013,IPRS,513010
-3014,University of Newcastle,2013,JRE,8400132
-3014,University of Newcastle,2013,RIBG,5521631
-3014,University of Newcastle,2013,RTS,15291554
-3014,University of Newcastle,2013,SRE,4068098
 3027,University of South Australia,2013,APA,5521670
 3027,University of South Australia,2013,IPRS,465312
 3027,University of South Australia,2013,JRE,7345547
@@ -1836,12 +1836,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2012,RIBG,170877
 3003,Bond University,2012,RTS,779695
 3003,Bond University,2012,SRE,260626
-2200,Central Queensland University,2012,APA,799051
-2200,Central Queensland University,2012,IPRS,63978
-2200,Central Queensland University,2012,JRE,1284087
-2200,Central Queensland University,2012,RIBG,212005
-2200,Central Queensland University,2012,RTS,2208753
-2200,Central Queensland University,2012,SRE,323355
+2200,CQUniversity,2012,APA,799051
+2200,CQUniversity,2012,IPRS,63978
+2200,CQUniversity,2012,JRE,1284087
+2200,CQUniversity,2012,RIBG,212005
+2200,CQUniversity,2012,RTS,2208753
+2200,CQUniversity,2012,SRE,323355
 3001,Charles Darwin University,2012,APA,1474870
 3001,Charles Darwin University,2012,IPRS,127956
 3001,Charles Darwin University,2012,JRE,2791709
@@ -1926,12 +1926,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2012,RIBG,3666394
 3042,Queensland University of Technology,2012,RTS,17414569
 3042,Queensland University of Technology,2012,SRE,2449296
-3034,Royal Melbourne Institute of Technology,2012,APA,4366485
-3034,Royal Melbourne Institute of Technology,2012,IPRS,403403
-3034,Royal Melbourne Institute of Technology,2012,JRE,5913142
-3034,Royal Melbourne Institute of Technology,2012,RIBG,1849381
-3034,Royal Melbourne Institute of Technology,2012,RTS,13553422
-3034,Royal Melbourne Institute of Technology,2012,SRE,1344753
+3034,RMIT University,2012,APA,4366485
+3034,RMIT University,2012,IPRS,403403
+3034,RMIT University,2012,JRE,5913142
+3034,RMIT University,2012,RIBG,1849381
+3034,RMIT University,2012,RTS,13553422
+3034,RMIT University,2012,SRE,1344753
 3038,Southern Cross University,2012,APA,1556204
 3038,Southern Cross University,2012,IPRS,127956
 3038,Southern Cross University,2012,JRE,1672773
@@ -1962,6 +1962,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2012,RIBG,30673519
 3036,The University of Melbourne,2012,RTS,71979707
 3036,The University of Melbourne,2012,SRE,24232332
+3039,The University of New England,2012,APA,2513332
+3039,The University of New England,2012,IPRS,219771
+3039,The University of New England,2012,JRE,3111986
+3039,The University of New England,2012,RIBG,857718
+3039,The University of New England,2012,RTS,6977649
+3039,The University of New England,2012,SRE,858678
+3014,The University of Newcastle,2012,APA,5550335
+3014,The University of Newcastle,2012,IPRS,511823
+3014,The University of Newcastle,2012,JRE,8688776
+3014,The University of Newcastle,2012,RIBG,5971169
+3014,The University of Newcastle,2012,RTS,15074024
+3014,The University of Newcastle,2012,SRE,3659651
 3044,The University of Notre Dame Australia,2012,APA,161383
 3044,The University of Notre Dame Australia,2012,IPRS,63978
 3044,The University of Notre Dame Australia,2012,JRE,224174
@@ -1997,24 +2009,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2012,JRE,333539
 4331,University of Divinity,2012,RTS,726937
 4331,University of Divinity,2012,SRE,0
-3039,University of New England,2012,APA,2513332
-3039,University of New England,2012,IPRS,219771
-3039,University of New England,2012,JRE,3111986
-3039,University of New England,2012,RIBG,857718
-3039,University of New England,2012,RTS,6977649
-3039,University of New England,2012,SRE,858678
 3013,University of New South Wales,2012,APA,20846697
 3013,University of New South Wales,2012,IPRS,1858291
 3013,University of New South Wales,2012,JRE,31485545
 3013,University of New South Wales,2012,RIBG,22879879
 3013,University of New South Wales,2012,RTS,59152288
 3013,University of New South Wales,2012,SRE,16511695
-3014,University of Newcastle,2012,APA,5550335
-3014,University of Newcastle,2012,IPRS,511823
-3014,University of Newcastle,2012,JRE,8688776
-3014,University of Newcastle,2012,RIBG,5971169
-3014,University of Newcastle,2012,RTS,15074024
-3014,University of Newcastle,2012,SRE,3659651
 3027,University of South Australia,2012,APA,4926123
 3027,University of South Australia,2012,IPRS,447845
 3027,University of South Australia,2012,JRE,7707920
@@ -2081,12 +2081,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2011,RIBG,181274
 3003,Bond University,2011,RTS,678220
 3003,Bond University,2011,SRE,204827
-2200,Central Queensland University,2011,APA,682548
-2200,Central Queensland University,2011,IPRS,61633
-2200,Central Queensland University,2011,JRE,1291254
-2200,Central Queensland University,2011,RIBG,209810
-2200,Central Queensland University,2011,RTS,2239885
-2200,Central Queensland University,2011,SRE,237071
+2200,CQUniversity,2011,APA,682548
+2200,CQUniversity,2011,IPRS,61633
+2200,CQUniversity,2011,JRE,1291254
+2200,CQUniversity,2011,RIBG,209810
+2200,CQUniversity,2011,RTS,2239885
+2200,CQUniversity,2011,SRE,237071
 3001,Charles Darwin University,2011,APA,1222579
 3001,Charles Darwin University,2011,IPRS,123267
 3001,Charles Darwin University,2011,JRE,2607885
@@ -2179,13 +2179,13 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2011,RIBG,3558510
 3042,Queensland University of Technology,2011,RTS,16080734
 3042,Queensland University of Technology,2011,SRE,2153470
-3034,Royal Melbourne Institute of Technology,2011,APA,4228812
-3034,Royal Melbourne Institute of Technology,2011,CTS,117023
-3034,Royal Melbourne Institute of Technology,2011,IPRS,440843
-3034,Royal Melbourne Institute of Technology,2011,JRE,5553970
-3034,Royal Melbourne Institute of Technology,2011,RIBG,1802416
-3034,Royal Melbourne Institute of Technology,2011,RTS,13744456
-3034,Royal Melbourne Institute of Technology,2011,SRE,1186533
+3034,RMIT University,2011,APA,4228812
+3034,RMIT University,2011,CTS,117023
+3034,RMIT University,2011,IPRS,440843
+3034,RMIT University,2011,JRE,5553970
+3034,RMIT University,2011,RIBG,1802416
+3034,RMIT University,2011,RTS,13744456
+3034,RMIT University,2011,SRE,1186533
 3038,Southern Cross University,2011,APA,1322215
 3038,Southern Cross University,2011,CTS,48493
 3038,Southern Cross University,2011,IPRS,123267
@@ -2220,6 +2220,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2011,RIBG,30361619
 3036,The University of Melbourne,2011,RTS,70578754
 3036,The University of Melbourne,2011,SRE,17392804
+3039,The University of New England,2011,APA,2303987
+3039,The University of New England,2011,IPRS,229125
+3039,The University of New England,2011,JRE,2965119
+3039,The University of New England,2011,RIBG,964879
+3039,The University of New England,2011,RTS,7075998
+3039,The University of New England,2011,SRE,795464
+3014,The University of Newcastle,2011,APA,4806097
+3014,The University of Newcastle,2011,IPRS,493067
+3014,The University of Newcastle,2011,JRE,8538861
+3014,The University of Newcastle,2011,RIBG,5481602
+3014,The University of Newcastle,2011,RTS,14706808
+3014,The University of Newcastle,2011,SRE,2912950
 3044,The University of Notre Dame Australia,2011,APA,115916
 3044,The University of Notre Dame Australia,2011,CTS,22480
 3044,The University of Notre Dame Australia,2011,IPRS,61633
@@ -2258,12 +2270,6 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2011,IPRS,61633
 4331,University of Divinity,2011,JRE,312212
 4331,University of Divinity,2011,RTS,636299
-3039,University of New England,2011,APA,2303987
-3039,University of New England,2011,IPRS,229125
-3039,University of New England,2011,JRE,2965119
-3039,University of New England,2011,RIBG,964879
-3039,University of New England,2011,RTS,7075998
-3039,University of New England,2011,SRE,795464
 3013,University of New South Wales,2011,APA,17441716
 3013,University of New South Wales,2011,CTS,616776
 3013,University of New South Wales,2011,IPRS,1745494
@@ -2271,12 +2277,6 @@ institution_code,institution,year,program_code,amount_aud
 3013,University of New South Wales,2011,RIBG,21449461
 3013,University of New South Wales,2011,RTS,55556075
 3013,University of New South Wales,2011,SRE,11593490
-3014,University of Newcastle,2011,APA,4806097
-3014,University of Newcastle,2011,IPRS,493067
-3014,University of Newcastle,2011,JRE,8538861
-3014,University of Newcastle,2011,RIBG,5481602
-3014,University of Newcastle,2011,RTS,14706808
-3014,University of Newcastle,2011,SRE,2912950
 3027,University of South Australia,2011,APA,4058461
 3027,University of South Australia,2011,CTS,144244
 3027,University of South Australia,2011,IPRS,419201
@@ -2348,13 +2348,13 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2010,RIBG,181164
 3003,Bond University,2010,RTS,615435
 3003,Bond University,2010,SRE,322498
-2200,Central Queensland University,2010,APA,581204
-2200,Central Queensland University,2010,CTS,22126
-2200,Central Queensland University,2010,IPRS,56015
-2200,Central Queensland University,2010,JRE,1337807
-2200,Central Queensland University,2010,RIBG,197544
-2200,Central Queensland University,2010,RTS,2320643
-2200,Central Queensland University,2010,SRE,333574
+2200,CQUniversity,2010,APA,581204
+2200,CQUniversity,2010,CTS,22126
+2200,CQUniversity,2010,IPRS,56015
+2200,CQUniversity,2010,JRE,1337807
+2200,CQUniversity,2010,RIBG,197544
+2200,CQUniversity,2010,RTS,2320643
+2200,CQUniversity,2010,SRE,333574
 3001,Charles Darwin University,2010,APA,994756
 3001,Charles Darwin University,2010,CTS,36663
 3001,Charles Darwin University,2010,IPRS,112030
@@ -2453,13 +2453,13 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2010,RIBG,3349629
 3042,Queensland University of Technology,2010,RTS,15174144
 3042,Queensland University of Technology,2010,SRE,1421363
-3034,Royal Melbourne Institute of Technology,2010,APA,3921447
-3034,Royal Melbourne Institute of Technology,2010,CTS,133544
-3034,Royal Melbourne Institute of Technology,2010,IPRS,459239
-3034,Royal Melbourne Institute of Technology,2010,JRE,5369309
-3034,Royal Melbourne Institute of Technology,2010,RIBG,1729006
-3034,Royal Melbourne Institute of Technology,2010,RTS,14240003
-3034,Royal Melbourne Institute of Technology,2010,SRE,912835
+3034,RMIT University,2010,APA,3921447
+3034,RMIT University,2010,CTS,133544
+3034,RMIT University,2010,IPRS,459239
+3034,RMIT University,2010,JRE,5369309
+3034,RMIT University,2010,RIBG,1729006
+3034,RMIT University,2010,RTS,14240003
+3034,RMIT University,2010,SRE,912835
 3038,Southern Cross University,2010,APA,1066381
 3038,Southern Cross University,2010,CTS,35461
 3038,Southern Cross University,2010,IPRS,112030
@@ -2495,6 +2495,20 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2010,RIBG,30331384
 3036,The University of Melbourne,2010,RTS,69701704
 3036,The University of Melbourne,2010,SRE,10621955
+3039,The University of New England,2010,APA,2050362
+3039,The University of New England,2010,CTS,65740
+3039,The University of New England,2010,IPRS,224061
+3039,The University of New England,2010,JRE,3072020
+3039,The University of New England,2010,RIBG,1250494
+3039,The University of New England,2010,RTS,7331118
+3039,The University of New England,2010,SRE,773188
+3014,The University of Newcastle,2010,APA,3987922
+3014,The University of Newcastle,2010,CTS,134406
+3014,The University of Newcastle,2010,IPRS,448121
+3014,The University of Newcastle,2010,JRE,8329782
+3014,The University of Newcastle,2010,RIBG,5017151
+3014,The University of Newcastle,2010,RTS,14473950
+3014,The University of Newcastle,2010,SRE,1985002
 3044,The University of Notre Dame Australia,2010,APA,92726
 3044,The University of Notre Dame Australia,2010,CTS,22126
 3044,The University of Notre Dame Australia,2010,IPRS,56015
@@ -2536,13 +2550,6 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2010,JRE,284282
 4331,University of Divinity,2010,RTS,582121
 4331,University of Divinity,2010,SRE,200000
-3039,University of New England,2010,APA,2050362
-3039,University of New England,2010,CTS,65740
-3039,University of New England,2010,IPRS,224061
-3039,University of New England,2010,JRE,3072020
-3039,University of New England,2010,RIBG,1250494
-3039,University of New England,2010,RTS,7331118
-3039,University of New England,2010,SRE,773188
 3013,University of New South Wales,2010,APA,14116147
 3013,University of New South Wales,2010,CTS,489718
 3013,University of New South Wales,2010,IPRS,1789715
@@ -2550,13 +2557,6 @@ institution_code,institution,year,program_code,amount_aud
 3013,University of New South Wales,2010,RIBG,18981436
 3013,University of New South Wales,2010,RTS,53196026
 3013,University of New South Wales,2010,SRE,7151329
-3014,University of Newcastle,2010,APA,3987922
-3014,University of Newcastle,2010,CTS,134406
-3014,University of Newcastle,2010,IPRS,448121
-3014,University of Newcastle,2010,JRE,8329782
-3014,University of Newcastle,2010,RIBG,5017151
-3014,University of Newcastle,2010,RTS,14473950
-3014,University of Newcastle,2010,SRE,1985002
 3027,University of South Australia,2010,APA,3273017
 3027,University of South Australia,2010,CTS,114094
 3027,University of South Australia,2010,IPRS,367733
@@ -2630,12 +2630,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2009,IPRS,54737
 3003,Bond University,2009,RIBG,96582
 3003,Bond University,2009,RTS,533510
-2200,Central Queensland University,2009,APA,459137
-2200,Central Queensland University,2009,CTS,21671
-2200,Central Queensland University,2009,IGS,1298941
-2200,Central Queensland University,2009,IPRS,54737
-2200,Central Queensland University,2009,RIBG,186582
-2200,Central Queensland University,2009,RTS,2393213
+2200,CQUniversity,2009,APA,459137
+2200,CQUniversity,2009,CTS,21671
+2200,CQUniversity,2009,IGS,1298941
+2200,CQUniversity,2009,IPRS,54737
+2200,CQUniversity,2009,RIBG,186582
+2200,CQUniversity,2009,RTS,2393213
 3001,Charles Darwin University,2009,APA,684802
 3001,Charles Darwin University,2009,CTS,32051
 3001,Charles Darwin University,2009,IGS,2262880
@@ -2720,12 +2720,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2009,IPRS,476558
 3042,Queensland University of Technology,2009,RIBG,3237362
 3042,Queensland University of Technology,2009,RTS,14097535
-3034,Royal Melbourne Institute of Technology,2009,APA,2944451
-3034,Royal Melbourne Institute of Technology,2009,CTS,131408
-3034,Royal Melbourne Institute of Technology,2009,IGS,5242957
-3034,Royal Melbourne Institute of Technology,2009,IPRS,461711
-3034,Royal Melbourne Institute of Technology,2009,RIBG,1669328
-3034,Royal Melbourne Institute of Technology,2009,RTS,14186620
+3034,RMIT University,2009,APA,2944451
+3034,RMIT University,2009,CTS,131408
+3034,RMIT University,2009,IGS,5242957
+3034,RMIT University,2009,IPRS,461711
+3034,RMIT University,2009,RIBG,1669328
+3034,RMIT University,2009,RTS,14186620
 3038,Southern Cross University,2009,APA,820224
 3038,Southern Cross University,2009,CTS,37953
 3038,Southern Cross University,2009,IGS,1544093
@@ -2756,6 +2756,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2009,IPRS,2296065
 3036,The University of Melbourne,2009,RIBG,29070545
 3036,The University of Melbourne,2009,RTS,68155890
+3039,The University of New England,2009,APA,1605363
+3039,The University of New England,2009,CTS,70787
+3039,The University of New England,2009,IGS,3167199
+3039,The University of New England,2009,IPRS,218947
+3039,The University of New England,2009,RIBG,1466145
+3039,The University of New England,2009,RTS,7560375
+3014,The University of Newcastle,2009,APA,2978416
+3014,The University of Newcastle,2009,CTS,133402
+3014,The University of Newcastle,2009,IGS,7674787
+3014,The University of Newcastle,2009,IPRS,437894
+3014,The University of Newcastle,2009,RIBG,5053890
+3014,The University of Newcastle,2009,RTS,14135307
 3044,The University of Notre Dame Australia,2009,APA,63568
 3044,The University of Notre Dame Australia,2009,CTS,21671
 3044,The University of Notre Dame Australia,2009,IGS,130059
@@ -2791,24 +2803,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2009,IGS,209100
 4331,University of Divinity,2009,IPRS,54737
 4331,University of Divinity,2009,RTS,584091
-3039,University of New England,2009,APA,1605363
-3039,University of New England,2009,CTS,70787
-3039,University of New England,2009,IGS,3167199
-3039,University of New England,2009,IPRS,218947
-3039,University of New England,2009,RIBG,1466145
-3039,University of New England,2009,RTS,7560375
 3013,University of New South Wales,2009,APA,10065362
 3013,University of New South Wales,2009,CTS,470117
 3013,University of New South Wales,2009,IGS,24830239
 3013,University of New South Wales,2009,IPRS,1706064
 3013,University of New South Wales,2009,RIBG,17316183
 3013,University of New South Wales,2009,RTS,50274904
-3014,University of Newcastle,2009,APA,2978416
-3014,University of Newcastle,2009,CTS,133402
-3014,University of Newcastle,2009,IGS,7674787
-3014,University of Newcastle,2009,IPRS,437894
-3014,University of Newcastle,2009,RIBG,5053890
-3014,University of Newcastle,2009,RTS,14135307
 3027,University of South Australia,2009,APA,2355635
 3027,University of South Australia,2009,CTS,109712
 3027,University of South Australia,2009,IGS,5708391
@@ -2871,12 +2871,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2008,IPRS,55461
 3003,Bond University,2008,RIBG,36888
 3003,Bond University,2008,RTS,446470
-2200,Central Queensland University,2008,APA,399745
-2200,Central Queensland University,2008,IGS,1339186
-2200,Central Queensland University,2008,IPRS,55461
-2200,Central Queensland University,2008,RIBG,270412
-2200,Central Queensland University,2008,RPS,80884
-2200,Central Queensland University,2008,RTS,2467357
+2200,CQUniversity,2008,APA,399745
+2200,CQUniversity,2008,IGS,1339186
+2200,CQUniversity,2008,IPRS,55461
+2200,CQUniversity,2008,RIBG,270412
+2200,CQUniversity,2008,RPS,80884
+2200,CQUniversity,2008,RTS,2467357
 3001,Charles Darwin University,2008,APA,507002
 3001,Charles Darwin University,2008,CTS,28499
 3001,Charles Darwin University,2008,IGS,2056091
@@ -2963,12 +2963,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2008,IPRS,448341
 3042,Queensland University of Technology,2008,RIBG,3301793
 3042,Queensland University of Technology,2008,RTS,13044533
-3034,Royal Melbourne Institute of Technology,2008,APA,2439391
-3034,Royal Melbourne Institute of Technology,2008,CTS,126740
-3034,Royal Melbourne Institute of Technology,2008,IGS,5223518
-3034,Royal Melbourne Institute of Technology,2008,IPRS,591759
-3034,Royal Melbourne Institute of Technology,2008,RIBG,1649788
-3034,Royal Melbourne Institute of Technology,2008,RTS,13963070
+3034,RMIT University,2008,APA,2439391
+3034,RMIT University,2008,CTS,126740
+3034,RMIT University,2008,IGS,5223518
+3034,RMIT University,2008,IPRS,591759
+3034,RMIT University,2008,RIBG,1649788
+3034,RMIT University,2008,RTS,13963070
 3038,Southern Cross University,2008,APA,677933
 3038,Southern Cross University,2008,CTS,34299
 3038,Southern Cross University,2008,IGS,1591934
@@ -2999,6 +2999,20 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2008,IPRS,2107496
 3036,The University of Melbourne,2008,RIBG,27095313
 3036,The University of Melbourne,2008,RTS,66370836
+3039,The University of New England,2008,APA,1305397
+3039,The University of New England,2008,CTS,70604
+3039,The University of New England,2008,IGS,3265328
+3039,The University of New England,2008,IPRS,232850
+3039,The University of New England,2008,RIBG,1583842
+3039,The University of New England,2008,RPS,620413
+3039,The University of New England,2008,RTS,7700108
+3014,The University of Newcastle,2008,APA,2389237
+3014,The University of Newcastle,2008,CTS,134746
+3014,The University of Newcastle,2008,IGS,7478359
+3014,The University of Newcastle,2008,IPRS,449808
+3014,The University of Newcastle,2008,RIBG,5336427
+3014,The University of Newcastle,2008,RPS,513570
+3014,The University of Newcastle,2008,RTS,13715357
 3044,The University of Notre Dame Australia,2008,APA,62162
 3044,The University of Notre Dame Australia,2008,IGS,124028
 3044,The University of Notre Dame Australia,2008,IPRS,55461
@@ -3033,26 +3047,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2008,IGS,215578
 4331,University of Divinity,2008,IPRS,55461
 4331,University of Divinity,2008,RTS,574860
-3039,University of New England,2008,APA,1305397
-3039,University of New England,2008,CTS,70604
-3039,University of New England,2008,IGS,3265328
-3039,University of New England,2008,IPRS,232850
-3039,University of New England,2008,RIBG,1583842
-3039,University of New England,2008,RPS,620413
-3039,University of New England,2008,RTS,7700108
 3013,University of New South Wales,2008,APA,7642699
 3013,University of New South Wales,2008,CTS,452202
 3013,University of New South Wales,2008,IGS,23070982
 3013,University of New South Wales,2008,IPRS,1414032
 3013,University of New South Wales,2008,RIBG,16652755
 3013,University of New South Wales,2008,RTS,46905743
-3014,University of Newcastle,2008,APA,2389237
-3014,University of Newcastle,2008,CTS,134746
-3014,University of Newcastle,2008,IGS,7478359
-3014,University of Newcastle,2008,IPRS,449808
-3014,University of Newcastle,2008,RIBG,5336427
-3014,University of Newcastle,2008,RPS,513570
-3014,University of Newcastle,2008,RTS,13715357
 3027,University of South Australia,2008,APA,1832312
 3027,University of South Australia,2008,CTS,103893
 3027,University of South Australia,2008,IGS,5309636
@@ -3117,12 +3117,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2007,IPRS,74299
 3003,Bond University,2007,RIBG,35803
 3003,Bond University,2007,RTS,361487
-2200,Central Queensland University,2007,APA,409265
-2200,Central Queensland University,2007,IGS,1314698
-2200,Central Queensland University,2007,IPRS,120911
-2200,Central Queensland University,2007,RIBG,236786
-2200,Central Queensland University,2007,RPS,62379
-2200,Central Queensland University,2007,RTS,2546292
+2200,CQUniversity,2007,APA,409265
+2200,CQUniversity,2007,IGS,1314698
+2200,CQUniversity,2007,IPRS,120911
+2200,CQUniversity,2007,RIBG,236786
+2200,CQUniversity,2007,RPS,62379
+2200,CQUniversity,2007,RTS,2546292
 3001,Charles Darwin University,2007,APA,466491
 3001,Charles Darwin University,2007,CTS,31844
 3001,Charles Darwin University,2007,IGS,1952197
@@ -3209,12 +3209,12 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2007,IPRS,418201
 3042,Queensland University of Technology,2007,RIBG,2939693
 3042,Queensland University of Technology,2007,RTS,12046364
-3034,Royal Melbourne Institute of Technology,2007,APA,2484689
-3034,Royal Melbourne Institute of Technology,2007,CTS,127487
-3034,Royal Melbourne Institute of Technology,2007,IGS,5390622
-3034,Royal Melbourne Institute of Technology,2007,IPRS,533631
-3034,Royal Melbourne Institute of Technology,2007,RIBG,1736373
-3034,Royal Melbourne Institute of Technology,2007,RTS,13695018
+3034,RMIT University,2007,APA,2484689
+3034,RMIT University,2007,CTS,127487
+3034,RMIT University,2007,IGS,5390622
+3034,RMIT University,2007,IPRS,533631
+3034,RMIT University,2007,RIBG,1736373
+3034,RMIT University,2007,RTS,13695018
 3038,Southern Cross University,2007,APA,706591
 3038,Southern Cross University,2007,CTS,33276
 3038,Southern Cross University,2007,IGS,1538847
@@ -3245,6 +3245,20 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2007,IPRS,2105352
 3036,The University of Melbourne,2007,RIBG,25779668
 3036,The University of Melbourne,2007,RTS,63502430
+3039,The University of New England,2007,APA,1280757
+3039,The University of New England,2007,CTS,68509
+3039,The University of New England,2007,IGS,3369788
+3039,The University of New England,2007,IPRS,234209
+3039,The University of New England,2007,RIBG,1766527
+3039,The University of New England,2007,RPS,583610
+3039,The University of New England,2007,RTS,7946447
+3014,The University of Newcastle,2007,APA,2267915
+3014,The University of Newcastle,2007,CTS,128059
+3014,The University of Newcastle,2007,IGS,7587487
+3014,The University of Newcastle,2007,IPRS,418201
+3014,The University of Newcastle,2007,RIBG,5322959
+3014,The University of Newcastle,2007,RPS,590298
+3014,The University of Newcastle,2007,RTS,13226401
 3044,The University of Notre Dame Australia,2007,APA,60988
 3044,The University of Notre Dame Australia,2007,CTS,20810
 3044,The University of Notre Dame Australia,2007,IGS,101483
@@ -3280,26 +3294,12 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2007,IGS,222474
 4331,University of Divinity,2007,IPRS,98902
 4331,University of Divinity,2007,RTS,508950
-3039,University of New England,2007,APA,1280757
-3039,University of New England,2007,CTS,68509
-3039,University of New England,2007,IGS,3369788
-3039,University of New England,2007,IPRS,234209
-3039,University of New England,2007,RIBG,1766527
-3039,University of New England,2007,RPS,583610
-3039,University of New England,2007,RTS,7946447
 3013,University of New South Wales,2007,APA,7178826
 3013,University of New South Wales,2007,CTS,420377
 3013,University of New South Wales,2007,IGS,22769450
 3013,University of New South Wales,2007,IPRS,1371496
 3013,University of New South Wales,2007,RIBG,17212183
 3013,University of New South Wales,2007,RTS,44277400
-3014,University of Newcastle,2007,APA,2267915
-3014,University of Newcastle,2007,CTS,128059
-3014,University of Newcastle,2007,IGS,7587487
-3014,University of Newcastle,2007,IPRS,418201
-3014,University of Newcastle,2007,RIBG,5322959
-3014,University of Newcastle,2007,RPS,590298
-3014,University of Newcastle,2007,RTS,13226401
 3027,University of South Australia,2007,APA,1748051
 3027,University of South Australia,2007,CTS,98087
 3027,University of South Australia,2007,IGS,4998339
@@ -3362,12 +3362,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2006,IPRS,43880
 3003,Bond University,2006,RIBG,17171
 3003,Bond University,2006,RTS,247151
-2200,Central Queensland University,2006,APA,399966
-2200,Central Queensland University,2006,IGS,1290817
-2200,Central Queensland University,2006,IPRS,13727
-2200,Central Queensland University,2006,RIBG,243545
-2200,Central Queensland University,2006,RPS,33591
-2200,Central Queensland University,2006,RTS,2627752
+2200,CQUniversity,2006,APA,399966
+2200,CQUniversity,2006,IGS,1290817
+2200,CQUniversity,2006,IPRS,13727
+2200,CQUniversity,2006,RIBG,243545
+2200,CQUniversity,2006,RPS,33591
+2200,CQUniversity,2006,RTS,2627752
 3001,Charles Darwin University,2006,APA,381538
 3001,Charles Darwin University,2006,IGS,1452512
 3001,Charles Darwin University,2006,IPRS,74756
@@ -3440,11 +3440,11 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2006,IPRS,429197
 3042,Queensland University of Technology,2006,RIBG,2372759
 3042,Queensland University of Technology,2006,RTS,11091437
-3034,Royal Melbourne Institute of Technology,2006,APA,2509420
-3034,Royal Melbourne Institute of Technology,2006,IGS,5477147
-3034,Royal Melbourne Institute of Technology,2006,IPRS,398523
-3034,Royal Melbourne Institute of Technology,2006,RIBG,1620975
-3034,Royal Melbourne Institute of Technology,2006,RTS,13262882
+3034,RMIT University,2006,APA,2509420
+3034,RMIT University,2006,IGS,5477147
+3034,RMIT University,2006,IPRS,398523
+3034,RMIT University,2006,RIBG,1620975
+3034,RMIT University,2006,RTS,13262882
 3038,Southern Cross University,2006,APA,710770
 3038,Southern Cross University,2006,IGS,1416122
 3038,Southern Cross University,2006,IPRS,94149
@@ -3470,6 +3470,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2006,IPRS,2277219
 3036,The University of Melbourne,2006,RIBG,26050735
 3036,The University of Melbourne,2006,RTS,59906570
+3039,The University of New England,2006,APA,1258717
+3039,The University of New England,2006,IGS,3477596
+3039,The University of New England,2006,IPRS,257515
+3039,The University of New England,2006,RIBG,2095373
+3039,The University of New England,2006,RPS,510453
+3039,The University of New England,2006,RTS,8200666
+3014,The University of Newcastle,2006,APA,2164643
+3014,The University of Newcastle,2006,IGS,7023467
+3014,The University of Newcastle,2006,IPRS,233724
+3014,The University of Newcastle,2006,RIBG,5079830
+3014,The University of Newcastle,2006,RPS,839198
+3014,The University of Newcastle,2006,RTS,12881514
 3044,The University of Notre Dame Australia,2006,APA,59939
 3044,The University of Notre Dame Australia,2006,IGS,95343
 3044,The University of Notre Dame Australia,2006,IPRS,53772
@@ -3498,23 +3510,11 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2006,IGS,200499
 4331,University of Divinity,2006,IPRS,28281
 4331,University of Divinity,2006,RTS,371826
-3039,University of New England,2006,APA,1258717
-3039,University of New England,2006,IGS,3477596
-3039,University of New England,2006,IPRS,257515
-3039,University of New England,2006,RIBG,2095373
-3039,University of New England,2006,RPS,510453
-3039,University of New England,2006,RTS,8200666
 3013,University of New South Wales,2006,APA,6937380
 3013,University of New South Wales,2006,IGS,23022144
 3013,University of New South Wales,2006,IPRS,1606124
 3013,University of New South Wales,2006,RIBG,17028054
 3013,University of New South Wales,2006,RTS,42568321
-3014,University of Newcastle,2006,APA,2164643
-3014,University of Newcastle,2006,IGS,7023467
-3014,University of Newcastle,2006,IPRS,233724
-3014,University of Newcastle,2006,RIBG,5079830
-3014,University of Newcastle,2006,RPS,839198
-3014,University of Newcastle,2006,RTS,12881514
 3027,University of South Australia,2006,APA,1660448
 3027,University of South Australia,2006,IGS,4773046
 3027,University of South Australia,2006,IPRS,301957
@@ -3569,12 +3569,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2005,IPRS,55323
 3003,Bond University,2005,RIBG,16483
 3003,Bond University,2005,RTS,149570
-2200,Central Queensland University,2005,APA,403248
-2200,Central Queensland University,2005,IGS,1208869
-2200,Central Queensland University,2005,IPRS,55323
-2200,Central Queensland University,2005,RIBG,377980
-2200,Central Queensland University,2005,RPS,12137
-2200,Central Queensland University,2005,RTS,2714479
+2200,CQUniversity,2005,APA,403248
+2200,CQUniversity,2005,IGS,1208869
+2200,CQUniversity,2005,IPRS,55323
+2200,CQUniversity,2005,RIBG,377980
+2200,CQUniversity,2005,RPS,12137
+2200,CQUniversity,2005,RTS,2714479
 3001,Charles Darwin University,2005,APA,342276
 3001,Charles Darwin University,2005,IGS,1153125
 3001,Charles Darwin University,2005,IPRS,56281
@@ -3648,11 +3648,11 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2005,IPRS,376281
 3042,Queensland University of Technology,2005,RIBG,2049454
 3042,Queensland University of Technology,2005,RTS,10421986
-3034,Royal Melbourne Institute of Technology,2005,APA,2495092
-3034,Royal Melbourne Institute of Technology,2005,IGS,5231466
-3034,Royal Melbourne Institute of Technology,2005,IPRS,508888
-3034,Royal Melbourne Institute of Technology,2005,RIBG,1231201
-3034,Royal Melbourne Institute of Technology,2005,RTS,12636244
+3034,RMIT University,2005,APA,2495092
+3034,RMIT University,2005,IGS,5231466
+3034,RMIT University,2005,IPRS,508888
+3034,RMIT University,2005,RIBG,1231201
+3034,RMIT University,2005,RTS,12636244
 3038,Southern Cross University,2005,APA,657140
 3038,Southern Cross University,2005,IGS,1336270
 3038,Southern Cross University,2005,IPRS,141897
@@ -3678,6 +3678,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2005,IPRS,1944386
 3036,The University of Melbourne,2005,RIBG,25038357
 3036,The University of Melbourne,2005,RTS,56851292
+3039,The University of New England,2005,APA,1243875
+3039,The University of New England,2005,IGS,3592363
+3039,The University of New England,2005,IPRS,271970
+3039,The University of New England,2005,RIBG,2182116
+3039,The University of New England,2005,RPS,394006
+3039,The University of New England,2005,RTS,8471323
+3014,The University of Newcastle,2005,APA,2087383
+3014,The University of Newcastle,2005,IGS,6591675
+3014,The University of Newcastle,2005,IPRS,400353
+3014,The University of Newcastle,2005,RIBG,4476009
+3014,The University of Newcastle,2005,RPS,1141770
+3014,The University of Newcastle,2005,RTS,12567130
 3044,The University of Notre Dame Australia,2005,APA,58826
 3044,The University of Notre Dame Australia,2005,IGS,98489
 3044,The University of Notre Dame Australia,2005,IPRS,55323
@@ -3706,23 +3718,11 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2005,IGS,175875
 4331,University of Divinity,2005,IPRS,55323
 4331,University of Divinity,2005,RTS,253744
-3039,University of New England,2005,APA,1243875
-3039,University of New England,2005,IGS,3592363
-3039,University of New England,2005,IPRS,271970
-3039,University of New England,2005,RIBG,2182116
-3039,University of New England,2005,RPS,394006
-3039,University of New England,2005,RTS,8471323
 3013,University of New South Wales,2005,APA,7051086
 3013,University of New South Wales,2005,IGS,23781916
 3013,University of New South Wales,2005,IPRS,1432906
 3013,University of New South Wales,2005,RIBG,16215215
 3013,University of New South Wales,2005,RTS,42138012
-3014,University of Newcastle,2005,APA,2087383
-3014,University of Newcastle,2005,IGS,6591675
-3014,University of Newcastle,2005,IPRS,400353
-3014,University of Newcastle,2005,RIBG,4476009
-3014,University of Newcastle,2005,RPS,1141770
-3014,University of Newcastle,2005,RTS,12567130
 3027,University of South Australia,2005,APA,1590555
 3027,University of South Australia,2005,IGS,4663530
 3027,University of South Australia,2005,IPRS,321349
@@ -3775,12 +3775,12 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2004,IPRS,55563
 3003,Bond University,2004,RIBG,31900
 3003,Bond University,2004,RTS,28309
-2200,Central Queensland University,2004,APA,375416
-2200,Central Queensland University,2004,IGS,1043461
-2200,Central Queensland University,2004,IPRS,66591
-2200,Central Queensland University,2004,RIBG,346270
-2200,Central Queensland University,2004,RPS,33500
-2200,Central Queensland University,2004,RTS,2798580
+2200,CQUniversity,2004,APA,375416
+2200,CQUniversity,2004,IGS,1043461
+2200,CQUniversity,2004,IPRS,66591
+2200,CQUniversity,2004,RIBG,346270
+2200,CQUniversity,2004,RPS,33500
+2200,CQUniversity,2004,RTS,2798580
 3001,Charles Darwin University,2004,APA,360402
 3001,Charles Darwin University,2004,IGS,1188849
 3001,Charles Darwin University,2004,IPRS,55563
@@ -3855,11 +3855,11 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2004,IPRS,364765
 3042,Queensland University of Technology,2004,RIBG,1745934
 3042,Queensland University of Technology,2004,RTS,9887670
-3034,Royal Melbourne Institute of Technology,2004,APA,2204351
-3034,Royal Melbourne Institute of Technology,2004,IGS,4896266
-3034,Royal Melbourne Institute of Technology,2004,IPRS,535271
-3034,Royal Melbourne Institute of Technology,2004,RIBG,1106856
-3034,Royal Melbourne Institute of Technology,2004,RTS,12110714
+3034,RMIT University,2004,APA,2204351
+3034,RMIT University,2004,IGS,4896266
+3034,RMIT University,2004,IPRS,535271
+3034,RMIT University,2004,RIBG,1106856
+3034,RMIT University,2004,RTS,12110714
 3038,Southern Cross University,2004,APA,582863
 3038,Southern Cross University,2004,IGS,1304352
 3038,Southern Cross University,2004,IPRS,126819
@@ -3885,6 +3885,18 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2004,IPRS,1740693
 3036,The University of Melbourne,2004,RIBG,21901068
 3036,The University of Melbourne,2004,RTS,53772689
+3039,The University of New England,2004,APA,1298719
+3039,The University of New England,2004,IGS,3703657
+3039,The University of New England,2004,IPRS,308354
+3039,The University of New England,2004,RIBG,2012574
+3039,The University of New England,2004,RPS,461152
+3039,The University of New England,2004,RTS,8718335
+3014,The University of Newcastle,2004,APA,1952853
+3014,The University of Newcastle,2004,IGS,6769514
+3014,The University of Newcastle,2004,IPRS,393607
+3014,The University of Newcastle,2004,RIBG,3903952
+3014,The University of Newcastle,2004,RPS,2615453
+3014,The University of Newcastle,2004,RTS,12473468
 3044,The University of Notre Dame Australia,2004,APA,39972
 3044,The University of Notre Dame Australia,2004,IGS,101540
 3044,The University of Notre Dame Australia,2004,IPRS,55563
@@ -3914,23 +3926,11 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2004,IGS,154079
 4331,University of Divinity,2004,IPRS,44535
 4331,University of Divinity,2004,RTS,99221
-3039,University of New England,2004,APA,1298719
-3039,University of New England,2004,IGS,3703657
-3039,University of New England,2004,IPRS,308354
-3039,University of New England,2004,RIBG,2012574
-3039,University of New England,2004,RPS,461152
-3039,University of New England,2004,RTS,8718335
 3013,University of New South Wales,2004,APA,6860499
 3013,University of New South Wales,2004,IGS,24518694
 3013,University of New South Wales,2004,IPRS,1517168
 3013,University of New South Wales,2004,RIBG,14903584
 3013,University of New South Wales,2004,RTS,41612373
-3014,University of Newcastle,2004,APA,1952853
-3014,University of Newcastle,2004,IGS,6769514
-3014,University of Newcastle,2004,IPRS,393607
-3014,University of Newcastle,2004,RIBG,3903952
-3014,University of Newcastle,2004,RPS,2615453
-3014,University of Newcastle,2004,RTS,12473468
 3027,University of South Australia,2004,APA,1421292
 3027,University of South Australia,2004,IGS,4766380
 3027,University of South Australia,2004,IPRS,298174
@@ -3981,11 +3981,11 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2003,IPRS,55580
 3003,Bond University,2003,RIBG,24916
 3003,Bond University,2003,RTS,26345
-2200,Central Queensland University,2003,APA,333237
-2200,Central Queensland University,2003,IGS,971052
-2200,Central Queensland University,2003,IPRS,68733
-2200,Central Queensland University,2003,RIBG,284291
-2200,Central Queensland University,2003,RTS,2803758
+2200,CQUniversity,2003,APA,333237
+2200,CQUniversity,2003,IGS,971052
+2200,CQUniversity,2003,IPRS,68733
+2200,CQUniversity,2003,RIBG,284291
+2200,CQUniversity,2003,RTS,2803758
 3001,Charles Darwin University,2003,APA,322922
 3001,Charles Darwin University,2003,IGS,1235817
 3001,Charles Darwin University,2003,IPRS,55580
@@ -4059,11 +4059,11 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2003,IPRS,349180
 3042,Queensland University of Technology,2003,RIBG,1495461
 3042,Queensland University of Technology,2003,RTS,9485113
-3034,Royal Melbourne Institute of Technology,2003,APA,2281193
-3034,Royal Melbourne Institute of Technology,2003,IGS,4556500
-3034,Royal Melbourne Institute of Technology,2003,IPRS,553257
-3034,Royal Melbourne Institute of Technology,2003,RIBG,1010970
-3034,Royal Melbourne Institute of Technology,2003,RTS,12133121
+3034,RMIT University,2003,APA,2281193
+3034,RMIT University,2003,IGS,4556500
+3034,RMIT University,2003,IPRS,553257
+3034,RMIT University,2003,RIBG,1010970
+3034,RMIT University,2003,RTS,12133121
 3038,Southern Cross University,2003,APA,502155
 3038,Southern Cross University,2003,IGS,1242832
 3038,Southern Cross University,2003,IPRS,100129
@@ -4090,6 +4090,17 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2003,IPRS,1510000
 3036,The University of Melbourne,2003,RIBG,17626140
 3036,The University of Melbourne,2003,RTS,52496884
+3039,The University of New England,2003,APA,1286819
+3039,The University of New England,2003,IGS,3849975
+3039,The University of New England,2003,IPRS,366151
+3039,The University of New England,2003,RIBG,1630272
+3039,The University of New England,2003,RTS,8734971
+3014,The University of Newcastle,2003,APA,2039059
+3014,The University of Newcastle,2003,IGS,7036954
+3014,The University of Newcastle,2003,IPRS,380576
+3014,The University of Newcastle,2003,RIBG,3336782
+3014,The University of Newcastle,2003,RPS,1583028
+3014,The University of Newcastle,2003,RTS,12496547
 3044,The University of Notre Dame Australia,2003,APA,64540
 3044,The University of Notre Dame Australia,2003,IGS,105552
 3044,The University of Notre Dame Australia,2003,IPRS,55580
@@ -4119,22 +4130,11 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2003,IGS,143387
 4331,University of Divinity,2003,IPRS,31396
 4331,University of Divinity,2003,RTS,92336
-3039,University of New England,2003,APA,1286819
-3039,University of New England,2003,IGS,3849975
-3039,University of New England,2003,IPRS,366151
-3039,University of New England,2003,RIBG,1630272
-3039,University of New England,2003,RTS,8734971
 3013,University of New South Wales,2003,APA,6679937
 3013,University of New South Wales,2003,IGS,25487339
 3013,University of New South Wales,2003,IPRS,1602493
 3013,University of New South Wales,2003,RIBG,13462271
 3013,University of New South Wales,2003,RTS,41688917
-3014,University of Newcastle,2003,APA,2039059
-3014,University of Newcastle,2003,IGS,7036954
-3014,University of Newcastle,2003,IPRS,380576
-3014,University of Newcastle,2003,RIBG,3336782
-3014,University of Newcastle,2003,RPS,1583028
-3014,University of Newcastle,2003,RTS,12496547
 3027,University of South Australia,2003,APA,1340213
 3027,University of South Australia,2003,IGS,4529743
 3027,University of South Australia,2003,IPRS,280447
@@ -4185,11 +4185,11 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2002,IPRS,40079
 3003,Bond University,2002,RIBG,14720
 3003,Bond University,2002,RTS,24510
-2200,Central Queensland University,2002,APA,317845
-2200,Central Queensland University,2002,IGS,903445
-2200,Central Queensland University,2002,IPRS,71630
-2200,Central Queensland University,2002,RIBG,242162
-2200,Central Queensland University,2002,RTS,2821812
+2200,CQUniversity,2002,APA,317845
+2200,CQUniversity,2002,IGS,903445
+2200,CQUniversity,2002,IPRS,71630
+2200,CQUniversity,2002,RIBG,242162
+2200,CQUniversity,2002,RTS,2821812
 3001,Charles Darwin University,2002,APA,434554
 3001,Charles Darwin University,2002,IGS,1234472
 3001,Charles Darwin University,2002,IPRS,55854
@@ -4263,11 +4263,11 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2002,IPRS,312954
 3042,Queensland University of Technology,2002,RIBG,1335606
 3042,Queensland University of Technology,2002,RTS,9546191
-3034,Royal Melbourne Institute of Technology,2002,APA,1818936
-3034,Royal Melbourne Institute of Technology,2002,IGS,4239269
-3034,Royal Melbourne Institute of Technology,2002,IPRS,574317
-3034,Royal Melbourne Institute of Technology,2002,RIBG,779532
-3034,Royal Melbourne Institute of Technology,2002,RTS,12211251
+3034,RMIT University,2002,APA,1818936
+3034,RMIT University,2002,IGS,4239269
+3034,RMIT University,2002,IPRS,574317
+3034,RMIT University,2002,RIBG,779532
+3034,RMIT University,2002,RTS,12211251
 3038,Southern Cross University,2002,APA,466409
 3038,Southern Cross University,2002,IGS,1239785
 3038,Southern Cross University,2002,IPRS,87405
@@ -4294,6 +4294,17 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2002,IPRS,1254800
 3036,The University of Melbourne,2002,RIBG,14378439
 3036,The University of Melbourne,2002,RTS,52794033
+3039,The University of New England,2002,APA,1320823
+3039,The University of New England,2002,IGS,3845787
+3039,The University of New England,2002,IPRS,415282
+3039,The University of New England,2002,RIBG,1400881
+3039,The University of New England,2002,RTS,8574243
+3014,The University of Newcastle,2002,APA,2192991
+3014,The University of Newcastle,2002,IGS,7029298
+3014,The University of Newcastle,2002,IPRS,361986
+3014,The University of Newcastle,2002,RIBG,2753560
+3014,The University of Newcastle,2002,RPS,1023329
+3014,The University of Newcastle,2002,RTS,12577016
 3044,The University of Notre Dame Australia,2002,APA,66527
 3044,The University of Notre Dame Australia,2002,IGS,105437
 3044,The University of Notre Dame Australia,2002,IPRS,55854
@@ -4323,22 +4334,11 @@ institution_code,institution,year,program_code,amount_aud
 4331,University of Divinity,2002,IGS,133404
 4331,University of Divinity,2002,IPRS,15776
 4331,University of Divinity,2002,RTS,85907
-3039,University of New England,2002,APA,1320823
-3039,University of New England,2002,IGS,3845787
-3039,University of New England,2002,IPRS,415282
-3039,University of New England,2002,RIBG,1400881
-3039,University of New England,2002,RTS,8574243
 3013,University of New South Wales,2002,APA,6602549
 3013,University of New South Wales,2002,IGS,25459614
 3013,University of New South Wales,2002,IPRS,1701633
 3013,University of New South Wales,2002,RIBG,12030903
 3013,University of New South Wales,2002,RTS,40289257
-3014,University of Newcastle,2002,APA,2192991
-3014,University of Newcastle,2002,IGS,7029298
-3014,University of Newcastle,2002,IPRS,361986
-3014,University of Newcastle,2002,RIBG,2753560
-3014,University of Newcastle,2002,RPS,1023329
-3014,University of Newcastle,2002,RTS,12577016
 3027,University of South Australia,2002,APA,1354014
 3027,University of South Australia,2002,IGS,4214376
 3027,University of South Australia,2002,IPRS,252410
@@ -4386,11 +4386,11 @@ institution_code,institution,year,program_code,amount_aud
 3003,Bond University,2001,APA,53580
 3003,Bond University,2001,IGS,55574
 3003,Bond University,2001,IPRS,55173
-2200,Central Queensland University,2001,APA,321480
-2200,Central Queensland University,2001,IGS,840923
-2200,Central Queensland University,2001,IPRS,55173
-2200,Central Queensland University,2001,RIBG,170294
-2200,Central Queensland University,2001,RTS,2747000
+2200,CQUniversity,2001,APA,321480
+2200,CQUniversity,2001,IGS,840923
+2200,CQUniversity,2001,IPRS,55173
+2200,CQUniversity,2001,RIBG,170294
+2200,CQUniversity,2001,RTS,2747000
 3001,Charles Darwin University,2001,APA,380287
 3001,Charles Darwin University,2001,IGS,1215177
 3001,Charles Darwin University,2001,IPRS,55173
@@ -4461,11 +4461,11 @@ institution_code,institution,year,program_code,amount_aud
 3042,Queensland University of Technology,2001,IPRS,248867
 3042,Queensland University of Technology,2001,RIBG,1013098
 3042,Queensland University of Technology,2001,RTS,9994000
-3034,Royal Melbourne Institute of Technology,2001,APA,2164546
-3034,Royal Melbourne Institute of Technology,2001,IGS,3945892
-3034,Royal Melbourne Institute of Technology,2001,IPRS,536473
-3034,Royal Melbourne Institute of Technology,2001,RIBG,609081
-3034,Royal Melbourne Institute of Technology,2001,RTS,12312000
+3034,RMIT University,2001,APA,2164546
+3034,RMIT University,2001,IGS,3945892
+3034,RMIT University,2001,IPRS,536473
+3034,RMIT University,2001,RIBG,609081
+3034,RMIT University,2001,RTS,12312000
 3038,Southern Cross University,2001,APA,415572
 3038,Southern Cross University,2001,IGS,1233755
 3038,Southern Cross University,2001,IPRS,55173
@@ -4491,6 +4491,16 @@ institution_code,institution,year,program_code,amount_aud
 3036,The University of Melbourne,2001,IPRS,1024816
 3036,The University of Melbourne,2001,RIBG,10738371
 3036,The University of Melbourne,2001,RTS,53791000
+3039,The University of New England,2001,APA,1419217
+3039,The University of New England,2001,IGS,3827081
+3039,The University of New England,2001,IPRS,456647
+3039,The University of New England,2001,RIBG,1182759
+3039,The University of New England,2001,RTS,8066000
+3014,The University of Newcastle,2001,APA,2041704
+3014,The University of Newcastle,2001,IGS,6995107
+3014,The University of Newcastle,2001,IPRS,364496
+3014,The University of Newcastle,2001,RIBG,2059881
+3014,The University of Newcastle,2001,RTS,13167000
 3044,The University of Notre Dame Australia,2001,APA,53580
 3044,The University of Notre Dame Australia,2001,IGS,104924
 3044,The University of Notre Dame Australia,2001,IPRS,55173
@@ -4516,21 +4526,11 @@ institution_code,institution,year,program_code,amount_aud
 2241,University of Canberra,2001,IPRS,70434
 2241,University of Canberra,2001,RIBG,300453
 2241,University of Canberra,2001,RTS,2516000
-3039,University of New England,2001,APA,1419217
-3039,University of New England,2001,IGS,3827081
-3039,University of New England,2001,IPRS,456647
-3039,University of New England,2001,RIBG,1182759
-3039,University of New England,2001,RTS,8066000
 3013,University of New South Wales,2001,APA,6567691
 3013,University of New South Wales,2001,IGS,25335775
 3013,University of New South Wales,2001,IPRS,1826004
 3013,University of New South Wales,2001,RIBG,8901889
 3013,University of New South Wales,2001,RTS,37551000
-3014,University of Newcastle,2001,APA,2041704
-3014,University of Newcastle,2001,IGS,6995107
-3014,University of Newcastle,2001,IPRS,364496
-3014,University of Newcastle,2001,RIBG,2059881
-3014,University of Newcastle,2001,RTS,13167000
 3027,University of South Australia,2001,APA,1281129
 3027,University of South Australia,2001,IGS,3922722
 3027,University of South Australia,2001,IPRS,242410

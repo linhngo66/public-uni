@@ -6,7 +6,7 @@ source("R/utils/utils_text.R")
 read_tcsi_providers <- function(path = "data-raw/source/tcsi-provider-codes.xlsx") {
   read_sheet <- function(sheet) {
     d <- readxl::read_excel(path, sheet = sheet, col_types = "text")
-    names(d) <- squish(names(d))   # "Retired codes" headers contain line breaks
+    names(d) <- squish(names(d))
     d
   }
   active <- read_sheet("Active codes") |>
@@ -16,6 +16,9 @@ read_tcsi_providers <- function(path = "data-raw/source/tcsi-provider-codes.xlsx
   if (anyDuplicated(active$`Provider Code`)) stop("TCSI: duplicated provider codes in Active codes", call. = FALSE)
   if (nrow(cmu) != 1) stop("TCSI: expected one Retired codes row for 4374 (Carnegie Mellon)", call. = FALSE)
 
+  excel_date <- function(x) as.Date(as.numeric(x), origin = "1899-12-30")
+
+  # Active codes has no "Effective To Date" column, so active_to is NA there.
   dplyr::bind_rows(active, cmu) |>
     dplyr::transmute(
       institution_code = `Provider Code`,
@@ -23,7 +26,9 @@ read_tcsi_providers <- function(path = "data-raw/source/tcsi-provider-codes.xlsx
       legal_name       = squish(`Legal Name`),
       abbreviation     = `Abbr.`,
       provider_table   = sub("^Table ", "", `HEP Type`),
-      state            = State
+      state            = State,
+      active_from      = excel_date(`Effective From Date`),
+      active_to        = excel_date(`Effective To Date`)
     )
 }
 

@@ -52,17 +52,19 @@ Project "he_statistics_warehouse" {
 //////////////////////////////////////////////////////////////////
 
 Table dim_institution [headercolor: #374151] {
-  institution_code varchar [pk, note: 'Higher education provider (HEP) code from the Department of Education, e.g. 3030 for Deakin. Same code in every table and year.']
-  institution varchar [not null, note: 'Official university name, standardised across years.']
+  institution_code varchar [pk, note: 'TCSI provider code, e.g. 3030 for Deakin. Same code in every table and year.']
+  institution varchar [not null, note: 'TCSI trading name. The current name, applied to all years.']
+  legal_name varchar [not null, note: 'TCSI legal name.']
+  abbreviation varchar [note: 'TCSI abbreviation, e.g. MON for Monash.']
   short_name varchar [note: 'Common short name, e.g. UniMelb.']
-  state varchar [note: 'State or territory of the main campus.']
-  provider_table varchar [note: 'A, B or other: the list the university belongs to under the Higher Education Support Act.']
+  state varchar [note: 'From TCSI. MUL = multi-state.']
+  provider_table varchar [note: 'A or B: TCSI HEP type, the list the university belongs to under the Higher Education Support Act.']
   university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Today\'s network, applied to all years.']
-  active_from integer [note: 'First year the university appears under this code. Empty if before the data starts.']
-  active_to integer [note: 'Last year the university appears under this code. Empty if still operating.']
+  active_from date [note: 'TCSI effective from date of the code\'s current status, e.g. 2023 for Avondale (became Table B). 1987 = start of the code system. Not the university\'s founding date.']
+  active_to date [note: 'TCSI effective to date. Empty if the code is still active.']
 
   Note: '''
-  **Universities.** One row per university, including ones that have since merged.
+  **Universities.** One row per university: TCSI provider codes, Active codes sheet, HEP Table A and B.
   Use it to add state, Table A/B or university network to any table, or to list universities.
   '''
 }
@@ -214,7 +216,7 @@ Table dim_work_contract [headercolor: #E2A36B] {
 
 Table fct_student_enrolment [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
   citizenship varchar [note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
   commencing varchar [note: 'Commencing (first year in the course) or Continuing.']
@@ -239,7 +241,7 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
 
 Table fct_student_load [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
   citizenship varchar [note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
   commencing varchar [note: 'Commencing or Continuing.']
@@ -262,7 +264,7 @@ Table fct_student_load [headercolor: #0B5E5E] {
 
 Table fct_award_course_completion [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Year of completion, 2016-2025.']
   citizenship varchar [note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
   detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
@@ -289,7 +291,7 @@ Table fct_award_course_completion [headercolor: #0B5E5E] {
 
 Table fct_student_residency [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   residence_status varchar [not null, ref: > dim_residence_status.residence_status, note: 'Detailed residence status.']
   student_enrolment_commencing integer [note: 'Commencing students. Included in student_enrolment.']
@@ -304,7 +306,7 @@ Table fct_student_residency [headercolor: #0B5E5E] {
 
 Table fct_student_liability_status [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   detailed_liability_status varchar [not null, ref: > dim_liability_status.detailed_liability_status, note: 'Detailed funding arrangement.']
   student_load decimal(12, 4) [note: 'Student load (EFTSL).']
@@ -319,7 +321,7 @@ Table fct_student_liability_status [headercolor: #0B5E5E] {
 
 Table fct_student_first_nations [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   student_enrolment_commencing integer [note: 'Commencing First Nations students. Included in student_enrolment.']
   student_enrolment integer [note: 'All First Nations students (headcount), including commencing. Do not add to student_enrolment_commencing.']
@@ -336,7 +338,7 @@ Table fct_student_first_nations [headercolor: #0B5E5E] {
 
 Table fct_student_help_assistance [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   help_type varchar [not null, ref: > dim_help_type.help_type, note: 'HELP scheme, or FEE-FREE Uni Ready (2025 only).']
   help_recipients integer [note: 'Students receiving this type of HELP. A student can use more than one scheme. For FEE-FREE Uni Ready: all students in the program.']
@@ -352,7 +354,7 @@ Table fct_student_help_assistance [headercolor: #0B5E5E] {
 
 Table fct_student_help_amount [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   loan_type varchar [not null, ref: > dim_loan_type.loan_type, note: 'CPS or Domestic fee-paying.']
   amount_charged decimal(14, 2) [note: 'Total student contributions and fees charged, AUD.']
@@ -374,7 +376,7 @@ Table fct_student_help_amount [headercolor: #0B5E5E] {
 
 Table fct_student_outcome_rate [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2011 - 2024']
   population varchar [not null, note: 'Student population groups: Domestic/Overseas/All commencing bachelor, Domestic undergraduate, Total domestic']
   equity_group varchar [ref: > dim_equity_group.equity_group]
@@ -402,7 +404,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
 
 Table fct_student_completion_rate [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University the students started at.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   cohort_start_year integer [not null, ref: > dim_year.year, note: 'Year the students started their course']
   cohort_end_year integer [not null, ref: > dim_year.year, note: 'Last year of the observation window. Students are counted if having completed the degree up to and including this year.']
   population varchar [not null, note: 'Student population groups: Domestic undergraduate, Commencing domestic bachelor']
@@ -427,7 +429,7 @@ Table fct_student_completion_rate [headercolor: #0B5E5E] {
 
 Table fct_staff_fte [headercolor: #C2650A] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2017-2025.']
   current_duties_classification varchar [ref: > dim_staff_classification.current_duties_classification, note: 'Job level.']
   function varchar [ref: > dim_staff_function.function, note: 'Teaching only, Research only, Teaching and research, or Other.']
@@ -448,7 +450,7 @@ Table fct_staff_fte [headercolor: #C2650A] {
 
 Table fct_staff_fte_ou [headercolor: #C2650A] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
   broad_org_unit varchar [not null, note: 'Broad unit (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres).']
   detailed_org_unit varchar [not null, ref: > dim_org_unit.detailed_org_unit, note: 'Detailed unit group (OU subgroup).']
@@ -464,7 +466,7 @@ Table fct_staff_fte_ou [headercolor: #C2650A] {
 
 Table fct_student_staff_ratio [headercolor: #C2650A] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2024.']
   student_load_onshore decimal(12, 4) [note: 'Student load (EFTSL) of onshore students.']
   staff_fte_academic decimal(12, 4) [note: 'Academic staff FTE.']
@@ -486,7 +488,7 @@ Table fct_student_staff_ratio [headercolor: #C2650A] {
 
 Table fct_research_income [headercolor: #6B4FA0] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Year the income was received, 1992-2024.']
   category_code integer [not null, ref: > dim_research_income_category.category_code, note: 'Main income category, 1-4.']
   subcategory_code varchar [not null, ref: > dim_research_income_subcategory.subcategory_code, note: 'Detailed income source, e.g. C1_ARC.']
@@ -517,7 +519,7 @@ Records fct_research_income(institution_code, institution, year, category_code, 
 
 Table fct_research_block_grant [headercolor: #6B4FA0] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-  institution varchar [not null, note: 'University name.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Year the funding is allocated for, 2001-2026.']
   program_code varchar [not null, ref: > dim_rbg_program.program_code, note: 'Block grant program, e.g. RTP, RSP, APA.']
   amount_aud decimal(16, 2) [not null, note: 'Allocation, AUD.']
@@ -652,7 +654,7 @@ Records dim_rbg_program(program_code, program_name, first_year, last_year, is_cu
 
 // Table agg_institution_year [headercolor: #374151] {
 //   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-//   institution varchar [not null, note: 'University name.']
+//   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
 //   year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
 //   student_enrolment integer [note: 'All enrolled students.']
 //   student_enrolment_commencing integer [note: 'Commencing students. Included in student_enrolment.']
