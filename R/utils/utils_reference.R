@@ -50,16 +50,22 @@ institution_aliases <- tibble::tribble(
   "University of Western Sydney",          "3004"
 )
 
-# Non-institution aggregate rows (pivot facts). Years overlap, so one code each.
+# Pivot tables: one "Non-University HEPs" row per state (unlisted non-university providers).
+# Not TCSI codes. Older labels: NSW "(excluding Avondale)", SA "Private Universities and ...".
 institution_placeholders <- tibble::tribble(
-  ~name,                                                                ~institution_code,
-  "Non-University Higher Education Providers",                          "NUHEP",
-  "Non-University Higher Education Providers (excluding Avondale)",     "NUHEP_EXCL_AVONDALE",
-  "Private Universities and Non-University Higher Education Providers", "PRIVATE_UNI_NUHEP"
+  ~institution_code, ~state, ~institution,                                          ~short_name,
+  "NUHEP_ACT",       "ACT",  "Non-University Higher Education Providers (ACT)",     "NUHEPs ACT",
+  "NUHEP_MUL",       "MUL",  "Non-University Higher Education Providers (MUL)",     "NUHEPs MUL",
+  "NUHEP_NSW",       "NSW",  "Non-University Higher Education Providers (NSW)",     "NUHEPs NSW",
+  "NUHEP_QLD",       "QLD",  "Non-University Higher Education Providers (QLD)",     "NUHEPs QLD",
+  "NUHEP_SA",        "SA",   "Non-University Higher Education Providers (SA)",      "NUHEPs SA",
+  "NUHEP_TAS",       "TAS",  "Non-University Higher Education Providers (TAS)",     "NUHEPs TAS",
+  "NUHEP_VIC",       "VIC",  "Non-University Higher Education Providers (VIC)",     "NUHEPs VIC",
+  "NUHEP_WA",        "WA",   "Non-University Higher Education Providers (WA)",      "NUHEPs WA"
 )
 
 # Add institution_code + institution (TCSI trading name) from `name_col`.
-# Code order: printed "(3035)" -> `code_col` -> name lookup (TCSI, aliases, placeholders).
+# Code order: printed "(3035)" -> `code_col` -> name lookup (TCSI, aliases).
 # Errors on unmatched name, name with 2 codes, or code not in TCSI.
 add_institution_code <- function(df, name_col = "institution_raw", code_col = NULL) {
   tcsi <- read_tcsi_providers()
@@ -72,8 +78,7 @@ add_institution_code <- function(df, name_col = "institution_raw", code_col = NU
     tibble::tibble(name = printed$institution, institution_code = code)[!is.na(code), ],
     dplyr::select(tcsi, name = institution, institution_code),
     dplyr::select(tcsi, name = legal_name, institution_code),
-    institution_aliases,
-    institution_placeholders
+    institution_aliases
   ) |>
     dplyr::distinct()
   dup <- unique(lookup$name[duplicated(lookup$name)])
@@ -87,7 +92,7 @@ add_institution_code <- function(df, name_col = "institution_raw", code_col = NU
 
   names_by_code <- dplyr::bind_rows(
     dplyr::select(tcsi, institution_code, institution),
-    dplyr::select(institution_placeholders, institution_code, institution = name)
+    dplyr::select(institution_placeholders, institution_code, institution)
   )
 
   if (name_col != "institution") df[[name_col]] <- NULL

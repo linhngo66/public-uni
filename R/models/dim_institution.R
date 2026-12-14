@@ -1,8 +1,10 @@
-# dim_institution: one row per university (institution_code = TCSI provider code).
+# dim_institution: one row per university, plus one placeholder row per state for
+#   the pivot tables' "Non-University HEPs" groups.
 # Grain: institution_code.
 # Source: TCSI provider codes, Active codes sheet, HEP Table A/B (data-raw/source/tcsi-provider-codes.xlsx);
 #   active_from / active_to = TCSI effective dates of the code's current status;
-#   university_group from rbg.xlsx; short_name hard-coded.
+#   university_group from rbg.xlsx; short_name hard-coded;
+#   placeholders from institution_placeholders (utils_reference.R).
 source("R/utils/utils_excel.R")
 source("R/utils/utils_reference.R")
 
@@ -67,11 +69,16 @@ short_names <- tibble::tribble(
 )
 
 # ==== GOLD ====
+placeholders <- institution_placeholders |>
+  dplyr::mutate(provider_table = "Non-university", is_university = FALSE)
+
 dim_institution <- universities |>
   dplyr::left_join(short_names, by = "institution_code", relationship = "one-to-one") |>
   dplyr::left_join(rbg_attributes, by = "institution_code", relationship = "one-to-one") |>
+  dplyr::mutate(is_university = TRUE) |>
+  dplyr::bind_rows(placeholders) |>
   dplyr::select(institution_code, institution, legal_name, abbreviation, short_name, state,
-                provider_table, university_group, active_from, active_to) |>
+                provider_table, is_university, university_group, active_from, active_to) |>
   dplyr::arrange(institution_code)
 
 readr::write_csv(dim_institution, "data/dim_institution.csv", na = "")
