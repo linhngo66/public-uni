@@ -22,4 +22,8 @@ fct_staff_fte <- silver |>
   dplyr::rename(staff_fte = fte_staff_count, broad_org_unit = organisational_unit) |>
   dplyr::relocate(institution_code, .after = year)
 
+grain <- c("institution_code", "year", "current_duties_classification", "function", "gender",
+           "broad_org_unit", "work_contract")
+fct_staff_fte <- add_id(fct_staff_fte, grain)
+
 readr::write_csv(fct_staff_fte, "data/fct_staff_fte.csv", na = "")

@@ -5,7 +5,6 @@ source("R/utils/utils_pivot_cache.R")
 source("R/utils/utils_reference.R")   # add_institution_code()
 
 # ==== BRONZE: read pivot caches, stack editions ====
-# Per-field count columns after enrolment_count are dropped.
 bronze <- read_pivot_editions(c(
   "data-raw/source/student/pivot-student-enrollment/2021_Pivot_Table_Student_Enrolment.xlsx",
   "data-raw/source/student/pivot-student-enrollment/Student_Enrolment_Pivot_Table_2025.xlsx"
@@ -21,6 +20,12 @@ silver <- bronze |>
 # ==== GOLD ====
 fct_student_enrolment <- silver |>
   dplyr::rename(student_enrolment = enrolment_count) |>
-  dplyr::relocate(institution_code, .after = year)
+  dplyr::relocate(institution_code, .after = year) |>
+  tidyr::replace_na(list(broad_field_of_education_secondary = "Not a Combined Course"))
+
+grain <- c("institution_code", "year", "citizenship", "commencing", "detailed_course_level",
+           "broad_field_of_education_primary", "broad_field_of_education_secondary", "gender",
+           "mode_of_attendance", "type_of_attendance", "special_course")
+fct_student_enrolment <- add_id(fct_student_enrolment, grain)
 
 readr::write_csv(fct_student_enrolment, "data/fct_student_enrolment.csv", na = "")

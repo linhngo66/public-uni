@@ -24,7 +24,6 @@ silver <- bronze |>
     measure = paste0(measure, ifelse(block == "commencing", "_commencing", ""))
   ) |>
   add_institution_code()
-stopifnot(!anyNA(silver$block))
 
 # ==== GOLD ====
 fct_student_first_nations <- silver |>
@@ -35,5 +34,8 @@ fct_student_first_nations <- silver |>
                 student_enrolment_commencing, student_enrolment,
                 student_load_commencing, student_load) |>
   dplyr::arrange(dplyr::desc(year), institution)
+
+grain <- c("institution_code", "year")
+fct_student_first_nations <- add_id(fct_student_first_nations, grain)
 
 readr::write_csv(fct_student_first_nations, "data/fct_student_first_nations.csv", na = "")

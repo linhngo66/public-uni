@@ -114,6 +114,14 @@ add_institution_code <- function(df, name_col = "institution_raw", code_col = NU
   df
 }
 
+# ---- Surrogate key ----
+
+# Fact surrogate key `id`: md5 of the grain columns, added as the first column. NA hashes as "<NA>".
+add_id <- function(df, grain) {
+  vals <- lapply(df[grain], function(x) ifelse(is.na(x), "<NA>", as.character(x)))
+  dplyr::mutate(df, id = as.character(openssl::md5(do.call(paste, c(vals, sep = "|")))), .before = 1)
+}
+
 # ---- Staff org units ----
 
 # Staff sheet label -> broad / detailed org unit. "Academic OUs" = parent total.

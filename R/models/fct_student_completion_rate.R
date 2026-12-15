@@ -73,4 +73,8 @@ fct_student_completion_rate <- silver |>
                 completion_window, pct_completed, pct_never_returned, pct_reenrolled_dropped_out, pct_still_enrolled) |>
   dplyr::arrange(institution_code, population, equity_group, completion_window, cohort_start_year)
 
+grain <- c("institution_code", "cohort_start_year", "population", "equity_group",
+           "completion_window")
+fct_student_completion_rate <- add_id(fct_student_completion_rate, grain)
+
 readr::write_csv(fct_student_completion_rate, "data/fct_student_completion_rate.csv", na = "")

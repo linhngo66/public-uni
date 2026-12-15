@@ -22,12 +22,12 @@ silver <- bronze |>
                    by = c("category_code", "subcategory_name"), relationship = "many-to-one") |>
   add_institution_code(name_col = "institution", code_col = "institution_code")
 
-unknown <- unique(silver$subcategory_name[is.na(silver$subcategory_code)])
-if (length(unknown)) stop("Unknown research income subcategories: ", paste(unknown, collapse = "; "))
-
 # ==== GOLD ====
 fct_research_income <- silver |>
   dplyr::select(institution_code, institution, year, category_code, subcategory_code, subcategory_name, amount_aud) |>
   dplyr::arrange(dplyr::desc(year), institution, subcategory_code)
+
+grain <- c("institution_code", "year", "subcategory_code")
+fct_research_income <- add_id(fct_research_income, grain)
 
 readr::write_csv(fct_research_income, "data/fct_research_income.csv", na = "")

@@ -15,11 +15,6 @@ read_data <- function(name) {
                   col_types = readr::cols(.default = "c"), progress = FALSE)
 }
 
-expect_unique_key <- function(df, keys) {
-  n <- sum(duplicated(df[keys]))
-  expect(n == 0, sprintf("%d duplicate rows on (%s)", n, paste(keys, collapse = ", ")))
-}
-
 # Fact values in `uses` (file -> columns) must all be in `dim_values`.
 expect_dim_covers <- function(dim_values, uses) {
   for (file in names(uses)) {

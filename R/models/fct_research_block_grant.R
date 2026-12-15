@@ -23,4 +23,7 @@ fct_research_block_grant <- silver |>
   dplyr::select(institution_code, institution, year, program_code, amount_aud) |>
   dplyr::arrange(dplyr::desc(year), institution, program_code)
 
+grain <- c("institution_code", "year", "program_code")
+fct_research_block_grant <- add_id(fct_research_block_grant, grain)
+
 readr::write_csv(fct_research_block_grant, "data/fct_research_block_grant.csv", na = "")

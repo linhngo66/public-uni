@@ -22,4 +22,8 @@ fct_student_load <- silver |>
   dplyr::rename(field_of_education = discipline, broad_liability_status = liability_status) |>
   dplyr::relocate(institution_code, .after = year)
 
+grain <- c("institution_code", "year", "citizenship", "commencing", "detailed_course_level",
+           "field_of_education", "gender", "broad_liability_status")
+fct_student_load <- add_id(fct_student_load, grain)
+
 readr::write_csv(fct_student_load, "data/fct_student_load.csv", na = "")

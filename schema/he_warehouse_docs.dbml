@@ -220,72 +220,87 @@ Table dim_work_contract [headercolor: #E2A36B] {
 //////////////////////////////////////////////////////////////////
 
 Table fct_student_enrolment [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
-  citizenship varchar [note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
-  commencing varchar [note: 'Commencing (first year in the course) or Continuing.']
-  detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
+  citizenship varchar [not null, note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
+  commencing varchar [not null, note: 'Commencing (first year in the course) or Continuing.']
+  detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
   broad_course_level varchar [note: 'Postgraduate, Undergraduate, Enabling or Non-award.']
-  field_of_education_primary varchar [ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
-  field_of_education_secondary varchar [ref: > dim_field_of_education.field_of_education, note: 'Second field for combined (double) degrees; empty otherwise.']
-  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
-  mode_of_attendance varchar [ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
-  type_of_attendance varchar [ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
-  special_course varchar [ref: > dim_special_course.special_course, note: 'Enabling, Non-award or Neither.']
+  broad_field_of_education_primary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
+  broad_field_of_education_secondary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Second field for combined (double) degrees; Not a Combined Course otherwise.']
+  gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
+  mode_of_attendance varchar [not null, ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
+  type_of_attendance varchar [not null, ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
+  special_course varchar [not null, ref: > dim_special_course.special_course, note: 'Enabling, Non-award or Neither.']
   student_enrolment integer [note: 'Number of students enrolled (headcount).']
+
+  indexes {
+    (institution_code, year, citizenship, commencing, detailed_course_level, broad_field_of_education_primary, broad_field_of_education_secondary, gender, mode_of_attendance, type_of_attendance, special_course) [unique, name: 'grain']
+  }
 
   Note: '''
   **Student enrolments.** Detailed — filter and sum freely.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, primary and secondary field of education, gender, mode of attendance, type of attendance and special course. Combinations with no students have no row.
   - Example: overseas commencing students by university = filter `citizenship = 'Overseas'`, `commencing = 'Commencing'`, then sum `student_enrolment` by `institution`, `year`.
   - Counts are slightly adjusted for privacy, so totals can differ a little from summary tables.
-  - To count students by field, use `field_of_education_primary` only, or double-degree students are counted twice.
+  - To count students by field, use `broad_field_of_education_primary` only, or double-degree students are counted twice.
   '''
 }
 
 Table fct_student_load [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
-  citizenship varchar [note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
-  commencing varchar [note: 'Commencing or Continuing.']
-  detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
+  citizenship varchar [not null, note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
+  commencing varchar [not null, note: 'Commencing or Continuing.']
+  detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
   broad_course_level varchar [note: 'Postgraduate, Undergraduate, Enabling or Non-award.']
-  field_of_education varchar [ref: > dim_field_of_education.field_of_education, note: 'Field of education of the units taught, not of the course the student is enrolled in. A Business student taking a statistics unit adds load to Natural and Physical Sciences.']
-  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
-  broad_liability_status varchar [note: 'Broad funding arrangement, e.g. Commonwealth supported, Domestic fee-paying, International fee-paying. Same values as dim_liability_status.broad_liability_status.']
+  field_of_education varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Field of education of the units taught, not of the course the student is enrolled in. A Business student taking a statistics unit adds load to Natural and Physical Sciences.']
+  gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
+  broad_liability_status varchar [not null, note: 'Broad funding arrangement, e.g. Commonwealth supported, Domestic fee-paying, International fee-paying. Same values as dim_liability_status.broad_liability_status.']
   student_load decimal(12, 4) [note: 'Equivalent full-time student load (EFTSL). 1.0 = one student studying full-time for a year.']
+
+  indexes {
+    (institution_code, year, citizenship, commencing, detailed_course_level, field_of_education, gender, broad_liability_status) [unique, name: 'grain']
+  }
 
   Note: '''
   **Student load (EFTSL).** Detailed — filter and sum freely.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, field of education (of the units taught), gender and broad liability status. Combinations with no load have no row.
   Measures teaching volume rather than headcount: two part-time students may add up to one EFTSL. Used for funding and student–staff ratios.
   - Example: EFTSL by field = sum `student_load` by `field_of_education`, `year`.
-  - Field here is the field of the units taught, so it won't match enrolments by `field_of_education_primary`, which is the field of the course.
+  - Field here is the field of the units taught, so it won't match enrolments by `broad_field_of_education_primary`, which is the field of the course.
   - Values are slightly adjusted for privacy.
   '''
 }
 
 Table fct_award_course_completion [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Year of completion, 2016-2025.']
-  citizenship varchar [note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
-  detailed_course_level varchar [ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
+  citizenship varchar [not null, note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
+  detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
   broad_course_level varchar [note: 'Postgraduate or Undergraduate.']
-  field_of_education_primary varchar [ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
-  field_of_education_secondary varchar [ref: > dim_field_of_education.field_of_education, note: 'Second field for combined degrees; empty otherwise.']
-  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
-  mode_of_attendance varchar [ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
-  type_of_attendance varchar [ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
-  special_course varchar [ref: > dim_special_course.special_course, note: 'Special course type.']
+  broad_field_of_education_primary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
+  broad_field_of_education_secondary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Second field for combined degrees; Not a Combined Course otherwise.']
+  gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
+  mode_of_attendance varchar [not null, ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
+  type_of_attendance varchar [not null, ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
+  special_course varchar [not null, ref: > dim_special_course.special_course, note: 'Special course type.']
   completions integer [note: 'Number of students who completed an award course (graduates).']
+
+  indexes {
+    (institution_code, year, citizenship, detailed_course_level, broad_field_of_education_primary, broad_field_of_education_secondary, gender, mode_of_attendance, type_of_attendance, special_course) [unique, name: 'grain']
+  }
 
   Note: '''
   **Award course completions** (graduates). Detailed — filter and sum freely.
   **Grain:** one row per university, year of completion, citizenship, detailed course level, primary and secondary field of education, gender, mode of attendance, type of attendance and special course. Combinations with no completions have no row.
-  - Example: IT graduates by university = filter `field_of_education_primary = 'Information Technology'`, sum by `institution`, `year`.
+  - Example: IT graduates by university = filter `broad_field_of_education_primary = 'Information Technology'`, sum by `institution`, `year`.
   - Counts are slightly adjusted for privacy.
   '''
 }
@@ -295,12 +310,17 @@ Table fct_award_course_completion [headercolor: #0B5E5E] {
 //////////////////////////////////////////////////////////////////
 
 Table fct_student_residency [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   residence_status varchar [not null, ref: > dim_residence_status.residence_status, note: 'Detailed residence status.']
   student_enrolment_commencing integer [note: 'Commencing students. Included in student_enrolment.']
   student_enrolment integer [note: 'All students (headcount), including commencing. Do not add to student_enrolment_commencing.']
+
+  indexes {
+    (institution_code, year, residence_status) [unique, name: 'grain']
+  }
 
   Note: '''
   **Enrolments by detailed residence status** (e.g. New Zealand citizens, permanent residents). Summary.
@@ -310,12 +330,17 @@ Table fct_student_residency [headercolor: #0B5E5E] {
 }
 
 Table fct_student_liability_status [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   detailed_liability_status varchar [not null, ref: > dim_liability_status.detailed_liability_status, note: 'Detailed funding arrangement.']
   student_load decimal(12, 4) [note: 'Student load (EFTSL).']
   student_enrolment integer [note: 'Number of students (headcount).']
+
+  indexes {
+    (institution_code, year, detailed_liability_status) [unique, name: 'grain']
+  }
 
   Note: '''
   **Students by detailed funding arrangement** (liability status). Summary.
@@ -325,6 +350,7 @@ Table fct_student_liability_status [headercolor: #0B5E5E] {
 }
 
 Table fct_student_first_nations [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
@@ -332,22 +358,30 @@ Table fct_student_first_nations [headercolor: #0B5E5E] {
   student_enrolment integer [note: 'All First Nations students (headcount), including commencing. Do not add to student_enrolment_commencing.']
   student_load_commencing decimal(12, 4) [note: 'EFTSL of commencing First Nations students. Included in student_load.']
   student_load decimal(12, 4) [note: 'EFTSL of all First Nations students, including commencing.']
-  award_course_completion integer [note: 'First Nations students who completed an award course.']
+
+  indexes {
+    (institution_code, year) [unique, name: 'grain']
+  }
 
   Note: '''
-  **First Nations students**: enrolments, load and completions. Summary.
+  **First Nations students**: enrolments and load. Summary.
   **Grain:** one row per university and year.
   Do not add the `_commencing` columns to their totals; `student_enrolment` and `student_load` already include commencing students.
   '''
 }
 
 Table fct_student_help_assistance [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   help_type varchar [not null, ref: > dim_help_type.help_type, note: 'HELP scheme, or FEE-FREE Uni Ready (2025 only).']
   help_recipients integer [note: 'Students receiving this type of HELP. A student can use more than one scheme. For FEE-FREE Uni Ready: all students in the program.']
   student_load decimal(12, 4) [note: 'Student load (EFTSL). FEE-FREE Uni Ready only; empty for HELP loans.']
+
+  indexes {
+    (institution_code, year, help_type) [unique, name: 'grain']
+  }
 
   Note: '''
   **Students receiving HELP assistance**, by scheme. Summary.
@@ -358,6 +392,7 @@ Table fct_student_help_assistance [headercolor: #0B5E5E] {
 }
 
 Table fct_student_help_amount [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
@@ -365,6 +400,10 @@ Table fct_student_help_amount [headercolor: #0B5E5E] {
   amount_charged decimal(14, 2) [note: 'Total student contributions and fees charged, AUD.']
   amount_paid_upfront decimal(14, 2) [note: 'Amount students paid up-front, AUD.']
   debt_amount decimal(14, 2) [note: 'Amount deferred as HELP debt, AUD.']
+
+  indexes {
+    (institution_code, year, loan_type) [unique, name: 'grain']
+  }
 
   Note: '''
   **HELP amounts in dollars**: charged, paid up-front and taken as debt. Summary.
@@ -380,6 +419,7 @@ Table fct_student_help_amount [headercolor: #0B5E5E] {
 //////////////////////////////////////////////////////////////////
 
 Table fct_student_outcome_rate [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2011 - 2024']
@@ -388,6 +428,10 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
   metric varchar [not null, note: 'attrition, retention, success, access or participation. See the table note for definitions.']
   unit varchar [not null, note: 'percent or ratio.']
   value decimal(10, 4) [note: 'The rate or ratio. Check unit.']
+
+  indexes {
+    (institution_code, year, population, equity_group, metric) [unique, name: 'grain']
+  }
 
   Note: '''
   **Student outcome rates**: how students progress and how equity groups are represented. Rates — **never sum or average**.
@@ -408,6 +452,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
 }
 
 Table fct_student_completion_rate [headercolor: #0B5E5E] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University the students started at.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   cohort_start_year integer [not null, ref: > dim_year.year, note: 'Year the students started their course']
@@ -419,6 +464,10 @@ Table fct_student_completion_rate [headercolor: #0B5E5E] {
   pct_never_returned decimal(10, 4) [note: 'Never came back after the first year: % of the cohort who studied only in cohort_start_year and did not enrol again.']
   pct_reenrolled_dropped_out decimal(10, 4) [note: 'Re-enrolled, but dropped out: % who came back after the first year but had left without completing by cohort_end_year.']
   pct_still_enrolled decimal(10, 4) [note: 'Still enrolled at the end of the period: % who had not completed but were still studying in cohort_end_year.']
+
+  indexes {
+    (institution_code, cohort_start_year, population, equity_group, completion_window) [unique, name: 'grain']
+  }
 
   Note: '''
   **Student completion rates**: follows the students who started a bachelor course in `cohort_start_year` to `cohort_end_year` (four, six or nine years) and shows where each of them ended up. Rates — **never sum or average across rows**.
@@ -433,16 +482,21 @@ Table fct_student_completion_rate [headercolor: #0B5E5E] {
 //////////////////////////////////////////////////////////////////
 
 Table fct_staff_fte [headercolor: #C2650A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2017-2025.']
-  current_duties_classification varchar [ref: > dim_staff_classification.current_duties_classification, note: 'Job level.']
-  function varchar [ref: > dim_staff_function.function, note: 'Teaching only, Research only, Teaching and research, or Other.']
-  gender varchar [ref: > dim_gender.gender, note: 'Gender.']
-  broad_org_unit varchar [note: 'Broad part of the university the staff member works in (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres). Same values as dim_org_unit.broad_org_unit.']
-  work_contract varchar [ref: > dim_work_contract.work_contract, note: 'Full-time, Fractional full-time or Actual casual.']
+  current_duties_classification varchar [not null, ref: > dim_staff_classification.current_duties_classification, note: 'Job level.']
+  function varchar [not null, ref: > dim_staff_function.function, note: 'Teaching only, Research only, Teaching and research, or Other.']
+  gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
+  broad_org_unit varchar [not null, note: 'Broad part of the university the staff member works in (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres). Same values as dim_org_unit.broad_org_unit.']
+  work_contract varchar [not null, ref: > dim_work_contract.work_contract, note: 'Full-time, Fractional full-time or Actual casual.']
   staff_count integer [note: 'Number of staff (headcount).']
   staff_fte decimal(12, 4) [note: 'Full-time equivalent. 1.0 = one person working full-time.']
+
+  indexes {
+    (institution_code, year, current_duties_classification, function, gender, broad_org_unit, work_contract) [unique, name: 'grain']
+  }
 
   Note: '''
   **Staff numbers and FTE.** Detailed — filter and sum freely.
@@ -454,6 +508,7 @@ Table fct_staff_fte [headercolor: #C2650A] {
 }
 
 Table fct_staff_fte_ou [headercolor: #C2650A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
@@ -461,6 +516,10 @@ Table fct_staff_fte_ou [headercolor: #C2650A] {
   detailed_org_unit varchar [not null, ref: > dim_org_unit.detailed_org_unit, note: 'Detailed unit group (OU subgroup).']
   staff_fte decimal(12, 4) [note: 'FTE of all staff, including casual. Empty for 2025.']
   staff_fte_casual decimal(12, 4) [note: 'FTE of casual staff. Included in staff_fte. Empty for 2025 (published a year late).']
+
+  indexes {
+    (institution_code, year, detailed_org_unit) [unique, name: 'grain']
+  }
 
   Note: '''
   **Staff FTE by organisational unit.** Summary.
@@ -470,6 +529,7 @@ Table fct_staff_fte_ou [headercolor: #C2650A] {
 }
 
 Table fct_student_staff_ratio [headercolor: #C2650A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2024.']
@@ -478,6 +538,10 @@ Table fct_student_staff_ratio [headercolor: #C2650A] {
   staff_fte_professional decimal(12, 4) [note: 'Professional staff FTE.']
   student_staff_ratio_academic decimal(8, 2) [note: 'Onshore EFTSL per academic FTE.']
   student_staff_ratio_professional decimal(8, 2) [note: 'Onshore EFTSL per professional FTE.']
+
+  indexes {
+    (institution_code, year) [unique, name: 'grain']
+  }
 
   Note: '''
   **Student–staff ratios**, with the counts behind them. Rates — **never average across universities**.
@@ -492,6 +556,7 @@ Table fct_student_staff_ratio [headercolor: #C2650A] {
 //////////////////////////////////////////////////////////////////
 
 Table fct_research_income [headercolor: #6B4FA0] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Year the income was received, 1992-2024.']
@@ -501,7 +566,7 @@ Table fct_research_income [headercolor: #6B4FA0] {
   amount_aud decimal(16, 2) [not null, note: 'Research income, AUD. Can be negative.']
 
   indexes {
-    (institution_code, year, subcategory_code) [pk]
+    (institution_code, year, subcategory_code) [unique, name: 'grain']
   }
 
   Note: '''
@@ -523,6 +588,7 @@ Records fct_research_income(institution_code, institution, year, category_code, 
 }
 
 Table fct_research_block_grant [headercolor: #6B4FA0] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Year the funding is allocated for, 2001-2026.']
@@ -530,7 +596,7 @@ Table fct_research_block_grant [headercolor: #6B4FA0] {
   amount_aud decimal(16, 2) [not null, note: 'Allocation, AUD.']
 
   indexes {
-    (institution_code, year, program_code) [pk]
+    (institution_code, year, program_code) [unique, name: 'grain']
   }
 
   Note: '''

@@ -64,11 +64,13 @@ silver <- bronze |>
   add_institution_code(name_col = "institution", code_col = "institution_code")
 
 # ==== GOLD ====
-# "Academic OUs" parent total dropped (detailed_org_unit = NA).
 fct_staff_fte_ou <- silver |>
   dplyr::filter(!is.na(detailed_org_unit)) |>
   dplyr::select(institution_code, institution, year, broad_org_unit, detailed_org_unit,
                 staff_fte, staff_fte_casual) |>
   dplyr::arrange(year, institution_code, broad_org_unit, detailed_org_unit)
+
+grain <- c("institution_code", "year", "detailed_org_unit")
+fct_staff_fte_ou <- add_id(fct_staff_fte_ou, grain)
 
 readr::write_csv(fct_staff_fte_ou, "data/fct_staff_fte_ou.csv", na = "")

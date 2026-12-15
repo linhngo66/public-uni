@@ -62,4 +62,7 @@ fct_student_help_amount <- silver |>
   dplyr::select(institution_code, institution, year, loan_type, amount_charged, amount_paid_upfront, debt_amount) |>
   dplyr::arrange(dplyr::desc(year), institution, loan_type)
 
+grain <- c("institution_code", "year", "loan_type")
+fct_student_help_amount <- add_id(fct_student_help_amount, grain)
+
 readr::write_csv(fct_student_help_amount, "data/fct_student_help_amount.csv", na = "")

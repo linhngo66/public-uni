@@ -73,4 +73,7 @@ fct_student_outcome_rate <- silver |>
   dplyr::select(institution_code, institution, year, population, equity_group, metric, unit, value) |>
   dplyr::arrange(institution_code, year, population, metric, equity_group)
 
+grain <- c("institution_code", "year", "population", "equity_group", "metric")
+fct_student_outcome_rate <- add_id(fct_student_outcome_rate, grain)
+
 readr::write_csv(fct_student_outcome_rate, "data/fct_student_outcome_rate.csv", na = "")

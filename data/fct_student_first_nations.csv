@@ -1,466 +1,466 @@
-institution_code,institution,year,student_enrolment_commencing,student_enrolment,student_load_commencing,student_load
-3006,Australian Catholic University,2025,263,653,160,428
-2252,Avondale University,2025,15,41,10,28
-2246,Batchelor Institute of Indigenous Tertiary Education,2025,,18,1,16
-3003,Bond University,2025,39,74,40,80
-2200,CQUniversity,2025,453,1056,242,590
-3001,Charles Darwin University,2025,323,782,157,401
-3005,Charles Sturt University,2025,522,1270,343,826
-2236,Curtin University,2025,464,815,234,446
-3030,Deakin University,2025,227,669,155,410
-2235,Edith Cowan University,2025,164,396,97,242
-2154,Federation University Australia,2025,92,160,59,104
-3029,Flinders University,2025,200,463,125,309
-3032,Griffith University,2025,527,1178,350,782
-1019,James Cook University,2025,328,772,193,482
-3020,La Trobe University,2025,189,385,121,266
-3025,Macquarie University,2025,206,445,133,295
-3035,Monash University,2025,211,497,139,356
-1034,Murdoch University,2025,125,273,72,169
-3042,Queensland University of Technology,2025,401,980,263,673
-3034,RMIT University,2025,97,241,71,171
-3038,Southern Cross University,2025,311,677,171,394
-2177,Swinburne University of Technology,2025,177,525,86,293
-3033,The Australian National University,2025,86,221,62,152
-3010,The University of Adelaide,2025,79,245,54,171
-3036,The University of Melbourne,2025,236,550,148,362
-3039,The University of New England,2025,435,959,239,517
-3014,The University of Newcastle,2025,712,1501,497,1100
-3044,The University of Notre Dame Australia,2025,68,174,47,125
-3019,The University of Queensland,2025,239,607,176,449
-3040,The University of Sydney,2025,230,604,176,450
-1055,The University of Western Australia,2025,107,278,72,195
-4449,Torrens University Australia,2025,247,400,112,194
-2241,University of Canberra,2025,159,382,93,229
-4331,University of Divinity,2025,5,11,1,2
-3013,University of New South Wales,2025,249,555,145,349
-3027,University of South Australia,2025,257,577,139,332
-2201,University of Southern Queensland,2025,448,972,220,526
-3045,University of Tasmania,2025,489,900,281,529
-3016,University of Technology Sydney,2025,174,442,121,312
-1058,University of Wollongong,2025,283,733,210,548
-3043,University of the Sunshine Coast,2025,370,773,205,469
-3007,Victoria University,2025,85,200,48,128
-3004,Western Sydney University,2025,375,886,285,652
-3006,Australian Catholic University,2024,259,613,149,400
-2252,Avondale University,2024,9,34,7,24
-2246,Batchelor Institute of Indigenous Tertiary Education,2024,,22,1,17
-3003,Bond University,2024,27,66,28,59
-2200,CQUniversity,2024,443,1020,218,546
-3001,Charles Darwin University,2024,366,787,174,382
-3005,Charles Sturt University,2024,526,1270,338,779
-2236,Curtin University,2024,514,867,255,455
-3030,Deakin University,2024,224,647,140,391
-2235,Edith Cowan University,2024,160,385,87,222
-2154,Federation University Australia,2024,75,140,45,88
-3029,Flinders University,2024,173,407,114,279
-3032,Griffith University,2024,413,1120,258,701
-1019,James Cook University,2024,293,698,152,413
-3020,La Trobe University,2024,195,375,124,239
-3025,Macquarie University,2024,145,395,95,250
-3035,Monash University,2024,181,449,118,313
-1034,Murdoch University,2024,104,264,65,167
-3042,Queensland University of Technology,2024,354,948,230,625
-3034,RMIT University,2024,88,222,64,155
-3038,Southern Cross University,2024,283,624,153,376
-2177,Swinburne University of Technology,2024,197,497,94,261
-3033,The Australian National University,2024,82,229,53,147
-3010,The University of Adelaide,2024,99,265,65,177
-3036,The University of Melbourne,2024,209,524,131,349
-3039,The University of New England,2024,386,938,190,472
-3014,The University of Newcastle,2024,700,1441,483,1036
-3044,The University of Notre Dame Australia,2024,65,176,46,131
-3019,The University of Queensland,2024,183,529,133,392
-3040,The University of Sydney,2024,228,551,158,389
-1055,The University of Western Australia,2024,85,252,62,179
-4449,Torrens University Australia,2024,266,410,114,182
-2241,University of Canberra,2024,148,375,79,207
-4331,University of Divinity,2024,8,11,2,4
-3013,University of New South Wales,2024,174,478,114,302
-3027,University of South Australia,2024,255,567,143,324
-2201,University of Southern Queensland,2024,409,903,191,476
-3045,University of Tasmania,2024,504,881,288,534
-3016,University of Technology Sydney,2024,181,407,120,283
-1058,University of Wollongong,2024,316,735,229,534
-3043,University of the Sunshine Coast,2024,304,696,164,422
-3007,Victoria University,2024,88,203,53,131
-3004,Western Sydney University,2024,394,833,285,586
-3006,Australian Catholic University,2023,219,542,137,361
-2252,Avondale University,2023,10,29,7,20
-2246,Batchelor Institute of Indigenous Tertiary Education,2023,7,22,4,16
-3003,Bond University,2023,28,81,22,69
-2200,CQUniversity,2023,415,957,212,514
-3001,Charles Darwin University,2023,316,787,141,375
-3005,Charles Sturt University,2023,514,1233,309,711
-2236,Curtin University,2023,399,720,191,391
-3030,Deakin University,2023,215,613,137,357
-2235,Edith Cowan University,2023,164,379,86,213
-2154,Federation University Australia,2023,65,125,38,76
-3029,Flinders University,2023,170,403,109,276
-3032,Griffith University,2023,392,1114,245,698
-1019,James Cook University,2023,257,678,138,385
-3020,La Trobe University,2023,118,278,80,186
-3025,Macquarie University,2023,176,434,102,262
-3035,Monash University,2023,182,391,116,267
-1034,Murdoch University,2023,110,276,69,176
-3042,Queensland University of Technology,2023,387,964,249,627
-3034,RMIT University,2023,60,215,36,139
-3038,Southern Cross University,2023,271,587,143,345
-2177,Swinburne University of Technology,2023,226,489,119,253
-3033,The Australian National University,2023,77,224,50,155
-3010,The University of Adelaide,2023,92,269,62,181
-3036,The University of Melbourne,2023,228,535,138,344
-3039,The University of New England,2023,398,927,191,466
-3014,The University of Newcastle,2023,630,1353,416,946
-3044,The University of Notre Dame Australia,2023,68,179,49,126
-3019,The University of Queensland,2023,183,495,143,370
-3040,The University of Sydney,2023,184,480,131,337
-1055,The University of Western Australia,2023,99,260,69,181
-4449,Torrens University Australia,2023,236,347,103,160
-2241,University of Canberra,2023,165,354,89,205
-4331,University of Divinity,2023,5,7,2,2
-3013,University of New South Wales,2023,163,474,107,309
-3027,University of South Australia,2023,236,547,123,292
-2201,University of Southern Queensland,2023,379,875,174,426
-3045,University of Tasmania,2023,434,835,241,480
-3016,University of Technology Sydney,2023,133,368,88,246
-1058,University of Wollongong,2023,289,659,215,483
-3043,University of the Sunshine Coast,2023,335,654,186,400
-3007,Victoria University,2023,87,200,53,130
-3004,Western Sydney University,2023,316,747,212,502
-3006,Australian Catholic University,2022,194,527,137,364
-2246,Batchelor Institute of Indigenous Tertiary Education,2022,,18,2,11
-3003,Bond University,2022,52,104,50,104
-2200,CQUniversity,2022,444,981,225,490
-3001,Charles Darwin University,2022,353,892,147,420
-3005,Charles Sturt University,2022,533,1255,260,658
-2236,Curtin University,2022,386,695,181,368
-3030,Deakin University,2022,200,646,116,369
-2235,Edith Cowan University,2022,152,383,82,219
-2154,Federation University Australia,2022,39,86,23,53
-3029,Flinders University,2022,182,389,121,255
-3032,Griffith University,2022,440,1174,281,746
-1019,James Cook University,2022,235,702,130,410
-3020,La Trobe University,2022,146,314,81,194
-3025,Macquarie University,2022,165,459,98,280
-3035,Monash University,2022,126,334,84,229
-1034,Murdoch University,2022,86,267,52,166
-3042,Queensland University of Technology,2022,331,929,216,588
-3034,RMIT University,2022,99,253,63,163
-3038,Southern Cross University,2022,322,630,189,359
-2177,Swinburne University of Technology,2022,135,399,59,198
-3033,The Australian National University,2022,95,233,65,169
-3010,The University of Adelaide,2022,102,290,63,192
-3036,The University of Melbourne,2022,200,502,131,338
-3039,The University of New England,2022,381,938,186,481
-3014,The University of Newcastle,2022,603,1367,387,947
-3044,The University of Notre Dame Australia,2022,55,173,41,127
-3019,The University of Queensland,2022,151,487,108,356
-3040,The University of Sydney,2022,179,493,132,339
-1055,The University of Western Australia,2022,99,268,69,180
-4449,Torrens University Australia,2022,169,297,80,142
-2241,University of Canberra,2022,143,335,80,202
-4331,University of Divinity,2022,7,10,3,4
-3013,University of New South Wales,2022,165,490,91,308
-3027,University of South Australia,2022,236,574,122,305
-2201,University of Southern Queensland,2022,383,896,194,463
-3045,University of Tasmania,2022,398,838,233,491
-3016,University of Technology Sydney,2022,148,349,91,241
-1058,University of Wollongong,2022,243,605,178,444
-3043,University of the Sunshine Coast,2022,255,591,146,367
-3007,Victoria University,2022,83,194,53,128
-3004,Western Sydney University,2022,326,817,214,561
-3006,Australian Catholic University,2021,237,556,163,385
-2246,Batchelor Institute of Indigenous Tertiary Education,2021,8,18,6,13
-3003,Bond University,2021,62,97,60,91
-2200,CQUniversity,2021,461,968,227,508
-3001,Charles Darwin University,2021,459,989,210,468
-3005,Charles Sturt University,2021,628,1355,319,724
-2236,Curtin University,2021,321,657,170,374
-3030,Deakin University,2021,220,691,117,382
-2235,Edith Cowan University,2021,168,412,93,236
-2154,Federation University Australia,2021,66,133,38,78
-3029,Flinders University,2021,167,362,109,240
-3032,Griffith University,2021,450,1201,299,800
-1019,James Cook University,2021,327,815,174,469
-3020,La Trobe University,2021,101,280,63,180
-3025,Macquarie University,2021,192,464,122,305
-3035,Monash University,2021,167,354,110,254
-1034,Murdoch University,2021,96,333,52,205
-3042,Queensland University of Technology,2021,428,1035,270,664
-3034,RMIT University,2021,80,246,53,167
-3038,Southern Cross University,2021,304,657,167,375
-2177,Swinburne University of Technology,2021,167,446,75,220
-3033,The Australian National University,2021,102,234,68,156
-3010,The University of Adelaide,2021,103,293,75,212
-3036,The University of Melbourne,2021,217,526,141,367
-3039,The University of New England,2021,404,980,199,505
-3014,The University of Newcastle,2021,653,1392,462,1008
-3044,The University of Notre Dame Australia,2021,81,178,51,126
-3019,The University of Queensland,2021,189,514,134,361
-3040,The University of Sydney,2021,218,499,144,333
-1055,The University of Western Australia,2021,131,287,95,204
-4449,Torrens University Australia,2021,178,276,80,127
-2241,University of Canberra,2021,132,340,79,223
-4331,University of Divinity,2021,,9,1,3
-3013,University of New South Wales,2021,185,500,123,353
-3027,University of South Australia,2021,271,591,144,326
-2201,University of Southern Queensland,2021,376,894,186,466
-3045,University of Tasmania,2021,373,825,216,499
-3016,University of Technology Sydney,2021,117,302,79,215
-1058,University of Wollongong,2021,278,626,202,454
-3043,University of the Sunshine Coast,2021,310,611,185,387
-3007,Victoria University,2021,97,193,59,121
-3004,Western Sydney University,2021,337,825,240,577
-3006,Australian Catholic University,2020,176,487,127,352
-2246,Batchelor Institute of Indigenous Tertiary Education,2020,9,15,6,9
-3003,Bond University,2020,38,80,31,68
-2200,CQUniversity,2020,470,942,233,494
-3001,Charles Darwin University,2020,444,881,199,413
-3005,Charles Sturt University,2020,727,1441,372,786
-2236,Curtin University,2020,308,605,182,372
-3030,Deakin University,2020,265,702,148,381
-2235,Edith Cowan University,2020,174,391,90,212
-2154,Federation University Australia,2020,45,99,26,60
-3029,Flinders University,2020,166,359,98,220
-3032,Griffith University,2020,461,1153,291,785
-1019,James Cook University,2020,266,758,145,453
-3020,La Trobe University,2020,145,316,85,197
-3025,Macquarie University,2020,175,414,109,269
-3035,Monash University,2020,118,293,81,217
-1034,Murdoch University,2020,144,337,90,219
-3042,Queensland University of Technology,2020,352,882,211,577
-3034,RMIT University,2020,94,243,65,169
-3038,Southern Cross University,2020,334,692,178,387
-2177,Swinburne University of Technology,2020,167,417,82,205
-3033,The Australian National University,2020,64,177,46,123
-3010,The University of Adelaide,2020,128,300,92,212
-3036,The University of Melbourne,2020,194,453,127,313
-3039,The University of New England,2020,429,938,210,501
-3014,The University of Newcastle,2020,608,1311,411,925
-3044,The University of Notre Dame Australia,2020,72,165,49,120
-3019,The University of Queensland,2020,168,468,123,346
-3040,The University of Sydney,2020,197,445,124,302
-1055,The University of Western Australia,2020,113,260,82,183
-4449,Torrens University Australia,2020,173,266,89,133
-2241,University of Canberra,2020,133,313,87,213
-4331,University of Divinity,2020,12,12,7,7
-3013,University of New South Wales,2020,171,443,106,317
-3027,University of South Australia,2020,270,562,139,307
-2201,University of Southern Queensland,2020,421,905,206,466
-3045,University of Tasmania,2020,519,921,285,527
-3016,University of Technology Sydney,2020,138,360,111,276
-1058,University of Wollongong,2020,246,574,181,423
-3043,University of the Sunshine Coast,2020,273,538,160,345
-3007,Victoria University,2020,72,143,51,105
-3004,Western Sydney University,2020,283,769,204,542
-3006,Australian Catholic University,2019,158,498,108,344
-2246,Batchelor Institute of Indigenous Tertiary Education,2019,,11,1,8
-3003,Bond University,2019,35,70,31,65
-2200,CQUniversity,2019,420,848,217,453
-3001,Charles Darwin University,2019,426,804,205,391
-3005,Charles Sturt University,2019,642,1250,336,691
-2236,Curtin University,2019,333,582,208,364
-3030,Deakin University,2019,249,678,142,375
-2235,Edith Cowan University,2019,182,404,95,228
-2154,Federation University Australia,2019,39,106,22,67
-3029,Flinders University,2019,133,320,85,206
-3032,Griffith University,2019,512,1116,355,788
-1019,James Cook University,2019,318,827,188,498
-3020,La Trobe University,2019,106,266,66,172
-3025,Macquarie University,2019,140,380,100,264
-3035,Monash University,2019,97,255,71,197
-1034,Murdoch University,2019,135,329,88,217
-3042,Queensland University of Technology,2019,309,835,207,561
-3034,RMIT University,2019,96,232,68,153
-3038,Southern Cross University,2019,270,631,153,369
-2177,Swinburne University of Technology,2019,143,352,64,167
-3033,The Australian National University,2019,63,175,41,115
-3010,The University of Adelaide,2019,103,261,73,182
-3036,The University of Melbourne,2019,195,437,135,308
-3039,The University of New England,2019,470,912,244,495
-3014,The University of Newcastle,2019,535,1206,355,856
-3044,The University of Notre Dame Australia,2019,68,134,50,101
-3019,The University of Queensland,2019,177,457,136,348
-3040,The University of Sydney,2019,129,358,94,262
-1055,The University of Western Australia,2019,109,240,83,181
-4449,Torrens University Australia,2019,167,226,67,97
-2241,University of Canberra,2019,145,308,97,202
-4331,University of Divinity,2019,5,8,3,4
-3013,University of New South Wales,2019,152,452,108,319
-3027,University of South Australia,2019,248,538,138,304
-2201,University of Southern Queensland,2019,370,800,192,416
-3045,University of Tasmania,2019,398,751,241,452
-3016,University of Technology Sydney,2019,132,347,111,281
-1058,University of Wollongong,2019,199,521,144,383
-3043,University of the Sunshine Coast,2019,189,444,112,285
-3007,Victoria University,2019,57,119,41,83
-3004,Western Sydney University,2019,274,771,203,548
-3006,Australian Catholic University,2018,189,524,127,366
-2246,Batchelor Institute of Indigenous Tertiary Education,2018,,14,1,13
-3003,Bond University,2018,33,74,31,70
-2200,CQUniversity,2018,363,750,189,420
-3001,Charles Darwin University,2018,415,757,192,360
-3005,Charles Sturt University,2018,536,1123,295,628
-2236,Curtin University,2018,266,514,174,333
-3030,Deakin University,2018,236,657,133,362
-2235,Edith Cowan University,2018,187,418,105,248
-2154,Federation University Australia,2018,49,120,34,78
-3029,Flinders University,2018,128,328,79,214
-3032,Griffith University,2018,440,1048,296,728
-1019,James Cook University,2018,290,818,165,505
-3020,La Trobe University,2018,126,299,80,205
-3025,Macquarie University,2018,150,362,116,257
-3035,Monash University,2018,97,234,70,173
-1034,Murdoch University,2018,139,305,95,208
-3042,Queensland University of Technology,2018,317,830,218,557
-3034,RMIT University,2018,91,212,71,158
-3038,Southern Cross University,2018,309,636,188,381
-2177,Swinburne University of Technology,2018,134,340,64,164
-3033,The Australian National University,2018,61,178,43,116
-3010,The University of Adelaide,2018,89,247,61,166
-3036,The University of Melbourne,2018,172,382,109,260
-3039,The University of New England,2018,354,775,175,412
-3014,The University of Newcastle,2018,511,1139,339,811
-3044,The University of Notre Dame Australia,2018,53,108,37,80
-3019,The University of Queensland,2018,153,433,109,310
-3040,The University of Sydney,2018,164,396,120,285
-1055,The University of Western Australia,2018,94,241,72,184
-4449,Torrens University Australia,2018,135,180,61,82
-2241,University of Canberra,2018,128,293,85,190
-4331,University of Divinity,2018,8,13,3,4
-3013,University of New South Wales,2018,139,429,97,309
-3027,University of South Australia,2018,239,487,127,274
-2201,University of Southern Queensland,2018,324,727,164,383
-3045,University of Tasmania,2018,334,673,196,406
-3016,University of Technology Sydney,2018,115,338,98,269
-1058,University of Wollongong,2018,194,454,142,332
-3043,University of the Sunshine Coast,2018,217,444,135,290
-3007,Victoria University,2018,53,122,37,86
-3004,Western Sydney University,2018,310,773,224,553
-3006,Australian Catholic University,2017,203,513,141,365
-2246,Batchelor Institute of Indigenous Tertiary Education,2017,,17,2,13
-3003,Bond University,2017,34,84,36,83
-2200,CQUniversity,2017,293,657,176,385
-3001,Charles Darwin University,2017,362,709,178,354
-3005,Charles Sturt University,2017,572,1139,300,621
-2236,Curtin University,2017,261,509,170,317
-3030,Deakin University,2017,243,641,142,371
-2235,Edith Cowan University,2017,197,393,114,235
-2154,Federation University Australia,2017,45,107,32,74
-3029,Flinders University,2017,139,314,87,211
-3032,Griffith University,2017,397,998,285,728
-1019,James Cook University,2017,315,823,190,508
-3020,La Trobe University,2017,140,281,94,198
-3025,Macquarie University,2017,136,354,97,244
-3035,Monash University,2017,83,200,54,142
-1034,Murdoch University,2017,148,294,96,187
-3042,Queensland University of Technology,2017,289,771,212,550
-3034,RMIT University,2017,87,214,60,148
-3038,Southern Cross University,2017,308,621,178,353
-2177,Swinburne University of Technology,2017,158,328,74,158
-3033,The Australian National University,2017,86,195,66,132
-3010,The University of Adelaide,2017,123,271,81,174
-3036,The University of Melbourne,2017,164,341,115,251
-3039,The University of New England,2017,428,823,227,446
-3014,The University of Newcastle,2017,471,1078,315,770
-3044,The University of Notre Dame Australia,2017,42,100,27,72
-3019,The University of Queensland,2017,154,419,112,318
-3040,The University of Sydney,2017,158,371,113,269
-1055,The University of Western Australia,2017,104,257,83,192
-4449,Torrens University Australia,2017,108,123,47,57
-2241,University of Canberra,2017,124,267,79,175
-4331,University of Divinity,2017,6,10,2,4
-3013,University of New South Wales,2017,151,408,107,301
-3027,University of South Australia,2017,174,422,101,254
-2201,University of Southern Queensland,2017,348,703,181,377
-3045,University of Tasmania,2017,372,716,221,435
-3016,University of Technology Sydney,2017,129,335,109,267
-1058,University of Wollongong,2017,190,434,136,325
-3043,University of the Sunshine Coast,2017,188,420,111,267
-3007,Victoria University,2017,58,121,42,88
-3004,Western Sydney University,2017,268,701,208,521
-3006,Australian Catholic University,2016,223,475,165,337
-2246,Batchelor Institute of Indigenous Tertiary Education,2016,5,17,3,12
-3003,Bond University,2016,45,81,41,76
-2200,CQUniversity,2016,262,577,153,332
-3001,Charles Darwin University,2016,315,659,164,349
-3005,Charles Sturt University,2016,635,1143,306,607
-2236,Curtin University,2016,241,476,144,292
-3030,Deakin University,2016,248,659,146,385
-2235,Edith Cowan University,2016,198,379,113,229
-2154,Federation University Australia,2016,83,131,50,80
-3029,Flinders University,2016,119,303,70,196
-3032,Griffith University,2016,402,951,275,687
-1019,James Cook University,2016,365,844,220,522
-3020,La Trobe University,2016,97,232,68,160
-3025,Macquarie University,2016,127,317,95,221
-3035,Monash University,2016,73,172,48,128
-1034,Murdoch University,2016,136,276,78,165
-3042,Queensland University of Technology,2016,271,728,195,522
-3034,RMIT University,2016,68,167,47,123
-3038,Southern Cross University,2016,282,542,178,344
-2177,Swinburne University of Technology,2016,143,255,52,109
-3033,The Australian National University,2016,52,161,36,100
-3010,The University of Adelaide,2016,132,257,89,180
-3036,The University of Melbourne,2016,131,286,92,207
-3039,The University of New England,2016,313,671,171,374
-3014,The University of Newcastle,2016,473,1031,324,736
-3044,The University of Notre Dame Australia,2016,39,91,30,69
-3019,The University of Queensland,2016,159,406,120,313
-3040,The University of Sydney,2016,139,346,107,255
-1055,The University of Western Australia,2016,110,260,93,209
-4449,Torrens University Australia,2016,32,32,12,12
-2241,University of Canberra,2016,135,278,88,172
-4331,University of Divinity,2016,,,3,3
-3013,University of New South Wales,2016,112,361,77,249
-3027,University of South Australia,2016,172,407,105,243
-2201,University of Southern Queensland,2016,313,686,157,358
-3045,University of Tasmania,2016,376,661,227,415
-3016,University of Technology Sydney,2016,126,305,106,242
-1058,University of Wollongong,2016,175,393,124,289
-3043,University of the Sunshine Coast,2016,194,371,118,241
-3007,Victoria University,2016,56,124,36,85
-3004,Western Sydney University,2016,277,671,218,510
-3006,Australian Catholic University,2015,171,448,113,308
-2246,Batchelor Institute of Indigenous Tertiary Education,2015,,15,4,13
-3003,Bond University,2015,37,64,38,62
-2200,CQUniversity,2015,235,488,138,287
-3001,Charles Darwin University,2015,298,636,147,328
-3005,Charles Sturt University,2015,417,906,240,536
-2236,Curtin University,2015,235,445,148,290
-3030,Deakin University,2015,231,699,140,415
-2235,Edith Cowan University,2015,179,332,95,193
-2154,Federation University Australia,2015,49,90,32,60
-3029,Flinders University,2015,103,272,65,185
-3032,Griffith University,2015,386,854,279,622
-1019,James Cook University,2015,353,779,208,488
-3020,La Trobe University,2015,115,242,80,162
-3025,Macquarie University,2015,96,271,66,187
-3035,Monash University,2015,74,176,53,125
-1034,Murdoch University,2015,108,258,63,160
-3042,Queensland University of Technology,2015,237,655,172,476
-3034,RMIT University,2015,74,157,59,118
-3038,Southern Cross University,2015,295,529,182,324
-2177,Swinburne University of Technology,2015,88,159,41,79
-3033,The Australian National University,2015,58,161,34,99
-3010,The University of Adelaide,2015,108,248,84,188
-3036,The University of Melbourne,2015,131,270,89,189
-3039,The University of New England,2015,356,651,192,356
-3014,The University of Newcastle,2015,426,949,308,682
-3044,The University of Notre Dame Australia,2015,41,86,29,61
-3019,The University of Queensland,2015,150,377,114,289
-3040,The University of Sydney,2015,132,335,99,242
-1055,The University of Western Australia,2015,100,237,82,186
-4449,Torrens University Australia,2015,,,0,0
-2241,University of Canberra,2015,98,239,59,152
-4331,University of Divinity,2015,,,1,2
-3013,University of New South Wales,2015,92,341,67,246
-3027,University of South Australia,2015,131,384,90,241
-2201,University of Southern Queensland,2015,325,652,173,352
-3045,University of Tasmania,2015,284,550,174,356
-3016,University of Technology Sydney,2015,145,287,115,218
-1058,University of Wollongong,2015,132,330,99,252
-3043,University of the Sunshine Coast,2015,142,278,88,191
-3007,Victoria University,2015,55,110,41,81
-3004,Western Sydney University,2015,293,640,237,491
+id,institution_code,institution,year,student_enrolment_commencing,student_enrolment,student_load_commencing,student_load
+10c7eebdefe37912a69accaa963bb8e4,3006,Australian Catholic University,2025,263,653,160,428
+16eb392134f5532b61c763bf3114130a,2252,Avondale University,2025,15,41,10,28
+8e82962bf26701188082c9abcb684ec9,2246,Batchelor Institute of Indigenous Tertiary Education,2025,,18,1,16
+b80f5b23099fb3dff5bd02f6986c3b92,3003,Bond University,2025,39,74,40,80
+c4948fa989e60d6756315b0f0fa74294,2200,CQUniversity,2025,453,1056,242,590
+4678546e1b8fea9d1f66152829a2db40,3001,Charles Darwin University,2025,323,782,157,401
+1b6530121e87014ad29570fc2dd41738,3005,Charles Sturt University,2025,522,1270,343,826
+8c2ac60d202cd360c521b55df3b5568e,2236,Curtin University,2025,464,815,234,446
+071d594972f671bf078722b6dc63450a,3030,Deakin University,2025,227,669,155,410
+88057fb3f625fd0539790574981d0a68,2235,Edith Cowan University,2025,164,396,97,242
+3328390599394365335da7e7c7f4bcdc,2154,Federation University Australia,2025,92,160,59,104
+f0dc9524831d151721d0a18d61554f61,3029,Flinders University,2025,200,463,125,309
+2736f5effae9a87e9b08b06d049b5a14,3032,Griffith University,2025,527,1178,350,782
+9e775b880cdeb1129914cc0b1f2f67c7,1019,James Cook University,2025,328,772,193,482
+69306956b3e09ab5919d06aa1cdcd0b4,3020,La Trobe University,2025,189,385,121,266
+d6a9472201dec2d865c78b188b9ce69c,3025,Macquarie University,2025,206,445,133,295
+b301e450f12bda027a1272eeaa88bc34,3035,Monash University,2025,211,497,139,356
+407b283d2426b13fa2c21c7a19f14fce,1034,Murdoch University,2025,125,273,72,169
+9a1db3bc3b3cb78aa62a254002d37594,3042,Queensland University of Technology,2025,401,980,263,673
+65f31cce983ed94148d16b8cbcbc3f24,3034,RMIT University,2025,97,241,71,171
+48f6c54ad82e8d9d60160c3e42d296d9,3038,Southern Cross University,2025,311,677,171,394
+0eb6e4157cde22e8624534a3ae6d4966,2177,Swinburne University of Technology,2025,177,525,86,293
+aa14c99c9e57f368d22e6151e81c64fc,3033,The Australian National University,2025,86,221,62,152
+ad239130410dffeeb9cdf2b31b4bd888,3010,The University of Adelaide,2025,79,245,54,171
+610aaa87f9715caf47193ccea6ec7d09,3036,The University of Melbourne,2025,236,550,148,362
+cc67a492ff4da7487d598772eddac0a6,3039,The University of New England,2025,435,959,239,517
+4035f572016ee9551e82cff13ac6b3c4,3014,The University of Newcastle,2025,712,1501,497,1100
+8a2f176c6e141fd41b983d9fa02a27b9,3044,The University of Notre Dame Australia,2025,68,174,47,125
+d691c33abcccf32747a1877f4d1e44cb,3019,The University of Queensland,2025,239,607,176,449
+f75f85b46f10f752c858ceeed36f648b,3040,The University of Sydney,2025,230,604,176,450
+735f9488cd71f686460c603a29e941c0,1055,The University of Western Australia,2025,107,278,72,195
+3ab2322cda9a9750bb9c88f30599611f,4449,Torrens University Australia,2025,247,400,112,194
+c8bf94b1f87dfe05cab83a098813accb,2241,University of Canberra,2025,159,382,93,229
+2fbc1d0cb782ca79bec64c8c9b821159,4331,University of Divinity,2025,5,11,1,2
+7553887f7d2b8df09ad8bde59f5d9613,3013,University of New South Wales,2025,249,555,145,349
+36ac0766312e67662bb2f6e9a80782d6,3027,University of South Australia,2025,257,577,139,332
+15af4b7e11dc2c11ed912bc724090763,2201,University of Southern Queensland,2025,448,972,220,526
+6bc3487d2a2e81b5cbe90eafd556e155,3045,University of Tasmania,2025,489,900,281,529
+987875b2143837ff75cfa500b454cf20,3016,University of Technology Sydney,2025,174,442,121,312
+355aa11be28b49d1d411577b7bec9bf9,1058,University of Wollongong,2025,283,733,210,548
+72cdfd48959eff53c05b3241d6c340c4,3043,University of the Sunshine Coast,2025,370,773,205,469
+0429c9bc0683636ddacb18f283081aeb,3007,Victoria University,2025,85,200,48,128
+f68121a175cd0ef1a5a3a3a5cd74df7e,3004,Western Sydney University,2025,375,886,285,652
+139362c3fe27595241a544f03ca322a4,3006,Australian Catholic University,2024,259,613,149,400
+fcdccb36f07922f4c30a6b1b36d94a26,2252,Avondale University,2024,9,34,7,24
+1bcd9c261f09aceb13705ab85fb27a5f,2246,Batchelor Institute of Indigenous Tertiary Education,2024,,22,1,17
+46e8d1a6b42e9a479c31b61e666645ca,3003,Bond University,2024,27,66,28,59
+b8f76636f95b414a66d4d26719e995c8,2200,CQUniversity,2024,443,1020,218,546
+d9707b1ca9a4b528d4fafd65b1ed5336,3001,Charles Darwin University,2024,366,787,174,382
+8f59bb2979ed749ea99e37e96b535bb3,3005,Charles Sturt University,2024,526,1270,338,779
+a8ab0a8bb48c7bb05642ed3d824191e9,2236,Curtin University,2024,514,867,255,455
+ecbab9d4fb871d473ef4e0caf9e6e694,3030,Deakin University,2024,224,647,140,391
+8abefddb2acf7083501934ced437399e,2235,Edith Cowan University,2024,160,385,87,222
+292e0b445731a8809184dc27972a06e5,2154,Federation University Australia,2024,75,140,45,88
+8395e374f09e9601afff3d2488cc8be7,3029,Flinders University,2024,173,407,114,279
+c5569f90c7821d417acfc612872d8052,3032,Griffith University,2024,413,1120,258,701
+4b5e8a74ef1e79da030f8812f1200d99,1019,James Cook University,2024,293,698,152,413
+c0cc621688ca6d4cb8aead0d596ffbc8,3020,La Trobe University,2024,195,375,124,239
+e854284ed29219f0991d91f8684d00b2,3025,Macquarie University,2024,145,395,95,250
+7aefde63a405a64906b7c174e2dca418,3035,Monash University,2024,181,449,118,313
+1185ca97a60485c4007cbb3b6322d9f1,1034,Murdoch University,2024,104,264,65,167
+e15792341b64fa94e93588944eb20ed7,3042,Queensland University of Technology,2024,354,948,230,625
+eb0afad3184f2e559b6d6ee3e504ef22,3034,RMIT University,2024,88,222,64,155
+fe4a5738555feda1ac7ade03696896ed,3038,Southern Cross University,2024,283,624,153,376
+d51364d392cb397042bd9838ba9384c8,2177,Swinburne University of Technology,2024,197,497,94,261
+53d8dc8ce2f9a2cd792c919ad4be72c3,3033,The Australian National University,2024,82,229,53,147
+23cf616a437e8effb03c95d9f70730f3,3010,The University of Adelaide,2024,99,265,65,177
+3819f8b1cd4913def1728160f88cc71c,3036,The University of Melbourne,2024,209,524,131,349
+986c0509dbbcdb7135831839ac6486f8,3039,The University of New England,2024,386,938,190,472
+1c31133723d1d542fabbcdf132a4e8a1,3014,The University of Newcastle,2024,700,1441,483,1036
+3e16a60c936863b2c98673b1f2dbc1e9,3044,The University of Notre Dame Australia,2024,65,176,46,131
+dc8c3c56a48333112ee1c66987449723,3019,The University of Queensland,2024,183,529,133,392
+49008360a42abf9421f2904315411eb2,3040,The University of Sydney,2024,228,551,158,389
+df47ee4b4d5bae8fba15b2fd66011c13,1055,The University of Western Australia,2024,85,252,62,179
+a9379d63d30c71903c10fa9a3439a46d,4449,Torrens University Australia,2024,266,410,114,182
+11496b4578b733d1ba8ea954a0e97c82,2241,University of Canberra,2024,148,375,79,207
+67de29532d998d16ef72dacdd9d8d688,4331,University of Divinity,2024,8,11,2,4
+ab1627e4d37cc70da01cc437de4d169e,3013,University of New South Wales,2024,174,478,114,302
+bae87558bab05d2c546528cfd5ea83b5,3027,University of South Australia,2024,255,567,143,324
+a8a1ae7e571f718c72b5721fa906b5fa,2201,University of Southern Queensland,2024,409,903,191,476
+a0451510fb2fd84ff51e00c8c1c52974,3045,University of Tasmania,2024,504,881,288,534
+a29eb85f9622fab7bd3bdce6f258410a,3016,University of Technology Sydney,2024,181,407,120,283
+3dbbc3d38d03493b0f2fa0cd212b0987,1058,University of Wollongong,2024,316,735,229,534
+e265fb3826191d8dc5859238745e0b33,3043,University of the Sunshine Coast,2024,304,696,164,422
+8315d86e23152bea41f4b746ad940583,3007,Victoria University,2024,88,203,53,131
+0dc1396f7787a8733a3eb135e82846cd,3004,Western Sydney University,2024,394,833,285,586
+4383296c741f9674a6cabcb8b90b52f6,3006,Australian Catholic University,2023,219,542,137,361
+896cbd38c168b45328080df4a4c3bb03,2252,Avondale University,2023,10,29,7,20
+5afcba4a026a00f6788a9875c887ce38,2246,Batchelor Institute of Indigenous Tertiary Education,2023,7,22,4,16
+0e99b3259331ae35e0df03ae43daa054,3003,Bond University,2023,28,81,22,69
+63cdc41c66e6aa332e34eed1c4285431,2200,CQUniversity,2023,415,957,212,514
+e29c171c6a104096430a75f72136acda,3001,Charles Darwin University,2023,316,787,141,375
+c1945ddb5651d0637a16a81b317a74aa,3005,Charles Sturt University,2023,514,1233,309,711
+1210b337e25dac31a7f6170248ff856c,2236,Curtin University,2023,399,720,191,391
+9f920f48f1da12edd17dccf08a7d8a85,3030,Deakin University,2023,215,613,137,357
+eedf81cf2092829cb6aea695d5abc1f4,2235,Edith Cowan University,2023,164,379,86,213
+4279ebafb61a90c0c0e369a50153cd10,2154,Federation University Australia,2023,65,125,38,76
+34ba9cd2061244535082d54a3f9f0bf9,3029,Flinders University,2023,170,403,109,276
+3927ea23bbda33b946f56cae9077b347,3032,Griffith University,2023,392,1114,245,698
+675b6c46ced94ad0c3cc0692054a6a73,1019,James Cook University,2023,257,678,138,385
+dfc116e91f6402d3e5c89e1dcb6132fc,3020,La Trobe University,2023,118,278,80,186
+1e31a153756d5ad91d5484add305f18f,3025,Macquarie University,2023,176,434,102,262
+9d5a47727c59ab29ef91e55b6db70128,3035,Monash University,2023,182,391,116,267
+0a336afdf75754b107012ee8eba928da,1034,Murdoch University,2023,110,276,69,176
+cc696b62ac392475e058e5565724f5c0,3042,Queensland University of Technology,2023,387,964,249,627
+1044454b48fed14f59b6de866feadcdf,3034,RMIT University,2023,60,215,36,139
+59f997bcc54d6c9a090c5643bd282e81,3038,Southern Cross University,2023,271,587,143,345
+230c9649fa5bbd72831b3108b786be12,2177,Swinburne University of Technology,2023,226,489,119,253
+fdf5ec75696e1116246dc4b761d270d6,3033,The Australian National University,2023,77,224,50,155
+9c56b2dbf230b307a255c7e61f1575af,3010,The University of Adelaide,2023,92,269,62,181
+2ae0883377f37ef9424cb85c11ff6f52,3036,The University of Melbourne,2023,228,535,138,344
+930e3366c410841a24e44c9516c4a163,3039,The University of New England,2023,398,927,191,466
+2ccaa78c67895b52b5aaaa38f90173d4,3014,The University of Newcastle,2023,630,1353,416,946
+438481a7f9639c77ca178c3afb5ecbcd,3044,The University of Notre Dame Australia,2023,68,179,49,126
+e6f0b3397d6c392ccf35ee50fb41d804,3019,The University of Queensland,2023,183,495,143,370
+3dc340914f858314a7dd7775842ab165,3040,The University of Sydney,2023,184,480,131,337
+2920e8571528037503fcab622175a715,1055,The University of Western Australia,2023,99,260,69,181
+220619a68c9c7d003c9378ea1c2cb761,4449,Torrens University Australia,2023,236,347,103,160
+1d6ec37cf2a30ae8419f3cf21c2a86a2,2241,University of Canberra,2023,165,354,89,205
+1405d6fd75a8134097304f78790041a8,4331,University of Divinity,2023,5,7,2,2
+a5a781edcb323459bf17ae9efad8d8e0,3013,University of New South Wales,2023,163,474,107,309
+c2735873693d4a3c309bd37d41ee0e84,3027,University of South Australia,2023,236,547,123,292
+770232278e196838d718c1dba546b1b3,2201,University of Southern Queensland,2023,379,875,174,426
+c34cac738533ab7038e2c6efab658a2b,3045,University of Tasmania,2023,434,835,241,480
+f92dab2a95d54602a02028bb8990084d,3016,University of Technology Sydney,2023,133,368,88,246
+7f1a2478854bc9fbcb42aac249a95359,1058,University of Wollongong,2023,289,659,215,483
+e4e50a1cd3945fa172ad548664c3ff23,3043,University of the Sunshine Coast,2023,335,654,186,400
+599619f0ac2c3c6013ebf18590bf11da,3007,Victoria University,2023,87,200,53,130
+cf8bd3b9df75345ac0a702846cef3ebd,3004,Western Sydney University,2023,316,747,212,502
+82954cf0f040bc2ddf9104e7e25ff60f,3006,Australian Catholic University,2022,194,527,137,364
+deb2d1102a97aaf8c227d7b15dfc4150,2246,Batchelor Institute of Indigenous Tertiary Education,2022,,18,2,11
+5a182db963e14cb6a59c6e35bbe8f1c7,3003,Bond University,2022,52,104,50,104
+68a60fca39ff2386650ed99e2a754b5a,2200,CQUniversity,2022,444,981,225,490
+8a142a179e527e563702d245541e57e7,3001,Charles Darwin University,2022,353,892,147,420
+9f71a86bae275ccb5fc9ee2005de7670,3005,Charles Sturt University,2022,533,1255,260,658
+d31a885ff788f47d7e1b488803a71de1,2236,Curtin University,2022,386,695,181,368
+e4dd5d5e374a268c83e80cb4fe16ae1f,3030,Deakin University,2022,200,646,116,369
+6de48fc15dfcf10294dcb08dc9439b64,2235,Edith Cowan University,2022,152,383,82,219
+63f9bc7eb96a87b7db1d735789f80ed4,2154,Federation University Australia,2022,39,86,23,53
+fe3e6b196f0934a8944dc01daaf9375b,3029,Flinders University,2022,182,389,121,255
+a07145032226958c0ee6b10c40ea6b5c,3032,Griffith University,2022,440,1174,281,746
+7de212a58501b7bbcc0372dea770d9ec,1019,James Cook University,2022,235,702,130,410
+61ec8f9e0258b13c1c11c670d72d1e55,3020,La Trobe University,2022,146,314,81,194
+8da3062062fe4379f53a0df76d73aaa8,3025,Macquarie University,2022,165,459,98,280
+7537deda28c1ce01eb89e645737f7aee,3035,Monash University,2022,126,334,84,229
+fb59c3cb2b15e880d4c5138e895fd4d5,1034,Murdoch University,2022,86,267,52,166
+e084ef11ef207061f9bd67719ff4563f,3042,Queensland University of Technology,2022,331,929,216,588
+17a3fe7d3a2273e442fb20cb3a58968d,3034,RMIT University,2022,99,253,63,163
+662097b522b9f4b896ac016a0562fbed,3038,Southern Cross University,2022,322,630,189,359
+00f790640db73167245c688ffd6f89b3,2177,Swinburne University of Technology,2022,135,399,59,198
+492f0da73361e2fe39b80a5a2767808d,3033,The Australian National University,2022,95,233,65,169
+dc803e00e4147941e9fa444071fe6448,3010,The University of Adelaide,2022,102,290,63,192
+791819d18aae984d84f9937ee0a1e7c8,3036,The University of Melbourne,2022,200,502,131,338
+6afa8ca401738e38cd2d3d2524766843,3039,The University of New England,2022,381,938,186,481
+a8da2be24531353e24675cbb96a40011,3014,The University of Newcastle,2022,603,1367,387,947
+59b65a614423d1da578f4b56d835dc98,3044,The University of Notre Dame Australia,2022,55,173,41,127
+48a871a578bffb3b97a5076f85732a4c,3019,The University of Queensland,2022,151,487,108,356
+68c5d9aa4f3f77444be4a6c56234cf1e,3040,The University of Sydney,2022,179,493,132,339
+ae8d04f1ad8c2c3bd24560bac1e51b51,1055,The University of Western Australia,2022,99,268,69,180
+5d56987dc0e44adfc2ffc2ac4aa39ac5,4449,Torrens University Australia,2022,169,297,80,142
+c619c13a6195d9b9d819310da4616f3f,2241,University of Canberra,2022,143,335,80,202
+5faa586225412ce5adeb4f8fdda1954c,4331,University of Divinity,2022,7,10,3,4
+1f83e3403ec264e359210c02638f6d7e,3013,University of New South Wales,2022,165,490,91,308
+742b9b683ae4e382f406c04f7490db85,3027,University of South Australia,2022,236,574,122,305
+f4a1e45cdfc2cd07c3f43681684f607a,2201,University of Southern Queensland,2022,383,896,194,463
+174ae3686270a7a2e803c30f7b7c788b,3045,University of Tasmania,2022,398,838,233,491
+b8a65f2a6086099b37e2bffb90f319f0,3016,University of Technology Sydney,2022,148,349,91,241
+2d91688a124c772a904cde16c4c3decd,1058,University of Wollongong,2022,243,605,178,444
+5c1983e63614390ae3856bf871137e7f,3043,University of the Sunshine Coast,2022,255,591,146,367
+6d34ee467ed801450e805bfcddeaf979,3007,Victoria University,2022,83,194,53,128
+916b967a884bd95d2f05d5615d8437c1,3004,Western Sydney University,2022,326,817,214,561
+6f3396e2c63ba56a173cea1fdfccecd0,3006,Australian Catholic University,2021,237,556,163,385
+642b2a1e8a868afaa296266f841d27f2,2246,Batchelor Institute of Indigenous Tertiary Education,2021,8,18,6,13
+750358a0e7bfaeef75ca14bef236432c,3003,Bond University,2021,62,97,60,91
+59c3afae3f41ddb02fd07c8314e19544,2200,CQUniversity,2021,461,968,227,508
+323804ec35dd2db54e4e9e8679bb12b1,3001,Charles Darwin University,2021,459,989,210,468
+81afcfdcf43102419cc964950cd41059,3005,Charles Sturt University,2021,628,1355,319,724
+ddac64cf12481fdaa2d362effb80448f,2236,Curtin University,2021,321,657,170,374
+d7a066906fe4c870ccd4e86cfe18b4ab,3030,Deakin University,2021,220,691,117,382
+d8c47b4fbf83a64e0ad70affb076061a,2235,Edith Cowan University,2021,168,412,93,236
+ec0b2e6efb7aeece43fdc6e56621c1ee,2154,Federation University Australia,2021,66,133,38,78
+9fadb600507991566e54a314526e0b1e,3029,Flinders University,2021,167,362,109,240
+fd697762d2e9b3bd9c0b76db8d69fc6b,3032,Griffith University,2021,450,1201,299,800
+17f078a20aa13e1ac716dffc80b67ddc,1019,James Cook University,2021,327,815,174,469
+c907c2b31d45227947d028059caaa17f,3020,La Trobe University,2021,101,280,63,180
+2974fd8b547d697885df4c07979a03db,3025,Macquarie University,2021,192,464,122,305
+369b2cea801cf8df1a45d12e6fb0a58b,3035,Monash University,2021,167,354,110,254
+84c2bc8a9024035bcf0cf5d3763f9414,1034,Murdoch University,2021,96,333,52,205
+901fed33a67261ec3934991f81bbe0c1,3042,Queensland University of Technology,2021,428,1035,270,664
+f31ed528d4913f0e47aabe74bb659c92,3034,RMIT University,2021,80,246,53,167
+1cfba5ebb6fff5df24f6e87b4a6f7b3b,3038,Southern Cross University,2021,304,657,167,375
+cbf75659158b00b6720cda25b7a0e0f8,2177,Swinburne University of Technology,2021,167,446,75,220
+3b98f4eebe1277c929f658b6f609e1ce,3033,The Australian National University,2021,102,234,68,156
+adaec60aba7b04b41005d9f2ed6d3360,3010,The University of Adelaide,2021,103,293,75,212
+7f1ffd62fe8194dc98dbf2e3c52d4fa7,3036,The University of Melbourne,2021,217,526,141,367
+460347b5cff86e0f745faa8dd824eea5,3039,The University of New England,2021,404,980,199,505
+5039c817b26ae752340ec50f7eb72c19,3014,The University of Newcastle,2021,653,1392,462,1008
+522a61c7515fee47230e32c185948c48,3044,The University of Notre Dame Australia,2021,81,178,51,126
+d10f3225ec7bfb62bd4fb1e6dc61b786,3019,The University of Queensland,2021,189,514,134,361
+eab4db9f51ee6a7cbc27865525e7b0ca,3040,The University of Sydney,2021,218,499,144,333
+ee4bb64dd46a80d242f380950cbbaf35,1055,The University of Western Australia,2021,131,287,95,204
+89d9e95f045f1e5db3e4d34b580f2f15,4449,Torrens University Australia,2021,178,276,80,127
+339c123e22d8ed0aaf7cba0ddfe54a25,2241,University of Canberra,2021,132,340,79,223
+d07dd042fef77371351b232697228aa4,4331,University of Divinity,2021,,9,1,3
+de1b09bd570ad4834c7de9f38af519cf,3013,University of New South Wales,2021,185,500,123,353
+7d602da853ab7914c42f785acf1d9617,3027,University of South Australia,2021,271,591,144,326
+3f1aa54760ec85746fd06397f7828e15,2201,University of Southern Queensland,2021,376,894,186,466
+afa18f6ff3e426023c1c21d1ee0dd5cb,3045,University of Tasmania,2021,373,825,216,499
+ce28ccb932abf328e5db8a9bed06dd13,3016,University of Technology Sydney,2021,117,302,79,215
+d3aebddb372db21267748a8d7673c05b,1058,University of Wollongong,2021,278,626,202,454
+253f3584f1516ff4d100eb1d63c48ddd,3043,University of the Sunshine Coast,2021,310,611,185,387
+5d26783d912461fd01772e8372354ab1,3007,Victoria University,2021,97,193,59,121
+45653ba434bc732111fe8c96bc808f4f,3004,Western Sydney University,2021,337,825,240,577
+f3d3683a5fac468f2aa5de42e9c21319,3006,Australian Catholic University,2020,176,487,127,352
+00033148c5f35ef1f033a04729cb38c0,2246,Batchelor Institute of Indigenous Tertiary Education,2020,9,15,6,9
+74ca0c5d833e811c01c8bd094f7f4510,3003,Bond University,2020,38,80,31,68
+3462c09ec7b1c4e7bbdea755f61cc79c,2200,CQUniversity,2020,470,942,233,494
+06f99ad5f41bdccabcab4d3d356d31e5,3001,Charles Darwin University,2020,444,881,199,413
+b752e4c97e32e45502ab4b249f53a370,3005,Charles Sturt University,2020,727,1441,372,786
+3fa64cd780c5671d843bc13af7c7974c,2236,Curtin University,2020,308,605,182,372
+bedb0be0a386a5486d3b1b5d44c53de5,3030,Deakin University,2020,265,702,148,381
+4e94395038cdcc37fbdeb282c5d9285f,2235,Edith Cowan University,2020,174,391,90,212
+48ef65ea23b81609c81116b9275fff20,2154,Federation University Australia,2020,45,99,26,60
+e4387598086a42e3f0a8188aab3fefa9,3029,Flinders University,2020,166,359,98,220
+563ca0bee172231776a7fa6a0c4ea909,3032,Griffith University,2020,461,1153,291,785
+7694f03545b74e4650b9a98653407d73,1019,James Cook University,2020,266,758,145,453
+ba06260cd445a9ae1a754b630a107c29,3020,La Trobe University,2020,145,316,85,197
+1efbf36fee188f177a10cac5fe320ab6,3025,Macquarie University,2020,175,414,109,269
+bf8e86a32bec3f481a61eebe07eef5f4,3035,Monash University,2020,118,293,81,217
+6e5146c9b345cab24db9f4db96f8be54,1034,Murdoch University,2020,144,337,90,219
+c31704419b4553301e0dab6353d4c0a6,3042,Queensland University of Technology,2020,352,882,211,577
+a0303b206df89bafd0ef08064ab07173,3034,RMIT University,2020,94,243,65,169
+20a0a930caef74404b13e124385173ef,3038,Southern Cross University,2020,334,692,178,387
+ddb5fcc59e14c44b15942bf282d85f49,2177,Swinburne University of Technology,2020,167,417,82,205
+ba6497cd7176aad3a41a40d953e978ab,3033,The Australian National University,2020,64,177,46,123
+b88281c94e74c8ecebfcbabe0e63d13a,3010,The University of Adelaide,2020,128,300,92,212
+f955bd257df21459a472e3647c2e8556,3036,The University of Melbourne,2020,194,453,127,313
+58a73a5ed95f78079626a3cee04dd689,3039,The University of New England,2020,429,938,210,501
+8585a8b8312ab984c46ccd8eb4cc1bbe,3014,The University of Newcastle,2020,608,1311,411,925
+c8ef67da3414193fc90fd5f113bc7b2f,3044,The University of Notre Dame Australia,2020,72,165,49,120
+f6413f81ec46ce36233fd192d866d95e,3019,The University of Queensland,2020,168,468,123,346
+e672bb1f12deeb6162bd404defa62f5f,3040,The University of Sydney,2020,197,445,124,302
+b03f5bc90cec0b0a62db0a9cd2b97a1a,1055,The University of Western Australia,2020,113,260,82,183
+c9a79e76ff20db27b3314e1740a3396d,4449,Torrens University Australia,2020,173,266,89,133
+332f4f57199da1190a4463dda2f41b74,2241,University of Canberra,2020,133,313,87,213
+798ecff53fb9687e5776dd4cd6f75ca9,4331,University of Divinity,2020,12,12,7,7
+669746c378498e34f95e29de6048acdc,3013,University of New South Wales,2020,171,443,106,317
+2f342ada78e9df3204eff9833808ae03,3027,University of South Australia,2020,270,562,139,307
+d3e6a8a37c9711140c40721cc8c2602c,2201,University of Southern Queensland,2020,421,905,206,466
+52ea68ad10e725407acc8dab4c16f835,3045,University of Tasmania,2020,519,921,285,527
+8de8d170f1cd84dba18e2b21e1ca6c80,3016,University of Technology Sydney,2020,138,360,111,276
+3ec9f9a25f6c5bf177d8ddb3646f24aa,1058,University of Wollongong,2020,246,574,181,423
+8787a5bb0892c210313ee3d92f184efe,3043,University of the Sunshine Coast,2020,273,538,160,345
+7a32d98dcee6ecc850fca22451bf2f24,3007,Victoria University,2020,72,143,51,105
+016c27efb982d538f482d658eee935db,3004,Western Sydney University,2020,283,769,204,542
+2e8b601d05e973f1e679171c88645e49,3006,Australian Catholic University,2019,158,498,108,344
+7c7b00a69f4b7ff848e1ed2fd4a1f5d7,2246,Batchelor Institute of Indigenous Tertiary Education,2019,,11,1,8
+32e190825e37b1766ee44b7397e6edb4,3003,Bond University,2019,35,70,31,65
+e63ae82f86ce89c1c11e57a602dc5851,2200,CQUniversity,2019,420,848,217,453
+c7e5d83f4016edfee598b4f35cdce360,3001,Charles Darwin University,2019,426,804,205,391
+5529a8fa17c46949768fbfbcde009b5d,3005,Charles Sturt University,2019,642,1250,336,691
+c369ae28ea59914f39592533a05d87c8,2236,Curtin University,2019,333,582,208,364
+82c11a5e3c38bd4977787fbfc7847e46,3030,Deakin University,2019,249,678,142,375
+198af094167554f1beafbf36dffcd4db,2235,Edith Cowan University,2019,182,404,95,228
+373db15fd9a2bae9abba40e660eb8f85,2154,Federation University Australia,2019,39,106,22,67
+439c749330684f0cccf5fb81ed5e3dae,3029,Flinders University,2019,133,320,85,206
+bc6c7f75cc76b88e5925722278ce0117,3032,Griffith University,2019,512,1116,355,788
+e376b9932dfd12ff425c3a71bb37c541,1019,James Cook University,2019,318,827,188,498
+ccbc39df3f6d92d1598b29a647191de8,3020,La Trobe University,2019,106,266,66,172
+d4a8fdbb57f62f3342ffe13d9e7004c8,3025,Macquarie University,2019,140,380,100,264
+3852123519526a5280bc964d2040882b,3035,Monash University,2019,97,255,71,197
+8fd6fa2dd628d19e148aa6198d6c79ce,1034,Murdoch University,2019,135,329,88,217
+6420b3c394e4d2cd79504b54d1e77cc7,3042,Queensland University of Technology,2019,309,835,207,561
+a0095a82977b5845e650895edbe1bdc6,3034,RMIT University,2019,96,232,68,153
+b73e763c9c03642b6fb85779a2f1e947,3038,Southern Cross University,2019,270,631,153,369
+e7832e00fbc834c8270aff366e135dd6,2177,Swinburne University of Technology,2019,143,352,64,167
+f9b1c22732693011c971e06eb3eb3e89,3033,The Australian National University,2019,63,175,41,115
+dbb68fffa1c72153f9d6a10b0af60c47,3010,The University of Adelaide,2019,103,261,73,182
+5e6ca4d8275cc3fb887d775030aa5551,3036,The University of Melbourne,2019,195,437,135,308
+87e6cf43d824fc65a0526f20c3326795,3039,The University of New England,2019,470,912,244,495
+878ac47c8188bc6c41de4819498a655e,3014,The University of Newcastle,2019,535,1206,355,856
+773d24aba7f2832ca92c77c6496904f0,3044,The University of Notre Dame Australia,2019,68,134,50,101
+08408cd1ac6d10a3c4f9f9918d738f02,3019,The University of Queensland,2019,177,457,136,348
+e3f8fce15373b5c3a8206719f048a8f7,3040,The University of Sydney,2019,129,358,94,262
+0ba1c407c564c76057459581aedee985,1055,The University of Western Australia,2019,109,240,83,181
+9df87e84420619fb28b331f07f4b4d00,4449,Torrens University Australia,2019,167,226,67,97
+005b54bb68d79a4e7bed5d2ca8ebed42,2241,University of Canberra,2019,145,308,97,202
+ccd6ec33c0e4968d27d7c2aee70e5a15,4331,University of Divinity,2019,5,8,3,4
+a5f9e2dd73832e0e14fc14abcc812c54,3013,University of New South Wales,2019,152,452,108,319
+91366dca73ef068a3fbe173c17382a23,3027,University of South Australia,2019,248,538,138,304
+beae31cd8eab5b436021902ce22332da,2201,University of Southern Queensland,2019,370,800,192,416
+d819cb116ad4072f20146fa0f30c070b,3045,University of Tasmania,2019,398,751,241,452
+381410a145c4a16f1d1cf13831be140b,3016,University of Technology Sydney,2019,132,347,111,281
+8c1a313715ed73bfc98c79b029ee53ee,1058,University of Wollongong,2019,199,521,144,383
+b4ea19b80ce5fe133791b6ef7eea1b08,3043,University of the Sunshine Coast,2019,189,444,112,285
+f26569ed5708a364fa9e368ba90f818f,3007,Victoria University,2019,57,119,41,83
+55310443c6923d194aed90e7a0bf08eb,3004,Western Sydney University,2019,274,771,203,548
+9099d53c13751fa44145c70c0f693b16,3006,Australian Catholic University,2018,189,524,127,366
+2e0eee6ffdb5d071d943965295e54838,2246,Batchelor Institute of Indigenous Tertiary Education,2018,,14,1,13
+87f8b308012fa65e36ebb36895618f21,3003,Bond University,2018,33,74,31,70
+1ffb9a784b48f0b32308bd04018875d7,2200,CQUniversity,2018,363,750,189,420
+e867ea516636bd6758af532b368b83e2,3001,Charles Darwin University,2018,415,757,192,360
+1e9a4150e29ff3de89c0d683bbe5775d,3005,Charles Sturt University,2018,536,1123,295,628
+166256ed531f35fdbc8b9989bab51759,2236,Curtin University,2018,266,514,174,333
+60c740eb4fa6ec84aedff2f9ad72f313,3030,Deakin University,2018,236,657,133,362
+e225677c69970b10a13a22f071e592f0,2235,Edith Cowan University,2018,187,418,105,248
+4e84261f4b3ac0e46c858673335ed395,2154,Federation University Australia,2018,49,120,34,78
+76acd7a61ef6df1f7919c671a6f8e9b2,3029,Flinders University,2018,128,328,79,214
+dc199683673e949a8d2719df70118bfc,3032,Griffith University,2018,440,1048,296,728
+c2c19b0e897753c3a99ab864fddc6c51,1019,James Cook University,2018,290,818,165,505
+bb0056a55304379cf97dad47ac730caa,3020,La Trobe University,2018,126,299,80,205
+954543d355b9f2ac45fb55599fe7c61d,3025,Macquarie University,2018,150,362,116,257
+9b9f8e4b211d86a096a228b73f0df93b,3035,Monash University,2018,97,234,70,173
+3c2219ecd1611b053263bf4211e70d38,1034,Murdoch University,2018,139,305,95,208
+eda658c36726856f3ced9bf9938a638b,3042,Queensland University of Technology,2018,317,830,218,557
+24f16ef06b6a88144ca7c8261c460c4e,3034,RMIT University,2018,91,212,71,158
+a4ee0e08d8546f9cfbe81fcf4c7bca65,3038,Southern Cross University,2018,309,636,188,381
+7e56eb9d485165ccd4cdc31a8a16aa0d,2177,Swinburne University of Technology,2018,134,340,64,164
+61f332d12e3191fb3512c44c3afa39a3,3033,The Australian National University,2018,61,178,43,116
+66afeedc13e4a0e3fb4f3399eb1b6996,3010,The University of Adelaide,2018,89,247,61,166
+06b94c53a8537f4a90ee93dbe4f3c030,3036,The University of Melbourne,2018,172,382,109,260
+b89cdcc0343607bd8cd3777fba64b0d5,3039,The University of New England,2018,354,775,175,412
+606564e414247b64fa438a2d224603ea,3014,The University of Newcastle,2018,511,1139,339,811
+7f6987f2f6440c267387833450b77d05,3044,The University of Notre Dame Australia,2018,53,108,37,80
+e0bab25ccec9b2ea8aca6ac6f29dc2bb,3019,The University of Queensland,2018,153,433,109,310
+1812dc11ad7f7be96cbbe14a8afd1c49,3040,The University of Sydney,2018,164,396,120,285
+614acbd2858a4acd55e6dd8702b3f654,1055,The University of Western Australia,2018,94,241,72,184
+b3c8db7230e1eaa7e0f656551698219b,4449,Torrens University Australia,2018,135,180,61,82
+30a93c418df04cb6df031cf353eb3b0f,2241,University of Canberra,2018,128,293,85,190
+cc9599082e8c94d8dc6d10e4801d88e2,4331,University of Divinity,2018,8,13,3,4
+f1934a372e360fad7f86bc1e369b6784,3013,University of New South Wales,2018,139,429,97,309
+839446b0832aa09993d8620f18a207a5,3027,University of South Australia,2018,239,487,127,274
+155c138c08d304412022309c7a11b62d,2201,University of Southern Queensland,2018,324,727,164,383
+f6ab104327914aba7a3b9d91e6e52d3d,3045,University of Tasmania,2018,334,673,196,406
+9da6ace1c720def60ac18b40de0eb660,3016,University of Technology Sydney,2018,115,338,98,269
+f9473835095f49db983cdc31fc4b7501,1058,University of Wollongong,2018,194,454,142,332
+b39e018fe563f71ff7330bb793d27119,3043,University of the Sunshine Coast,2018,217,444,135,290
+5849eab5ad4c832d641f74e5bd617767,3007,Victoria University,2018,53,122,37,86
+f9850d4e7854e70f4ecd7ed744d72ff3,3004,Western Sydney University,2018,310,773,224,553
+cc7aea6920808e11c8587e81f4604616,3006,Australian Catholic University,2017,203,513,141,365
+f29ae0be4ba5af4cabcc5e70f75e77f9,2246,Batchelor Institute of Indigenous Tertiary Education,2017,,17,2,13
+b45767074a76614d39554d41d5d9c9f7,3003,Bond University,2017,34,84,36,83
+91d5efbde3215ea7b05163cc202efc84,2200,CQUniversity,2017,293,657,176,385
+025ffad6282756e6a8b301c93eb1eb7a,3001,Charles Darwin University,2017,362,709,178,354
+6b157acdfde0d62ad8a1d5d60d41f054,3005,Charles Sturt University,2017,572,1139,300,621
+c1f9e3048441fb93f04207abb6f631cc,2236,Curtin University,2017,261,509,170,317
+6746b9afc94bc07f6daf6212499e9019,3030,Deakin University,2017,243,641,142,371
+ae1eaaaa372afd7bd9c33d2b429abbef,2235,Edith Cowan University,2017,197,393,114,235
+b9a20b9d2c96b51cf73641057d732909,2154,Federation University Australia,2017,45,107,32,74
+55bc0985b8a1831dcc706bbd971fbad3,3029,Flinders University,2017,139,314,87,211
+a651d0c02c2682d85efa057e9450e850,3032,Griffith University,2017,397,998,285,728
+b29de3dfcd1f3580634669104aa79d8a,1019,James Cook University,2017,315,823,190,508
+c92d1abda3e15d3e5d150bd5a2b0cbb0,3020,La Trobe University,2017,140,281,94,198
+7b47a630c4007493532efadad9fd5b6d,3025,Macquarie University,2017,136,354,97,244
+882cdea28e07adbb7c474a302c4b3fc4,3035,Monash University,2017,83,200,54,142
+33cfaa989d153ab594d5591a2b59f19e,1034,Murdoch University,2017,148,294,96,187
+81fe5cb17a4085b71cda183369acc984,3042,Queensland University of Technology,2017,289,771,212,550
+baf7c6db9b320f75004a69fc3f4e3406,3034,RMIT University,2017,87,214,60,148
+91e81b88e3c16d0dd775410dcec91415,3038,Southern Cross University,2017,308,621,178,353
+36b72d4306b0b195aed6587c608bd917,2177,Swinburne University of Technology,2017,158,328,74,158
+5862f4040b605751dc31d400a38e9208,3033,The Australian National University,2017,86,195,66,132
+71e0fd60911e088f9692cc049194b1a9,3010,The University of Adelaide,2017,123,271,81,174
+3d7e2809d6d3eb7de9c48be8b511d839,3036,The University of Melbourne,2017,164,341,115,251
+560876ab747cf977a72c3ab5627ed6ad,3039,The University of New England,2017,428,823,227,446
+9edeb3f8da10b7fd80b7fa924bcf1be1,3014,The University of Newcastle,2017,471,1078,315,770
+beb0adb1b3090672e3ccd81ff75f93c2,3044,The University of Notre Dame Australia,2017,42,100,27,72
+b63356794c00ecc9688b71b51f6639f8,3019,The University of Queensland,2017,154,419,112,318
+78998bb1ce81411fbcf466dd944012b2,3040,The University of Sydney,2017,158,371,113,269
+00d4641275b389d53a5be4861557b3c0,1055,The University of Western Australia,2017,104,257,83,192
+1907b61cc7b67b20ead190028d8f4758,4449,Torrens University Australia,2017,108,123,47,57
+8c9913ee200bc0922d0d590a202edc1e,2241,University of Canberra,2017,124,267,79,175
+058345a341f37c8ef22c8f59866775e1,4331,University of Divinity,2017,6,10,2,4
+e1c892eeca310080f6ba1cccd2566a32,3013,University of New South Wales,2017,151,408,107,301
+327d4c55cae72d604bc91636f9e40cd6,3027,University of South Australia,2017,174,422,101,254
+5df1dd11a4200c759cfc6bbca84dc044,2201,University of Southern Queensland,2017,348,703,181,377
+75bf8a990186c2e0224ed5d3f131e9c7,3045,University of Tasmania,2017,372,716,221,435
+2c35b7605c3de373d5d1e102ce7925b9,3016,University of Technology Sydney,2017,129,335,109,267
+8cebe54e81adf53effcf8a6f675d2416,1058,University of Wollongong,2017,190,434,136,325
+51cbd30905cc6a4769b268914a96c353,3043,University of the Sunshine Coast,2017,188,420,111,267
+3ed4090f911d07dddeceb34ac05af4e7,3007,Victoria University,2017,58,121,42,88
+31f45ad8e2a1c525ea6e723de3b07663,3004,Western Sydney University,2017,268,701,208,521
+bed32617ce834fa8de5e2d5376dc96c3,3006,Australian Catholic University,2016,223,475,165,337
+cc2c6af905d6fe747d177603db620c84,2246,Batchelor Institute of Indigenous Tertiary Education,2016,5,17,3,12
+a649185f4d1422bbecd7994909a79242,3003,Bond University,2016,45,81,41,76
+1d3fee12ed0aae2164cfefef29f4c269,2200,CQUniversity,2016,262,577,153,332
+0f747b527e8dc3bb3c04612cebaa2ac7,3001,Charles Darwin University,2016,315,659,164,349
+4655977d3cc476dac93a698e964a1c23,3005,Charles Sturt University,2016,635,1143,306,607
+5e07cf963d7fc3e60531fe729e2f13e3,2236,Curtin University,2016,241,476,144,292
+049ac1d9b7d9e7fe7643a8def821fb7a,3030,Deakin University,2016,248,659,146,385
+6b251db9ccfe3517bde6524643715a39,2235,Edith Cowan University,2016,198,379,113,229
+655d5364ed4a2ef5e52b9569e645a395,2154,Federation University Australia,2016,83,131,50,80
+780f0a6db3a6e10c274756e608ba4fc5,3029,Flinders University,2016,119,303,70,196
+50d308101dee74e5801eac7019105a98,3032,Griffith University,2016,402,951,275,687
+19485ef69d41bb71db7a4461b64c0609,1019,James Cook University,2016,365,844,220,522
+eb1b33f0f6d7e102a8d96719871dea01,3020,La Trobe University,2016,97,232,68,160
+c55d3820c65744306aa07cd5fe3d5445,3025,Macquarie University,2016,127,317,95,221
+ffc7d787e2e0ddfc0a99cb240948afc6,3035,Monash University,2016,73,172,48,128
+55539ff114487e4424e323190c5bf8a4,1034,Murdoch University,2016,136,276,78,165
+84c36dbbedd2da825208c8f54544dc8b,3042,Queensland University of Technology,2016,271,728,195,522
+4921937a58dfb804956d6fbe60182007,3034,RMIT University,2016,68,167,47,123
+dfad0a39cbafbf87020ca0fb2e2b1f33,3038,Southern Cross University,2016,282,542,178,344
+c69a5b09c1426b0bcd11ca2aa9746d6e,2177,Swinburne University of Technology,2016,143,255,52,109
+18c4e802c202107ce4e96d71426c7a36,3033,The Australian National University,2016,52,161,36,100
+4afb43f6be187958611118b9c5ec6a38,3010,The University of Adelaide,2016,132,257,89,180
+067fe44423f00cbdbcbac66909d6d0f6,3036,The University of Melbourne,2016,131,286,92,207
+fe86a96dd5a17d17a19e3ef6379d73e5,3039,The University of New England,2016,313,671,171,374
+96b9513aff305ebbe623e7c50553c02e,3014,The University of Newcastle,2016,473,1031,324,736
+d78a92ca9f5a580794f1b1ed2d71f003,3044,The University of Notre Dame Australia,2016,39,91,30,69
+fa8133620eb9b90aabe3e902480fd665,3019,The University of Queensland,2016,159,406,120,313
+a09ff7370347990fd4dee8984cf1549b,3040,The University of Sydney,2016,139,346,107,255
+cbc52ee5e9ed7bb83e662de2e919bd5a,1055,The University of Western Australia,2016,110,260,93,209
+bf79944675fb59ece4e8112b0c827800,4449,Torrens University Australia,2016,32,32,12,12
+085f53682fc6de6c92a6b088011708ca,2241,University of Canberra,2016,135,278,88,172
+537ca0e74c61b9677b867bab5f738dca,4331,University of Divinity,2016,,,3,3
+0f6c1f91e933714d622c62d8ee7b5317,3013,University of New South Wales,2016,112,361,77,249
+3c07d60e32e5373539b37426a40be845,3027,University of South Australia,2016,172,407,105,243
+9ed207ab02cf09e73798c9d6599c0c32,2201,University of Southern Queensland,2016,313,686,157,358
+350a4ced5f37d24c14dbd0bd02bbf77d,3045,University of Tasmania,2016,376,661,227,415
+3d26983e4a302f8954997bfe5e532b70,3016,University of Technology Sydney,2016,126,305,106,242
+ef088d7be4971a68ae766155f0b34ac5,1058,University of Wollongong,2016,175,393,124,289
+8df4894919280849defa23a621764566,3043,University of the Sunshine Coast,2016,194,371,118,241
+250bb9c9617ccb18be7c4b83908b3a19,3007,Victoria University,2016,56,124,36,85
+fd27d53b0d5b7ac5ec31fa04e1d5439c,3004,Western Sydney University,2016,277,671,218,510
+b19e75fd9bbc273e207406b202545e5c,3006,Australian Catholic University,2015,171,448,113,308
+f1cbf41ffc3632c97a3e41cca7d8329c,2246,Batchelor Institute of Indigenous Tertiary Education,2015,,15,4,13
+450bf215b61c7f8c54f2fb44513ff757,3003,Bond University,2015,37,64,38,62
+fd9d5563aa55d74b22d96ae498070e41,2200,CQUniversity,2015,235,488,138,287
+266070012f0af9654058c65edb781d38,3001,Charles Darwin University,2015,298,636,147,328
+0b5ba306050cd9f93734dbc2c6666064,3005,Charles Sturt University,2015,417,906,240,536
+6389ddd713af07012fe640942b99b168,2236,Curtin University,2015,235,445,148,290
+216ea2a8c2a0abb9ee32ecc25ca74165,3030,Deakin University,2015,231,699,140,415
+36f7b1f4ce998107aedbccf109981af8,2235,Edith Cowan University,2015,179,332,95,193
+ea591c5dd91ea979d5ad8663e29c94d3,2154,Federation University Australia,2015,49,90,32,60
+134caa4e7261988ff6f2ab2171266fa9,3029,Flinders University,2015,103,272,65,185
+e0089ed37a9dfec99ede2a7066a972e5,3032,Griffith University,2015,386,854,279,622
+f5b9d524956a6bfe65e4c2087381f279,1019,James Cook University,2015,353,779,208,488
+8118649948be643aca0054abd053b389,3020,La Trobe University,2015,115,242,80,162
+13a6fed08052f8ebfc8742f6b5f583d6,3025,Macquarie University,2015,96,271,66,187
+1f631846b6ccbf7e7b8c23f79d5c2c95,3035,Monash University,2015,74,176,53,125
+055ec73a0ef9fe87c0fa2582cd034735,1034,Murdoch University,2015,108,258,63,160
+8deef5a9847b9c31e3d03a92da3a0e66,3042,Queensland University of Technology,2015,237,655,172,476
+01f214f18a9b4cf7be19f996524932a0,3034,RMIT University,2015,74,157,59,118
+f46c5a8027440f761bb89febc40bdaad,3038,Southern Cross University,2015,295,529,182,324
+a9bf5d5c2452018a9206ecb6b61d7931,2177,Swinburne University of Technology,2015,88,159,41,79
+72d0d090eb3c3d99325400ac0d8c8625,3033,The Australian National University,2015,58,161,34,99
+2fb3ba5a2cdbaa0735c58dae7b758f29,3010,The University of Adelaide,2015,108,248,84,188
+5a0abc2190abdc9370512f0e11094ebb,3036,The University of Melbourne,2015,131,270,89,189
+6e8dfcef0c63ababecacb9cd29aa8939,3039,The University of New England,2015,356,651,192,356
+254176ba40813ac67d085939133f2750,3014,The University of Newcastle,2015,426,949,308,682
+bb0ce15eaba768391f9188c40649911c,3044,The University of Notre Dame Australia,2015,41,86,29,61
+f7acf2a003b3cd462d027ee9745964cc,3019,The University of Queensland,2015,150,377,114,289
+fef3e4fc15fddb8c608b565258367d40,3040,The University of Sydney,2015,132,335,99,242
+055e8fbbf912ce5eb410a4aad3d4b4f5,1055,The University of Western Australia,2015,100,237,82,186
+9405aaf886c419abf8fb4a04d213783f,4449,Torrens University Australia,2015,,,0,0
+5c087f525f0be0da4b3a78706e6e9f3d,2241,University of Canberra,2015,98,239,59,152
+87d885c995f0e8459aa386d67a83f7b0,4331,University of Divinity,2015,,,1,2
+df87bafd6902cd3ac28e84cb4e4e953b,3013,University of New South Wales,2015,92,341,67,246
+4341084a4ef70428ce1e725d18cbd3fb,3027,University of South Australia,2015,131,384,90,241
+5ceeaaa54cda48821aede9686d1753e7,2201,University of Southern Queensland,2015,325,652,173,352
+bc031f533487bd9cb84fd9c7eb45b1b1,3045,University of Tasmania,2015,284,550,174,356
+1fc7f29b788c66e22b3a083b18ea2443,3016,University of Technology Sydney,2015,145,287,115,218
+200d70a6daebcfebbe799d12ba44ee5a,1058,University of Wollongong,2015,132,330,99,252
+f139f84b0113b52b2a3512d54f66f2e0,3043,University of the Sunshine Coast,2015,142,278,88,191
+f2cd3d11e3bbbb470a830ac9b40f943f,3007,Victoria University,2015,55,110,41,81
+289c8f6acd8647b0c71ed18b7b490ca6,3004,Western Sydney University,2015,293,640,237,491

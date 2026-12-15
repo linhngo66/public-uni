@@ -20,6 +20,12 @@ silver <- bronze |>
 # ==== GOLD ====
 fct_award_course_completion <- silver |>
   dplyr::relocate(institution_code, .after = year) |>
-  dplyr::select(-state)
+  dplyr::select(-state) |>
+  tidyr::replace_na(list(broad_field_of_education_secondary = "Not a Combined Course"))
+
+grain <- c("institution_code", "year", "citizenship", "detailed_course_level",
+           "broad_field_of_education_primary", "broad_field_of_education_secondary", "gender",
+           "mode_of_attendance", "type_of_attendance", "special_course")
+fct_award_course_completion <- add_id(fct_award_course_completion, grain)
 
 readr::write_csv(fct_award_course_completion, "data/fct_award_course_completion.csv", na = "")

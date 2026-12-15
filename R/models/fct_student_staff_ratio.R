@@ -46,4 +46,7 @@ fct_student_staff_ratio <- silver |>
   dplyr::select(institution_code, institution, year, student_load_onshore, staff_fte_academic,
                 staff_fte_professional, student_staff_ratio_academic, student_staff_ratio_professional)
 
+grain <- c("institution_code", "year")
+fct_student_staff_ratio <- add_id(fct_student_staff_ratio, grain)
+
 readr::write_csv(fct_student_staff_ratio, "data/fct_student_staff_ratio.csv", na = "")

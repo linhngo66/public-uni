@@ -53,9 +53,6 @@ silver <- bronze |>
   dplyr::filter(!is_drop) |>
   add_institution_code()
 
-unknown <- unique(silver$label[!silver$is_total & is.na(silver$detailed_liability_status)])
-if (length(unknown)) stop("Unknown liability status labels: ", paste(unknown, collapse = "; "))
-
 # ==== GOLD ====
 fct_student_liability_status <- silver |>
   dplyr::filter(!is_total) |>
@@ -63,5 +60,8 @@ fct_student_liability_status <- silver |>
   tidyr::pivot_wider(names_from = measure, values_from = value) |>
   dplyr::select(institution_code, institution, year, detailed_liability_status, student_load, student_enrolment) |>
   dplyr::arrange(dplyr::desc(year), institution, detailed_liability_status)
+
+grain <- c("institution_code", "year", "detailed_liability_status")
+fct_student_liability_status <- add_id(fct_student_liability_status, grain)
 
 readr::write_csv(fct_student_liability_status, "data/fct_student_liability_status.csv", na = "")

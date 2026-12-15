@@ -1,913 +1,913 @@
-institution_code,institution,year,loan_type,amount_charged,amount_paid_upfront,debt_amount
-3006,Australian Catholic University,2025,CPS,181097499,19690175,161407324
-3006,Australian Catholic University,2025,Domestic fee-paying,15213968,3941538,11272430
-2252,Avondale University,2025,CPS,3127805,746596,2381209
-2252,Avondale University,2025,Domestic fee-paying,2943045,262164,2680881
-3003,Bond University,2025,CPS,0,0,0
-3003,Bond University,2025,Domestic fee-paying,102488665,13472709,89015956
-2200,CQUniversity,2025,CPS,73593179,7956120,65632924
-2200,CQUniversity,2025,Domestic fee-paying,7982892,25155,7929945
-3001,Charles Darwin University,2025,CPS,37644897,5581164,32063734
-3001,Charles Darwin University,2025,Domestic fee-paying,2849053,9307,2839746
-3005,Charles Sturt University,2025,CPS,139701160,16293678,123407482
-3005,Charles Sturt University,2025,Domestic fee-paying,25842211,457398,25384813
-2236,Curtin University,2025,CPS,250148626,25667109,224481517
-2236,Curtin University,2025,Domestic fee-paying,20565021,215047,20347796
-3030,Deakin University,2025,CPS,301124603,26989974,274134629
-3030,Deakin University,2025,Domestic fee-paying,44834787,2003869,42830918
-2235,Edith Cowan University,2025,CPS,99720167,10557626,89162541
-2235,Edith Cowan University,2025,Domestic fee-paying,33316588,202734,33113854
-2154,Federation University Australia,2025,CPS,43113210,5175814,37937396
-2154,Federation University Australia,2025,Domestic fee-paying,81800,5207,76593
-3029,Flinders University,2025,CPS,119286500,9701728,109564963
-3029,Flinders University,2025,Domestic fee-paying,11297864,188390,11106400
-3032,Griffith University,2025,CPS,257827452,20941716,236885736
-3032,Griffith University,2025,Domestic fee-paying,30368543,212992,30155551
-1019,James Cook University,2025,CPS,73309890,7659976,65649914
-1019,James Cook University,2025,Domestic fee-paying,6985579,11500,6974079
-3020,La Trobe University,2025,CPS,196467342,16682318,179783647
-3020,La Trobe University,2025,Domestic fee-paying,33054605,1251951,31791703
-3025,Macquarie University,2025,CPS,295485622,28808641,266676981
-3025,Macquarie University,2025,Domestic fee-paying,46988861,1651354,45336677
-3035,Monash University,2025,CPS,409528175,38887571,370640604
-3035,Monash University,2025,Domestic fee-paying,112515186,2533655,109981531
-1034,Murdoch University,2025,CPS,61458311,5179510,56278801
-1034,Murdoch University,2025,Domestic fee-paying,7071867,1308,7070559
-3042,Queensland University of Technology,2025,CPS,325876049,29658237,296217812
-3042,Queensland University of Technology,2025,Domestic fee-paying,15191567,256795,14926430
-3034,RMIT University,2025,CPS,323033450,30762205,292271245
-3034,RMIT University,2025,Domestic fee-paying,45431400,143968,45287432
-3038,Southern Cross University,2025,CPS,60313039,5647191,54660119
-3038,Southern Cross University,2025,Domestic fee-paying,8720211,119675,8600536
-2177,Swinburne University of Technology,2025,CPS,175731526,15029531,160700331
-2177,Swinburne University of Technology,2025,Domestic fee-paying,38760765,262971,38455967
-3033,The Australian National University,2025,CPS,114865986,12725951,102087665
-3033,The Australian National University,2025,Domestic fee-paying,15584220,491298,15080217
-3010,The University of Adelaide,2025,CPS,146231439,13169468,133061971
-3010,The University of Adelaide,2025,Domestic fee-paying,23674763,679051,22995711
-3036,The University of Melbourne,2025,CPS,277147255,47116717,230030538
-3036,The University of Melbourne,2025,Domestic fee-paying,134965474,14835172,120130302
-3039,The University of New England,2025,CPS,89116674,11901088,77212129
-3039,The University of New England,2025,Domestic fee-paying,6708950,25481,6680055
-3014,The University of Newcastle,2025,CPS,173240441,11925360,161315081
-3014,The University of Newcastle,2025,Domestic fee-paying,17672936,22059,17650754
-3044,The University of Notre Dame Australia,2025,CPS,77604932,4996077,72596111
-3044,The University of Notre Dame Australia,2025,Domestic fee-paying,17342763,1803544,15143129
-3019,The University of Queensland,2025,CPS,292290462,35762100,256528362
-3019,The University of Queensland,2025,Domestic fee-paying,24684949,951085,23691514
-3040,The University of Sydney,2025,CPS,313532502,57794952,255737550
-3040,The University of Sydney,2025,Domestic fee-paying,59843281,1391987,58443987
-1055,The University of Western Australia,2025,CPS,159574521,19927463,139647058
-1055,The University of Western Australia,2025,Domestic fee-paying,15672432,163738,15458669
-4449,Torrens University Australia,2025,CPS,387831,36425,351406
-4449,Torrens University Australia,2025,Domestic fee-paying,152583028,11456358,141092120
-2241,University of Canberra,2025,CPS,73114082,8580611,64533471
-2241,University of Canberra,2025,Domestic fee-paying,32038683,26079,32000376
-4331,University of Divinity,2025,CPS,97014,17136,79878
-4331,University of Divinity,2025,Domestic fee-paying,4394656,102458,4292198
-3013,University of New South Wales,2025,CPS,299561105,44567518,254993587
-3013,University of New South Wales,2025,Domestic fee-paying,55465830,551618,54914212
-3027,University of South Australia,2025,CPS,172292611,16040556,156252055
-3027,University of South Australia,2025,Domestic fee-paying,7658293,177012,7481281
-2201,University of Southern Queensland,2025,CPS,83112407,10443102,72669305
-2201,University of Southern Queensland,2025,Domestic fee-paying,7247930,26617,7221313
-3045,University of Tasmania,2025,CPS,110376844,31635476,78740204
-3045,University of Tasmania,2025,Domestic fee-paying,3898653,2519730,1378922
-3016,University of Technology Sydney,2025,CPS,319372943,33510846,285862097
-3016,University of Technology Sydney,2025,Domestic fee-paying,77092027,2968775,74123252
-1058,University of Wollongong,2025,CPS,139859740,13926061,125930773
-1058,University of Wollongong,2025,Domestic fee-paying,159958,6180,153778
-3043,University of the Sunshine Coast,2025,CPS,97517803,7240452,90277351
-3043,University of the Sunshine Coast,2025,Domestic fee-paying,246823,21103,225721
-3007,Victoria University,2025,CPS,115535376,10316984,105218392
-3007,Victoria University,2025,Domestic fee-paying,20482330,749651,19732679
-3004,Western Sydney University,2025,CPS,259451289,18075561,241366161
-3004,Western Sydney University,2025,Domestic fee-paying,9986530,368506,9618024
-3006,Australian Catholic University,2024,CPS,167647985,17761503,149886482
-3006,Australian Catholic University,2024,Domestic fee-paying,15080189,3781458,11298731
-2252,Avondale University,2024,CPS,2580180,521152,2059028
-2252,Avondale University,2024,Domestic fee-paying,2269665,250940,2018725
-3003,Bond University,2024,CPS,0,0,0
-3003,Bond University,2024,Domestic fee-paying,92374130,12513208,79860922
-2200,CQUniversity,2024,CPS,67437344,7364189,60073155
-2200,CQUniversity,2024,Domestic fee-paying,9561366,28224,9528934
-3001,Charles Darwin University,2024,CPS,35576105,4990205,30585900
-3001,Charles Darwin University,2024,Domestic fee-paying,3350755,50417,3300338
-3005,Charles Sturt University,2024,CPS,126756770,14179694,112575960
-3005,Charles Sturt University,2024,Domestic fee-paying,23089896,492687,22597208
-2236,Curtin University,2024,CPS,223558173,22639244,200918929
-2236,Curtin University,2024,Domestic fee-paying,19941327,199808,19741519
-3030,Deakin University,2024,CPS,273522949,23565545,249957404
-3030,Deakin University,2024,Domestic fee-paying,47818820,2218517,45600303
-2235,Edith Cowan University,2024,CPS,94200036,9760327,84439709
-2235,Edith Cowan University,2024,Domestic fee-paying,30235616,126145,30109471
-2154,Federation University Australia,2024,CPS,38614837,4727137,33886590
-2154,Federation University Australia,2024,Domestic fee-paying,101681,13110,88572
-3029,Flinders University,2024,CPS,106684042,8876884,97802327
-3029,Flinders University,2024,Domestic fee-paying,12530920,143364,12355871
-3032,Griffith University,2024,CPS,242610609,18918056,223691435
-3032,Griffith University,2024,Domestic fee-paying,31422434,254745,31167688
-1019,James Cook University,2024,CPS,68010655,6983870,61026785
-1019,James Cook University,2024,Domestic fee-paying,8767491,11274,8756217
-3020,La Trobe University,2024,CPS,176197013,13443425,162739519
-3020,La Trobe University,2024,Domestic fee-paying,28593725,1259861,27294666
-3025,Macquarie University,2024,CPS,262860954,27214619,235646335
-3025,Macquarie University,2024,Domestic fee-paying,44589052,1716851,42871849
-3035,Monash University,2024,CPS,360663651,37199545,323464106
-3035,Monash University,2024,Domestic fee-paying,100617350,1918286,98699064
-1034,Murdoch University,2024,CPS,60410292,4817309,55592983
-1034,Murdoch University,2024,Domestic fee-paying,6802220,38645,6763576
-3042,Queensland University of Technology,2024,CPS,298174264,28683967,269485825
-3042,Queensland University of Technology,2024,Domestic fee-paying,15891099,484932,15404952
-3034,RMIT University,2024,CPS,283110298,27519964,255590334
-3034,RMIT University,2024,Domestic fee-paying,45510960,106124,45404836
-3038,Southern Cross University,2024,CPS,53953155,4735175,49217980
-3038,Southern Cross University,2024,Domestic fee-paying,10693652,167139,10526513
-2177,Swinburne University of Technology,2024,CPS,161068254,13217966,147848209
-2177,Swinburne University of Technology,2024,Domestic fee-paying,37876285,212011,37618767
-3033,The Australian National University,2024,CPS,106766236,12911279,93854957
-3033,The Australian National University,2024,Domestic fee-paying,14746980,672185,14074795
-3010,The University of Adelaide,2024,CPS,138293232,12454361,125838871
-3010,The University of Adelaide,2024,Domestic fee-paying,30372647,975475,29397171
-3036,The University of Melbourne,2024,CPS,256078360,44448545,211629815
-3036,The University of Melbourne,2024,Domestic fee-paying,126562989,12974601,113588388
-3039,The University of New England,2024,CPS,80204118,11105350,69096728
-3039,The University of New England,2024,Domestic fee-paying,6989407,112832,6856602
-3014,The University of Newcastle,2024,CPS,161369978,11640012,149729966
-3014,The University of Newcastle,2024,Domestic fee-paying,14655778,54786,14599417
-3044,The University of Notre Dame Australia,2024,CPS,70327585,4834097,65493488
-3044,The University of Notre Dame Australia,2024,Domestic fee-paying,16538125,1688378,14849747
-3019,The University of Queensland,2024,CPS,256276108,30996403,225279705
-3019,The University of Queensland,2024,Domestic fee-paying,23062080,849805,22163723
-3040,The University of Sydney,2024,CPS,271656531,50907633,220748898
-3040,The University of Sydney,2024,Domestic fee-paying,62634791,799864,61782519
-1055,The University of Western Australia,2024,CPS,150499292,18035568,132463724
-1055,The University of Western Australia,2024,Domestic fee-paying,14714247,195091,14513124
-4449,Torrens University Australia,2024,CPS,500244,77377,422867
-4449,Torrens University Australia,2024,Domestic fee-paying,146652888,10512714,136136434
-2241,University of Canberra,2024,CPS,68184308,7967010,60217298
-2241,University of Canberra,2024,Domestic fee-paying,28285179,33709,28242069
-4331,University of Divinity,2024,CPS,91800,6953,84848
-4331,University of Divinity,2024,Domestic fee-paying,4046660,108668,3937992
-3013,University of New South Wales,2024,CPS,268432124,42280158,226151966
-3013,University of New South Wales,2024,Domestic fee-paying,55167890,557197,54610693
-3027,University of South Australia,2024,CPS,159206871,15344845,143862026
-3027,University of South Australia,2024,Domestic fee-paying,8514293,276695,8233966
-2201,University of Southern Queensland,2024,CPS,72791497,9770993,63020504
-2201,University of Southern Queensland,2024,Domestic fee-paying,5847954,16948,5824796
-3045,University of Tasmania,2024,CPS,113973714,36306110,77667604
-3045,University of Tasmania,2024,Domestic fee-paying,1722298,121346,1600952
-3016,University of Technology Sydney,2024,CPS,282123574,30156112,251967462
-3016,University of Technology Sydney,2024,Domestic fee-paying,72119310,2518642,69590055
-1058,University of Wollongong,2024,CPS,130652898,13237126,117415772
-1058,University of Wollongong,2024,Domestic fee-paying,202055,6318,195737
-3043,University of the Sunshine Coast,2024,CPS,88029189,6415568,81613621
-3043,University of the Sunshine Coast,2024,Domestic fee-paying,794172,36547,757625
-3007,Victoria University,2024,CPS,104875512,9301629,95573883
-3007,Victoria University,2024,Domestic fee-paying,20135345,619434,19511532
-3004,Western Sydney University,2024,CPS,242562192,14733410,227804350
-3004,Western Sydney University,2024,Domestic fee-paying,11630210,81171,11542679
-3006,Australian Catholic University,2023,CPS,142852478,13768668,129083810
-3006,Australian Catholic University,2023,Domestic fee-paying,17528185,4027763,13500422
-2252,Avondale University,2023,CPS,2344999,529851,1815148
-2252,Avondale University,2023,Domestic fee-paying,2076903,184544,1892359
-3003,Bond University,2023,CPS,0,0,0
-3003,Bond University,2023,Domestic fee-paying,80849120,11419606,69423635
-2200,CQUniversity,2023,CPS,63390473,5530482,57852893
-2200,CQUniversity,2023,Domestic fee-paying,8459984,77435,8376587
-3001,Charles Darwin University,2023,CPS,32973634,4425652,28547626
-3001,Charles Darwin University,2023,Domestic fee-paying,3337721,199425,3138296
-3005,Charles Sturt University,2023,CPS,112017058,11901193,100112411
-3005,Charles Sturt University,2023,Domestic fee-paying,26838836,432849,26404757
-2236,Curtin University,2023,CPS,189660368,18077577,171580717
-2236,Curtin University,2023,Domestic fee-paying,22291681,298701,21992980
-3030,Deakin University,2023,CPS,235940798,19117409,216823389
-3030,Deakin University,2023,Domestic fee-paying,55615536,2510128,53082434
-2235,Edith Cowan University,2023,CPS,82310701,7828988,74478087
-2235,Edith Cowan University,2023,Domestic fee-paying,29228614,132448,29096165
-2154,Federation University Australia,2023,CPS,33113949,3686914,29421027
-2154,Federation University Australia,2023,Domestic fee-paying,88438,6003,82435
-3029,Flinders University,2023,CPS,99547999,11600507,87860169
-3029,Flinders University,2023,Domestic fee-paying,14719858,1597311,13022683
-3032,Griffith University,2023,CPS,216911027,15257252,201650995
-3032,Griffith University,2023,Domestic fee-paying,33568131,360395,33207736
-1019,James Cook University,2023,CPS,62754980,5755979,56993837
-1019,James Cook University,2023,Domestic fee-paying,12083040,31992,12039428
-3020,La Trobe University,2023,CPS,148356497,11130493,137226004
-3020,La Trobe University,2023,Domestic fee-paying,26743975,1224294,25519640
-3025,Macquarie University,2023,CPS,226783933,23637461,203146472
-3025,Macquarie University,2023,Domestic fee-paying,41480956,1325085,40133951
-3035,Monash University,2023,CPS,297121361,27864407,269256954
-3035,Monash University,2023,Domestic fee-paying,100329593,1663365,98666228
-1034,Murdoch University,2023,CPS,57428362,3953108,53475254
-1034,Murdoch University,2023,Domestic fee-paying,6661063,11832,6649231
-3042,Queensland University of Technology,2023,CPS,259758524,24759684,234973019
-3042,Queensland University of Technology,2023,Domestic fee-paying,18271579,258575,18012268
-3034,RMIT University,2023,CPS,238918312,23410397,215496795
-3034,RMIT University,2023,Domestic fee-paying,52645320,206034,52429794
-3038,Southern Cross University,2023,CPS,49138799,3678711,45441552
-3038,Southern Cross University,2023,Domestic fee-paying,12934152,123955,12810197
-2177,Swinburne University of Technology,2023,CPS,145655443,12268757,133175690
-2177,Swinburne University of Technology,2023,Domestic fee-paying,39864877,240476,39581553
-3033,The Australian National University,2023,CPS,94223835,11308158,82862233
-3033,The Australian National University,2023,Domestic fee-paying,16792920,521147,16236146
-3010,The University of Adelaide,2023,CPS,125489183,10349088,115140095
-3010,The University of Adelaide,2023,Domestic fee-paying,34057767,1073369,32982538
-3036,The University of Melbourne,2023,CPS,220690549,36895458,183795091
-3036,The University of Melbourne,2023,Domestic fee-paying,121497850,10214132,111283718
-3039,The University of New England,2023,CPS,72448212,9136048,63310094
-3039,The University of New England,2023,Domestic fee-paying,9095203,22817,9069594
-3014,The University of Newcastle,2023,CPS,138701992,7970698,130727511
-3014,The University of Newcastle,2023,Domestic fee-paying,18080751,86810,17993941
-3044,The University of Notre Dame Australia,2023,CPS,60864182,3712794,57146921
-3044,The University of Notre Dame Australia,2023,Domestic fee-paying,16154288,734326,15416087
-3019,The University of Queensland,2023,CPS,218347826,24363853,193967651
-3019,The University of Queensland,2023,Domestic fee-paying,24884821,1272439,23600108
-3040,The University of Sydney,2023,CPS,233098179,41479542,191618637
-3040,The University of Sydney,2023,Domestic fee-paying,72636169,793628,71621654
-1055,The University of Western Australia,2023,CPS,137567710,15875454,121605020
-1055,The University of Western Australia,2023,Domestic fee-paying,15145408,53237,15010890
-4449,Torrens University Australia,2023,CPS,106459,16133,90326
-4449,Torrens University Australia,2023,Domestic fee-paying,136724083,8736607,127946271
-2241,University of Canberra,2023,CPS,61642500,6372613,55257526
-2241,University of Canberra,2023,Domestic fee-paying,22662744,32539,22614646
-4331,University of Divinity,2023,CPS,29776,2288,27488
-4331,University of Divinity,2023,Domestic fee-paying,3956552,151299,3805253
-3013,University of New South Wales,2023,CPS,226073029,34645509,191427520
-3013,University of New South Wales,2023,Domestic fee-paying,57910510,725382,57185128
-3027,University of South Australia,2023,CPS,145969154,13604817,132360189
-3027,University of South Australia,2023,Domestic fee-paying,8431840,294615,8137225
-2201,University of Southern Queensland,2023,CPS,64457790,8157165,56107807
-2201,University of Southern Queensland,2023,Domestic fee-paying,7863610,10705,7829885
-3045,University of Tasmania,2023,CPS,100275362,32266623,67904459
-3045,University of Tasmania,2023,Domestic fee-paying,2034776,46282,1988494
-3016,University of Technology Sydney,2023,CPS,231427212,24129457,207288951
-3016,University of Technology Sydney,2023,Domestic fee-paying,68175379,2364980,65779821
-1058,University of Wollongong,2023,CPS,117026040,10996567,106013113
-1058,University of Wollongong,2023,Domestic fee-paying,557043,50266,505923
-3043,University of the Sunshine Coast,2023,CPS,78301384,4984790,73316594
-3043,University of the Sunshine Coast,2023,Domestic fee-paying,926576,94178,832398
-3007,Victoria University,2023,CPS,97738056,14284708,83429680
-3007,Victoria University,2023,Domestic fee-paying,19849364,644937,19151436
-3004,Western Sydney University,2023,CPS,216190983,12886338,203130850
-3004,Western Sydney University,2023,Domestic fee-paying,19213755,144239,19047322
-3006,Australian Catholic University,2022,CPS,134723956,9984263,123925579
-3006,Australian Catholic University,2022,Domestic fee-paying,16380141,3826941,12547701
-3003,Bond University,2022,CPS,0,0,0
-3003,Bond University,2022,Domestic fee-paying,84990645,10204982,74780451
-2200,CQUniversity,2022,CPS,63088062,4790050,57902819
-2200,CQUniversity,2022,Domestic fee-paying,11171382,45654,11100762
-3001,Charles Darwin University,2022,CPS,36017135,4935725,30768971
-3001,Charles Darwin University,2022,Domestic fee-paying,3088226,219527,2868699
-3005,Charles Sturt University,2022,CPS,99363692,9336323,89161682
-3005,Charles Sturt University,2022,Domestic fee-paying,35210697,388153,34806640
-2236,Curtin University,2022,CPS,176746335,16310109,159291071
-2236,Curtin University,2022,Domestic fee-paying,25396532,180956,25215576
-3030,Deakin University,2022,CPS,230843497,18061378,211487713
-3030,Deakin University,2022,Domestic fee-paying,64022259,2851344,61076980
-2235,Edith Cowan University,2022,CPS,79040803,6772833,71803275
-2235,Edith Cowan University,2022,Domestic fee-paying,27208440,132455,27075985
-2154,Federation University Australia,2022,CPS,31385188,3443474,27732883
-2154,Federation University Australia,2022,Domestic fee-paying,469788,247904,221884
-3029,Flinders University,2022,CPS,96288176,8972097,86811776
-3029,Flinders University,2022,Domestic fee-paying,14898160,1168128,13698183
-3032,Griffith University,2022,CPS,215220448,13907056,200535556
-3032,Griffith University,2022,Domestic fee-paying,36980170,434848,36545322
-1019,James Cook University,2022,CPS,61015709,5560236,55017376
-1019,James Cook University,2022,Domestic fee-paying,15181940,45837,15136103
-3020,La Trobe University,2022,CPS,146174904,9991591,135556099
-3020,La Trobe University,2022,Domestic fee-paying,25946350,1209134,24732022
-3025,Macquarie University,2022,CPS,222302176,21872762,198647640
-3025,Macquarie University,2022,Domestic fee-paying,44403890,1635833,42768057
-3035,Monash University,2022,CPS,263892190,23611250,238982737
-3035,Monash University,2022,Domestic fee-paying,106135027,1436141,104694029
-1034,Murdoch University,2022,CPS,60550513,4110310,56161381
-1034,Murdoch University,2022,Domestic fee-paying,7626833,23371,7595632
-3042,Queensland University of Technology,2022,CPS,237472296,20741820,215159955
-3042,Queensland University of Technology,2022,Domestic fee-paying,26264516,186725,26076065
-3034,RMIT University,2022,CPS,226964144,21799358,203942495
-3034,RMIT University,2022,Domestic fee-paying,64209240,293628,63915612
-3038,Southern Cross University,2022,CPS,46197440,2893743,43085587
-3038,Southern Cross University,2022,Domestic fee-paying,15283220,140265,15138529
-2177,Swinburne University of Technology,2022,CPS,132875759,10984126,120977353
-2177,Swinburne University of Technology,2022,Domestic fee-paying,31790729,1404811,30275863
-3033,The Australian National University,2022,CPS,87569703,10432305,76160290
-3033,The Australian National University,2022,Domestic fee-paying,21288135,366432,20911815
-3010,The University of Adelaide,2022,CPS,120569344,9191311,110749197
-3010,The University of Adelaide,2022,Domestic fee-paying,30439008,1062766,29302268
-3036,The University of Melbourne,2022,CPS,205014913,33762249,169405216
-3036,The University of Melbourne,2022,Domestic fee-paying,128923167,12454419,116447680
-3039,The University of New England,2022,CPS,73554562,8070348,64730003
-3039,The University of New England,2022,Domestic fee-paying,11521286,34348,11447676
-3014,The University of Newcastle,2022,CPS,138649734,7087729,130907023
-3014,The University of Newcastle,2022,Domestic fee-paying,18913337,110594,18790987
-3044,The University of Notre Dame Australia,2022,CPS,62542350,3818499,58363220
-3044,The University of Notre Dame Australia,2022,Domestic fee-paying,17592970,1554149,16009566
-3019,The University of Queensland,2022,CPS,201555904,20234705,179828659
-3019,The University of Queensland,2022,Domestic fee-paying,28651698,1139830,27511868
-3040,The University of Sydney,2022,CPS,219120352,35967878,180452902
-3040,The University of Sydney,2022,Domestic fee-paying,86169676,733697,85285163
-1055,The University of Western Australia,2022,CPS,131256945,14698604,115447231
-1055,The University of Western Australia,2022,Domestic fee-paying,14994830,23100,14878019
-4449,Torrens University Australia,2022,CPS,0,0,0
-4449,Torrens University Australia,2022,Domestic fee-paying,126628454,6496196,119877452
-2241,University of Canberra,2022,CPS,62661601,6090422,56095042
-2241,University of Canberra,2022,Domestic fee-paying,13606646,33745,13572901
-4331,University of Divinity,2022,CPS,0,0,0
-4331,University of Divinity,2022,Domestic fee-paying,4409335,177430,4231119
-3013,University of New South Wales,2022,CPS,208148086,30168321,175677562
-3013,University of New South Wales,2022,Domestic fee-paying,62027715,972949,61054766
-3027,University of South Australia,2022,CPS,149071294,12884483,135172484
-3027,University of South Australia,2022,Domestic fee-paying,8377204,116753,8251451
-2201,University of Southern Queensland,2022,CPS,68104922,7926098,59338977
-2201,University of Southern Queensland,2022,Domestic fee-paying,9949514,22105,9913203
-3045,University of Tasmania,2022,CPS,103132823,33503566,66481939
-3045,University of Tasmania,2022,Domestic fee-paying,2562116,83605,2477840
-3016,University of Technology Sydney,2022,CPS,203701398,20062184,181978807
-3016,University of Technology Sydney,2022,Domestic fee-paying,62926413,2522400,60289432
-1058,University of Wollongong,2022,CPS,112830840,9818909,102124294
-1058,University of Wollongong,2022,Domestic fee-paying,1431015,77751,1353264
-3043,University of the Sunshine Coast,2022,CPS,75035363,4219068,70547319
-3043,University of the Sunshine Coast,2022,Domestic fee-paying,1291710,14326,1277384
-3007,Victoria University,2022,CPS,86292337,6711538,79088880
-3007,Victoria University,2022,Domestic fee-paying,17045085,490956,16482567
-3004,Western Sydney University,2022,CPS,217469163,11251278,205488767
-3004,Western Sydney University,2022,Domestic fee-paying,20267421,54843,20155608
-3006,Australian Catholic University,2021,CPS,134141150,8718323,124748425
-3006,Australian Catholic University,2021,Domestic fee-paying,16010258,3263237,12737958
-3003,Bond University,2021,CPS,0,0,0
-3003,Bond University,2021,Domestic fee-paying,81219646,8739259,72455009
-2200,CQUniversity,2021,CPS,67487283,4709664,62408818
-2200,CQUniversity,2021,Domestic fee-paying,12659294,40018,12610920
-3001,Charles Darwin University,2021,CPS,36915140,5131315,31486742
-3001,Charles Darwin University,2021,Domestic fee-paying,1603200,3000,1600200
-3005,Charles Sturt University,2021,CPS,99222865,8486155,89802773
-3005,Charles Sturt University,2021,Domestic fee-paying,44399920,106571,44257278
-2236,Curtin University,2021,CPS,177434177,16153851,160237697
-2236,Curtin University,2021,Domestic fee-paying,27337800,270235,27067565
-3030,Deakin University,2021,CPS,244291782,18698221,224007396
-3030,Deakin University,2021,Domestic fee-paying,70471025,3504676,66797408
-2235,Edith Cowan University,2021,CPS,82470350,6460807,75604614
-2235,Edith Cowan University,2021,Domestic fee-paying,25692695,31222,25656715
-2154,Federation University Australia,2021,CPS,33011954,3421580,29362448
-2154,Federation University Australia,2021,Domestic fee-paying,938150,450387,485801
-3029,Flinders University,2021,CPS,95806233,6032075,89241158
-3029,Flinders University,2021,Domestic fee-paying,15846294,71118,15707873
-3032,Griffith University,2021,CPS,227159524,14661113,211719753
-3032,Griffith University,2021,Domestic fee-paying,41136401,458587,40677814
-1019,James Cook University,2021,CPS,63845261,5406603,58013704
-1019,James Cook University,2021,Domestic fee-paying,17616820,31874,17570166
-3020,La Trobe University,2021,CPS,150777992,9210366,140910343
-3020,La Trobe University,2021,Domestic fee-paying,25568825,1439521,24108457
-3025,Macquarie University,2021,CPS,209495996,20637013,187305140
-3025,Macquarie University,2021,Domestic fee-paying,48472605,1761254,46692699
-3035,Monash University,2021,CPS,262503487,25478667,235465382
-3035,Monash University,2021,Domestic fee-paying,106658568,1964227,104683153
-1034,Murdoch University,2021,CPS,64300568,4143518,59907227
-1034,Murdoch University,2021,Domestic fee-paying,9624480,34667,9582659
-3042,Queensland University of Technology,2021,CPS,237399829,19266555,216722024
-3042,Queensland University of Technology,2021,Domestic fee-paying,34948995,229748,34708255
-3034,RMIT University,2021,CPS,226132393,20674093,204290769
-3034,RMIT University,2021,Domestic fee-paying,78863100,422797,78411140
-3038,Southern Cross University,2021,CPS,50981032,2405550,48374887
-3038,Southern Cross University,2021,Domestic fee-paying,18551596,203115,18232675
-2177,Swinburne University of Technology,2021,CPS,139744145,11358498,127352290
-2177,Swinburne University of Technology,2021,Domestic fee-paying,32346075,926364,31168641
-3033,The Australian National University,2021,CPS,81193661,9391449,70952319
-3033,The Australian National University,2021,Domestic fee-paying,22839531,354201,22416514
-3010,The University of Adelaide,2021,CPS,120600507,8495773,111528095
-3010,The University of Adelaide,2021,Domestic fee-paying,24485934,1066895,23223257
-3036,The University of Melbourne,2021,CPS,201642732,32793065,166873546
-3036,The University of Melbourne,2021,Domestic fee-paying,139381570,13338562,124996748
-3039,The University of New England,2021,CPS,77655149,7964862,68803817
-3039,The University of New England,2021,Domestic fee-paying,13137215,80703,13034241
-3014,The University of Newcastle,2021,CPS,140430058,5946991,133825925
-3014,The University of Newcastle,2021,Domestic fee-paying,23140140,121552,22921993
-3044,The University of Notre Dame Australia,2021,CPS,64708590,4034574,60267756
-3044,The University of Notre Dame Australia,2021,Domestic fee-paying,17018617,620133,16381827
-3019,The University of Queensland,2021,CPS,196283397,17878288,177139125
-3019,The University of Queensland,2021,Domestic fee-paying,33595232,243864,33306438
-3040,The University of Sydney,2021,CPS,218557191,33776376,182329083
-3040,The University of Sydney,2021,Domestic fee-paying,87876510,913230,86925917
-1055,The University of Western Australia,2021,CPS,122818743,12897679,109002260
-1055,The University of Western Australia,2021,Domestic fee-paying,14498533,53688,14429819
-4449,Torrens University Australia,2021,CPS,0,0,0
-4449,Torrens University Australia,2021,Domestic fee-paying,114085941,5591595,107836479
-2241,University of Canberra,2021,CPS,64611259,6144274,57988786
-2241,University of Canberra,2021,Domestic fee-paying,4643041,49972,4556669
-4331,University of Divinity,2021,CPS,0,0,0
-4331,University of Divinity,2021,Domestic fee-paying,5120068,99522,5016001
-3013,University of New South Wales,2021,CPS,203497390,27844836,173520445
-3013,University of New South Wales,2021,Domestic fee-paying,62779360,728857,62005909
-3027,University of South Australia,2021,CPS,154087397,12500857,140598927
-3027,University of South Australia,2021,Domestic fee-paying,10310356,46759,10263598
-2201,University of Southern Queensland,2021,CPS,69494703,6519854,61808006
-2201,University of Southern Queensland,2021,Domestic fee-paying,11877180,11796,11758872
-3045,University of Tasmania,2021,CPS,108389603,38604662,65820174
-3045,University of Tasmania,2021,Domestic fee-paying,2647101,144023,2494006
-3016,University of Technology Sydney,2021,CPS,192070054,17702415,172859274
-3016,University of Technology Sydney,2021,Domestic fee-paying,60557064,2248153,58170600
-1058,University of Wollongong,2021,CPS,112952810,8555941,103632635
-1058,University of Wollongong,2021,Domestic fee-paying,3336530,86089,3245287
-3043,University of the Sunshine Coast,2021,CPS,75063982,3939641,70879058
-3043,University of the Sunshine Coast,2021,Domestic fee-paying,1748950,8186,1740764
-3007,Victoria University,2021,CPS,88275012,5875988,82488099
-3007,Victoria University,2021,Domestic fee-paying,14736914,1037738,13459598
-3004,Western Sydney University,2021,CPS,225742162,12298744,211490867
-3004,Western Sydney University,2021,Domestic fee-paying,22962870,85308,22633219
-3006,Australian Catholic University,2020,CPS,157185583,9558746,147626838
-3006,Australian Catholic University,2020,Domestic fee-paying,15284029,3343339,11940690
-3003,Bond University,2020,CPS,0,0,0
-3003,Bond University,2020,Domestic fee-paying,73525940,15352736,58173204
-2200,CQUniversity,2020,CPS,79398563,5372481,74026082
-2200,CQUniversity,2020,Domestic fee-paying,13010809,27460,12983349
-3001,Charles Darwin University,2020,CPS,41586919,6571492,35014614
-3001,Charles Darwin University,2020,Domestic fee-paying,821270,0,821270
-3005,Charles Sturt University,2020,CPS,108245656,8394345,99851311
-3005,Charles Sturt University,2020,Domestic fee-paying,46930284,99084,46831200
-2236,Curtin University,2020,CPS,195517980,18170426,177347554
-2236,Curtin University,2020,Domestic fee-paying,25554425,172856,25381569
-3030,Deakin University,2020,CPS,245139886,18143960,226993624
-3030,Deakin University,2020,Domestic fee-paying,68400786,2808097,65587716
-2235,Edith Cowan University,2020,CPS,99505381,7870039,91635342
-2235,Edith Cowan University,2020,Domestic fee-paying,18497869,24190,18473679
-2154,Federation University Australia,2020,CPS,40677637,2936395,37741243
-2154,Federation University Australia,2020,Domestic fee-paying,1487692,202301,1285391
-3029,Flinders University,2020,CPS,102687595,6679557,96008038
-3029,Flinders University,2020,Domestic fee-paying,16186100,54004,16132097
-3032,Griffith University,2020,CPS,232073714,15167924,216905790
-3032,Griffith University,2020,Domestic fee-paying,41337856,339070,40998786
-1019,James Cook University,2020,CPS,69719821,5294062,64424594
-1019,James Cook University,2020,Domestic fee-paying,14937310,19995,14917315
-3020,La Trobe University,2020,CPS,164778957,9447029,155331928
-3020,La Trobe University,2020,Domestic fee-paying,23950850,1773806,22177044
-3025,Macquarie University,2020,CPS,191763749,17538068,174225681
-3025,Macquarie University,2020,Domestic fee-paying,43343084,1116867,42225087
-3035,Monash University,2020,CPS,270347093,25153298,245193795
-3035,Monash University,2020,Domestic fee-paying,92228498,1911901,90316597
-1034,Murdoch University,2020,CPS,75888501,5237512,70650989
-1034,Murdoch University,2020,Domestic fee-paying,9183353,1715,9181639
-3042,Queensland University of Technology,2020,CPS,247561589,19490206,228071383
-3042,Queensland University of Technology,2020,Domestic fee-paying,33395072,507525,32887547
-3034,RMIT University,2020,CPS,226860587,20453688,206406899
-3034,RMIT University,2020,Domestic fee-paying,73902699,178114,73722933
-3038,Southern Cross University,2020,CPS,57454729,2527820,54922098
-3038,Southern Cross University,2020,Domestic fee-paying,18540107,64510,18468748
-2177,Swinburne University of Technology,2020,CPS,143624262,11251030,132373232
-2177,Swinburne University of Technology,2020,Domestic fee-paying,30828868,361170,30467698
-3033,The Australian National University,2020,CPS,72355187,7883467,64471720
-3033,The Australian National University,2020,Domestic fee-paying,22685084,447300,22215816
-3010,The University of Adelaide,2020,CPS,124525047,8503821,116021226
-3010,The University of Adelaide,2020,Domestic fee-paying,15314874,184631,15096047
-3036,The University of Melbourne,2020,CPS,204788510,33134411,171654099
-3036,The University of Melbourne,2020,Domestic fee-paying,132530185,10961011,121569174
-3039,The University of New England,2020,CPS,91326826,9711220,81412076
-3039,The University of New England,2020,Domestic fee-paying,11962349,48823,11885529
-3014,The University of Newcastle,2020,CPS,152709222,5886480,146821791
-3014,The University of Newcastle,2020,Domestic fee-paying,22192522,96442,22096081
-3044,The University of Notre Dame Australia,2020,CPS,44023861,3185836,40838024
-3044,The University of Notre Dame Australia,2020,Domestic fee-paying,43506963,249925,43233822
-3019,The University of Queensland,2020,CPS,212882902,19688339,193191434
-3019,The University of Queensland,2020,Domestic fee-paying,32820490,253342,32567148
-3040,The University of Sydney,2020,CPS,223996710,33801698,190195013
-3040,The University of Sydney,2020,Domestic fee-paying,72509197,417115,72092082
-1055,The University of Western Australia,2020,CPS,116104614,13401622,102701971
-1055,The University of Western Australia,2020,Domestic fee-paying,16744534,60671,16652005
-4449,Torrens University Australia,2020,CPS,0,0,0
-4449,Torrens University Australia,2020,Domestic fee-paying,105672258,4033265,101626285
-2241,University of Canberra,2020,CPS,69716249,6384611,63325606
-2241,University of Canberra,2020,Domestic fee-paying,5604176,437866,5166310
-4331,University of Divinity,2020,CPS,0,0,0
-4331,University of Divinity,2020,Domestic fee-paying,5412384,75449,5336935
-3013,University of New South Wales,2020,CPS,216725839,26103314,190622526
-3013,University of New South Wales,2020,Domestic fee-paying,50051730,656579,49391029
-3027,University of South Australia,2020,CPS,161666376,14098286,147568090
-3027,University of South Australia,2020,Domestic fee-paying,10254047,30494,10223553
-2201,University of Southern Queensland,2020,CPS,81504357,8222430,73281923
-2201,University of Southern Queensland,2020,Domestic fee-paying,11622683,11932,11607436
-3045,University of Tasmania,2020,CPS,123766715,51789230,71977485
-3045,University of Tasmania,2020,Domestic fee-paying,3117709,178386,2939323
-3016,University of Technology Sydney,2020,CPS,204023135,18612251,185410884
-3016,University of Technology Sydney,2020,Domestic fee-paying,55003097,1883801,53119296
-1058,University of Wollongong,2020,CPS,116194754,8166665,108027412
-1058,University of Wollongong,2020,Domestic fee-paying,5969549,3465,5966084
-3043,University of the Sunshine Coast,2020,CPS,74841852,3654007,71187845
-3043,University of the Sunshine Coast,2020,Domestic fee-paying,1801725,2918,1796390
-3007,Victoria University,2020,CPS,100179884,6433774,93745344
-3007,Victoria University,2020,Domestic fee-paying,12784858,77945,12706913
-3004,Western Sydney University,2020,CPS,239676410,14061927,225614226
-3004,Western Sydney University,2020,Domestic fee-paying,21108138,75968,21017612
-3006,Australian Catholic University,2019,CPS,153237680,9900756,143336924
-3006,Australian Catholic University,2019,Domestic fee-paying,13382513,3676342,9706171
-3003,Bond University,2019,CPS,0,0,0
-3003,Bond University,2019,Domestic fee-paying,64005536,8066001,55939535
-2200,CQUniversity,2019,CPS,74035673,4702064,69333609
-2200,CQUniversity,2019,Domestic fee-paying,9633964,13838,9619242
-3001,Charles Darwin University,2019,CPS,35075101,5416217,29658884
-3001,Charles Darwin University,2019,Domestic fee-paying,507380,0,507380
-3005,Charles Sturt University,2019,CPS,104169978,8327055,95842923
-3005,Charles Sturt University,2019,Domestic fee-paying,42003484,67138,41931430
-2236,Curtin University,2019,CPS,188491712,19028362,169463350
-2236,Curtin University,2019,Domestic fee-paying,24332738,283153,24049585
-3030,Deakin University,2019,CPS,232421240,16728234,215693006
-3030,Deakin University,2019,Domestic fee-paying,54599442,2173838,52401446
-2235,Edith Cowan University,2019,CPS,94977611,7814152,87163459
-2235,Edith Cowan University,2019,Domestic fee-paying,14714544,84062,14630482
-2154,Federation University Australia,2019,CPS,42332136,2661535,39670602
-2154,Federation University Australia,2019,Domestic fee-paying,2647305,45998,2601307
-3029,Flinders University,2019,CPS,100910354,7162654,93747700
-3029,Flinders University,2019,Domestic fee-paying,12167637,57186,12110451
-3032,Griffith University,2019,CPS,228901928,15552512,213349416
-3032,Griffith University,2019,Domestic fee-paying,36095020,284888,35810131
-1019,James Cook University,2019,CPS,76470884,5374823,71096061
-1019,James Cook University,2019,Domestic fee-paying,10486382,26937,10459445
-3020,La Trobe University,2019,CPS,166210551,9089439,157121112
-3020,La Trobe University,2019,Domestic fee-paying,26224908,2065342,24159566
-3025,Macquarie University,2019,CPS,187073006,18295415,168777591
-3025,Macquarie University,2019,Domestic fee-paying,37091107,611026,36476260
-3035,Monash University,2019,CPS,268918938,27352737,241566200
-3035,Monash University,2019,Domestic fee-paying,78956236,1729926,77226310
-1034,Murdoch University,2019,CPS,71977548,5591707,66385841
-1034,Murdoch University,2019,Domestic fee-paying,9186610,2424,9181321
-3042,Queensland University of Technology,2019,CPS,248575370,20103733,228471637
-3042,Queensland University of Technology,2019,Domestic fee-paying,25764196,134753,25626819
-3034,RMIT University,2019,CPS,222917022,20564722,202352300
-3034,RMIT University,2019,Domestic fee-paying,57747188,200330,57546858
-3038,Southern Cross University,2019,CPS,51954158,2138342,49815816
-3038,Southern Cross University,2019,Domestic fee-paying,15857606,48109,15805588
-2177,Swinburne University of Technology,2019,CPS,140116953,10434690,129682263
-2177,Swinburne University of Technology,2019,Domestic fee-paying,26165775,250280,25861525
-3033,The Australian National University,2019,CPS,74097347,8700433,65396914
-3033,The Australian National University,2019,Domestic fee-paying,23692684,338172,23335644
-3010,The University of Adelaide,2019,CPS,118352643,9093790,109258853
-3010,The University of Adelaide,2019,Domestic fee-paying,10147425,194405,9915996
-3036,The University of Melbourne,2019,CPS,198896288,32474918,166421370
-3036,The University of Melbourne,2019,Domestic fee-paying,128003019,8616076,119386942
-3039,The University of New England,2019,CPS,88143325,8414668,79728657
-3039,The University of New England,2019,Domestic fee-paying,8475029,44355,8428555
-3014,The University of Newcastle,2019,CPS,144752086,5291948,139460138
-3014,The University of Newcastle,2019,Domestic fee-paying,18983703,63716,18917992
-3044,The University of Notre Dame Australia,2019,CPS,41462650,3528741,37933909
-3044,The University of Notre Dame Australia,2019,Domestic fee-paying,39810308,182336,39627972
-3019,The University of Queensland,2019,CPS,211218994,21009640,190209354
-3019,The University of Queensland,2019,Domestic fee-paying,30570040,258003,30309743
-3040,The University of Sydney,2019,CPS,217061833,33248661,183813172
-3040,The University of Sydney,2019,Domestic fee-paying,70794560,591558,70203002
-1055,The University of Western Australia,2019,CPS,112461953,14098621,98363333
-1055,The University of Western Australia,2019,Domestic fee-paying,18713817,92608,18601495
-4449,Torrens University Australia,2019,CPS,0,0,0
-4449,Torrens University Australia,2019,Domestic fee-paying,82035554,4268973,77766187
-2241,University of Canberra,2019,CPS,67279656,6117160,61162496
-2241,University of Canberra,2019,Domestic fee-paying,8003342,1045679,6957663
-4331,University of Divinity,2019,CPS,0,0,0
-4331,University of Divinity,2019,Domestic fee-paying,4846176,57548,4788628
-3013,University of New South Wales,2019,CPS,220145428,28291963,191853465
-3013,University of New South Wales,2019,Domestic fee-paying,36917400,720281,36197119
-3027,University of South Australia,2019,CPS,149045740,10355803,138689937
-3027,University of South Australia,2019,Domestic fee-paying,7969289,52029,7909492
-2201,University of Southern Queensland,2019,CPS,78317247,7397156,70920091
-2201,University of Southern Queensland,2019,Domestic fee-paying,10546130,5770,10540360
-3045,University of Tasmania,2019,CPS,107431665,38264564,69167101
-3045,University of Tasmania,2019,Domestic fee-paying,2757147,140157,2616990
-3016,University of Technology Sydney,2019,CPS,189490980,18861793,170629187
-3016,University of Technology Sydney,2019,Domestic fee-paying,47100055,1595103,45504779
-1058,University of Wollongong,2019,CPS,113837060,8051861,105785199
-1058,University of Wollongong,2019,Domestic fee-paying,5479993,12012,5464950
-3043,University of the Sunshine Coast,2019,CPS,67758611,3488964,64269647
-3043,University of the Sunshine Coast,2019,Domestic fee-paying,1759263,15404,1743859
-3007,Victoria University,2019,CPS,91226592,5070369,86156223
-3007,Victoria University,2019,Domestic fee-paying,10857125,25510,10830601
-3004,Western Sydney University,2019,CPS,232088397,14492397,217596000
-3004,Western Sydney University,2019,Domestic fee-paying,19932599,75598,19850687
-3006,Australian Catholic University,2018,CPS,153289661,10241203,143048458
-3006,Australian Catholic University,2018,Domestic fee-paying,14048682,2184278,11864404
-3003,Bond University,2018,CPS,0,0,0
-3003,Bond University,2018,Domestic fee-paying,53660107,7398626,46261481
-2200,CQUniversity,2018,CPS,72778568,4611891,68166677
-2200,CQUniversity,2018,Domestic fee-paying,6284208,10803,6272480
-3001,Charles Darwin University,2018,CPS,30849878,5183464,25666414
-3001,Charles Darwin University,2018,Domestic fee-paying,369742,800,368942
-3005,Charles Sturt University,2018,CPS,102845075,9099193,93745882
-3005,Charles Sturt University,2018,Domestic fee-paying,41599627,70898,41527777
-2236,Curtin University,2018,CPS,182326172,19775867,162550305
-2236,Curtin University,2018,Domestic fee-paying,23505425,822443,22682982
-3030,Deakin University,2018,CPS,226190410,16786433,209403977
-3030,Deakin University,2018,Domestic fee-paying,47214700,1773251,45439111
-2235,Edith Cowan University,2018,CPS,94711964,8055106,86656858
-2235,Edith Cowan University,2018,Domestic fee-paying,12096774,69276,12027498
-2154,Federation University Australia,2018,CPS,43700918,2460325,41240593
-2154,Federation University Australia,2018,Domestic fee-paying,2254627,42165,2212463
-3029,Flinders University,2018,CPS,99964750,7277460,92687290
-3029,Flinders University,2018,Domestic fee-paying,10558158,34532,10523627
-3032,Griffith University,2018,CPS,219263222,14884765,204378457
-3032,Griffith University,2018,Domestic fee-paying,35317431,300210,35010113
-1019,James Cook University,2018,CPS,80369301,6230079,74139222
-1019,James Cook University,2018,Domestic fee-paying,6822075,45626,6776448
-3020,La Trobe University,2018,CPS,166967293,9176813,157790480
-3020,La Trobe University,2018,Domestic fee-paying,26357425,1998381,24356570
-3025,Macquarie University,2018,CPS,181084272,18147650,162936622
-3025,Macquarie University,2018,Domestic fee-paying,36304041,324318,35979723
-3035,Monash University,2018,CPS,261164473,28984213,232180260
-3035,Monash University,2018,Domestic fee-paying,72206843,1225739,70981104
-1034,Murdoch University,2018,CPS,67130947,5638649,61492297
-1034,Murdoch University,2018,Domestic fee-paying,9471525,6108,9465235
-3042,Queensland University of Technology,2018,CPS,242254149,20091865,222162284
-3042,Queensland University of Technology,2018,Domestic fee-paying,23978628,71798,23906830
-3034,RMIT University,2018,CPS,214471162,20303594,194167568
-3034,RMIT University,2018,Domestic fee-paying,49390800,215198,49165840
-3038,Southern Cross University,2018,CPS,50581422,1996666,48584756
-3038,Southern Cross University,2018,Domestic fee-paying,12699413,32238,12665553
-2177,Swinburne University of Technology,2018,CPS,141210178,11169226,130040952
-2177,Swinburne University of Technology,2018,Domestic fee-paying,24925129,215151,24694355
-3033,The Australian National University,2018,CPS,71481469,9427418,62054051
-3033,The Australian National University,2018,Domestic fee-paying,25544735,261604,25272310
-3010,The University of Adelaide,2018,CPS,115107622,9679729,105427893
-3010,The University of Adelaide,2018,Domestic fee-paying,10557650,252168,10220604
-3036,The University of Melbourne,2018,CPS,191203224,30779999,160423225
-3036,The University of Melbourne,2018,Domestic fee-paying,123976257,9617592,114358665
-3039,The University of New England,2018,CPS,83241683,8535823,74705860
-3039,The University of New England,2018,Domestic fee-paying,6089116,39079,6050037
-3014,The University of Newcastle,2018,CPS,140016637,5270856,134745781
-3014,The University of Newcastle,2018,Domestic fee-paying,17033294,113100,16920194
-3044,The University of Notre Dame Australia,2018,CPS,39831800,3751460,36080340
-3044,The University of Notre Dame Australia,2018,Domestic fee-paying,36912857,613004,36297452
-3019,The University of Queensland,2018,CPS,210112258,22242383,187869875
-3019,The University of Queensland,2018,Domestic fee-paying,30124910,339632,29782121
-3040,The University of Sydney,2018,CPS,214832256,33581904,181250352
-3040,The University of Sydney,2018,Domestic fee-paying,73477341,573855,72903486
-1055,The University of Western Australia,2018,CPS,111380248,15474433,95905815
-1055,The University of Western Australia,2018,Domestic fee-paying,19661591,96252,19565339
-4449,Torrens University Australia,2018,CPS,0,0,0
-4449,Torrens University Australia,2018,Domestic fee-paying,70164477,3535035,66618802
-2241,University of Canberra,2018,CPS,66908031,5945591,60962440
-2241,University of Canberra,2018,Domestic fee-paying,5962206,146804,5801915
-4331,University of Divinity,2018,CPS,0,0,0
-4331,University of Divinity,2018,Domestic fee-paying,5380254,57017,5323237
-3013,University of New South Wales,2018,CPS,207172782,27724318,179448464
-3013,University of New South Wales,2018,Domestic fee-paying,34265505,664661,33600844
-3027,University of South Australia,2018,CPS,140646744,10044394,130602350
-3027,University of South Australia,2018,Domestic fee-paying,8587593,37199,8525255
-2201,University of Southern Queensland,2018,CPS,78833570,7915163,70918407
-2201,University of Southern Queensland,2018,Domestic fee-paying,9540400,3110,9537290
-3045,University of Tasmania,2018,CPS,107759364,38939187,68820177
-3045,University of Tasmania,2018,Domestic fee-paying,2473169,74079,2399090
-3016,University of Technology Sydney,2018,CPS,182824070,20172482,162651588
-3016,University of Technology Sydney,2018,Domestic fee-paying,45489399,1536600,43952796
-1058,University of Wollongong,2018,CPS,113205041,8656255,104548786
-1058,University of Wollongong,2018,Domestic fee-paying,5988795,26073,5962722
-3043,University of the Sunshine Coast,2018,CPS,65747349,3477315,62270034
-3043,University of the Sunshine Coast,2018,Domestic fee-paying,2089482,43,2089439
-3007,Victoria University,2018,CPS,89085154,4928858,84156296
-3007,Victoria University,2018,Domestic fee-paying,8966015,25733,8940282
-3004,Western Sydney University,2018,CPS,227973810,14226011,213747799
-3004,Western Sydney University,2018,Domestic fee-paying,16148436,43652,16104784
-3006,Australian Catholic University,2017,CPS,153928422,11328685,142599737
-3006,Australian Catholic University,2017,Domestic fee-paying,13297350,501930,12795420
-2246,Batchelor Institute of Indigenous Tertiary Education,2017,CPS,0,0,0
-2246,Batchelor Institute of Indigenous Tertiary Education,2017,Domestic fee-paying,0,0,0
-3003,Bond University,2017,CPS,0,0,0
-3003,Bond University,2017,Domestic fee-paying,58560343,8847943,49709218
-2200,CQUniversity,2017,CPS,71522064,4692953,66829111
-2200,CQUniversity,2017,Domestic fee-paying,4331490,7099,4324391
-3001,Charles Darwin University,2017,CPS,29403321,5214981,24188340
-3001,Charles Darwin University,2017,Domestic fee-paying,336544,0,336544
-3005,Charles Sturt University,2017,CPS,104171614,9908995,94262619
-3005,Charles Sturt University,2017,Domestic fee-paying,37407101,155342,37241087
-2236,Curtin University,2017,CPS,177322043,20971682,156350361
-2236,Curtin University,2017,Domestic fee-paying,24205225,233554,23971671
-3030,Deakin University,2017,CPS,222653214,17605291,205047923
-3030,Deakin University,2017,Domestic fee-paying,47297423,1681070,45616158
-2235,Edith Cowan University,2017,CPS,92696959,8880967,83815992
-2235,Edith Cowan University,2017,Domestic fee-paying,11031655,14881,11016774
-2154,Federation University Australia,2017,CPS,41145551,2134747,39010804
-2154,Federation University Australia,2017,Domestic fee-paying,2481249,6309,2472454
-3029,Flinders University,2017,CPS,97795257,7046033,90749224
-3029,Flinders University,2017,Domestic fee-paying,9911301,44052,9867249
-3032,Griffith University,2017,CPS,213811524,15815011,197996513
-3032,Griffith University,2017,Domestic fee-paying,33908865,259633,33649232
-1019,James Cook University,2017,CPS,81866930,6765146,75101784
-1019,James Cook University,2017,Domestic fee-paying,3439463,15743,3423721
-3020,La Trobe University,2017,CPS,164961371,9437797,155523574
-3020,La Trobe University,2017,Domestic fee-paying,23305719,1944259,21361460
-3025,Macquarie University,2017,CPS,182409481,18915745,163493736
-3025,Macquarie University,2017,Domestic fee-paying,35128069,150464,34977605
-3035,Monash University,2017,CPS,252754632,30031505,222723127
-3035,Monash University,2017,Domestic fee-paying,69610729,808629,68802100
-1034,Murdoch University,2017,CPS,63256674,5695273,57561401
-1034,Murdoch University,2017,Domestic fee-paying,9336655,2970,9331220
-3042,Queensland University of Technology,2017,CPS,237133414,21666120,215467294
-3042,Queensland University of Technology,2017,Domestic fee-paying,25315823,72479,25243344
-3034,RMIT University,2017,CPS,204674442,19002445,185671997
-3034,RMIT University,2017,Domestic fee-paying,44125080,207588,43912009
-3038,Southern Cross University,2017,CPS,49976562,1952509,48024053
-3038,Southern Cross University,2017,Domestic fee-paying,10150042,24602,10125440
-2177,Swinburne University of Technology,2017,CPS,137841898,11416594,126425304
-2177,Swinburne University of Technology,2017,Domestic fee-paying,22876049,213991,22635639
-3033,The Australian National University,2017,CPS,68302368,9669814,58632554
-3033,The Australian National University,2017,Domestic fee-paying,26765561,133951,26626141
-3010,The University of Adelaide,2017,CPS,114308371,10430698,103877673
-3010,The University of Adelaide,2017,Domestic fee-paying,10935983,225607,10710376
-3036,The University of Melbourne,2017,CPS,186772722,30247312,156525410
-3036,The University of Melbourne,2017,Domestic fee-paying,121191434,9427120,111764314
-3039,The University of New England,2017,CPS,81795711,8676797,73118914
-3039,The University of New England,2017,Domestic fee-paying,5572841,4802,5566996
-3014,The University of Newcastle,2017,CPS,132475056,5976514,126498542
-3014,The University of Newcastle,2017,Domestic fee-paying,16217800,115471,16101600
-3044,The University of Notre Dame Australia,2017,CPS,38469583,4502327,33967256
-3044,The University of Notre Dame Australia,2017,Domestic fee-paying,36011298,510482,35488481
-3019,The University of Queensland,2017,CPS,213202770,25170807,188031963
-3019,The University of Queensland,2017,Domestic fee-paying,29797742,286601,29511141
-3040,The University of Sydney,2017,CPS,210704011,34368721,176335290
-3040,The University of Sydney,2017,Domestic fee-paying,81795731,754091,81035457
-1055,The University of Western Australia,2017,CPS,112966097,17731755,95234342
-1055,The University of Western Australia,2017,Domestic fee-paying,19762264,65362,19696902
-4449,Torrens University Australia,2017,CPS,0,0,0
-4449,Torrens University Australia,2017,Domestic fee-paying,54768785,2214939,52545665
-2241,University of Canberra,2017,CPS,65153998,6073480,59080518
-2241,University of Canberra,2017,Domestic fee-paying,5330750,186025,5141479
-4331,University of Divinity,2017,CPS,0,0,0
-4331,University of Divinity,2017,Domestic fee-paying,5263216,63277,5199057
-3013,University of New South Wales,2017,CPS,204126884,29618236,174508648
-3013,University of New South Wales,2017,Domestic fee-paying,35416045,486902,34913041
-3027,University of South Australia,2017,CPS,133564451,10246640,123317811
-3027,University of South Australia,2017,Domestic fee-paying,9106160,10347,9095812
-2201,University of Southern Queensland,2017,CPS,80280595,8531533,71749062
-2201,University of Southern Queensland,2017,Domestic fee-paying,8151770,4510,8147260
-3045,University of Tasmania,2017,CPS,113667057,44750312,68916745
-3045,University of Tasmania,2017,Domestic fee-paying,2989840,84767,2891685
-3016,University of Technology Sydney,2017,CPS,174651065,21252455,153398610
-3016,University of Technology Sydney,2017,Domestic fee-paying,44158146,1489299,42662112
-1058,University of Wollongong,2017,CPS,113147813,9161229,103986584
-1058,University of Wollongong,2017,Domestic fee-paying,6049386,16344,6033042
-3043,University of the Sunshine Coast,2017,CPS,62284059,3428447,58855612
-3043,University of the Sunshine Coast,2017,Domestic fee-paying,2395591,5291,2390300
-3007,Victoria University,2017,CPS,87410323,5060816,82349507
-3007,Victoria University,2017,Domestic fee-paying,10991079,31033,10958560
-3004,Western Sydney University,2017,CPS,214863914,13634123,201229791
-3004,Western Sydney University,2017,Domestic fee-paying,12475363,20442,12454921
-3006,Australian Catholic University,2016,CPS,147544747,11709081,134853861
-3006,Australian Catholic University,2016,Domestic fee-paying,11335495,276781,11058714
-3003,Bond University,2016,CPS,0,0,0
-3003,Bond University,2016,Domestic fee-paying,62152045,11028103,51120655
-2200,CQUniversity,2016,CPS,69408840,5161440,63858811
-2200,CQUniversity,2016,Domestic fee-paying,3252687,74179,3178508
-3001,Charles Darwin University,2016,CPS,29217863,5408620,23431569
-3001,Charles Darwin University,2016,Domestic fee-paying,422122,1221,420902
-3005,Charles Sturt University,2016,CPS,105370166,11033930,93305890
-3005,Charles Sturt University,2016,Domestic fee-paying,35627069,709487,34914212
-2236,Curtin University,2016,CPS,170878217,22978895,146293137
-2236,Curtin University,2016,Domestic fee-paying,25341025,201251,25139774
-3030,Deakin University,2016,CPS,215830188,18204735,196137344
-3030,Deakin University,2016,Domestic fee-paying,43855174,1297794,42553941
-2235,Edith Cowan University,2016,CPS,90065063,9751332,79671016
-2235,Edith Cowan University,2016,Domestic fee-paying,10227210,22009,10205201
-2154,Federation University Australia,2016,CPS,39548764,2206317,37177852
-2154,Federation University Australia,2016,Domestic fee-paying,3437640,3737,3433903
-3029,Flinders University,2016,CPS,95478609,7669981,87278381
-3029,Flinders University,2016,Domestic fee-paying,9361822,65465,9296357
-3032,Griffith University,2016,CPS,197406307,15809671,180660513
-3032,Griffith University,2016,Domestic fee-paying,33723415,278486,33436542
-1019,James Cook University,2016,CPS,83264046,7356571,75339150
-1019,James Cook University,2016,Domestic fee-paying,2872872,19709,2853163
-3020,La Trobe University,2016,CPS,163859550,10165036,152907393
-3020,La Trobe University,2016,Domestic fee-paying,19186121,913708,18272413
-3025,Macquarie University,2016,CPS,174290490,18940920,153826711
-3025,Macquarie University,2016,Domestic fee-paying,37516898,129408,37378566
-3035,Monash University,2016,CPS,247067712,32612754,211960708
-3035,Monash University,2016,Domestic fee-paying,62855242,580639,62274603
-1034,Murdoch University,2016,CPS,58719937,5640987,52736902
-1034,Murdoch University,2016,Domestic fee-paying,9650194,8166,9642028
-3042,Queensland University of Technology,2016,CPS,227356895,22969954,202543965
-3042,Queensland University of Technology,2016,Domestic fee-paying,25982851,71723,25911128
-3034,RMIT University,2016,CPS,194921649,19213284,174424788
-3034,RMIT University,2016,Domestic fee-paying,38370699,232464,38137980
-3038,Southern Cross University,2016,CPS,49423561,2238221,47004756
-3038,Southern Cross University,2016,Domestic fee-paying,8320798,9381,8311417
-2177,Swinburne University of Technology,2016,CPS,125454236,11042004,113589671
-2177,Swinburne University of Technology,2016,Domestic fee-paying,23625447,120525,23279253
-3033,The Australian National University,2016,CPS,63254404,11321667,51011612
-3033,The Australian National University,2016,Domestic fee-paying,25648952,129428,25512254
-3010,The University of Adelaide,2016,CPS,116463702,12601383,102880385
-3010,The University of Adelaide,2016,Domestic fee-paying,11849660,111197,11726692
-3036,The University of Melbourne,2016,CPS,184012437,30897283,151031357
-3036,The University of Melbourne,2016,Domestic fee-paying,116963296,8018392,108944903
-3039,The University of New England,2016,CPS,74275404,8470722,64974535
-3039,The University of New England,2016,Domestic fee-paying,5941063,12144,5927549
-3014,The University of Newcastle,2016,CPS,129397867,7094777,121700597
-3014,The University of Newcastle,2016,Domestic fee-paying,15509319,62154,15444994
-3044,The University of Notre Dame Australia,2016,CPS,37197755,4905862,31839369
-3044,The University of Notre Dame Australia,2016,Domestic fee-paying,35209098,637643,34564104
-3019,The University of Queensland,2016,CPS,215763590,27157540,186485843
-3019,The University of Queensland,2016,Domestic fee-paying,28868990,236978,28620232
-3040,The University of Sydney,2016,CPS,205747695,34776236,168141919
-3040,The University of Sydney,2016,Domestic fee-paying,87223443,457523,86650777
-1055,The University of Western Australia,2016,CPS,115498273,19962760,94067148
-1055,The University of Western Australia,2016,Domestic fee-paying,17624396,99301,17525095
-4449,Torrens University Australia,2016,CPS,0,0,0
-4449,Torrens University Australia,2016,Domestic fee-paying,21332878,1293347,20036015
-2241,University of Canberra,2016,CPS,62656315,6111623,56012591
-2241,University of Canberra,2016,Domestic fee-paying,5330861,324113,5006748
-4331,University of Divinity,2016,CPS,0,0,0
-4331,University of Divinity,2016,Domestic fee-paying,4891041,9000,4882041
-3013,University of New South Wales,2016,CPS,197577963,31106167,163891967
-3013,University of New South Wales,2016,Domestic fee-paying,35500925,406305,35094617
-3027,University of South Australia,2016,CPS,130142547,10695963,118616808
-3027,University of South Australia,2016,Domestic fee-paying,9262122,23355,9229684
-2201,University of Southern Queensland,2016,CPS,80583462,9070646,70720062
-2201,University of Southern Queensland,2016,Domestic fee-paying,8202340,4636,8197205
-3045,University of Tasmania,2016,CPS,110882780,41964575,68041974
-3045,University of Tasmania,2016,Domestic fee-paying,3403075,76019,3327055
-3016,University of Technology Sydney,2016,CPS,166182178,21260220,143149691
-3016,University of Technology Sydney,2016,Domestic fee-paying,44202051,107210,44091668
-1058,University of Wollongong,2016,CPS,111318050,9248022,101182421
-1058,University of Wollongong,2016,Domestic fee-paying,5860386,19174,5841212
-3043,University of the Sunshine Coast,2016,CPS,56786038,3277113,53290081
-3043,University of the Sunshine Coast,2016,Domestic fee-paying,1925326,3914,1921412
-3007,Victoria University,2016,CPS,91897060,5755513,85784722
-3007,Victoria University,2016,Domestic fee-paying,10044626,21681,10020401
-3004,Western Sydney University,2016,CPS,220062938,14926559,204135923
-3004,Western Sydney University,2016,Domestic fee-paying,12012240,32182,11980058
-3006,Australian Catholic University,2015,CPS,137122788,12331800,123740353
-3006,Australian Catholic University,2015,Domestic fee-paying,9498200,72983,9425217
-2246,Batchelor Institute of Indigenous Tertiary Education,2015,CPS,0,0,0
-2246,Batchelor Institute of Indigenous Tertiary Education,2015,Domestic fee-paying,0,0,0
-3003,Bond University,2015,CPS,0,0,0
-3003,Bond University,2015,Domestic fee-paying,61845826,10836453,50996351
-2200,CQUniversity,2015,CPS,63436555,5774207,57212781
-2200,CQUniversity,2015,Domestic fee-paying,3227452,142943,3084509
-3001,Charles Darwin University,2015,CPS,29479716,5615306,23458052
-3001,Charles Darwin University,2015,Domestic fee-paying,349040,0,349040
-3005,Charles Sturt University,2015,CPS,105463862,11596360,92771114
-3005,Charles Sturt University,2015,Domestic fee-paying,27158781,274212,26882889
-2236,Curtin University,2015,CPS,165071493,23433898,139978647
-2236,Curtin University,2015,Domestic fee-paying,25941901,310230,25631671
-3030,Deakin University,2015,CPS,212485325,19760643,191054420
-3030,Deakin University,2015,Domestic fee-paying,42161254,771136,41388001
-2235,Edith Cowan University,2015,CPS,86668981,10256778,75722366
-2235,Edith Cowan University,2015,Domestic fee-paying,10928651,47714,10880937
-2154,Federation University Australia,2015,CPS,37411608,2503019,34720302
-2154,Federation University Australia,2015,Domestic fee-paying,3031904,2916,3028988
-3029,Flinders University,2015,CPS,92571825,7966466,84016297
-3029,Flinders University,2015,Domestic fee-paying,7634711,77157,7557554
-3032,Griffith University,2015,CPS,196609476,17482855,178110412
-3032,Griffith University,2015,Domestic fee-paying,29707188,273292,29433895
-1019,James Cook University,2015,CPS,81402526,7941125,72838808
-1019,James Cook University,2015,Domestic fee-paying,2768838,38876,2729962
-3020,La Trobe University,2015,CPS,159043228,11036186,147160750
-3020,La Trobe University,2015,Domestic fee-paying,16748670,353913,16394757
-3025,Macquarie University,2015,CPS,161502603,19436119,140484170
-3025,Macquarie University,2015,Domestic fee-paying,37133194,130111,36994753
-3035,Monash University,2015,CPS,239697272,33227209,203839866
-3035,Monash University,2015,Domestic fee-paying,52225842,565447,51660395
-1034,Murdoch University,2015,CPS,57663753,6337871,50910693
-1034,Murdoch University,2015,Domestic fee-paying,7764426,13485,7750941
-3042,Queensland University of Technology,2015,CPS,216203630,23191157,191171472
-3042,Queensland University of Technology,2015,Domestic fee-paying,25508004,58225,25449779
-3034,RMIT University,2015,CPS,185251611,17429727,166700982
-3034,RMIT University,2015,Domestic fee-paying,40864967,345634,40516740
-3038,Southern Cross University,2015,CPS,48023898,2546281,45262328
-3038,Southern Cross University,2015,Domestic fee-paying,6036082,8945,6022816
-2177,Swinburne University of Technology,2015,CPS,115825363,10207696,104865789
-2177,Swinburne University of Technology,2015,Domestic fee-paying,24962394,115336,24710563
-3033,The Australian National University,2015,CPS,59330772,11334083,47067978
-3033,The Australian National University,2015,Domestic fee-paying,25765554,137550,25620698
-3010,The University of Adelaide,2015,CPS,114894160,13013879,100846528
-3010,The University of Adelaide,2015,Domestic fee-paying,10714482,116531,10597951
-3036,The University of Melbourne,2015,CPS,178828314,31119003,145548178
-3036,The University of Melbourne,2015,Domestic fee-paying,107251427,5486368,101765059
-3039,The University of New England,2015,CPS,73610878,8505631,64277510
-3039,The University of New England,2015,Domestic fee-paying,7674644,6332,7664116
-3014,The University of Newcastle,2015,CPS,130431500,7702436,122061670
-3014,The University of Newcastle,2015,Domestic fee-paying,17163761,88352,17074359
-3044,The University of Notre Dame Australia,2015,CPS,36656648,5273615,30908862
-3044,The University of Notre Dame Australia,2015,Domestic fee-paying,33245709,504427,32741281
-3019,The University of Queensland,2015,CPS,216388833,28935610,185192381
-3019,The University of Queensland,2015,Domestic fee-paying,28231940,306070,27922312
-3040,The University of Sydney,2015,CPS,205575775,33131426,169776451
-3040,The University of Sydney,2015,Domestic fee-paying,84123754,448327,83661435
-1055,The University of Western Australia,2015,CPS,117273266,22071701,93500544
-1055,The University of Western Australia,2015,Domestic fee-paying,12870101,85493,12784608
-4449,Torrens University Australia,2015,CPS,0,0,0
-4449,Torrens University Australia,2015,Domestic fee-paying,2368484,352975,2015509
-2241,University of Canberra,2015,CPS,60499626,6543234,53376354
-2241,University of Canberra,2015,Domestic fee-paying,4722946,412259,4310687
-4331,University of Divinity,2015,CPS,0,0,0
-4331,University of Divinity,2015,Domestic fee-paying,4403359,10569,4392790
-3013,University of New South Wales,2015,CPS,192960231,31493425,158848070
-3013,University of New South Wales,2015,Domestic fee-paying,40134625,317513,39811496
-3027,University of South Australia,2015,CPS,127637415,11712776,115015704
-3027,University of South Australia,2015,Domestic fee-paying,8727222,5824,8721398
-2201,University of Southern Queensland,2015,CPS,77680524,9729115,67095823
-2201,University of Southern Queensland,2015,Domestic fee-paying,8555690,11242,8543976
-3045,University of Tasmania,2015,CPS,104888055,36407702,67568370
-3045,University of Tasmania,2015,Domestic fee-paying,4271562,92715,4175702
-3016,University of Technology Sydney,2015,CPS,150087281,20724393,127613832
-3016,University of Technology Sydney,2015,Domestic fee-paying,40205070,100018,40105049
-1058,University of Wollongong,2015,CPS,104929453,9996641,93962657
-1058,University of Wollongong,2015,Domestic fee-paying,4358387,21499,4336888
-3043,University of the Sunshine Coast,2015,CPS,52294183,3708708,48336937
-3043,University of the Sunshine Coast,2015,Domestic fee-paying,1661348,112,1661236
-3007,Victoria University,2015,CPS,89563097,5951354,83230979
-3007,Victoria University,2015,Domestic fee-paying,8892753,31331,8861422
-3004,Western Sydney University,2015,CPS,222609820,15148678,206402349
-3004,Western Sydney University,2015,Domestic fee-paying,9387645,31652,9355993
+id,institution_code,institution,year,loan_type,amount_charged,amount_paid_upfront,debt_amount
+85a3cf48e0fc54468c1bcde4fdf55bff,3006,Australian Catholic University,2025,CPS,181097499,19690175,161407324
+513d63984b721f1799e9082cfed1cd23,3006,Australian Catholic University,2025,Domestic fee-paying,15213968,3941538,11272430
+2190fd459ac626a1d2d6fb80ad5a9641,2252,Avondale University,2025,CPS,3127805,746596,2381209
+d1b5fcd8d8f16feac7290be42f744231,2252,Avondale University,2025,Domestic fee-paying,2943045,262164,2680881
+4d2be2b49d3b30059b673ba556a646de,3003,Bond University,2025,CPS,0,0,0
+8333ac9ec88ab077f4d2d9c42002fde3,3003,Bond University,2025,Domestic fee-paying,102488665,13472709,89015956
+7425f8e437811f9561790c5ddf3ec5ba,2200,CQUniversity,2025,CPS,73593179,7956120,65632924
+4c2c530a110affe15bbe864f3c7870f0,2200,CQUniversity,2025,Domestic fee-paying,7982892,25155,7929945
+95f57236df6332ae1aa511163d79c4f4,3001,Charles Darwin University,2025,CPS,37644897,5581164,32063734
+5004a579fa722385f49355282db902dc,3001,Charles Darwin University,2025,Domestic fee-paying,2849053,9307,2839746
+41d8e6c0299d092b69689dc6e0880a20,3005,Charles Sturt University,2025,CPS,139701160,16293678,123407482
+0ed4ffc8d758f0c8b8806e21bd4a98dd,3005,Charles Sturt University,2025,Domestic fee-paying,25842211,457398,25384813
+3c83e0682de06f3066ba43869de18ac1,2236,Curtin University,2025,CPS,250148626,25667109,224481517
+75d4eceef00c5255ab9c8b0a1a93542b,2236,Curtin University,2025,Domestic fee-paying,20565021,215047,20347796
+23f12282baa09fab041a21c48f8254b7,3030,Deakin University,2025,CPS,301124603,26989974,274134629
+f0ecf1b967318bb11412b4fa09753b6b,3030,Deakin University,2025,Domestic fee-paying,44834787,2003869,42830918
+ba9182844dc28b2b616e69df2a65dc76,2235,Edith Cowan University,2025,CPS,99720167,10557626,89162541
+085845c191a95e9faf1f1ec3dc777f08,2235,Edith Cowan University,2025,Domestic fee-paying,33316588,202734,33113854
+63828d36e8f69d8717adab3a7e5c97b2,2154,Federation University Australia,2025,CPS,43113210,5175814,37937396
+4d6843421394d9d8b1fadf6211ac4c14,2154,Federation University Australia,2025,Domestic fee-paying,81800,5207,76593
+381861384def489da06a010e0bf7ab2d,3029,Flinders University,2025,CPS,119286500,9701728,109564963
+50794a2563dc28b4920ff96556aafb5f,3029,Flinders University,2025,Domestic fee-paying,11297864,188390,11106400
+89bf4f990a47318fac2b1ae937a07f79,3032,Griffith University,2025,CPS,257827452,20941716,236885736
+12273dec9d1f53d24c4d1344cde89213,3032,Griffith University,2025,Domestic fee-paying,30368543,212992,30155551
+fb7d7650ab98ae9ced0dc8f91f22217f,1019,James Cook University,2025,CPS,73309890,7659976,65649914
+8697d55eed36dd7970ed2a56435615e7,1019,James Cook University,2025,Domestic fee-paying,6985579,11500,6974079
+32e9ea2617bf65f55a0ec962dd4b1097,3020,La Trobe University,2025,CPS,196467342,16682318,179783647
+0388b53bc73fa1dcaaf50d1283735eaf,3020,La Trobe University,2025,Domestic fee-paying,33054605,1251951,31791703
+3f741c881ccf3fdd65c7e5049425d885,3025,Macquarie University,2025,CPS,295485622,28808641,266676981
+fc491694c4544df356a00836f882550a,3025,Macquarie University,2025,Domestic fee-paying,46988861,1651354,45336677
+753b619898199ff2e8f621c884910938,3035,Monash University,2025,CPS,409528175,38887571,370640604
+2bf664b5805043ac03019829d2476eb2,3035,Monash University,2025,Domestic fee-paying,112515186,2533655,109981531
+ee24cdab44ab20deaa5dc480bbbaeb5e,1034,Murdoch University,2025,CPS,61458311,5179510,56278801
+f1a38faf168ca33d12f985cee2acb20e,1034,Murdoch University,2025,Domestic fee-paying,7071867,1308,7070559
+addd82f58c0c5706ff47ec5fdcfa520e,3042,Queensland University of Technology,2025,CPS,325876049,29658237,296217812
+1c50f8f87c5766048259fc75e6174866,3042,Queensland University of Technology,2025,Domestic fee-paying,15191567,256795,14926430
+b8c0dca31ef3d32d65b4525ab306f73a,3034,RMIT University,2025,CPS,323033450,30762205,292271245
+87aa2455524ddb006ac993d5a8d182df,3034,RMIT University,2025,Domestic fee-paying,45431400,143968,45287432
+351b2e0ebc4a23809b03fe9a584cf52e,3038,Southern Cross University,2025,CPS,60313039,5647191,54660119
+87ffc86351e6ed8aa35469d2c97df9a8,3038,Southern Cross University,2025,Domestic fee-paying,8720211,119675,8600536
+a12130fa508337d3c776b53063646a08,2177,Swinburne University of Technology,2025,CPS,175731526,15029531,160700331
+f903b74fb66974ec14e9aba948e373c7,2177,Swinburne University of Technology,2025,Domestic fee-paying,38760765,262971,38455967
+44e0dbe3268b1ff31090301844b0a0d3,3033,The Australian National University,2025,CPS,114865986,12725951,102087665
+4cd2bb0652f211e9c3f07943d116cfc5,3033,The Australian National University,2025,Domestic fee-paying,15584220,491298,15080217
+df23589b6edc5e69e609975e0d040395,3010,The University of Adelaide,2025,CPS,146231439,13169468,133061971
+38ecbab1c85d7e38ce7748624ef18a68,3010,The University of Adelaide,2025,Domestic fee-paying,23674763,679051,22995711
+da2e2b8cbb994a1e55cd29b97165c190,3036,The University of Melbourne,2025,CPS,277147255,47116717,230030538
+59ab6451e56a8695a11711bf3dbba4d5,3036,The University of Melbourne,2025,Domestic fee-paying,134965474,14835172,120130302
+49e1bda4837559ad6aa98f467b759781,3039,The University of New England,2025,CPS,89116674,11901088,77212129
+5cc6ffee7eb9eb68ac66f777951e7946,3039,The University of New England,2025,Domestic fee-paying,6708950,25481,6680055
+20751e25330364d560fea8ae82bf2e6f,3014,The University of Newcastle,2025,CPS,173240441,11925360,161315081
+626873488d301e3e2b459fe20ff761ad,3014,The University of Newcastle,2025,Domestic fee-paying,17672936,22059,17650754
+dd2ad4063e355c4fb7e9807c17da2605,3044,The University of Notre Dame Australia,2025,CPS,77604932,4996077,72596111
+628a430415d4c557c2ee1706820c5f67,3044,The University of Notre Dame Australia,2025,Domestic fee-paying,17342763,1803544,15143129
+6ceb10ee384573e09fb643c373706d81,3019,The University of Queensland,2025,CPS,292290462,35762100,256528362
+9d872870651c2e2da09339db6074a18d,3019,The University of Queensland,2025,Domestic fee-paying,24684949,951085,23691514
+bcf80f7d212fa2a1d76a922b75a4dbc4,3040,The University of Sydney,2025,CPS,313532502,57794952,255737550
+2b86e18b4adc136ccb57dcaab6e1ac82,3040,The University of Sydney,2025,Domestic fee-paying,59843281,1391987,58443987
+001bc8ad7d7703d2f9903a30d60d148f,1055,The University of Western Australia,2025,CPS,159574521,19927463,139647058
+76468e09cd8bd9d27363cec4eae2d323,1055,The University of Western Australia,2025,Domestic fee-paying,15672432,163738,15458669
+51a55e89e19f56d338136ea15a2c1012,4449,Torrens University Australia,2025,CPS,387831,36425,351406
+dcf84498392af182aae07303d9fb59c5,4449,Torrens University Australia,2025,Domestic fee-paying,152583028,11456358,141092120
+82a800798f799f18cdd6a43fcf860c28,2241,University of Canberra,2025,CPS,73114082,8580611,64533471
+cb77efeee51efc42555bed80b700ada0,2241,University of Canberra,2025,Domestic fee-paying,32038683,26079,32000376
+85a06c836a000c28c82007116985b53d,4331,University of Divinity,2025,CPS,97014,17136,79878
+041710fbc0df890ffde0f180e86ea135,4331,University of Divinity,2025,Domestic fee-paying,4394656,102458,4292198
+d308d64f4727f80404fd1379e86f8f4f,3013,University of New South Wales,2025,CPS,299561105,44567518,254993587
+311c8c6ba7b00b8add4f6b401d6bb338,3013,University of New South Wales,2025,Domestic fee-paying,55465830,551618,54914212
+db40de7d8178ef76c89c1d0dac652f48,3027,University of South Australia,2025,CPS,172292611,16040556,156252055
+997ea017abafcf48b3285e144622f43b,3027,University of South Australia,2025,Domestic fee-paying,7658293,177012,7481281
+c8abef22ac8ca3768e21c452804aae94,2201,University of Southern Queensland,2025,CPS,83112407,10443102,72669305
+94123a8549b9fb6d075dfdbb4ba61ab2,2201,University of Southern Queensland,2025,Domestic fee-paying,7247930,26617,7221313
+8d4e0484f76061693f1b8b5ce4c54a94,3045,University of Tasmania,2025,CPS,110376844,31635476,78740204
+efde701ea9973cf56ffa7838d06ea9cd,3045,University of Tasmania,2025,Domestic fee-paying,3898653,2519730,1378922
+83145c2c187dd82d1d3eed93410df01c,3016,University of Technology Sydney,2025,CPS,319372943,33510846,285862097
+60f3a053e2423d84b0f9fcd8651c2907,3016,University of Technology Sydney,2025,Domestic fee-paying,77092027,2968775,74123252
+6ef0a401e8168df4d59276d6ee47af28,1058,University of Wollongong,2025,CPS,139859740,13926061,125930773
+06aba0615ecdd4672a19755070138622,1058,University of Wollongong,2025,Domestic fee-paying,159958,6180,153778
+82a7b2a7237bf1681cc935224c546e70,3043,University of the Sunshine Coast,2025,CPS,97517803,7240452,90277351
+a983349eb82a925fee8f413f6007edb5,3043,University of the Sunshine Coast,2025,Domestic fee-paying,246823,21103,225721
+5507c8c83f31f2841a6d9c1095047e3c,3007,Victoria University,2025,CPS,115535376,10316984,105218392
+5ab9f35fd9a909a38d1396fe8d6c68a1,3007,Victoria University,2025,Domestic fee-paying,20482330,749651,19732679
+78886e84d0b5f2e068f925029229d470,3004,Western Sydney University,2025,CPS,259451289,18075561,241366161
+18348bb3e8ac27dd763d899387ad008c,3004,Western Sydney University,2025,Domestic fee-paying,9986530,368506,9618024
+c18572f985326b71e474dcfe61efaae7,3006,Australian Catholic University,2024,CPS,167647985,17761503,149886482
+ff366532953cd8e958fe2996b5c65f1c,3006,Australian Catholic University,2024,Domestic fee-paying,15080189,3781458,11298731
+c07c1a4b6b3b62165ab7a1cbe9fe2fce,2252,Avondale University,2024,CPS,2580180,521152,2059028
+5fd3276de193ac1dd9a060bb38855963,2252,Avondale University,2024,Domestic fee-paying,2269665,250940,2018725
+6d5430becbda6af82a366baaddd12465,3003,Bond University,2024,CPS,0,0,0
+3b91fc23ec19da87868caad988aa37ce,3003,Bond University,2024,Domestic fee-paying,92374130,12513208,79860922
+613ae0c249cb193d80f2422d32d06ff1,2200,CQUniversity,2024,CPS,67437344,7364189,60073155
+163fb505902cc3066250e741a9a48d3f,2200,CQUniversity,2024,Domestic fee-paying,9561366,28224,9528934
+8a663988f33abf5d0a151963075a435c,3001,Charles Darwin University,2024,CPS,35576105,4990205,30585900
+a7392812578a1f8578c2287ebd46d8d9,3001,Charles Darwin University,2024,Domestic fee-paying,3350755,50417,3300338
+6dceae7a28b6a56a79d69b66fb41bac8,3005,Charles Sturt University,2024,CPS,126756770,14179694,112575960
+b331f6842bca24e43d41584546e0b8e1,3005,Charles Sturt University,2024,Domestic fee-paying,23089896,492687,22597208
+22621968932625ed3fc467431135eaea,2236,Curtin University,2024,CPS,223558173,22639244,200918929
+318270ae648a38cefe9c0c3c6e55d5ed,2236,Curtin University,2024,Domestic fee-paying,19941327,199808,19741519
+c0e2042a4fd5e4e8ef7134b5e594b922,3030,Deakin University,2024,CPS,273522949,23565545,249957404
+74f28a5c232d20b18cb3b6a6679ca9dc,3030,Deakin University,2024,Domestic fee-paying,47818820,2218517,45600303
+3ead4e3c7a14c4c9a7952f86ad1f6d6f,2235,Edith Cowan University,2024,CPS,94200036,9760327,84439709
+32646e4729ad312d89b0454165eb280b,2235,Edith Cowan University,2024,Domestic fee-paying,30235616,126145,30109471
+bf024142c15ddd24271dc33fc8bdc8aa,2154,Federation University Australia,2024,CPS,38614837,4727137,33886590
+ac15fc0bb9cd5a288a44e31f233a46cf,2154,Federation University Australia,2024,Domestic fee-paying,101681,13110,88572
+bfa86258a1172f45739795110828ca81,3029,Flinders University,2024,CPS,106684042,8876884,97802327
+9f2c11986c6189128497749b932d3a76,3029,Flinders University,2024,Domestic fee-paying,12530920,143364,12355871
+c1246acecc759d7ed4e52f7876d191b3,3032,Griffith University,2024,CPS,242610609,18918056,223691435
+d5e3a540cb1cad77fcd67d07d4291c00,3032,Griffith University,2024,Domestic fee-paying,31422434,254745,31167688
+e483ce4b3f1244d0113b2be92af480a0,1019,James Cook University,2024,CPS,68010655,6983870,61026785
+79c695de77edaf5c6a9c7de358d990ed,1019,James Cook University,2024,Domestic fee-paying,8767491,11274,8756217
+8457d72d97f2e517f005883980200b19,3020,La Trobe University,2024,CPS,176197013,13443425,162739519
+5aff4a47d2d55dbd679f49374008f4ab,3020,La Trobe University,2024,Domestic fee-paying,28593725,1259861,27294666
+38500a3fac8ed0ebf90ea9d64ddcbb23,3025,Macquarie University,2024,CPS,262860954,27214619,235646335
+bfbd1fdd6d002be9e20433d4a2d69e9e,3025,Macquarie University,2024,Domestic fee-paying,44589052,1716851,42871849
+79d215e91b099a600bede3419f05324c,3035,Monash University,2024,CPS,360663651,37199545,323464106
+419901b651862fa3deb39ba9db09c7f5,3035,Monash University,2024,Domestic fee-paying,100617350,1918286,98699064
+e6dd282b2af595210aeba1aa28cfa470,1034,Murdoch University,2024,CPS,60410292,4817309,55592983
+e1c1fd9af2cb52ed119e265a91a5b280,1034,Murdoch University,2024,Domestic fee-paying,6802220,38645,6763576
+ac8ad33835b94f509c7db64878394172,3042,Queensland University of Technology,2024,CPS,298174264,28683967,269485825
+c43da8f828c9952673a96e5d0f32ae1f,3042,Queensland University of Technology,2024,Domestic fee-paying,15891099,484932,15404952
+0b5bf155b3ed425f766fa8d0df117e15,3034,RMIT University,2024,CPS,283110298,27519964,255590334
+7e17a08c419037350280572d00182820,3034,RMIT University,2024,Domestic fee-paying,45510960,106124,45404836
+a27e70e74b44abee024341778ebcae36,3038,Southern Cross University,2024,CPS,53953155,4735175,49217980
+84891214e1bc8e1e385eb771606b0913,3038,Southern Cross University,2024,Domestic fee-paying,10693652,167139,10526513
+00fec9c0099eca7d82f915bc7a9c7799,2177,Swinburne University of Technology,2024,CPS,161068254,13217966,147848209
+652f70ee3fa467bf6b1393e9ed006c69,2177,Swinburne University of Technology,2024,Domestic fee-paying,37876285,212011,37618767
+ee95f9e522f8af29cc4fe1785c20f199,3033,The Australian National University,2024,CPS,106766236,12911279,93854957
+28e90bfba187e8f4cedcb335db06049c,3033,The Australian National University,2024,Domestic fee-paying,14746980,672185,14074795
+d5e8553a97d587dff58986e144443b2f,3010,The University of Adelaide,2024,CPS,138293232,12454361,125838871
+075bc70df5330d1d00d8b91cfa9c3c5e,3010,The University of Adelaide,2024,Domestic fee-paying,30372647,975475,29397171
+32d025311201774de65ac90286d4f0bf,3036,The University of Melbourne,2024,CPS,256078360,44448545,211629815
+2564e6996d8ad4d72e76c8ea0376d922,3036,The University of Melbourne,2024,Domestic fee-paying,126562989,12974601,113588388
+66cbc42e73978fe8c503c77b4e7b3d61,3039,The University of New England,2024,CPS,80204118,11105350,69096728
+ae2f629fd465e84f27e45c77a8e6184b,3039,The University of New England,2024,Domestic fee-paying,6989407,112832,6856602
+31ccf8366b137db12c8fa45088448665,3014,The University of Newcastle,2024,CPS,161369978,11640012,149729966
+b20c184e9115a8fff88e7a4553faf640,3014,The University of Newcastle,2024,Domestic fee-paying,14655778,54786,14599417
+76b6b71ffada19b1e6a9137722ddfe92,3044,The University of Notre Dame Australia,2024,CPS,70327585,4834097,65493488
+237fb9d6c61644289aa782ae9f7d12cc,3044,The University of Notre Dame Australia,2024,Domestic fee-paying,16538125,1688378,14849747
+73f35ba2a9979c4036fbc086d777c30c,3019,The University of Queensland,2024,CPS,256276108,30996403,225279705
+c66e6963f8bef76a45f0a8f4908ad0d6,3019,The University of Queensland,2024,Domestic fee-paying,23062080,849805,22163723
+cb42625cbc274911ff99132a074983ae,3040,The University of Sydney,2024,CPS,271656531,50907633,220748898
+bf263469d2194229cdbf40c8c10b62d7,3040,The University of Sydney,2024,Domestic fee-paying,62634791,799864,61782519
+2b4719542fd643e4cd3f765c2af152af,1055,The University of Western Australia,2024,CPS,150499292,18035568,132463724
+718ca198f8437eb3a5b6c39df8abceab,1055,The University of Western Australia,2024,Domestic fee-paying,14714247,195091,14513124
+deb48ff7b7f9fe88449e17414ec90e62,4449,Torrens University Australia,2024,CPS,500244,77377,422867
+137cd8a88dfaf029bfcb5c5d9afea6d0,4449,Torrens University Australia,2024,Domestic fee-paying,146652888,10512714,136136434
+3a5684a427f48e2f5c2898600b651da8,2241,University of Canberra,2024,CPS,68184308,7967010,60217298
+d62b6d566b3dcc52499ec70cb459804a,2241,University of Canberra,2024,Domestic fee-paying,28285179,33709,28242069
+3cf21e5afc1dfa1659479b095cd873cc,4331,University of Divinity,2024,CPS,91800,6953,84848
+e63198a9e1f57595b13e306a9f931bd4,4331,University of Divinity,2024,Domestic fee-paying,4046660,108668,3937992
+3cccdee229b02d351358b2364c3e2953,3013,University of New South Wales,2024,CPS,268432124,42280158,226151966
+4b979dea7791c92c584c8699fa75dfd9,3013,University of New South Wales,2024,Domestic fee-paying,55167890,557197,54610693
+8abcd4352203a97722857cd8c07c0979,3027,University of South Australia,2024,CPS,159206871,15344845,143862026
+b6ac8f6738e75432921a0e7cf411c408,3027,University of South Australia,2024,Domestic fee-paying,8514293,276695,8233966
+976514ad268f8154d1241e3cda588416,2201,University of Southern Queensland,2024,CPS,72791497,9770993,63020504
+894b06f4620ec7ac627adbdd4b86f857,2201,University of Southern Queensland,2024,Domestic fee-paying,5847954,16948,5824796
+87070e0fe4d7411e4d9f6165ac9d0e45,3045,University of Tasmania,2024,CPS,113973714,36306110,77667604
+8fae39839f699cabb31ba18c904d5e4b,3045,University of Tasmania,2024,Domestic fee-paying,1722298,121346,1600952
+26ef39edd293cda8679167dc8913b8f7,3016,University of Technology Sydney,2024,CPS,282123574,30156112,251967462
+3cda11208fdcc58e7cd95cb127750330,3016,University of Technology Sydney,2024,Domestic fee-paying,72119310,2518642,69590055
+164f73714569b2d9591866dabf7555af,1058,University of Wollongong,2024,CPS,130652898,13237126,117415772
+ce2906f7969f58136d7503523a9d1c6a,1058,University of Wollongong,2024,Domestic fee-paying,202055,6318,195737
+bb152b2f3b68e0086a80376a6eccbabd,3043,University of the Sunshine Coast,2024,CPS,88029189,6415568,81613621
+34c5b98bb31f6ccf9e0dc5e15ed8d278,3043,University of the Sunshine Coast,2024,Domestic fee-paying,794172,36547,757625
+a29009189f528333487fd88a7c089404,3007,Victoria University,2024,CPS,104875512,9301629,95573883
+28fe1c32b6af874294259bf8ef7f5811,3007,Victoria University,2024,Domestic fee-paying,20135345,619434,19511532
+c91a35d646f4a7feea4cb709b1b7449c,3004,Western Sydney University,2024,CPS,242562192,14733410,227804350
+409c7a0fc4e3bf7a5f2ed45244d6a383,3004,Western Sydney University,2024,Domestic fee-paying,11630210,81171,11542679
+a3a33106cd88ec8e0270f2e450fdf0b0,3006,Australian Catholic University,2023,CPS,142852478,13768668,129083810
+24188e9ed9b39d9e7ae928ca2bbc699d,3006,Australian Catholic University,2023,Domestic fee-paying,17528185,4027763,13500422
+f284ccedd45d4dec37a7cdddcfa32a3a,2252,Avondale University,2023,CPS,2344999,529851,1815148
+7e9dd54d50b00c2fc3b73e490b590235,2252,Avondale University,2023,Domestic fee-paying,2076903,184544,1892359
+027daf622e7e24e90832f433288009d5,3003,Bond University,2023,CPS,0,0,0
+ec0288b6b34b086ed4ca0c0a40370d01,3003,Bond University,2023,Domestic fee-paying,80849120,11419606,69423635
+63a26487963b4ed1d08fc521f5795a87,2200,CQUniversity,2023,CPS,63390473,5530482,57852893
+5ef9b0b23ee344fd95baf1600e9c3c05,2200,CQUniversity,2023,Domestic fee-paying,8459984,77435,8376587
+2a93d59126a8fff3eb83cc579ced5f29,3001,Charles Darwin University,2023,CPS,32973634,4425652,28547626
+722181133a74ab010226fd3cd734cdf2,3001,Charles Darwin University,2023,Domestic fee-paying,3337721,199425,3138296
+d967cef2988540d04fd843f766717a0e,3005,Charles Sturt University,2023,CPS,112017058,11901193,100112411
+0b7d38fd163a55ad8d8cc9cccc587e8c,3005,Charles Sturt University,2023,Domestic fee-paying,26838836,432849,26404757
+ff1d3c54c6a5b598cdebd5c9085a9b0d,2236,Curtin University,2023,CPS,189660368,18077577,171580717
+ae3dcb9f161d179c61baa43335d823b8,2236,Curtin University,2023,Domestic fee-paying,22291681,298701,21992980
+6fce25bcfc416c2e7a3ef3da6a9531f9,3030,Deakin University,2023,CPS,235940798,19117409,216823389
+cf02f32ae2920f3bb03d8413041c6206,3030,Deakin University,2023,Domestic fee-paying,55615536,2510128,53082434
+1a00593317c25aece3866010c7f52ad1,2235,Edith Cowan University,2023,CPS,82310701,7828988,74478087
+fba35d661727409ffbe78a5f4d1e4a49,2235,Edith Cowan University,2023,Domestic fee-paying,29228614,132448,29096165
+eaf76de1ed137f2f26ef8b5965e05d2e,2154,Federation University Australia,2023,CPS,33113949,3686914,29421027
+0c142bc80eb9be80b59c403faab9b6c5,2154,Federation University Australia,2023,Domestic fee-paying,88438,6003,82435
+4392cd41b49d30de5bce263ca69077b8,3029,Flinders University,2023,CPS,99547999,11600507,87860169
+d7689442c144fef8f392ca7ec3690ac2,3029,Flinders University,2023,Domestic fee-paying,14719858,1597311,13022683
+386a83a8a235a2867861b2438399e6f6,3032,Griffith University,2023,CPS,216911027,15257252,201650995
+4a995cdb98ed5cbcc1d6d64b9910e341,3032,Griffith University,2023,Domestic fee-paying,33568131,360395,33207736
+fecf8d038a2e78b1c3c43932d6a2bc14,1019,James Cook University,2023,CPS,62754980,5755979,56993837
+2a980cd7f5385cb203ee2c7c175c70da,1019,James Cook University,2023,Domestic fee-paying,12083040,31992,12039428
+975a6d5ec2fce0f7c341e52c42848180,3020,La Trobe University,2023,CPS,148356497,11130493,137226004
+77b85a708cdea5551c6e0a8ca3115beb,3020,La Trobe University,2023,Domestic fee-paying,26743975,1224294,25519640
+96b2bf8185373c9a1f5ca7cd3f23ae62,3025,Macquarie University,2023,CPS,226783933,23637461,203146472
+c8d66fd3b41157bd862da1aa75e65f3a,3025,Macquarie University,2023,Domestic fee-paying,41480956,1325085,40133951
+68b1371f2b43d3a815312d21766763e3,3035,Monash University,2023,CPS,297121361,27864407,269256954
+053fa09c0331b749329c5fdeef4af697,3035,Monash University,2023,Domestic fee-paying,100329593,1663365,98666228
+4a0930bb7f63feb8f1ba9bfe7a39c2f2,1034,Murdoch University,2023,CPS,57428362,3953108,53475254
+f77838cc1626ba94de3ce22a0d86976c,1034,Murdoch University,2023,Domestic fee-paying,6661063,11832,6649231
+108a18b38e47c8576936faa874322147,3042,Queensland University of Technology,2023,CPS,259758524,24759684,234973019
+13708a827d50652d0e2db496c3966c81,3042,Queensland University of Technology,2023,Domestic fee-paying,18271579,258575,18012268
+c63c40e4fcf9d274594fe97f72e7f7d0,3034,RMIT University,2023,CPS,238918312,23410397,215496795
+f634f50cb318ef3319f623352b07c965,3034,RMIT University,2023,Domestic fee-paying,52645320,206034,52429794
+75e0d03758573080fd55e9524833ee69,3038,Southern Cross University,2023,CPS,49138799,3678711,45441552
+21bc7ad154ed31d438f14616cfc669e8,3038,Southern Cross University,2023,Domestic fee-paying,12934152,123955,12810197
+d5d46d0c37a49a845fe23c903f41701e,2177,Swinburne University of Technology,2023,CPS,145655443,12268757,133175690
+c8677c7a9b813d9a6c58ee3008801b51,2177,Swinburne University of Technology,2023,Domestic fee-paying,39864877,240476,39581553
+9a368494f62d1816190aba19b34e7c20,3033,The Australian National University,2023,CPS,94223835,11308158,82862233
+2307b005f61f6e863ba6f21c9955ed4c,3033,The Australian National University,2023,Domestic fee-paying,16792920,521147,16236146
+9fdb8cd2b53ed54df4b8bb5a17a1c3ce,3010,The University of Adelaide,2023,CPS,125489183,10349088,115140095
+02a4ec064e3fa99325855649bbdff147,3010,The University of Adelaide,2023,Domestic fee-paying,34057767,1073369,32982538
+ce5d9920ba0262aa1739addbc82d779d,3036,The University of Melbourne,2023,CPS,220690549,36895458,183795091
+b2c626486dcdfbd662a23b2a072f1c47,3036,The University of Melbourne,2023,Domestic fee-paying,121497850,10214132,111283718
+fa1a42b88b90ef5835d30855aa909043,3039,The University of New England,2023,CPS,72448212,9136048,63310094
+42c13c733351f171901a72fba9de0c47,3039,The University of New England,2023,Domestic fee-paying,9095203,22817,9069594
+7f41dac1368fadf6282683676d885288,3014,The University of Newcastle,2023,CPS,138701992,7970698,130727511
+76176d15d6c3b39b91774b37f179aadb,3014,The University of Newcastle,2023,Domestic fee-paying,18080751,86810,17993941
+53414586b624c13e7f736a89e419e932,3044,The University of Notre Dame Australia,2023,CPS,60864182,3712794,57146921
+f0a2dc2ecb5427db528dda5b849bf781,3044,The University of Notre Dame Australia,2023,Domestic fee-paying,16154288,734326,15416087
+df0fd01e1cab154bb6da8a8a3057790d,3019,The University of Queensland,2023,CPS,218347826,24363853,193967651
+b20e6ac4b0e042e97e4158325cfd83b3,3019,The University of Queensland,2023,Domestic fee-paying,24884821,1272439,23600108
+cb7551d1059131b920315b624fc272e6,3040,The University of Sydney,2023,CPS,233098179,41479542,191618637
+3062565cfb7ae50cc33b89651df7f650,3040,The University of Sydney,2023,Domestic fee-paying,72636169,793628,71621654
+71d2b7db05113c9a08bd22497cbe0f33,1055,The University of Western Australia,2023,CPS,137567710,15875454,121605020
+7c2a62ed898d646b642d4c30bf66d25b,1055,The University of Western Australia,2023,Domestic fee-paying,15145408,53237,15010890
+ce8c2df7324cbcb32ba187fcb781b4e1,4449,Torrens University Australia,2023,CPS,106459,16133,90326
+a736b672693428c191aeb6e28103ad50,4449,Torrens University Australia,2023,Domestic fee-paying,136724083,8736607,127946271
+91a3b02ad063ccb3dd2f2d894c06d32f,2241,University of Canberra,2023,CPS,61642500,6372613,55257526
+17edcecb77cc7be93e75b999369d42e1,2241,University of Canberra,2023,Domestic fee-paying,22662744,32539,22614646
+21bcc9f415b3338db29d6f4ce56cc84b,4331,University of Divinity,2023,CPS,29776,2288,27488
+b3e8163f99740e0e70cd95b2bfef5a30,4331,University of Divinity,2023,Domestic fee-paying,3956552,151299,3805253
+edbd24fc5b3db14e39f660ee62d3034a,3013,University of New South Wales,2023,CPS,226073029,34645509,191427520
+789e8fc20a61dae6013a1aab455681a5,3013,University of New South Wales,2023,Domestic fee-paying,57910510,725382,57185128
+a36d5007059f3004a9778eaeb39030a7,3027,University of South Australia,2023,CPS,145969154,13604817,132360189
+8bd987f4249d46f3c778d318fc72dcb1,3027,University of South Australia,2023,Domestic fee-paying,8431840,294615,8137225
+e99c3fb17a711c3fe0b0391dca86d5f8,2201,University of Southern Queensland,2023,CPS,64457790,8157165,56107807
+8e6bd3edfedbdc6f59823c0de561542f,2201,University of Southern Queensland,2023,Domestic fee-paying,7863610,10705,7829885
+9ad14b0e0591ab01b198c102f1f1245a,3045,University of Tasmania,2023,CPS,100275362,32266623,67904459
+e2b14ff2e003a7c69da46dcc6721594c,3045,University of Tasmania,2023,Domestic fee-paying,2034776,46282,1988494
+6d2051d4d2b0b6bc542bbdf30bc23761,3016,University of Technology Sydney,2023,CPS,231427212,24129457,207288951
+2bbe684bf9b273558787ea8cbb3ee06b,3016,University of Technology Sydney,2023,Domestic fee-paying,68175379,2364980,65779821
+6c271a655c6f689a0176cfad87d98a84,1058,University of Wollongong,2023,CPS,117026040,10996567,106013113
+bcd1c2427ca61e83edcbbe1bc3963d85,1058,University of Wollongong,2023,Domestic fee-paying,557043,50266,505923
+75063629ae359392b63420ccf6a54281,3043,University of the Sunshine Coast,2023,CPS,78301384,4984790,73316594
+66a60898fb69164a182ce07ba575282c,3043,University of the Sunshine Coast,2023,Domestic fee-paying,926576,94178,832398
+5423bcbbfcf7b45cb06be006eab2ee7f,3007,Victoria University,2023,CPS,97738056,14284708,83429680
+b130cea8a156fa792631966896480ded,3007,Victoria University,2023,Domestic fee-paying,19849364,644937,19151436
+8c17ec49bc59373e25f6373488b6e1d7,3004,Western Sydney University,2023,CPS,216190983,12886338,203130850
+418ed1578a432c6546f2586c763cb020,3004,Western Sydney University,2023,Domestic fee-paying,19213755,144239,19047322
+f11064272243304beffa1dab5425b96e,3006,Australian Catholic University,2022,CPS,134723956,9984263,123925579
+5d27dd76cde0c4142448d955e3cfb149,3006,Australian Catholic University,2022,Domestic fee-paying,16380141,3826941,12547701
+5391b82e6890799cd9502445cd47a994,3003,Bond University,2022,CPS,0,0,0
+466fd6376fe5233e2fbf94a4bd6f2373,3003,Bond University,2022,Domestic fee-paying,84990645,10204982,74780451
+44c1a5df080eb41405b4ac70952ef0e0,2200,CQUniversity,2022,CPS,63088062,4790050,57902819
+624a48bfd879181787dae4a842b7e994,2200,CQUniversity,2022,Domestic fee-paying,11171382,45654,11100762
+28a1c4a97c2e0c72ad834108c73f8037,3001,Charles Darwin University,2022,CPS,36017135,4935725,30768971
+361d91a87bddee82df08fdfc2583c4a9,3001,Charles Darwin University,2022,Domestic fee-paying,3088226,219527,2868699
+5a27e1b8d516ffc57da2fa5a819d6387,3005,Charles Sturt University,2022,CPS,99363692,9336323,89161682
+592ba49f56cb4c9fd8ff6a82b36f657a,3005,Charles Sturt University,2022,Domestic fee-paying,35210697,388153,34806640
+ce771eb509d729a65494d84fd22853c5,2236,Curtin University,2022,CPS,176746335,16310109,159291071
+40fb4c5e89d4635b89ad3cfffa73c22b,2236,Curtin University,2022,Domestic fee-paying,25396532,180956,25215576
+c4d34da249c60ac11007db6db771cf9e,3030,Deakin University,2022,CPS,230843497,18061378,211487713
+993529d7caa284da6c61056222b57761,3030,Deakin University,2022,Domestic fee-paying,64022259,2851344,61076980
+4c137dc9cbcca9e231449e448d37f9d8,2235,Edith Cowan University,2022,CPS,79040803,6772833,71803275
+3e5a58962086052289faf96e759e495f,2235,Edith Cowan University,2022,Domestic fee-paying,27208440,132455,27075985
+727e7e0cc4d1e9f8c3fb16c0b83334de,2154,Federation University Australia,2022,CPS,31385188,3443474,27732883
+45b72dda7354ce1776f0afcb9ec0b83b,2154,Federation University Australia,2022,Domestic fee-paying,469788,247904,221884
+d428b8c25f67eadeb26b5dcca4429a48,3029,Flinders University,2022,CPS,96288176,8972097,86811776
+c67787b1cdcf71739fae488f5278f0e7,3029,Flinders University,2022,Domestic fee-paying,14898160,1168128,13698183
+2f4080303303bf37a6b74866f3ec481d,3032,Griffith University,2022,CPS,215220448,13907056,200535556
+46674aade200f13e8eb105913a306a77,3032,Griffith University,2022,Domestic fee-paying,36980170,434848,36545322
+592ee136300b07ef5f847bed87fbb0c8,1019,James Cook University,2022,CPS,61015709,5560236,55017376
+d19898e7491605cd72da56e351500dca,1019,James Cook University,2022,Domestic fee-paying,15181940,45837,15136103
+e20c6a79d183ea6dffc7df7069102b2d,3020,La Trobe University,2022,CPS,146174904,9991591,135556099
+3354b6a8e8bfbb1726d8879e2eb10ba6,3020,La Trobe University,2022,Domestic fee-paying,25946350,1209134,24732022
+84754a206964de8214f447b2e8eeaf2d,3025,Macquarie University,2022,CPS,222302176,21872762,198647640
+cae4253c2bd94546e758d802d81209cc,3025,Macquarie University,2022,Domestic fee-paying,44403890,1635833,42768057
+7d579a8d1b785c74bc0377275a9ebe8c,3035,Monash University,2022,CPS,263892190,23611250,238982737
+458b00b548ffa5cae00cb5cf68248400,3035,Monash University,2022,Domestic fee-paying,106135027,1436141,104694029
+a15989e9aacf33a0acdf7c159f119038,1034,Murdoch University,2022,CPS,60550513,4110310,56161381
+dd6fc8dacb87ab995317d8c5db69d449,1034,Murdoch University,2022,Domestic fee-paying,7626833,23371,7595632
+d56b779f09c4d12fcf63c0207bc8d127,3042,Queensland University of Technology,2022,CPS,237472296,20741820,215159955
+3ce5aefd71593b0482bbc84cbde07eaf,3042,Queensland University of Technology,2022,Domestic fee-paying,26264516,186725,26076065
+93d2fbef70d7e84e22ac3da469a50e6c,3034,RMIT University,2022,CPS,226964144,21799358,203942495
+1b0d6302c9f647063ad01ecd9eb5db36,3034,RMIT University,2022,Domestic fee-paying,64209240,293628,63915612
+42cc5d7b7b689a0ddefe9138f654d07c,3038,Southern Cross University,2022,CPS,46197440,2893743,43085587
+649304ce39e2bf23eb32dd0af0eb4eb7,3038,Southern Cross University,2022,Domestic fee-paying,15283220,140265,15138529
+a6b1af4d99d6bf70fad4ca339dd42d8b,2177,Swinburne University of Technology,2022,CPS,132875759,10984126,120977353
+52c65751a1f22bf8aeccefbd20c26ffd,2177,Swinburne University of Technology,2022,Domestic fee-paying,31790729,1404811,30275863
+c9d96bbe317d3395e32dfe6deafcc7f3,3033,The Australian National University,2022,CPS,87569703,10432305,76160290
+98e5ae3fe603fb217fa2503fe998233a,3033,The Australian National University,2022,Domestic fee-paying,21288135,366432,20911815
+2930cc95680f2d3af5d7d8e98ec89dbf,3010,The University of Adelaide,2022,CPS,120569344,9191311,110749197
+c36fe6be35c029edeeb54d5004a3c16a,3010,The University of Adelaide,2022,Domestic fee-paying,30439008,1062766,29302268
+6bd46ffc701894ff5ab1ac548f6790d1,3036,The University of Melbourne,2022,CPS,205014913,33762249,169405216
+d4bbc3bc8f0395d8b93b893640c7957b,3036,The University of Melbourne,2022,Domestic fee-paying,128923167,12454419,116447680
+d5066fa63eeb9cc3b5522380a6e707e4,3039,The University of New England,2022,CPS,73554562,8070348,64730003
+b9aedd494d0aec301a2fa669bff0913c,3039,The University of New England,2022,Domestic fee-paying,11521286,34348,11447676
+374ffe8ca4cc12f848ab09432e934f5a,3014,The University of Newcastle,2022,CPS,138649734,7087729,130907023
+3f1af97e23fee475b04d53ddedcbbfa0,3014,The University of Newcastle,2022,Domestic fee-paying,18913337,110594,18790987
+d7e0fbb311d2dad2f3b6aef3a0dc396a,3044,The University of Notre Dame Australia,2022,CPS,62542350,3818499,58363220
+45a929a3283822df5f1673be8aa6c656,3044,The University of Notre Dame Australia,2022,Domestic fee-paying,17592970,1554149,16009566
+89cc8c045b7f25635b69cf9002553e97,3019,The University of Queensland,2022,CPS,201555904,20234705,179828659
+ac6445f2b16ba4dcd26a148e75c84387,3019,The University of Queensland,2022,Domestic fee-paying,28651698,1139830,27511868
+e132d2f45f54d25e5d9defe3f369ed6a,3040,The University of Sydney,2022,CPS,219120352,35967878,180452902
+0d20f99de457f08ec7a291d6b68820f2,3040,The University of Sydney,2022,Domestic fee-paying,86169676,733697,85285163
+cb2107c9f79773a65846eb1d2d1100f7,1055,The University of Western Australia,2022,CPS,131256945,14698604,115447231
+e6095c25bd2295ec646ff73b50522aeb,1055,The University of Western Australia,2022,Domestic fee-paying,14994830,23100,14878019
+3cc1d408e6f2e1cfd2d408a2d025a5de,4449,Torrens University Australia,2022,CPS,0,0,0
+896a3aa531a8d2bafb6569d362750fe4,4449,Torrens University Australia,2022,Domestic fee-paying,126628454,6496196,119877452
+1c2a2bbdc239cc1f15c4b34c5d3e67e5,2241,University of Canberra,2022,CPS,62661601,6090422,56095042
+c643fac34d97c3fd4c16a0a681b11beb,2241,University of Canberra,2022,Domestic fee-paying,13606646,33745,13572901
+9c3a01b7b060a31c3b0d4e5c6ebd97aa,4331,University of Divinity,2022,CPS,0,0,0
+1087b9fb1e44cfa485aac7a80b040ad8,4331,University of Divinity,2022,Domestic fee-paying,4409335,177430,4231119
+cd3a6f544eb857dc9ef687674df0b40b,3013,University of New South Wales,2022,CPS,208148086,30168321,175677562
+4bf1d67d9372e7f096b29a105ae849a8,3013,University of New South Wales,2022,Domestic fee-paying,62027715,972949,61054766
+78156fdc0353f97d08b582d2a5cf39b2,3027,University of South Australia,2022,CPS,149071294,12884483,135172484
+01eeba657c36b3576db6d45f77d7f7d6,3027,University of South Australia,2022,Domestic fee-paying,8377204,116753,8251451
+5faa887c2d9933ef4daae3701bafad91,2201,University of Southern Queensland,2022,CPS,68104922,7926098,59338977
+bfaad86da14959ec7f20c218822e6385,2201,University of Southern Queensland,2022,Domestic fee-paying,9949514,22105,9913203
+c75800626a3ffabfeddf373897c7c08d,3045,University of Tasmania,2022,CPS,103132823,33503566,66481939
+9cd9c87facfdcf5e52c8504123941438,3045,University of Tasmania,2022,Domestic fee-paying,2562116,83605,2477840
+20e6c3fc9127040e7ad22602dae8afb1,3016,University of Technology Sydney,2022,CPS,203701398,20062184,181978807
+8fa3cfde87e18a926cfab4ab0e8c4cf5,3016,University of Technology Sydney,2022,Domestic fee-paying,62926413,2522400,60289432
+74becbd1c38170cbf94547d663670a0f,1058,University of Wollongong,2022,CPS,112830840,9818909,102124294
+00079687c21fdf61380f3c983c195260,1058,University of Wollongong,2022,Domestic fee-paying,1431015,77751,1353264
+9f9106f8f4665d6fe7181ed442788590,3043,University of the Sunshine Coast,2022,CPS,75035363,4219068,70547319
+0e1e15ea74791e8ada6bfee5fbdda8e4,3043,University of the Sunshine Coast,2022,Domestic fee-paying,1291710,14326,1277384
+d8fb0c5526be615cfdab04b1d9d8162a,3007,Victoria University,2022,CPS,86292337,6711538,79088880
+b014e94194385645f8173a35570156e1,3007,Victoria University,2022,Domestic fee-paying,17045085,490956,16482567
+86a0392ba6e8830a51e84703ea67695b,3004,Western Sydney University,2022,CPS,217469163,11251278,205488767
+ef4b078b45917b18f5adc0d63080e30d,3004,Western Sydney University,2022,Domestic fee-paying,20267421,54843,20155608
+875bd5f286cca20a98d4ad714aa1fd2c,3006,Australian Catholic University,2021,CPS,134141150,8718323,124748425
+a7a65625c3656b6ee3de03e919c67d91,3006,Australian Catholic University,2021,Domestic fee-paying,16010258,3263237,12737958
+5e9864555333ac4d4ffceedda905b4fe,3003,Bond University,2021,CPS,0,0,0
+b28fb00e85b5987b353e134e46726c2b,3003,Bond University,2021,Domestic fee-paying,81219646,8739259,72455009
+ba262a7084794d1e2a2ac2e47c0ed27a,2200,CQUniversity,2021,CPS,67487283,4709664,62408818
+660c76891b0a1c5aa96c4b6d93d8efd1,2200,CQUniversity,2021,Domestic fee-paying,12659294,40018,12610920
+2323ae7acd98744be3a4138d9e50ce58,3001,Charles Darwin University,2021,CPS,36915140,5131315,31486742
+8deec414eb7c8e658db783e5dfbe3f10,3001,Charles Darwin University,2021,Domestic fee-paying,1603200,3000,1600200
+09319caad9fe03294820054e40984e58,3005,Charles Sturt University,2021,CPS,99222865,8486155,89802773
+9147d5ce51cde83fabe8f1eccdb9a259,3005,Charles Sturt University,2021,Domestic fee-paying,44399920,106571,44257278
+85b3a59803d4c1c82987800f4406d88a,2236,Curtin University,2021,CPS,177434177,16153851,160237697
+8e561d70fc9dff28c49f4e4f13c82250,2236,Curtin University,2021,Domestic fee-paying,27337800,270235,27067565
+d3f84356716bab2e9726e08842e03832,3030,Deakin University,2021,CPS,244291782,18698221,224007396
+3024826ba915b79cc72fe17cb6ba2910,3030,Deakin University,2021,Domestic fee-paying,70471025,3504676,66797408
+c76eae7e02d0e1cde24396139326b665,2235,Edith Cowan University,2021,CPS,82470350,6460807,75604614
+8a39f01618eec23562dac05a6a636899,2235,Edith Cowan University,2021,Domestic fee-paying,25692695,31222,25656715
+87612799665225038dd6c765af8c7993,2154,Federation University Australia,2021,CPS,33011954,3421580,29362448
+df1f37ffe02e20a6a6e44127b0d57054,2154,Federation University Australia,2021,Domestic fee-paying,938150,450387,485801
+aecd031451e492b1f159d1b82df2343a,3029,Flinders University,2021,CPS,95806233,6032075,89241158
+0f3a00baa1aa48f7ce645dbd99a89844,3029,Flinders University,2021,Domestic fee-paying,15846294,71118,15707873
+5219840ac1419a772470d119bb19243a,3032,Griffith University,2021,CPS,227159524,14661113,211719753
+39ab0d2b639f3eadd78e7486d5c38131,3032,Griffith University,2021,Domestic fee-paying,41136401,458587,40677814
+2edabe3c0a1dcea783677b1fe1c04a54,1019,James Cook University,2021,CPS,63845261,5406603,58013704
+075fb17f556e5fb74afef2e5226c205f,1019,James Cook University,2021,Domestic fee-paying,17616820,31874,17570166
+9847657e35c3f3378b546d36ee002d63,3020,La Trobe University,2021,CPS,150777992,9210366,140910343
+f20757e8a9699e9d14e9e9a0f453a1e0,3020,La Trobe University,2021,Domestic fee-paying,25568825,1439521,24108457
+98fc846ecf5768495369ce1841feefef,3025,Macquarie University,2021,CPS,209495996,20637013,187305140
+88f64d8bee4227de3719c0aa470aa2b9,3025,Macquarie University,2021,Domestic fee-paying,48472605,1761254,46692699
+4be5d1e394556493f60f99165cf95c07,3035,Monash University,2021,CPS,262503487,25478667,235465382
+059c741e550f660c6e1a65838454f403,3035,Monash University,2021,Domestic fee-paying,106658568,1964227,104683153
+ac19a6b14fe3d965a073b5eb7482edee,1034,Murdoch University,2021,CPS,64300568,4143518,59907227
+6918d156b942374c570cda29a673e168,1034,Murdoch University,2021,Domestic fee-paying,9624480,34667,9582659
+c9ebfd8c5f00d1a241fc81472c30ef67,3042,Queensland University of Technology,2021,CPS,237399829,19266555,216722024
+e3d88c23ad94dcfeade9c9102819399f,3042,Queensland University of Technology,2021,Domestic fee-paying,34948995,229748,34708255
+c0320c5b12beee1b28d0ddce7ad3a001,3034,RMIT University,2021,CPS,226132393,20674093,204290769
+9153b4d28fc0abf78fc4588fa83065aa,3034,RMIT University,2021,Domestic fee-paying,78863100,422797,78411140
+bae7ab6f766ec9095d2795d308a06630,3038,Southern Cross University,2021,CPS,50981032,2405550,48374887
+de246b1d598aee34929dbe8bd862d4cb,3038,Southern Cross University,2021,Domestic fee-paying,18551596,203115,18232675
+70c96b193a66d5813599b4afc4ec181a,2177,Swinburne University of Technology,2021,CPS,139744145,11358498,127352290
+5c2f2f44712d9d2713d53629e2fcfb93,2177,Swinburne University of Technology,2021,Domestic fee-paying,32346075,926364,31168641
+48c15c214143541b58ea21d2b618349f,3033,The Australian National University,2021,CPS,81193661,9391449,70952319
+641916ca101bc621940fa02351c16c89,3033,The Australian National University,2021,Domestic fee-paying,22839531,354201,22416514
+fba84104d4470b4b4c3ffaa75411e199,3010,The University of Adelaide,2021,CPS,120600507,8495773,111528095
+6c80a0260655598884ebe137f79b3baf,3010,The University of Adelaide,2021,Domestic fee-paying,24485934,1066895,23223257
+9c7b7ab519c46404eef67b5e02b91f18,3036,The University of Melbourne,2021,CPS,201642732,32793065,166873546
+2eb37b8493a9fdf9251efee6e47cef3a,3036,The University of Melbourne,2021,Domestic fee-paying,139381570,13338562,124996748
+e39ce5d73d956424de7aad7d9f20c4ea,3039,The University of New England,2021,CPS,77655149,7964862,68803817
+f27677ef247ac0679e972afd81843d74,3039,The University of New England,2021,Domestic fee-paying,13137215,80703,13034241
+db8894065647a6622e226199587a9607,3014,The University of Newcastle,2021,CPS,140430058,5946991,133825925
+90392bef2e72289eca80bcecf6ba40e4,3014,The University of Newcastle,2021,Domestic fee-paying,23140140,121552,22921993
+ec0d660d283a67f9f5436f38728b02d5,3044,The University of Notre Dame Australia,2021,CPS,64708590,4034574,60267756
+cb59ad48798f48cd03afc5751968d279,3044,The University of Notre Dame Australia,2021,Domestic fee-paying,17018617,620133,16381827
+5407b91df5ba8072cbf1a7098ea090b2,3019,The University of Queensland,2021,CPS,196283397,17878288,177139125
+68bb4cc9a9a10c4470e462f9a0fb1c90,3019,The University of Queensland,2021,Domestic fee-paying,33595232,243864,33306438
+396b0395b9b8897a66b8a0736bc9614d,3040,The University of Sydney,2021,CPS,218557191,33776376,182329083
+2409db5c4a15e977fc7dcfe6e7fc2246,3040,The University of Sydney,2021,Domestic fee-paying,87876510,913230,86925917
+4b83ac1f36df09693fc2b52faf1dcabb,1055,The University of Western Australia,2021,CPS,122818743,12897679,109002260
+a7c389db7abf4cebe80f940b4b6dbb01,1055,The University of Western Australia,2021,Domestic fee-paying,14498533,53688,14429819
+2e6f79ea4d2a09130542719e0240ad46,4449,Torrens University Australia,2021,CPS,0,0,0
+4b56a741cb59988fefddffb10693c93d,4449,Torrens University Australia,2021,Domestic fee-paying,114085941,5591595,107836479
+d79483b868958c5934a6a12dd95d6df1,2241,University of Canberra,2021,CPS,64611259,6144274,57988786
+0695189ce3d44ca1cb0482baf6c562ef,2241,University of Canberra,2021,Domestic fee-paying,4643041,49972,4556669
+f0aa05f16a21cb5cfc71de00929a2444,4331,University of Divinity,2021,CPS,0,0,0
+61e27b7689c40fe9b3b073ea8e49b9a5,4331,University of Divinity,2021,Domestic fee-paying,5120068,99522,5016001
+7be903595bb1830630e5a08f44cf687e,3013,University of New South Wales,2021,CPS,203497390,27844836,173520445
+f2e3d6f50ce5f6a1d3a817583bd4de5f,3013,University of New South Wales,2021,Domestic fee-paying,62779360,728857,62005909
+402a399fef1f4574821f93a84e071752,3027,University of South Australia,2021,CPS,154087397,12500857,140598927
+b36098f605137b3971576f610bc7f99a,3027,University of South Australia,2021,Domestic fee-paying,10310356,46759,10263598
+addf2ea833790ffa5a38587213b12294,2201,University of Southern Queensland,2021,CPS,69494703,6519854,61808006
+fa77a47626a13b39a47a98fd3f921af2,2201,University of Southern Queensland,2021,Domestic fee-paying,11877180,11796,11758872
+214dec8defa803bd4c6b568cae968095,3045,University of Tasmania,2021,CPS,108389603,38604662,65820174
+a296ea3cf96941eea42daa2ebb918fc0,3045,University of Tasmania,2021,Domestic fee-paying,2647101,144023,2494006
+21d500b5de142c674a3f0f7a3a3fff2e,3016,University of Technology Sydney,2021,CPS,192070054,17702415,172859274
+9693434be29877b3d189888272c9b7f3,3016,University of Technology Sydney,2021,Domestic fee-paying,60557064,2248153,58170600
+3437a1f89c5d0c973336948c30e4a806,1058,University of Wollongong,2021,CPS,112952810,8555941,103632635
+492d62da9422b58dbb17c2ef1a98c933,1058,University of Wollongong,2021,Domestic fee-paying,3336530,86089,3245287
+b5015a30ac8cd2ff103b9e3ada93cf82,3043,University of the Sunshine Coast,2021,CPS,75063982,3939641,70879058
+cb6a817c2aff94f03b655aa79d061cec,3043,University of the Sunshine Coast,2021,Domestic fee-paying,1748950,8186,1740764
+8199d781354ccf2d9fde763d5285c4ab,3007,Victoria University,2021,CPS,88275012,5875988,82488099
+0bc6696286e736062530b976d3f08d2b,3007,Victoria University,2021,Domestic fee-paying,14736914,1037738,13459598
+b61b2d5dd53041ba63a7468e4a04622e,3004,Western Sydney University,2021,CPS,225742162,12298744,211490867
+3230d0186588cb0a42e4b11abf817567,3004,Western Sydney University,2021,Domestic fee-paying,22962870,85308,22633219
+4ffaaa24bf4b0ea4b29d5bf010a26597,3006,Australian Catholic University,2020,CPS,157185583,9558746,147626838
+8958ddcccefe4a896ec2886cf6b1ee3a,3006,Australian Catholic University,2020,Domestic fee-paying,15284029,3343339,11940690
+51a4e652e383d8b01dbd00ad7099eceb,3003,Bond University,2020,CPS,0,0,0
+13027f3a2dcfd9b236b8dc8e9181834a,3003,Bond University,2020,Domestic fee-paying,73525940,15352736,58173204
+9cfe18fa40f0a53677bba25a2df8612e,2200,CQUniversity,2020,CPS,79398563,5372481,74026082
+b231fbb4b02974f36034654fbf86da8c,2200,CQUniversity,2020,Domestic fee-paying,13010809,27460,12983349
+8fbd12aaf908f99972b75901b6e02b1b,3001,Charles Darwin University,2020,CPS,41586919,6571492,35014614
+cee238c1307ea224bfd995cdc158c0a0,3001,Charles Darwin University,2020,Domestic fee-paying,821270,0,821270
+9259fc6891b04e3e23c3085a92d85cdc,3005,Charles Sturt University,2020,CPS,108245656,8394345,99851311
+bfaa1904e2a3ffb389e2f010ea8f1f19,3005,Charles Sturt University,2020,Domestic fee-paying,46930284,99084,46831200
+a756a0fc99e736cf9f56aaafb005f48d,2236,Curtin University,2020,CPS,195517980,18170426,177347554
+1409486446f48082873273b775bff02b,2236,Curtin University,2020,Domestic fee-paying,25554425,172856,25381569
+f8ca0e435559e12a417c81be5c5455b2,3030,Deakin University,2020,CPS,245139886,18143960,226993624
+96ff6ded6881bb3d7857a2e5bdd78afa,3030,Deakin University,2020,Domestic fee-paying,68400786,2808097,65587716
+07c91436b550b1ea511ba1295d97e6ba,2235,Edith Cowan University,2020,CPS,99505381,7870039,91635342
+e2c8802b11e4464d236259a9b2900d8a,2235,Edith Cowan University,2020,Domestic fee-paying,18497869,24190,18473679
+beaa0b7ec03b9550aeca163f48ad4df8,2154,Federation University Australia,2020,CPS,40677637,2936395,37741243
+d23b16a99a2b773b08aa4c16eb89e4b4,2154,Federation University Australia,2020,Domestic fee-paying,1487692,202301,1285391
+58a80efbea43f6d13f767eb86ae1cebd,3029,Flinders University,2020,CPS,102687595,6679557,96008038
+80b8040ac33c003cb089d7b363789f8c,3029,Flinders University,2020,Domestic fee-paying,16186100,54004,16132097
+be66ece74cf1fca1afa6409371dd9628,3032,Griffith University,2020,CPS,232073714,15167924,216905790
+bb23020498f885357ca46a9501a22bd3,3032,Griffith University,2020,Domestic fee-paying,41337856,339070,40998786
+64898b3f3b766f576b647efa2f278360,1019,James Cook University,2020,CPS,69719821,5294062,64424594
+476e36a5911ea82875234fcd5370f817,1019,James Cook University,2020,Domestic fee-paying,14937310,19995,14917315
+dc5e3278f37b3a637fe4adfeb4cc3203,3020,La Trobe University,2020,CPS,164778957,9447029,155331928
+07d3218ea28c4d09da8e626bbe0bfa42,3020,La Trobe University,2020,Domestic fee-paying,23950850,1773806,22177044
+eb430c4cb1e10cf7739252b662c7f82f,3025,Macquarie University,2020,CPS,191763749,17538068,174225681
+77b7932dd43c0f55dcb8e6cdcd32a2c7,3025,Macquarie University,2020,Domestic fee-paying,43343084,1116867,42225087
+cea57a42f24068060db58545597c759f,3035,Monash University,2020,CPS,270347093,25153298,245193795
+dcaf94d832abcbd9063fa11f7b0596e0,3035,Monash University,2020,Domestic fee-paying,92228498,1911901,90316597
+09ef87bb432d372b1350399927b5bca7,1034,Murdoch University,2020,CPS,75888501,5237512,70650989
+57cd653a4249274bcaa672dba97bb834,1034,Murdoch University,2020,Domestic fee-paying,9183353,1715,9181639
+ef3c8f14b65dd7ab4c9ecc94bc1f8c3f,3042,Queensland University of Technology,2020,CPS,247561589,19490206,228071383
+94fb29a2a13b35a0118a3e6e8b78c152,3042,Queensland University of Technology,2020,Domestic fee-paying,33395072,507525,32887547
+a1f37b18dbb650ab735f2cce7e5b579b,3034,RMIT University,2020,CPS,226860587,20453688,206406899
+043343ccaa85b8dcfd96a7bc8056fe2e,3034,RMIT University,2020,Domestic fee-paying,73902699,178114,73722933
+7e57e2e0ee2a6ccb0c6bc84ad3ff73e3,3038,Southern Cross University,2020,CPS,57454729,2527820,54922098
+99d8ddc6d59aee0ef20ccfb2be080dce,3038,Southern Cross University,2020,Domestic fee-paying,18540107,64510,18468748
+2e6c8836963306d32e8089318cf8182b,2177,Swinburne University of Technology,2020,CPS,143624262,11251030,132373232
+194140a4b834d39faafd2d53eedd8cb0,2177,Swinburne University of Technology,2020,Domestic fee-paying,30828868,361170,30467698
+f652254126f00cd4a920a48c8ac60180,3033,The Australian National University,2020,CPS,72355187,7883467,64471720
+c440661752607ed3e84b70f73edd4f79,3033,The Australian National University,2020,Domestic fee-paying,22685084,447300,22215816
+2c73117bddc3d01effa07aa50d9c11e8,3010,The University of Adelaide,2020,CPS,124525047,8503821,116021226
+7e8f9aae3b4648dccd7bbe575f00f54b,3010,The University of Adelaide,2020,Domestic fee-paying,15314874,184631,15096047
+784ad19293d3d68c7821f5d4ac85edf7,3036,The University of Melbourne,2020,CPS,204788510,33134411,171654099
+1a98d1979e6cbc66737c96e57832f736,3036,The University of Melbourne,2020,Domestic fee-paying,132530185,10961011,121569174
+2c483592dd687490577eb2ed4c4e738f,3039,The University of New England,2020,CPS,91326826,9711220,81412076
+71ac8f673e90c71cf6d42dd21a10517e,3039,The University of New England,2020,Domestic fee-paying,11962349,48823,11885529
+ec6ecf7ec4e438a24f1d29e0e23c5852,3014,The University of Newcastle,2020,CPS,152709222,5886480,146821791
+b0d78a994768fd428970475719a56ad1,3014,The University of Newcastle,2020,Domestic fee-paying,22192522,96442,22096081
+4bdf0042b632874e5ac1c8519aa5233b,3044,The University of Notre Dame Australia,2020,CPS,44023861,3185836,40838024
+01990c83d9995c194b05aed3f8769e7e,3044,The University of Notre Dame Australia,2020,Domestic fee-paying,43506963,249925,43233822
+85e735aae680b11e122f7d37855f4d9a,3019,The University of Queensland,2020,CPS,212882902,19688339,193191434
+3f8dab878e44725bd16e6648214a612a,3019,The University of Queensland,2020,Domestic fee-paying,32820490,253342,32567148
+8236806a1909e04aed3d8faf698eaf46,3040,The University of Sydney,2020,CPS,223996710,33801698,190195013
+c0b7fc65393266663f7ce3341071f539,3040,The University of Sydney,2020,Domestic fee-paying,72509197,417115,72092082
+cbdfabb53d4bdc39151015e111f3eb68,1055,The University of Western Australia,2020,CPS,116104614,13401622,102701971
+94370f1606e8d1417d82527aa1983933,1055,The University of Western Australia,2020,Domestic fee-paying,16744534,60671,16652005
+b63c0fc5669dd567aa083684f1c62680,4449,Torrens University Australia,2020,CPS,0,0,0
+59eba23b34acead5996bb80218c666b7,4449,Torrens University Australia,2020,Domestic fee-paying,105672258,4033265,101626285
+6bc37d4b868fc893ac322565ab924c31,2241,University of Canberra,2020,CPS,69716249,6384611,63325606
+24cfb5bc0b037132784442b9b1473966,2241,University of Canberra,2020,Domestic fee-paying,5604176,437866,5166310
+f3cd7ffd93f6336c779c2de88edf66ac,4331,University of Divinity,2020,CPS,0,0,0
+cd2ffb8c0b38e1ee7d1eb145e5ff2599,4331,University of Divinity,2020,Domestic fee-paying,5412384,75449,5336935
+2d9e881845d5bad51e552d05cc8bb4b0,3013,University of New South Wales,2020,CPS,216725839,26103314,190622526
+18b2ec93dd052445f47a8fa1511080e4,3013,University of New South Wales,2020,Domestic fee-paying,50051730,656579,49391029
+f5289dcac4cfa109fd67028425f7bb4b,3027,University of South Australia,2020,CPS,161666376,14098286,147568090
+3c1f51ebe44d9ceea93ca536eeb71592,3027,University of South Australia,2020,Domestic fee-paying,10254047,30494,10223553
+38d548bdf8322fe24246e45fa7288bee,2201,University of Southern Queensland,2020,CPS,81504357,8222430,73281923
+8fcdcb1375d94ab750bbe49e51df031f,2201,University of Southern Queensland,2020,Domestic fee-paying,11622683,11932,11607436
+420a526e64f7ecbd4ad5dd40fc43f478,3045,University of Tasmania,2020,CPS,123766715,51789230,71977485
+21d50fb87aad293efb7b2eaecd8ad12f,3045,University of Tasmania,2020,Domestic fee-paying,3117709,178386,2939323
+04105753914cf6c93bf26052bf815d98,3016,University of Technology Sydney,2020,CPS,204023135,18612251,185410884
+9d79bad91e9a8f47890856bb1b1d4f3b,3016,University of Technology Sydney,2020,Domestic fee-paying,55003097,1883801,53119296
+d65e59f7c12d2f41a94691de3d88a9ba,1058,University of Wollongong,2020,CPS,116194754,8166665,108027412
+e34709d5e5590e1469bc98bbfade2025,1058,University of Wollongong,2020,Domestic fee-paying,5969549,3465,5966084
+89be2c4d2e84d4fe90ee232bff506df0,3043,University of the Sunshine Coast,2020,CPS,74841852,3654007,71187845
+9e8ee6abddd0b537bd1585449b45ab80,3043,University of the Sunshine Coast,2020,Domestic fee-paying,1801725,2918,1796390
+6f1666f9f6c725784dc686b1eae0c8c1,3007,Victoria University,2020,CPS,100179884,6433774,93745344
+10ec3a237c91019260273389960e4092,3007,Victoria University,2020,Domestic fee-paying,12784858,77945,12706913
+8b8f273d5bab3fb6c3d5bf6f8a2e055d,3004,Western Sydney University,2020,CPS,239676410,14061927,225614226
+4414a3d8ac9e72d89c039a176f82d70c,3004,Western Sydney University,2020,Domestic fee-paying,21108138,75968,21017612
+7d156a2ad69873316dcdd727791537b5,3006,Australian Catholic University,2019,CPS,153237680,9900756,143336924
+521533445e953159fab2fedf3f850d23,3006,Australian Catholic University,2019,Domestic fee-paying,13382513,3676342,9706171
+a7e4b49b774c3dd2bf9419e48c8e9894,3003,Bond University,2019,CPS,0,0,0
+a597addf50bb78c7bc5dffe6e0f12ab0,3003,Bond University,2019,Domestic fee-paying,64005536,8066001,55939535
+484e80229e4c9b9335b768d23d1099b3,2200,CQUniversity,2019,CPS,74035673,4702064,69333609
+79b5c2ef57d7b1b50cc375cd50d2e618,2200,CQUniversity,2019,Domestic fee-paying,9633964,13838,9619242
+f0f18b6e154caa553fd72996ee9c5e0a,3001,Charles Darwin University,2019,CPS,35075101,5416217,29658884
+2c4b6c4b9af41e330c7639f0baed3400,3001,Charles Darwin University,2019,Domestic fee-paying,507380,0,507380
+2e239158a1d85f32058178754f6782bb,3005,Charles Sturt University,2019,CPS,104169978,8327055,95842923
+3cb98286bf57763250e5ed90bcd2e5c3,3005,Charles Sturt University,2019,Domestic fee-paying,42003484,67138,41931430
+7a9130baeb10a686463e33c916caa152,2236,Curtin University,2019,CPS,188491712,19028362,169463350
+f7755e124a0534707f87c5003dbef96e,2236,Curtin University,2019,Domestic fee-paying,24332738,283153,24049585
+8fcd8ec76c5b2679af289d054d8cd6a5,3030,Deakin University,2019,CPS,232421240,16728234,215693006
+83235a70da649b7cf93f489ee1b4c4d1,3030,Deakin University,2019,Domestic fee-paying,54599442,2173838,52401446
+19b7a503400d30d93b2642fb63e14233,2235,Edith Cowan University,2019,CPS,94977611,7814152,87163459
+5419063d9db3dfca6965686036669d6f,2235,Edith Cowan University,2019,Domestic fee-paying,14714544,84062,14630482
+5d81221d2de5a4c0a0b16e5c520d8262,2154,Federation University Australia,2019,CPS,42332136,2661535,39670602
+445d9f0243fb4ac88d408786a2cf8b5d,2154,Federation University Australia,2019,Domestic fee-paying,2647305,45998,2601307
+ae5c345712d7b4bc8202d657fab477eb,3029,Flinders University,2019,CPS,100910354,7162654,93747700
+2733df2dde572035a738ee674412126a,3029,Flinders University,2019,Domestic fee-paying,12167637,57186,12110451
+df047498e13d5c6db3d2379d094c8f0d,3032,Griffith University,2019,CPS,228901928,15552512,213349416
+20c5e929ca80bb1fcf42ecee16cfce3f,3032,Griffith University,2019,Domestic fee-paying,36095020,284888,35810131
+34cb910380cdda8b5da7581936c83040,1019,James Cook University,2019,CPS,76470884,5374823,71096061
+2315dd4d201c50c5d2331486558f9f23,1019,James Cook University,2019,Domestic fee-paying,10486382,26937,10459445
+1ac53f3af0871a6e43cee36c2208776f,3020,La Trobe University,2019,CPS,166210551,9089439,157121112
+1bb7eafe487f798eac99d267d45169e3,3020,La Trobe University,2019,Domestic fee-paying,26224908,2065342,24159566
+a426e42c24408bff15efa3e44942c5c1,3025,Macquarie University,2019,CPS,187073006,18295415,168777591
+171b47c1cc1d01a7229350e098ff38eb,3025,Macquarie University,2019,Domestic fee-paying,37091107,611026,36476260
+4f5edbe0f72a5234b925fc02f255f6c6,3035,Monash University,2019,CPS,268918938,27352737,241566200
+05095d08f6d333da75657d463e262f81,3035,Monash University,2019,Domestic fee-paying,78956236,1729926,77226310
+3f2070bd43f806cf8a9490dda379d051,1034,Murdoch University,2019,CPS,71977548,5591707,66385841
+1a159402e39e32dc5500be78ea698486,1034,Murdoch University,2019,Domestic fee-paying,9186610,2424,9181321
+df9a23f4c81d71218933719409df5291,3042,Queensland University of Technology,2019,CPS,248575370,20103733,228471637
+453f67ee83b24860985351d390a37d9f,3042,Queensland University of Technology,2019,Domestic fee-paying,25764196,134753,25626819
+83cac8cff0aeb141f3e9c323b885b06c,3034,RMIT University,2019,CPS,222917022,20564722,202352300
+b5576a6452117f63c1630a905d9849a8,3034,RMIT University,2019,Domestic fee-paying,57747188,200330,57546858
+717789ed49654ccac27531fdcbe956b0,3038,Southern Cross University,2019,CPS,51954158,2138342,49815816
+ecac59a9fd9c2d9ac611c58ad6f9e268,3038,Southern Cross University,2019,Domestic fee-paying,15857606,48109,15805588
+80aa8d5c5b566c5134c92e769eaef465,2177,Swinburne University of Technology,2019,CPS,140116953,10434690,129682263
+5906a1f22e4b7edfced0170643236c99,2177,Swinburne University of Technology,2019,Domestic fee-paying,26165775,250280,25861525
+122ce378dfcccae6bd2652c89bc81d8e,3033,The Australian National University,2019,CPS,74097347,8700433,65396914
+63ecab0b224767c3019ad1cc7562db40,3033,The Australian National University,2019,Domestic fee-paying,23692684,338172,23335644
+9928b4cccebfd552699537bcdd155f19,3010,The University of Adelaide,2019,CPS,118352643,9093790,109258853
+65811b001d6702653c16b0119947035f,3010,The University of Adelaide,2019,Domestic fee-paying,10147425,194405,9915996
+34e6a6512441c61bf74e8acccedfa1a5,3036,The University of Melbourne,2019,CPS,198896288,32474918,166421370
+848ea49a832316a68b7cf40c76917dbb,3036,The University of Melbourne,2019,Domestic fee-paying,128003019,8616076,119386942
+5ba85cf7990cded8755651499c78ef50,3039,The University of New England,2019,CPS,88143325,8414668,79728657
+094ff1f92179af5e9eaf5e446534b68b,3039,The University of New England,2019,Domestic fee-paying,8475029,44355,8428555
+92dac7337d1465c9763113e4926a0539,3014,The University of Newcastle,2019,CPS,144752086,5291948,139460138
+2c2488b527ac205d302b1dee07831540,3014,The University of Newcastle,2019,Domestic fee-paying,18983703,63716,18917992
+37744314948344a50e5190c2c7b89acc,3044,The University of Notre Dame Australia,2019,CPS,41462650,3528741,37933909
+5edd4627a57301d05b55797d61905f14,3044,The University of Notre Dame Australia,2019,Domestic fee-paying,39810308,182336,39627972
+0081dfdaaca8cbf9c69550a35fe46489,3019,The University of Queensland,2019,CPS,211218994,21009640,190209354
+ebce3b34d67e74eecfdaedf2a93bb4c4,3019,The University of Queensland,2019,Domestic fee-paying,30570040,258003,30309743
+bde2bd80f8a1ca2933cdc8983ad13439,3040,The University of Sydney,2019,CPS,217061833,33248661,183813172
+71d0cb9b9647c68b973debe4c22707ae,3040,The University of Sydney,2019,Domestic fee-paying,70794560,591558,70203002
+49c225b361798bc56e80ec741d38d572,1055,The University of Western Australia,2019,CPS,112461953,14098621,98363333
+599542606302eadcde030ca98bb9dea2,1055,The University of Western Australia,2019,Domestic fee-paying,18713817,92608,18601495
+35a7047e0c44dc16f7b69d5db85d6cd3,4449,Torrens University Australia,2019,CPS,0,0,0
+1084bc1360d3fcafe780d2521da54287,4449,Torrens University Australia,2019,Domestic fee-paying,82035554,4268973,77766187
+7b304140407ed12bdb5194e0871d7f48,2241,University of Canberra,2019,CPS,67279656,6117160,61162496
+648824967e646e9911ede61d7da430d5,2241,University of Canberra,2019,Domestic fee-paying,8003342,1045679,6957663
+1e1b12d333a6dd6a3b03a2f4c117cc9b,4331,University of Divinity,2019,CPS,0,0,0
+4c460d6d707a28b766653b8ff847bfb0,4331,University of Divinity,2019,Domestic fee-paying,4846176,57548,4788628
+dcbedac33c1b3a4e931b010eef684058,3013,University of New South Wales,2019,CPS,220145428,28291963,191853465
+7c597445d38a8db95ee074729037f822,3013,University of New South Wales,2019,Domestic fee-paying,36917400,720281,36197119
+0e75ebd51db4ee905d49da2595ad14eb,3027,University of South Australia,2019,CPS,149045740,10355803,138689937
+b80a73586798301f387a3c167cf86fe6,3027,University of South Australia,2019,Domestic fee-paying,7969289,52029,7909492
+6620e40a41285a601bfe0261a7f770cb,2201,University of Southern Queensland,2019,CPS,78317247,7397156,70920091
+c709d2da6cd68ea2e9f734d2fd9103f5,2201,University of Southern Queensland,2019,Domestic fee-paying,10546130,5770,10540360
+25a2b580b7a7357e1878b910f201f918,3045,University of Tasmania,2019,CPS,107431665,38264564,69167101
+85a5f9a8d9223df8c7c53fc111d11fbe,3045,University of Tasmania,2019,Domestic fee-paying,2757147,140157,2616990
+d3198d749efc400b16421ffbda2eaa3c,3016,University of Technology Sydney,2019,CPS,189490980,18861793,170629187
+de57a23eec51acdd64e4d51f86552226,3016,University of Technology Sydney,2019,Domestic fee-paying,47100055,1595103,45504779
+b8039a762794b46ff16f687e40edaf00,1058,University of Wollongong,2019,CPS,113837060,8051861,105785199
+060cf8ad86bf435e3862f09e1a83f031,1058,University of Wollongong,2019,Domestic fee-paying,5479993,12012,5464950
+9341943e2e4a66b6fc3827e1e0a75062,3043,University of the Sunshine Coast,2019,CPS,67758611,3488964,64269647
+02e1c4191bb75576fdde3bb605030dd7,3043,University of the Sunshine Coast,2019,Domestic fee-paying,1759263,15404,1743859
+32438bd58876595fc2502af301c780b3,3007,Victoria University,2019,CPS,91226592,5070369,86156223
+3b4a5a32bd0963666673d1d3670d96c9,3007,Victoria University,2019,Domestic fee-paying,10857125,25510,10830601
+02f4f6d263f2510e39af8533f9eae16e,3004,Western Sydney University,2019,CPS,232088397,14492397,217596000
+539dc1a774dcefaac5e9c16e93033004,3004,Western Sydney University,2019,Domestic fee-paying,19932599,75598,19850687
+f69929bd2368bca73ac0deb337d2d673,3006,Australian Catholic University,2018,CPS,153289661,10241203,143048458
+c828191ff0a47287f4027c0efa425848,3006,Australian Catholic University,2018,Domestic fee-paying,14048682,2184278,11864404
+edf129e11de927f17497222c8aaf197b,3003,Bond University,2018,CPS,0,0,0
+7ae5736984ff8fcae494e3be58e28a33,3003,Bond University,2018,Domestic fee-paying,53660107,7398626,46261481
+96de97318588073485b9be0375844e13,2200,CQUniversity,2018,CPS,72778568,4611891,68166677
+e096e0a2e773fccb30c6f439fd230136,2200,CQUniversity,2018,Domestic fee-paying,6284208,10803,6272480
+27a15e251c5a76d08d7f302b77a5581b,3001,Charles Darwin University,2018,CPS,30849878,5183464,25666414
+2b5ada2e31945ca52a72db54e8b63b45,3001,Charles Darwin University,2018,Domestic fee-paying,369742,800,368942
+9b43407c6d3fee1696364f17750d0123,3005,Charles Sturt University,2018,CPS,102845075,9099193,93745882
+bce12ad38265a23778a75910a29989d3,3005,Charles Sturt University,2018,Domestic fee-paying,41599627,70898,41527777
+3620d0bc43bcb856e053d726b36a3d32,2236,Curtin University,2018,CPS,182326172,19775867,162550305
+d89c5799b20227aff63312e6162f240b,2236,Curtin University,2018,Domestic fee-paying,23505425,822443,22682982
+bd93811bb9acb5841d9c023236d1f4dc,3030,Deakin University,2018,CPS,226190410,16786433,209403977
+3f8f839d3e9f2f25cdb35ae42c7fd4d3,3030,Deakin University,2018,Domestic fee-paying,47214700,1773251,45439111
+6fa1c942ce2547797f0d197b9ff904bc,2235,Edith Cowan University,2018,CPS,94711964,8055106,86656858
+d2e375f76bc321c178abbbba80fdb8de,2235,Edith Cowan University,2018,Domestic fee-paying,12096774,69276,12027498
+123a717b3d41c24305d9512a0380353a,2154,Federation University Australia,2018,CPS,43700918,2460325,41240593
+d94775521e8e0e0500a00db93d9f0e8c,2154,Federation University Australia,2018,Domestic fee-paying,2254627,42165,2212463
+f718a68849dc67344c5dcf2a8f429754,3029,Flinders University,2018,CPS,99964750,7277460,92687290
+e6dd885e4f35199ff4dc193982632b26,3029,Flinders University,2018,Domestic fee-paying,10558158,34532,10523627
+ee49812c0ffab4692306acac136725c5,3032,Griffith University,2018,CPS,219263222,14884765,204378457
+6ecbeefef9b71e0f615a18fcd24a78bc,3032,Griffith University,2018,Domestic fee-paying,35317431,300210,35010113
+c07e860a6d3aefddaaefe97818e6cd27,1019,James Cook University,2018,CPS,80369301,6230079,74139222
+45dcb7ca77b576c0606d42ae3bea3c2a,1019,James Cook University,2018,Domestic fee-paying,6822075,45626,6776448
+849178ec1b48f9ac8c7de8656889b32f,3020,La Trobe University,2018,CPS,166967293,9176813,157790480
+b5b64351e8caf75018ed224ae99b6203,3020,La Trobe University,2018,Domestic fee-paying,26357425,1998381,24356570
+cbf14b8c32f7058e805ca25071ff844e,3025,Macquarie University,2018,CPS,181084272,18147650,162936622
+3bd793084daa46999f56012e7270f9b9,3025,Macquarie University,2018,Domestic fee-paying,36304041,324318,35979723
+8a772e960b9ad1cf5dfe4b08d83dad2a,3035,Monash University,2018,CPS,261164473,28984213,232180260
+f204c0c05e9c90a117da8e55a204624b,3035,Monash University,2018,Domestic fee-paying,72206843,1225739,70981104
+e343d537bac3e83d332850c4ded90215,1034,Murdoch University,2018,CPS,67130947,5638649,61492297
+fbd36eddf3f222bd755124bf149f321e,1034,Murdoch University,2018,Domestic fee-paying,9471525,6108,9465235
+b71a8221f3ac1f07d041e32bf039de5a,3042,Queensland University of Technology,2018,CPS,242254149,20091865,222162284
+d2ce712fd165ac0e51e36883e67ac9b2,3042,Queensland University of Technology,2018,Domestic fee-paying,23978628,71798,23906830
+9899053b0a6b9e9ccdccd65368fbe82f,3034,RMIT University,2018,CPS,214471162,20303594,194167568
+d9cc8bff5e259920c7c0924e81f0ca7a,3034,RMIT University,2018,Domestic fee-paying,49390800,215198,49165840
+619f40dbd515bdb60efe163008723015,3038,Southern Cross University,2018,CPS,50581422,1996666,48584756
+62aa64da81a1da49d242ff1d011a20b5,3038,Southern Cross University,2018,Domestic fee-paying,12699413,32238,12665553
+9086be769d288d27819fee5734cacc3a,2177,Swinburne University of Technology,2018,CPS,141210178,11169226,130040952
+6ee50a7d2151659c2be8777daa3966d4,2177,Swinburne University of Technology,2018,Domestic fee-paying,24925129,215151,24694355
+7458ddef5a936d38f7c2db2753b04a8c,3033,The Australian National University,2018,CPS,71481469,9427418,62054051
+386ee2b134442581be6f14147da31d92,3033,The Australian National University,2018,Domestic fee-paying,25544735,261604,25272310
+be21aa7cff62542f2d5c231c6862a882,3010,The University of Adelaide,2018,CPS,115107622,9679729,105427893
+a56294046aeeed673da28567400aac1e,3010,The University of Adelaide,2018,Domestic fee-paying,10557650,252168,10220604
+bfa028d8c85f8a207d2953eb02f18baf,3036,The University of Melbourne,2018,CPS,191203224,30779999,160423225
+1366f60de9a80542824593852af42a90,3036,The University of Melbourne,2018,Domestic fee-paying,123976257,9617592,114358665
+b514941d6251373ef1637e61cdd2c27a,3039,The University of New England,2018,CPS,83241683,8535823,74705860
+479e90c9ca9472ad71de04ec014ed735,3039,The University of New England,2018,Domestic fee-paying,6089116,39079,6050037
+30c885c8ff52ef2aa09ac798ed8a8f26,3014,The University of Newcastle,2018,CPS,140016637,5270856,134745781
+2f46a20fd6956aae989424d62b289a62,3014,The University of Newcastle,2018,Domestic fee-paying,17033294,113100,16920194
+2ac1858bb5f692a87118730076d685fa,3044,The University of Notre Dame Australia,2018,CPS,39831800,3751460,36080340
+85ed573dcd8a5966e9033ee69f4197bc,3044,The University of Notre Dame Australia,2018,Domestic fee-paying,36912857,613004,36297452
+237aaa074bfd345255647f5dbd84caff,3019,The University of Queensland,2018,CPS,210112258,22242383,187869875
+d4cbb41610fc915188c19104ab242e8f,3019,The University of Queensland,2018,Domestic fee-paying,30124910,339632,29782121
+1fb0c9f5e81ff5adeffccb5fe3a3fb33,3040,The University of Sydney,2018,CPS,214832256,33581904,181250352
+2f7850430be9d4ab27980ccd711abf7c,3040,The University of Sydney,2018,Domestic fee-paying,73477341,573855,72903486
+23ef1f18fa94162b1e92930d11c2c2ea,1055,The University of Western Australia,2018,CPS,111380248,15474433,95905815
+ffad346f1ce280771454d30498a01441,1055,The University of Western Australia,2018,Domestic fee-paying,19661591,96252,19565339
+aaaf5ca1ea35290c5364e000c4313348,4449,Torrens University Australia,2018,CPS,0,0,0
+9ea6e4108bf9a200522bf4f095b0eb6a,4449,Torrens University Australia,2018,Domestic fee-paying,70164477,3535035,66618802
+97b04534ff55a30b55da356e8e6ae65f,2241,University of Canberra,2018,CPS,66908031,5945591,60962440
+4bf6bb46b5c5c6fc94acafae18a44d84,2241,University of Canberra,2018,Domestic fee-paying,5962206,146804,5801915
+0a02cf5761e5ae6276c1dba529ad932c,4331,University of Divinity,2018,CPS,0,0,0
+ed6ae4d1347f6cc98fdb578a43721898,4331,University of Divinity,2018,Domestic fee-paying,5380254,57017,5323237
+81db1552375504f9e1ddb1d98d6935d7,3013,University of New South Wales,2018,CPS,207172782,27724318,179448464
+d17f9d5289ad3949ebb1ad95f235093c,3013,University of New South Wales,2018,Domestic fee-paying,34265505,664661,33600844
+473c146248b3c5f30d8b774f9ee82b21,3027,University of South Australia,2018,CPS,140646744,10044394,130602350
+f045ebbc2ae1356daa2b84208c8365ad,3027,University of South Australia,2018,Domestic fee-paying,8587593,37199,8525255
+9dc917374147a99531fbc1189d9477cf,2201,University of Southern Queensland,2018,CPS,78833570,7915163,70918407
+924da7af915be41a54e6aa8de660cc36,2201,University of Southern Queensland,2018,Domestic fee-paying,9540400,3110,9537290
+d69a5e858b1c5198b2530f640a90759d,3045,University of Tasmania,2018,CPS,107759364,38939187,68820177
+62d1d7969f4ecbbeb65aa1156d97bb6c,3045,University of Tasmania,2018,Domestic fee-paying,2473169,74079,2399090
+f35a73c515766811f75f0a6aeb3795a5,3016,University of Technology Sydney,2018,CPS,182824070,20172482,162651588
+9463a9e55d2eb37a298f95e09101be64,3016,University of Technology Sydney,2018,Domestic fee-paying,45489399,1536600,43952796
+39701ff447a86e0cc2e5d83a14ed54be,1058,University of Wollongong,2018,CPS,113205041,8656255,104548786
+c04a0960003a69cd409f91ac92b0edc3,1058,University of Wollongong,2018,Domestic fee-paying,5988795,26073,5962722
+b7387df65554c970ceeb41443f6e4242,3043,University of the Sunshine Coast,2018,CPS,65747349,3477315,62270034
+4f9640daf2b30d7bd8f59ec0335d6603,3043,University of the Sunshine Coast,2018,Domestic fee-paying,2089482,43,2089439
+f4e0d074e3b6da5655d1d8da7d9932cc,3007,Victoria University,2018,CPS,89085154,4928858,84156296
+5a951c4d69fc3de47915c2c6f36083ff,3007,Victoria University,2018,Domestic fee-paying,8966015,25733,8940282
+9182e96ea4b82eed9287a5a2d313561a,3004,Western Sydney University,2018,CPS,227973810,14226011,213747799
+cc8ad55017ab64816f4f87f91ab42c74,3004,Western Sydney University,2018,Domestic fee-paying,16148436,43652,16104784
+ff1a69e366b2187e3f7a0bb1c7bfd06b,3006,Australian Catholic University,2017,CPS,153928422,11328685,142599737
+d0cad84d98e3dc8925c13d1b817f64de,3006,Australian Catholic University,2017,Domestic fee-paying,13297350,501930,12795420
+7dc3acdcbd22e67c1ee1810e48ef63cf,2246,Batchelor Institute of Indigenous Tertiary Education,2017,CPS,0,0,0
+8cd479e1015f153a40f0df6bccbfec27,2246,Batchelor Institute of Indigenous Tertiary Education,2017,Domestic fee-paying,0,0,0
+1c44ba8a76e811a4a4ca505e7b4ac192,3003,Bond University,2017,CPS,0,0,0
+4343a6404567d183496da196ef9b8fd5,3003,Bond University,2017,Domestic fee-paying,58560343,8847943,49709218
+f2e487e779e58a299ca7f5acc2a30cf5,2200,CQUniversity,2017,CPS,71522064,4692953,66829111
+a2dfa584d716c435ea6df277c9d65572,2200,CQUniversity,2017,Domestic fee-paying,4331490,7099,4324391
+7633ab1dc9cb2784d2879cd804e07194,3001,Charles Darwin University,2017,CPS,29403321,5214981,24188340
+9d59dbb34295db6742514d0de5b3ece3,3001,Charles Darwin University,2017,Domestic fee-paying,336544,0,336544
+c6489961aee11ff4dcdf941606faaf10,3005,Charles Sturt University,2017,CPS,104171614,9908995,94262619
+6243e5e9c75194cc47fbcdcb520f62ac,3005,Charles Sturt University,2017,Domestic fee-paying,37407101,155342,37241087
+b7c6c0247ee0985116d8f3d32072a634,2236,Curtin University,2017,CPS,177322043,20971682,156350361
+6d00c86678a665777152d9788475292f,2236,Curtin University,2017,Domestic fee-paying,24205225,233554,23971671
+695b026e037f36ce32310e594e555432,3030,Deakin University,2017,CPS,222653214,17605291,205047923
+2bcf96f8bf2f9bdd8605005283200e49,3030,Deakin University,2017,Domestic fee-paying,47297423,1681070,45616158
+0a7083d894812532ea7be133eabcc569,2235,Edith Cowan University,2017,CPS,92696959,8880967,83815992
+11af5a7e3c69d84c0b8f864bc2d09664,2235,Edith Cowan University,2017,Domestic fee-paying,11031655,14881,11016774
+a7f31d53b3c9a567d4f753f194c369b2,2154,Federation University Australia,2017,CPS,41145551,2134747,39010804
+59c812955cc64769ba00c0df68703354,2154,Federation University Australia,2017,Domestic fee-paying,2481249,6309,2472454
+d08bfd374653a32bd1194c29e87700b1,3029,Flinders University,2017,CPS,97795257,7046033,90749224
+142ef05ac6a32fb500289da95c433695,3029,Flinders University,2017,Domestic fee-paying,9911301,44052,9867249
+37e7d7de686110a4121c73149063bd76,3032,Griffith University,2017,CPS,213811524,15815011,197996513
+7f10596d7e211cf92fb87032ae2448e5,3032,Griffith University,2017,Domestic fee-paying,33908865,259633,33649232
+4b3bf88e2dd4728e2dc8c5a8c748af6e,1019,James Cook University,2017,CPS,81866930,6765146,75101784
+edbcbf89c508f45a8ff1246bcb74c2a6,1019,James Cook University,2017,Domestic fee-paying,3439463,15743,3423721
+279e25d0d054e96225749576d7dfd5b7,3020,La Trobe University,2017,CPS,164961371,9437797,155523574
+3aeeda1362899605ba37b25bf64be42e,3020,La Trobe University,2017,Domestic fee-paying,23305719,1944259,21361460
+718206e13dd2ba1491848d24606609fa,3025,Macquarie University,2017,CPS,182409481,18915745,163493736
+f78dcbe77f1ec0883f56a6eaa4735ad7,3025,Macquarie University,2017,Domestic fee-paying,35128069,150464,34977605
+d6a41c399fde24a6d6130d1583fb0d03,3035,Monash University,2017,CPS,252754632,30031505,222723127
+eae1e0ae67f5af64baa69daca453941a,3035,Monash University,2017,Domestic fee-paying,69610729,808629,68802100
+a2d616b539a3b49a52ac4af4da5e4981,1034,Murdoch University,2017,CPS,63256674,5695273,57561401
+614c926d3723e36eecba0375fc7a0efe,1034,Murdoch University,2017,Domestic fee-paying,9336655,2970,9331220
+1f03bb578df767f988fef63d89b271f1,3042,Queensland University of Technology,2017,CPS,237133414,21666120,215467294
+f46897c79512acd5e2021ce081105804,3042,Queensland University of Technology,2017,Domestic fee-paying,25315823,72479,25243344
+2323956ad12e934837bc95eb51f8b621,3034,RMIT University,2017,CPS,204674442,19002445,185671997
+fc673995463bad91665813ed80747c77,3034,RMIT University,2017,Domestic fee-paying,44125080,207588,43912009
+ef9061cabfd5b309696c7128678f8d57,3038,Southern Cross University,2017,CPS,49976562,1952509,48024053
+b9bf0a310e634b2d3b62892c988cc369,3038,Southern Cross University,2017,Domestic fee-paying,10150042,24602,10125440
+497940640d854ab14945a7149f0c63a7,2177,Swinburne University of Technology,2017,CPS,137841898,11416594,126425304
+ead59b0bbdddcf9137ccfd062865798f,2177,Swinburne University of Technology,2017,Domestic fee-paying,22876049,213991,22635639
+6a3009562167c3ed4d20addeb461cc15,3033,The Australian National University,2017,CPS,68302368,9669814,58632554
+aa0a82c105b207bf0f951c7855896de6,3033,The Australian National University,2017,Domestic fee-paying,26765561,133951,26626141
+55954616b2858d726e8f50e5915a5cc8,3010,The University of Adelaide,2017,CPS,114308371,10430698,103877673
+ccc9e70653a821f7dc3832b6f1b04f4a,3010,The University of Adelaide,2017,Domestic fee-paying,10935983,225607,10710376
+7760dbdda789b6f8e4dd4f454a12147e,3036,The University of Melbourne,2017,CPS,186772722,30247312,156525410
+e5084e544f6326f3748f2eed0c649fd2,3036,The University of Melbourne,2017,Domestic fee-paying,121191434,9427120,111764314
+0ca5c9a459045f398a41c04f0fce13e7,3039,The University of New England,2017,CPS,81795711,8676797,73118914
+7e08b9b35b28c7bd2bd52217a9ea2485,3039,The University of New England,2017,Domestic fee-paying,5572841,4802,5566996
+09a8c40d7a7fe3ecedbcfe6aef5a06e0,3014,The University of Newcastle,2017,CPS,132475056,5976514,126498542
+ed242e1f63b06507f0085d6b688e4dae,3014,The University of Newcastle,2017,Domestic fee-paying,16217800,115471,16101600
+f912d12b2241f06753f695423827ec8b,3044,The University of Notre Dame Australia,2017,CPS,38469583,4502327,33967256
+d6ed753a31d0984e0388b45bf18d561b,3044,The University of Notre Dame Australia,2017,Domestic fee-paying,36011298,510482,35488481
+c338275b83a215c34619d04621638728,3019,The University of Queensland,2017,CPS,213202770,25170807,188031963
+8e27b48170808b18d093ac2ecb694ddd,3019,The University of Queensland,2017,Domestic fee-paying,29797742,286601,29511141
+d5bd86c0a8be7206a4344434c4808bc2,3040,The University of Sydney,2017,CPS,210704011,34368721,176335290
+e53d8fc5556ef7ffb3f755ec5f16fe57,3040,The University of Sydney,2017,Domestic fee-paying,81795731,754091,81035457
+9bd965256457cec29a31ce4fbf64110a,1055,The University of Western Australia,2017,CPS,112966097,17731755,95234342
+711238bc04a625ce9d0dbcd122256684,1055,The University of Western Australia,2017,Domestic fee-paying,19762264,65362,19696902
+d2397de1ff46022c6a98465db350fb82,4449,Torrens University Australia,2017,CPS,0,0,0
+46d82107e8608efa7cc1bd7b139bf133,4449,Torrens University Australia,2017,Domestic fee-paying,54768785,2214939,52545665
+34c2f51401109b2ebd3cdb6581908455,2241,University of Canberra,2017,CPS,65153998,6073480,59080518
+552b77f0f7af312d2544d27f207bd22d,2241,University of Canberra,2017,Domestic fee-paying,5330750,186025,5141479
+f4fbae681591f2bc265b008cdf7a8cc8,4331,University of Divinity,2017,CPS,0,0,0
+844d0717963858b0f1c1e69cdb2e55ab,4331,University of Divinity,2017,Domestic fee-paying,5263216,63277,5199057
+6f263ae58d76684b89273fa20309057e,3013,University of New South Wales,2017,CPS,204126884,29618236,174508648
+e6ffc8fe3ecf13e4f5ab80769c506a2a,3013,University of New South Wales,2017,Domestic fee-paying,35416045,486902,34913041
+de9b064d8456dc8a554feeb42ca0ef4b,3027,University of South Australia,2017,CPS,133564451,10246640,123317811
+c82e5beafdd600ae9438c45eaf46a9d3,3027,University of South Australia,2017,Domestic fee-paying,9106160,10347,9095812
+83a42583ece60185d6ec5b3b8638546f,2201,University of Southern Queensland,2017,CPS,80280595,8531533,71749062
+4debb86b33b2032841553f469945838a,2201,University of Southern Queensland,2017,Domestic fee-paying,8151770,4510,8147260
+ef2f481dcd34ee777123fcafb0538114,3045,University of Tasmania,2017,CPS,113667057,44750312,68916745
+d329e81fb18a47adf3597a29c9e3e0c2,3045,University of Tasmania,2017,Domestic fee-paying,2989840,84767,2891685
+7fa6d6d71d9107b95c3898ce5d4b9fbe,3016,University of Technology Sydney,2017,CPS,174651065,21252455,153398610
+9fcc44946611a701672a46f40f5ec7ec,3016,University of Technology Sydney,2017,Domestic fee-paying,44158146,1489299,42662112
+bdf53ad5529c66c1596648c06540e45e,1058,University of Wollongong,2017,CPS,113147813,9161229,103986584
+3b661015ed25c3e06d2739be28578965,1058,University of Wollongong,2017,Domestic fee-paying,6049386,16344,6033042
+7a7576f8d9f5dae6b015a49fbd51ea93,3043,University of the Sunshine Coast,2017,CPS,62284059,3428447,58855612
+713efeafcd5f924ac31485bf15568b88,3043,University of the Sunshine Coast,2017,Domestic fee-paying,2395591,5291,2390300
+de1f701f7f4102d87deade89eb73321c,3007,Victoria University,2017,CPS,87410323,5060816,82349507
+09e4b9677bb9dd049134635b91b40820,3007,Victoria University,2017,Domestic fee-paying,10991079,31033,10958560
+d1fec27867354d7937a163190f823ec5,3004,Western Sydney University,2017,CPS,214863914,13634123,201229791
+40fdb9b56e1d22f9adf3a4b83c57261d,3004,Western Sydney University,2017,Domestic fee-paying,12475363,20442,12454921
+19d01f78291c01890521438dc16d7198,3006,Australian Catholic University,2016,CPS,147544747,11709081,134853861
+fa94381deaa9412d2afd41167cf1b4fc,3006,Australian Catholic University,2016,Domestic fee-paying,11335495,276781,11058714
+48bcac91a6cc8ca13ea64740d41dc270,3003,Bond University,2016,CPS,0,0,0
+23c2911eb68badf598c0968656115157,3003,Bond University,2016,Domestic fee-paying,62152045,11028103,51120655
+a1b8bcf3072f5da5504079aa1841c4ee,2200,CQUniversity,2016,CPS,69408840,5161440,63858811
+a07d6a8e2522b4c09cba9a25b467f330,2200,CQUniversity,2016,Domestic fee-paying,3252687,74179,3178508
+6721b1e8d640bd292b7d65891f340c4b,3001,Charles Darwin University,2016,CPS,29217863,5408620,23431569
+14dffe59126f38aad56c9e17c3402816,3001,Charles Darwin University,2016,Domestic fee-paying,422122,1221,420902
+3e3e080a157a88a6a65fd7516cd54a09,3005,Charles Sturt University,2016,CPS,105370166,11033930,93305890
+2c964cc9e98089b1154915347cf82eba,3005,Charles Sturt University,2016,Domestic fee-paying,35627069,709487,34914212
+e9415d30af4e420efdd1a6ad9fb441eb,2236,Curtin University,2016,CPS,170878217,22978895,146293137
+ef7bdb11c5a4976c238a10102ba187c7,2236,Curtin University,2016,Domestic fee-paying,25341025,201251,25139774
+986979d4a098cf14b31e62b6ed7407aa,3030,Deakin University,2016,CPS,215830188,18204735,196137344
+5c579e722a70114406975ae825695d84,3030,Deakin University,2016,Domestic fee-paying,43855174,1297794,42553941
+5d4bd8a7db64cc33d54c42a9efe56200,2235,Edith Cowan University,2016,CPS,90065063,9751332,79671016
+62328eb671c705438abdf48d62224181,2235,Edith Cowan University,2016,Domestic fee-paying,10227210,22009,10205201
+28294747a7e181fa0e746c750fe0bb6e,2154,Federation University Australia,2016,CPS,39548764,2206317,37177852
+bf3d595bb1251b20535ba2f2b0f097ef,2154,Federation University Australia,2016,Domestic fee-paying,3437640,3737,3433903
+48e9c96bcd73994f71c1bc8861b76315,3029,Flinders University,2016,CPS,95478609,7669981,87278381
+afc69f599ddaa5c4b72a433c9a81008c,3029,Flinders University,2016,Domestic fee-paying,9361822,65465,9296357
+55ab9e4ea33b32f410861d99773e1fb1,3032,Griffith University,2016,CPS,197406307,15809671,180660513
+b1b814cbca5a0f7c37d62a7afdfc5ba3,3032,Griffith University,2016,Domestic fee-paying,33723415,278486,33436542
+ab3c70b034a772f5602b868b7d9efb0e,1019,James Cook University,2016,CPS,83264046,7356571,75339150
+0f95a9ab4e5fb739ad1b38ba0d2e7812,1019,James Cook University,2016,Domestic fee-paying,2872872,19709,2853163
+570e43cd352c3c406219838e9d0e214b,3020,La Trobe University,2016,CPS,163859550,10165036,152907393
+9dd07fd80e3bf9433db250218980139f,3020,La Trobe University,2016,Domestic fee-paying,19186121,913708,18272413
+d1c25039482c85e9129a8730bdc0378a,3025,Macquarie University,2016,CPS,174290490,18940920,153826711
+0fbcf607343d32d78ac8bde15ce136d9,3025,Macquarie University,2016,Domestic fee-paying,37516898,129408,37378566
+29f4c98f81c8e91769ab0e257ec92ce5,3035,Monash University,2016,CPS,247067712,32612754,211960708
+b52f2131b9f41f411f14f465ede00d2e,3035,Monash University,2016,Domestic fee-paying,62855242,580639,62274603
+467b8ec42c392d47d3efa8f30e38ef5c,1034,Murdoch University,2016,CPS,58719937,5640987,52736902
+e516e7256a7a1e8f14fff86ff0928e31,1034,Murdoch University,2016,Domestic fee-paying,9650194,8166,9642028
+f657edd2824d3357e1d02e72cc6b4015,3042,Queensland University of Technology,2016,CPS,227356895,22969954,202543965
+3ed32f62590ab67ee0834f37551219df,3042,Queensland University of Technology,2016,Domestic fee-paying,25982851,71723,25911128
+c93dd62d647b017014bfab50809fbb50,3034,RMIT University,2016,CPS,194921649,19213284,174424788
+c9775d591b06dcfdde88869db44b57a5,3034,RMIT University,2016,Domestic fee-paying,38370699,232464,38137980
+d7bc7918b12388fc45abfa39686110ed,3038,Southern Cross University,2016,CPS,49423561,2238221,47004756
+aa881b036a4ef70c8126fb38aa8a9cbb,3038,Southern Cross University,2016,Domestic fee-paying,8320798,9381,8311417
+ced158b0ad17700b60d28a1abb39b602,2177,Swinburne University of Technology,2016,CPS,125454236,11042004,113589671
+caf74dda08bd1768049d2768010ac7da,2177,Swinburne University of Technology,2016,Domestic fee-paying,23625447,120525,23279253
+5351db299ea21c16284aa97359c6df7e,3033,The Australian National University,2016,CPS,63254404,11321667,51011612
+85ec22a8ef73983085a3f96ac857cb41,3033,The Australian National University,2016,Domestic fee-paying,25648952,129428,25512254
+7d148a8063181bb2a178031a02af66ff,3010,The University of Adelaide,2016,CPS,116463702,12601383,102880385
+fe987f0317bef0da62f027788120ba73,3010,The University of Adelaide,2016,Domestic fee-paying,11849660,111197,11726692
+a0be867d51f105ba0c5535cf068c4446,3036,The University of Melbourne,2016,CPS,184012437,30897283,151031357
+a09ecfac743678d4aa447f68b5eef9d2,3036,The University of Melbourne,2016,Domestic fee-paying,116963296,8018392,108944903
+0229ce425a2cd60d98ba669a97c5c9e7,3039,The University of New England,2016,CPS,74275404,8470722,64974535
+e96dce264c30bfae44c12dba5d7a8180,3039,The University of New England,2016,Domestic fee-paying,5941063,12144,5927549
+75aee3965befafd82cdc5a8cbed9edc2,3014,The University of Newcastle,2016,CPS,129397867,7094777,121700597
+577ed557e46aac3547880a845a6632dc,3014,The University of Newcastle,2016,Domestic fee-paying,15509319,62154,15444994
+779085c1b02eeaa675cc9dde837f7a1b,3044,The University of Notre Dame Australia,2016,CPS,37197755,4905862,31839369
+27275ca08c4af4e8f988efa8ce314733,3044,The University of Notre Dame Australia,2016,Domestic fee-paying,35209098,637643,34564104
+51de5e99deeb6e8ee6b6235fa45c3c68,3019,The University of Queensland,2016,CPS,215763590,27157540,186485843
+e3b6e6b8825847d2734e40c61e2d2857,3019,The University of Queensland,2016,Domestic fee-paying,28868990,236978,28620232
+fb3365079f68ef9859fde38092b99e29,3040,The University of Sydney,2016,CPS,205747695,34776236,168141919
+e53b109ccec3bd4a7c25c7f879a28f74,3040,The University of Sydney,2016,Domestic fee-paying,87223443,457523,86650777
+f6692cb2d3cd5798b30b2352d7d0b1aa,1055,The University of Western Australia,2016,CPS,115498273,19962760,94067148
+da477ae0b6722687ce2e506938fd2abf,1055,The University of Western Australia,2016,Domestic fee-paying,17624396,99301,17525095
+05c6e420ec176a64adc834803bd61e46,4449,Torrens University Australia,2016,CPS,0,0,0
+9aaa25b656d6688b0240f048290cd790,4449,Torrens University Australia,2016,Domestic fee-paying,21332878,1293347,20036015
+9d5f5227f10ad31b87faaa7a6b8d1a17,2241,University of Canberra,2016,CPS,62656315,6111623,56012591
+90f80a8b09ae60362c4f5ce23dcafc83,2241,University of Canberra,2016,Domestic fee-paying,5330861,324113,5006748
+11f3a503c049f6b7d6f5b18f7aba60af,4331,University of Divinity,2016,CPS,0,0,0
+8f26ec60de4f5475ec53c040b843833c,4331,University of Divinity,2016,Domestic fee-paying,4891041,9000,4882041
+6e86d396222c5104bf63e81a8e6667b3,3013,University of New South Wales,2016,CPS,197577963,31106167,163891967
+c498a2d8e977856cc5cccd4b78d204c1,3013,University of New South Wales,2016,Domestic fee-paying,35500925,406305,35094617
+f129990bbb5e195b9ef25831cb9406f3,3027,University of South Australia,2016,CPS,130142547,10695963,118616808
+df176fd7314ac3e1dded33e471d10cc8,3027,University of South Australia,2016,Domestic fee-paying,9262122,23355,9229684
+0d357d9437f8e8bde504892959ce8506,2201,University of Southern Queensland,2016,CPS,80583462,9070646,70720062
+02bf0aa730bf6e02855974168df2c09a,2201,University of Southern Queensland,2016,Domestic fee-paying,8202340,4636,8197205
+12aa9334186fc00e52db8e05f9e51431,3045,University of Tasmania,2016,CPS,110882780,41964575,68041974
+62964147af1d67bb17ea79fe2ac5ae3f,3045,University of Tasmania,2016,Domestic fee-paying,3403075,76019,3327055
+e559de6e35a2fbb6c5ea5fa5ca54bd8c,3016,University of Technology Sydney,2016,CPS,166182178,21260220,143149691
+84f17d13ea6ad66d4eebd828a9471c83,3016,University of Technology Sydney,2016,Domestic fee-paying,44202051,107210,44091668
+555027b1015a2cceacc81cae50315cb7,1058,University of Wollongong,2016,CPS,111318050,9248022,101182421
+cd52dfb3300c553d7c9b626e2d69b4e5,1058,University of Wollongong,2016,Domestic fee-paying,5860386,19174,5841212
+e655beacd193fa73df1b1598dd41867f,3043,University of the Sunshine Coast,2016,CPS,56786038,3277113,53290081
+25471c661109d5cecfb1ed3059c18a84,3043,University of the Sunshine Coast,2016,Domestic fee-paying,1925326,3914,1921412
+31e2b67d642cc76ced9dc923886314b9,3007,Victoria University,2016,CPS,91897060,5755513,85784722
+93707695647b1af4cf1e6c4ef49e60b8,3007,Victoria University,2016,Domestic fee-paying,10044626,21681,10020401
+4e5f267d22d7087e731a6d3a7e1011b7,3004,Western Sydney University,2016,CPS,220062938,14926559,204135923
+9ed8152a80e6d92cebeb529555e16786,3004,Western Sydney University,2016,Domestic fee-paying,12012240,32182,11980058
+d39546f35ec9f62b7a46d05272f077cd,3006,Australian Catholic University,2015,CPS,137122788,12331800,123740353
+b8e3a50dee1011375b7dbc8657821183,3006,Australian Catholic University,2015,Domestic fee-paying,9498200,72983,9425217
+0e3dc86ec71c8a802ed3433d3e91c0d7,2246,Batchelor Institute of Indigenous Tertiary Education,2015,CPS,0,0,0
+0bf8ecd53cf63e1ec15d8af865c7afb7,2246,Batchelor Institute of Indigenous Tertiary Education,2015,Domestic fee-paying,0,0,0
+cbadc84ab99bcf06bd990db1d0eca844,3003,Bond University,2015,CPS,0,0,0
+e8aaeaafad2a58053661265d6114441a,3003,Bond University,2015,Domestic fee-paying,61845826,10836453,50996351
+95733c138acd335a7a26bf2ed7d7e281,2200,CQUniversity,2015,CPS,63436555,5774207,57212781
+45117c2c98a9099f6692a4d5614b1dae,2200,CQUniversity,2015,Domestic fee-paying,3227452,142943,3084509
+1959c876a8272059c2fe3f6b85e74476,3001,Charles Darwin University,2015,CPS,29479716,5615306,23458052
+6d8ce90c7e5ea13eb8477f433dd77161,3001,Charles Darwin University,2015,Domestic fee-paying,349040,0,349040
+502aec14f24673a2d25a4e3c7204e373,3005,Charles Sturt University,2015,CPS,105463862,11596360,92771114
+ed3ae3f76011a4647e129f7c402e5e6a,3005,Charles Sturt University,2015,Domestic fee-paying,27158781,274212,26882889
+18ee585636c0427cf081038f4790be39,2236,Curtin University,2015,CPS,165071493,23433898,139978647
+7757982f5a45628f48b651f36e5cb54d,2236,Curtin University,2015,Domestic fee-paying,25941901,310230,25631671
+747eddb7ac2c6f3089c401a3e201dc32,3030,Deakin University,2015,CPS,212485325,19760643,191054420
+530e8fa10004dd46c05b5ddf73942e76,3030,Deakin University,2015,Domestic fee-paying,42161254,771136,41388001
+b297bfd73dad554568c20f2b92cd060c,2235,Edith Cowan University,2015,CPS,86668981,10256778,75722366
+77845f7650415c5bad30ae4d3010fac3,2235,Edith Cowan University,2015,Domestic fee-paying,10928651,47714,10880937
+27c410feaf7c3d964682c99c9059c630,2154,Federation University Australia,2015,CPS,37411608,2503019,34720302
+3eca0499c0fad7d1f92966d4a5abfcae,2154,Federation University Australia,2015,Domestic fee-paying,3031904,2916,3028988
+cb575173287b068ea60a5183c552871c,3029,Flinders University,2015,CPS,92571825,7966466,84016297
+acaa583be9316c40f1cc4659d34f22c3,3029,Flinders University,2015,Domestic fee-paying,7634711,77157,7557554
+7ab6096686151af08de2a76f40ee6d1f,3032,Griffith University,2015,CPS,196609476,17482855,178110412
+6d8861856cd26d63f54c4da1e779637e,3032,Griffith University,2015,Domestic fee-paying,29707188,273292,29433895
+9d070325b06ec8c174481256143f02d1,1019,James Cook University,2015,CPS,81402526,7941125,72838808
+f7c29afaf6989911ab8579e87d962ebc,1019,James Cook University,2015,Domestic fee-paying,2768838,38876,2729962
+18a1d05a805f71a0bba39dc8f68a9e1f,3020,La Trobe University,2015,CPS,159043228,11036186,147160750
+4e6b54d21dab7626cd2e6345766193f6,3020,La Trobe University,2015,Domestic fee-paying,16748670,353913,16394757
+4178aa7356939fd40ef6022137a9e7a2,3025,Macquarie University,2015,CPS,161502603,19436119,140484170
+f34293cf5d41be55e3ceea8e369da507,3025,Macquarie University,2015,Domestic fee-paying,37133194,130111,36994753
+77d3322180d7d469b017a7abf7cf65f7,3035,Monash University,2015,CPS,239697272,33227209,203839866
+cedd26aefb717aaa07f25b1492dfc30a,3035,Monash University,2015,Domestic fee-paying,52225842,565447,51660395
+ba18ef2538203fbeb256b0536e49c3dd,1034,Murdoch University,2015,CPS,57663753,6337871,50910693
+cd31283ce0cbb2e01d0acfd01107155c,1034,Murdoch University,2015,Domestic fee-paying,7764426,13485,7750941
+b0be9c86131afe1c689ead5eb047a217,3042,Queensland University of Technology,2015,CPS,216203630,23191157,191171472
+ef349dbc3a2a6b2acc3c8ee563a25b40,3042,Queensland University of Technology,2015,Domestic fee-paying,25508004,58225,25449779
+dcc8ce473c4f29975345d12e40f7f2ce,3034,RMIT University,2015,CPS,185251611,17429727,166700982
+f931b658e8b79191053b6997855a11c7,3034,RMIT University,2015,Domestic fee-paying,40864967,345634,40516740
+7534d54d5f39c7ed8f9807e03a8bc1ff,3038,Southern Cross University,2015,CPS,48023898,2546281,45262328
+79bde171ed9e5d96f57ede069ef1d5a4,3038,Southern Cross University,2015,Domestic fee-paying,6036082,8945,6022816
+9944ea64634b7c634d1d7edfd3872c7a,2177,Swinburne University of Technology,2015,CPS,115825363,10207696,104865789
+fc3eba44a27a5472066ae70939c08a32,2177,Swinburne University of Technology,2015,Domestic fee-paying,24962394,115336,24710563
+101aca6e49286bfff9bf1727d4a67ed0,3033,The Australian National University,2015,CPS,59330772,11334083,47067978
+16905a40e93be83fd5026caee0b2bf3b,3033,The Australian National University,2015,Domestic fee-paying,25765554,137550,25620698
+0f3a9504840855882a1f9f8f7601eb46,3010,The University of Adelaide,2015,CPS,114894160,13013879,100846528
+fe48eaff9e21206a118de782d1a3fb3f,3010,The University of Adelaide,2015,Domestic fee-paying,10714482,116531,10597951
+6d346b3ab32b849714356a09a029ddb3,3036,The University of Melbourne,2015,CPS,178828314,31119003,145548178
+4c493699f7263cb75342ea347f5eb99b,3036,The University of Melbourne,2015,Domestic fee-paying,107251427,5486368,101765059
+4e39faaf3c61c761cddba30f6e36da85,3039,The University of New England,2015,CPS,73610878,8505631,64277510
+27c583ebd67eae117a400064750ee762,3039,The University of New England,2015,Domestic fee-paying,7674644,6332,7664116
+edc87916d9cad5bbecd6c8945837078f,3014,The University of Newcastle,2015,CPS,130431500,7702436,122061670
+aa37d5fb2709136be06f0183b4c801f8,3014,The University of Newcastle,2015,Domestic fee-paying,17163761,88352,17074359
+e3272db16eff50ef1a6549296c98eec2,3044,The University of Notre Dame Australia,2015,CPS,36656648,5273615,30908862
+a8528e3cb1c187a46f536ec96e65cea7,3044,The University of Notre Dame Australia,2015,Domestic fee-paying,33245709,504427,32741281
+644eee1abdd43aba81e50867fb9d0d24,3019,The University of Queensland,2015,CPS,216388833,28935610,185192381
+2c18c192eb59d3d1849b332a29bcdf0a,3019,The University of Queensland,2015,Domestic fee-paying,28231940,306070,27922312
+1515bc51c4989b7e284d5ebd1bcbf9f9,3040,The University of Sydney,2015,CPS,205575775,33131426,169776451
+cfbe33577f8e66ce86971a772a67b97f,3040,The University of Sydney,2015,Domestic fee-paying,84123754,448327,83661435
+5b6e747b0862d03dd29956aab850e640,1055,The University of Western Australia,2015,CPS,117273266,22071701,93500544
+0eb0ecd0d7bb936c85e08fe05e158f08,1055,The University of Western Australia,2015,Domestic fee-paying,12870101,85493,12784608
+1273c42950d288e1249a04e7c1659380,4449,Torrens University Australia,2015,CPS,0,0,0
+665672341403808b6bbe6d34422ad8b6,4449,Torrens University Australia,2015,Domestic fee-paying,2368484,352975,2015509
+007baa24d6b682c8184659bdddcf29f7,2241,University of Canberra,2015,CPS,60499626,6543234,53376354
+93174276c32608aa7e452ec06231e4ef,2241,University of Canberra,2015,Domestic fee-paying,4722946,412259,4310687
+9a214d8cf96c03469f539f812c4fa3ad,4331,University of Divinity,2015,CPS,0,0,0
+ec6eb3772fc63830d914520666705064,4331,University of Divinity,2015,Domestic fee-paying,4403359,10569,4392790
+4da6169b58f6c548b95b1ad0f25bb4d8,3013,University of New South Wales,2015,CPS,192960231,31493425,158848070
+431028088718484a2a9ce0c4aca2ce65,3013,University of New South Wales,2015,Domestic fee-paying,40134625,317513,39811496
+20458e953cf4275e296a03ae549ae00e,3027,University of South Australia,2015,CPS,127637415,11712776,115015704
+3f026440a7c4a89a527e24b0fbc54c80,3027,University of South Australia,2015,Domestic fee-paying,8727222,5824,8721398
+03ff20cabdb8fd744de2636a8d48aa9e,2201,University of Southern Queensland,2015,CPS,77680524,9729115,67095823
+9a517fb3f72ea57c02c7506086b1bbcf,2201,University of Southern Queensland,2015,Domestic fee-paying,8555690,11242,8543976
+6afc12bc52a4c8d3689bb15b150d3317,3045,University of Tasmania,2015,CPS,104888055,36407702,67568370
+52993e61d6cbc65a1331a98c1902ad4f,3045,University of Tasmania,2015,Domestic fee-paying,4271562,92715,4175702
+31dcc12281b2d5129bab38c5e4337930,3016,University of Technology Sydney,2015,CPS,150087281,20724393,127613832
+347ef31f5b2a9c854c2f9d15cac095f0,3016,University of Technology Sydney,2015,Domestic fee-paying,40205070,100018,40105049
+a87e5728cba7d16250a55eb409ff1fd5,1058,University of Wollongong,2015,CPS,104929453,9996641,93962657
+396fb7b64c80ace4b4d6e14fa503bce7,1058,University of Wollongong,2015,Domestic fee-paying,4358387,21499,4336888
+a61ffbb7316ad6d0cea4916dd81d69e7,3043,University of the Sunshine Coast,2015,CPS,52294183,3708708,48336937
+81b0e5d3d86afd1bf3dac5f4f308f164,3043,University of the Sunshine Coast,2015,Domestic fee-paying,1661348,112,1661236
+e2440c57da72df7f085f389b58460356,3007,Victoria University,2015,CPS,89563097,5951354,83230979
+3e445dd742a5f3d9d5e75273607d0090,3007,Victoria University,2015,Domestic fee-paying,8892753,31331,8861422
+e1eaa545ff5d1bdd000e432448c509c9,3004,Western Sydney University,2015,CPS,222609820,15148678,206402349
+b94325cdfef3111e065b791b54f00001,3004,Western Sydney University,2015,Domestic fee-paying,9387645,31652,9355993

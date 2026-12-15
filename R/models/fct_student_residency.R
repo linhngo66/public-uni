@@ -48,4 +48,7 @@ fct_student_residency <- silver |>
                 student_enrolment_commencing, student_enrolment) |>
   dplyr::arrange(dplyr::desc(year), institution, residence_status)
 
+grain <- c("institution_code", "year", "residence_status")
+fct_student_residency <- add_id(fct_student_residency, grain)
+
 readr::write_csv(fct_student_residency, "data/fct_student_residency.csv", na = "")
