@@ -11,20 +11,9 @@ in_root(source("R/utils/utils_dim.R", local = TRUE))
 
 # A data/*.csv, all columns as text.
 read_data <- function(name) {
-  readr::read_csv(file.path(root, "data", paste0(name, ".csv")),
-                  col_types = readr::cols(.default = "c"), progress = FALSE)
-}
-
-# Fact values in `uses` (file -> columns) must all be in `dim_values`.
-expect_dim_covers <- function(dim_values, uses) {
-  for (file in names(uses)) {
-    vals <- fact_column_values(uses[[file]], files = file.path(root, "data", file))
-    for (col in intersect(uses[[file]], names(vals))) {
-      missing <- setdiff(stats::na.omit(unique(vals[[col]])), dim_values)
-      expect(length(missing) == 0,
-             sprintf("%s$%s not in dim: %s", file, col, paste(missing, collapse = "; ")))
-    }
-  }
+  readr::read_csv(
+    here::here(paste0("data/", name, ".csv")),
+    col_types = readr::cols(.default = "c"), progress = FALSE)
 }
 
 # Sum of parts vs total per group, where neither has a suppressed cell.

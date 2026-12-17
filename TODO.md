@@ -4,12 +4,14 @@ Running list. Update after each task. Last review: 2026-12-15 (main = a9c78d4).
 
 ## Data and tests
 
--   [ ] Fix 8 failing dim-coverage tests (`tests/testthat/test-dims.R`):
-    -   field of education spellings without commas (2021 edition): "Agriculture Environmental and Related Studies", "Food Hospitality and Personal Services", "Mixed Field Programs"
-    -   "Not a Combined Course", "Not Provided" (field, type_of_attendance)
+-   [ ] Fix 8 failing dim-coverage rules (`tests/testthat/test-dims.R`):
+    -   field of education spellings without commas (2016-2020): "Agriculture Environmental and Related Studies", "Food Hospitality and Personal Services", "Mixed Field Programs" (enrolment, completions, load)
+    -   "Non-Award course" as enrolment primary field (2017-2020)
+    -   "Not a Combined Course" not in dim_field_of_education (secondary field, all years)
+    -   "Not Provided": completions field (2022-2025) and type_of_attendance (2021-2025)
     -   broad liability "Overseas fee-paying students" in fct_student_load
-    -   course level pair Non-Award -\> Non-Award/Microcredentials
--   [ ] Test redesign, next items: dim coverage with a diff table, reconciliation checks across facts, value ranges, test runner and report.
+    -   course level pair Non-Award -\> Non-Award/Microcredentials in fct_student_load (2021-2023)
+-   [ ] Test redesign, next items: reconciliation checks across facts, value ranges, test runner and report.
 -   [ ] Slow sum tests (SLOW_TESTS=true): maybe models write small totals files instead.
 -   [ ] Floating-point noise in fct_student_staff_ratio ratios.
 -   [ ] Full rebuild takes \~14 min (was \~5.5). Pivot facts alone take \< 30 s each, so look elsewhere.
@@ -37,3 +39,4 @@ Running list. Update after each task. Last review: 2026-12-15 (main = a9c78d4).
 -   Duplicate grain rows in pivot facts summed in silver (totals checked vs Staff Appendix and Section 5).
 -   `id` surrogate key (md5 of the grain, `add_id()`) on every fact; `tests/testthat/test-keys.R` checks it is unique and non-null (validate). dbml: `id` pk, unique `grain` index, grain columns not null (except `equity_group`, NA by design for whole-population rows).
 -   `broad_field_of_education_secondary` NA -> "Not a Combined Course" in gold; dbml field-of-education column names match the CSVs.
+-   Dim coverage as validate code-list rules (`col %vin% dim_x`, `ref =`), one test per rule; failures list missing values with row count and years. Now also checks year, org unit, research codes and block-grant programs.

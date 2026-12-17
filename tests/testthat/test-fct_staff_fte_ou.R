@@ -1,8 +1,3 @@
-test_that("every org unit joins dim_org_unit", {
-  fct <- read_data("fct_staff_fte_ou")
-  expect_true(all(fct$detailed_org_unit %in% read_data("dim_org_unit")$detailed_org_unit))
-})
-
 test_that("academic subgroups add up to Academic OUs (to 2021 rounded to whole FTE, tol 3)", {
   off <- model_env("fct_staff_fte_ou")$silver |>
     dplyr::filter(broad_org_unit == "Academic Organisational Units") |>

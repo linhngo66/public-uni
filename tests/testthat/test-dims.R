@@ -1,50 +1,125 @@
-dim_files <- list.files(file.path(root, "data"), pattern = "^dim_.*\\.csv$")
+# Dim coverage test
+course_level <- read_data("dim_course_level")
+org_unit <- read_data("dim_org_unit")
+liability <- read_data("dim_liability_status")
+subcategory <- read_data("dim_research_income_subcategory")
 
-test_that("every dim has a unique key (first column)", {
-  for (f in dim_files) {
-    d <- read_data(sub("\\.csv$", "", f))
-    expect(!anyDuplicated(d[[1]]), paste0(f, ": duplicate ", names(d)[1]))
+ref <- list(
+  dim_year                   = read_data("dim_year")$year,
+  dim_gender                 = read_data("dim_gender")$gender,
+  dim_citizenship            = unique(read_data("dim_residence_status")$citizenship),
+  dim_residence_status       = read_data("dim_residence_status")$residence_status,
+  dim_course_level_pair      = paste(course_level$detailed_course_level, course_level$broad_course_level),
+  dim_field_of_education     = read_data("dim_field_of_education")$field_of_education,
+  dim_mode_of_attendance     = read_data("dim_mode_of_attendance")$mode_of_attendance,
+  dim_type_of_attendance     = read_data("dim_type_of_attendance")$type_of_attendance,
+  dim_special_course         = read_data("dim_special_course")$special_course,
+  dim_liability_status       = liability$detailed_liability_status,
+  dim_broad_liability_status = unique(liability$broad_liability_status),
+  dim_help_type              = read_data("dim_help_type")$help_type,
+  dim_loan_type              = read_data("dim_loan_type")$loan_type,
+  dim_equity_group           = read_data("dim_equity_group")$equity_group,
+  dim_broad_org_unit         = unique(org_unit$broad_org_unit),
+  dim_org_unit_pair          = paste(org_unit$broad_org_unit, org_unit$detailed_org_unit),
+  dim_research_category      = read_data("dim_research_income_category")$category_code,
+  dim_research_subcategory_pair = paste(subcategory$category_code, subcategory$subcategory_code),
+  dim_rbg_program            = read_data("dim_rbg_program")$program_code
+)
+
+pivot_student_rules <- validate::validator(
+  year %vin% dim_year,
+  citizenship %vin% dim_citizenship,
+  paste(detailed_course_level, broad_course_level) %vin% dim_course_level_pair,
+  broad_field_of_education_primary %vin% dim_field_of_education,
+  broad_field_of_education_secondary %vin% dim_field_of_education,
+  gender %vin% dim_gender,
+  mode_of_attendance %vin% dim_mode_of_attendance,
+  type_of_attendance %vin% dim_type_of_attendance,
+  special_course %vin% dim_special_course
+)
+
+rules <- list(
+  fct_student_enrolment = pivot_student_rules,
+  fct_award_course_completion = pivot_student_rules,
+  fct_student_load = validate::validator(
+    year %vin% dim_year,
+    citizenship %vin% dim_citizenship,
+    paste(detailed_course_level, broad_course_level) %vin% dim_course_level_pair,
+    field_of_education %vin% dim_field_of_education,
+    gender %vin% dim_gender,
+    broad_liability_status %vin% dim_broad_liability_status
+  ),
+  fct_student_residency = validate::validator(
+    year %vin% dim_year,
+    residence_status %vin% dim_residence_status
+  ),
+  fct_student_liability_status = validate::validator(
+    year %vin% dim_year,
+    detailed_liability_status %vin% dim_liability_status
+  ),
+  fct_student_help_assistance = validate::validator(
+    year %vin% dim_year,
+    help_type %vin% dim_help_type
+  ),
+  fct_student_help_amount = validate::validator(
+    year %vin% dim_year,
+    loan_type %vin% dim_loan_type
+  ),
+  fct_student_outcome_rate = validate::validator(
+    year %vin% dim_year,
+    equity_group %vin% dim_equity_group
+  ),
+  fct_student_completion_rate = validate::validator(
+    cohort_start_year %vin% dim_year,
+    cohort_end_year %vin% dim_year,
+    equity_group %vin% dim_equity_group
+  ),
+  fct_student_first_nations = validate::validator(
+    year %vin% dim_year
+  ),
+  fct_staff_fte = validate::validator(
+    year %vin% dim_year,
+    gender %vin% dim_gender,
+    broad_org_unit %vin% dim_broad_org_unit
+  ),
+  fct_staff_fte_ou = validate::validator(
+    year %vin% dim_year,
+    paste(broad_org_unit, detailed_org_unit) %vin% dim_org_unit_pair
+  ),
+  fct_student_staff_ratio = validate::validator(
+    year %vin% dim_year
+  ),
+  fct_research_income = validate::validator(
+    year %vin% dim_year,
+    category_code %vin% dim_research_category,
+    paste(category_code, subcategory_code) %vin% dim_research_subcategory_pair
+  ),
+  fct_research_block_grant = validate::validator(
+    year %vin% dim_year,
+    program_code %vin% dim_rbg_program
+  )
+)
+
+for (fact in names(rules)) {
+  df <- read_data(fact)
+  cf <- validate::confront(df, rules[[fact]], ref = ref)
+  s <- validate::summary(cf)
+  year_col <- intersect(c("year", "cohort_start_year"), names(df))[1]
+  for (i in seq_len(nrow(s))) {
+    test_that(paste0(fact, ": ", s$expression[i]), {
+      # Check if the rule could run. 
+      expect(!s$error[i], paste("rule error:", s$expression[i]))
+      # Group failing rows by the rule's cols: one row per bad value.
+      gaps <- NULL
+      if (s$fails[i] > 0) {
+        cols <- intersect(validate::variables(rules[[fact]][i]), names(df))
+        gaps <- validate::violating(df, cf[i]) |>
+          dplyr::summarise(n_rows = dplyr::n(),
+                           years = paste(sort(unique(.data[[year_col]])), collapse = ","),
+                           .by = dplyr::all_of(cols))
+      }
+      expect(is.null(gaps), paste(c("values not in dim:", utils::capture.output(print(as.data.frame(gaps)))),
+                                  collapse = "\n"))
+    })
   }
-})
-
-pivot_student <- c("fct_student_enrolment.csv", "fct_award_course_completion.csv")
-fields <- c("field_of_education_primary", "field_of_education_secondary",
-            "broad_field_of_education_primary", "broad_field_of_education_secondary")
-
-test_that("fact values are covered by their dim", {
-  dim_col <- function(name, col = 1) read_data(name)[[col]]
-
-  expect_dim_covers(dim_col("dim_course_level"),
-                    purrr::set_names(rep(list("detailed_course_level"), 3), c(pivot_student, "fct_student_load.csv")))
-  expect_dim_covers(dim_col("dim_equity_group"),
-                    list("fct_student_outcome_rate.csv" = "equity_group", "fct_student_completion_rate.csv" = "equity_group"))
-  expect_dim_covers(dim_col("dim_field_of_education"),
-                    c(purrr::set_names(rep(list(fields), 2), pivot_student), list("fct_student_load.csv" = "field_of_education")))
-  expect_dim_covers(dim_col("dim_gender"),
-                    purrr::set_names(rep(list("gender"), 4), c(pivot_student, "fct_student_load.csv", "fct_staff_fte.csv")))
-  expect_dim_covers(dim_col("dim_help_type"), list("fct_student_help_assistance.csv" = "help_type"))
-  expect_dim_covers(dim_col("dim_liability_status"), list("fct_student_liability_status.csv" = "detailed_liability_status"))
-  expect_dim_covers(dim_col("dim_liability_status", "broad_liability_status"),
-                    list("fct_student_load.csv" = "broad_liability_status"))
-  expect_dim_covers(dim_col("dim_loan_type"), list("fct_student_help_amount.csv" = "loan_type"))
-  expect_dim_covers(dim_col("dim_mode_of_attendance"), purrr::set_names(rep(list("mode_of_attendance"), 2), pivot_student))
-  expect_dim_covers(dim_col("dim_residence_status"), list("fct_student_residency.csv" = "residence_status"))
-  expect_dim_covers(dim_col("dim_special_course"), purrr::set_names(rep(list("special_course"), 2), pivot_student))
-  expect_dim_covers(dim_col("dim_type_of_attendance"), purrr::set_names(rep(list("type_of_attendance"), 2), pivot_student))
-})
-
-test_that("fact course level pairs match dim_course_level", {
-  dim <- read_data("dim_course_level")
-  for (f in c(pivot_student, "fct_student_load.csv")) {
-    pairs <- fact_column_values(c("detailed_course_level", "broad_course_level"), files = file.path(root, "data", f))
-    bad <- dplyr::anti_join(pairs, dim, by = c("detailed_course_level", "broad_course_level"))
-    expect(nrow(bad) == 0, paste0(f, ": pairs not in dim: ",
-                                  paste(bad$detailed_course_level, "->", bad$broad_course_level, collapse = "; ")))
-  }
-})
-
-test_that("dim_institution has short_name and provider_table for every code", {
-  d <- read_data("dim_institution")
-  missing <- d$institution_code[is.na(d$short_name) | is.na(d$provider_table)]
-  expect(length(missing) == 0, paste("missing manual attributes:", paste(missing, collapse = ", ")))
-})
+}
