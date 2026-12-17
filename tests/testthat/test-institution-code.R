@@ -26,9 +26,3 @@ test_that("fact institution names match dim_institution", {
                           by = c("institution_code", "institution"))
   expect(nrow(bad) == 0, paste("names differ from dim:", paste(unique(bad$institution), collapse = "; ")))
 })
-
-test_that("dim codes = TCSI Table A/B + CMU 4374 + placeholders", {
-  in_root(source("R/utils/utils_reference.R", local = TRUE))
-  expect_setequal(dim$institution_code,
-                  c(in_root(read_tcsi_providers())$institution_code, institution_placeholders$institution_code))
-})

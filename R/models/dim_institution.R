@@ -70,10 +70,13 @@ placeholders <- institution_placeholders |>
 dim_institution <- bronze_tcsi |>
   dplyr::left_join(short_names, by = "institution_code", relationship = "one-to-one") |>
   dplyr::left_join(rbg_attributes, by = "institution_code", relationship = "one-to-one") |>
-  dplyr::mutate(is_university = TRUE) |>
+  dplyr::mutate(
+    is_university = TRUE,
+    is_active = ifelse(is.na(active_to), TRUE, FALSE)
+  ) |>
   dplyr::bind_rows(placeholders) |>
   dplyr::select(institution_code, institution, legal_name, abbreviation, short_name, state,
-                provider_table, is_university, university_group, active_from, active_to) |>
+                provider_table, is_university, is_active, university_group, active_from, active_to) |>
   dplyr::arrange(institution_code)
 
 readr::write_csv(dim_institution, "data/dim_institution.csv", na = "")
