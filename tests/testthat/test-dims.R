@@ -10,7 +10,7 @@ ref <- list(
   dim_citizenship            = unique(read_data("dim_residence_status")$citizenship),
   dim_residence_status       = read_data("dim_residence_status")$residence_status,
   dim_course_level_pair      = paste(course_level$detailed_course_level, course_level$broad_course_level),
-  dim_field_of_education     = read_data("dim_field_of_education")$field_of_education,
+  dim_field_of_education     = read_data("dim_field_of_education")$broad_field_of_education,
   dim_mode_of_attendance     = read_data("dim_mode_of_attendance")$mode_of_attendance,
   dim_type_of_attendance     = read_data("dim_type_of_attendance")$type_of_attendance,
   dim_special_course         = read_data("dim_special_course")$special_course,
@@ -45,7 +45,7 @@ rules <- list(
     year %vin% dim_year,
     citizenship %vin% dim_citizenship,
     paste(detailed_course_level, broad_course_level) %vin% dim_course_level_pair,
-    field_of_education %vin% dim_field_of_education,
+    broad_field_of_education %vin% dim_field_of_education,
     gender %vin% dim_gender,
     broad_liability_status %vin% dim_broad_liability_status
   ),

@@ -116,7 +116,7 @@ Table dim_course_level [headercolor: #5FA8A8] {
 }
 
 Table dim_field_of_education [headercolor: #5FA8A8] {
-  field_of_education varchar [pk, note: 'Broad field of education, e.g. Health, Information Technology, Society and Culture.']
+  broad_field_of_education varchar [pk, note: 'Broad field of education, e.g. Health, Information Technology, Society and Culture.']
   asced_code varchar [note: 'Two-digit code from the Australian Standard Classification of Education (ASCED).']
 
   Note: '**Fields of education** (ASCED broad fields).'
@@ -228,8 +228,8 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
   commencing varchar [not null, note: 'Commencing (first year in the course) or Continuing.']
   detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
   broad_course_level varchar [note: 'Postgraduate, Undergraduate, Enabling or Non-award.']
-  broad_field_of_education_primary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
-  broad_field_of_education_secondary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Second field for combined (double) degrees; Not a Combined Course otherwise.']
+  broad_field_of_education_primary varchar [not null, ref: > dim_field_of_education.broad_field_of_education, note: 'Main field of the course.']
+  broad_field_of_education_secondary varchar [not null, ref: > dim_field_of_education.broad_field_of_education, note: 'Second field for combined (double) degrees; Not a Combined Course otherwise.']
   gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
   mode_of_attendance varchar [not null, ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
   type_of_attendance varchar [not null, ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
@@ -258,20 +258,20 @@ Table fct_student_load [headercolor: #0B5E5E] {
   commencing varchar [not null, note: 'Commencing or Continuing.']
   detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
   broad_course_level varchar [note: 'Postgraduate, Undergraduate, Enabling or Non-award.']
-  field_of_education varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Field of education of the units taught, not of the course the student is enrolled in. A Business student taking a statistics unit adds load to Natural and Physical Sciences.']
+  broad_field_of_education varchar [not null, ref: > dim_field_of_education.broad_field_of_education, note: 'Field of education of the units taught, not of the course the student is enrolled in. A Business student taking a statistics unit adds load to Natural and Physical Sciences.']
   gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
   broad_liability_status varchar [not null, note: 'Broad funding arrangement, e.g. Commonwealth supported, Domestic fee-paying, International fee-paying. Same values as dim_liability_status.broad_liability_status.']
   student_load decimal(12, 4) [note: 'Equivalent full-time student load (EFTSL). 1.0 = one student studying full-time for a year.']
 
   indexes {
-    (institution_code, year, citizenship, commencing, detailed_course_level, field_of_education, gender, broad_liability_status) [unique, name: 'grain']
+    (institution_code, year, citizenship, commencing, detailed_course_level, broad_field_of_education, gender, broad_liability_status) [unique, name: 'grain']
   }
 
   Note: '''
   **Student load (EFTSL).** Detailed — filter and sum freely.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, field of education (of the units taught), gender and broad liability status. Combinations with no load have no row.
   Measures teaching volume rather than headcount: two part-time students may add up to one EFTSL. Used for funding and student–staff ratios.
-  - Example: EFTSL by field = sum `student_load` by `field_of_education`, `year`.
+  - Example: EFTSL by field = sum `student_load` by `broad_field_of_education`, `year`.
   - Field here is the field of the units taught, so it won't match enrolments by `broad_field_of_education_primary`, which is the field of the course.
   - Values are slightly adjusted for privacy.
   '''
@@ -285,8 +285,8 @@ Table fct_award_course_completion [headercolor: #0B5E5E] {
   citizenship varchar [not null, note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
   detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
   broad_course_level varchar [note: 'Postgraduate or Undergraduate.']
-  broad_field_of_education_primary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Main field of the course.']
-  broad_field_of_education_secondary varchar [not null, ref: > dim_field_of_education.field_of_education, note: 'Second field for combined degrees; Not a Combined Course otherwise.']
+  broad_field_of_education_primary varchar [not null, ref: > dim_field_of_education.broad_field_of_education, note: 'Main field of the course.']
+  broad_field_of_education_secondary varchar [not null, ref: > dim_field_of_education.broad_field_of_education, note: 'Second field for combined degrees; Not a Combined Course otherwise.']
   gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
   mode_of_attendance varchar [not null, ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
   type_of_attendance varchar [not null, ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']

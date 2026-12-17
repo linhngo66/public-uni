@@ -1,4 +1,4 @@
-field_of_education,asced_code
+broad_field_of_education,asced_code
 Natural and Physical Sciences,01
 Information Technology,02
 Engineering and Related Technologies,03
@@ -12,4 +12,5 @@ Creative Arts,10
 "Food, Hospitality and Personal Services",11
 Mixed Field Programmes,12
 Non-award course,
-Not provided,
+Not Provided,
+Not a Combined Course,

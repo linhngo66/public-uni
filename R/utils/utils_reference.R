@@ -122,6 +122,19 @@ add_id <- function(df, grain) {
   dplyr::mutate(df, id = as.character(openssl::md5(do.call(paste, c(vals, sep = "|")))), .before = 1)
 }
 
+# ---- Field of education ----
+
+# Pre-2021 spellings -> dim_field_of_education names.
+field_of_education_spellings <- c(
+  "Agriculture Environmental and Related Studies" = "Agriculture, Environmental and Related Studies",
+  "Food Hospitality and Personal Services"        = "Food, Hospitality and Personal Services",
+  "Mixed Field Programs"                          = "Mixed Field Programmes",
+  "Non-Award course"                              = "Non-award course",
+  "Not provided"                                  = "Not Provided"
+)
+
+fix_field_of_education <- function(x) dplyr::coalesce(unname(field_of_education_spellings[x]), x)
+
 # ---- Staff org units ----
 
 # Staff sheet label -> broad / detailed org unit. "Academic OUs" = parent total.

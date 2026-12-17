@@ -4,11 +4,8 @@ Running list. Update after each task. Last review: 2026-12-15 (main = a9c78d4).
 
 ## Data and tests
 
--   [ ] Fix 8 failing dim-coverage rules (`tests/testthat/test-dims.R`):
-    -   field of education spellings without commas (2016-2020): "Agriculture Environmental and Related Studies", "Food Hospitality and Personal Services", "Mixed Field Programs" (enrolment, completions, load)
-    -   "Non-Award course" as enrolment primary field (2017-2020)
-    -   "Not a Combined Course" not in dim_field_of_education (secondary field, all years)
-    -   "Not Provided": completions field (2022-2025) and type_of_attendance (2021-2025)
+-   [ ] Fix 3 failing dim-coverage rules (`tests/testthat/test-dims.R`):
+    -   "Not Provided" in fct_award_course_completion type_of_attendance (2021-2025)
     -   broad liability "Overseas fee-paying students" in fct_student_load
     -   course level pair Non-Award -\> Non-Award/Microcredentials in fct_student_load (2021-2023)
 -   [ ] Test redesign, next items: reconciliation checks across facts, value ranges, test runner and report.
@@ -40,3 +37,4 @@ Running list. Update after each task. Last review: 2026-12-15 (main = a9c78d4).
 -   `id` surrogate key (md5 of the grain, `add_id()`) on every fact; `tests/testthat/test-keys.R` checks it is unique and non-null (validate). dbml: `id` pk, unique `grain` index, grain columns not null (except `equity_group`, NA by design for whole-population rows).
 -   `broad_field_of_education_secondary` NA -> "Not a Combined Course" in gold; dbml field-of-education column names match the CSVs.
 -   Dim coverage as validate code-list rules (`col %vin% dim_x`, `ref =`), one test per rule; failures list missing values with row count and years. Now also checks year, org unit, research codes and block-grant programs.
+-   Field of education: pre-2021 spellings mapped to the dim names (`fix_field_of_education()`) in load, enrolment and completions; column `broad_field_of_education` in load and dim_field_of_education.

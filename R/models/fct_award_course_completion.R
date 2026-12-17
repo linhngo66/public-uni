@@ -15,7 +15,8 @@ bronze <- read_pivot_editions(c(
 # state only picks the NUHEP_<state> code; dropped in gold.
 silver <- bronze |>
   dplyr::mutate(dplyr::across(dplyr::where(is.character), \(x) dplyr::na_if(trimws(x), ""))) |>
-  add_institution_code(name_col = "institution", state_col = "state")
+  add_institution_code(name_col = "institution", state_col = "state") |>
+  dplyr::mutate(dplyr::across(dplyr::starts_with("broad_field_of_education"), fix_field_of_education))
 
 # ==== GOLD ====
 fct_award_course_completion <- silver |>
