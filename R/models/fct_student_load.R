@@ -15,7 +15,8 @@ silver <- bronze |>
   dplyr::mutate(dplyr::across(dplyr::where(is.character), \(x) dplyr::na_if(trimws(x), ""))) |>
   add_institution_code(name_col = "institution", state_col = "state") |>
   dplyr::select(-state) |>
-  dplyr::mutate(discipline = fix_field_of_education(discipline)) |>
+  dplyr::mutate(discipline = fix_field_of_education(discipline),
+                liability_status = dplyr::recode(liability_status, "Overseas fee-paying students" = "Overseas students")) |>
   dplyr::summarise(student_load = sum(student_load), .by = -student_load)
 
 # ==== GOLD ====
