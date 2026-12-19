@@ -24,15 +24,15 @@ loans <- bronze_loans |>
 uni_ready <- bronze_uni_ready |>
   dplyr::mutate(measure = map_labels(label, c("All Students" = "help_recipients", "EFTSL" = "student_load"), "Table 5.9"),
                 value = parse_value(value_raw)) |>
-  dplyr::select(year, institution_raw, measure, value) |>
+  dplyr::select(year, institution_raw, state, measure, value) |>
   tidyr::pivot_wider(names_from = measure, values_from = value) |>
   dplyr::mutate(help_type = "FEE-FREE Uni Ready")
 
 silver <- dplyr::bind_rows(
-  dplyr::select(loans,     year, institution_raw, help_type, help_recipients, student_load),
-  dplyr::select(uni_ready, year, institution_raw, help_type, help_recipients, student_load)
+  dplyr::select(loans,     year, institution_raw, state, help_type, help_recipients, student_load),
+  dplyr::select(uni_ready, year, institution_raw, state, help_type, help_recipients, student_load)
 ) |>
-  add_institution_code()
+  add_institution_code(state_col = "state")
 
 # ==== GOLD ====
 fct_student_help_assistance <- silver |>

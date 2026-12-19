@@ -179,6 +179,76 @@ bfbcddcadab6e6d6f82518965197d680,1034,Murdoch University,2025,Not provided,0,0
 a981ae9f2ed3d1580d120f30507251da,1034,Murdoch University,2025,Student contribution exempt,239,569
 ef041ec5ed9c9f0250f30b97d40690f6,1034,Murdoch University,2025,Student contribution liable,6044,8442
 07b11b9e2afc943355abbe4c1c84f1db,1034,Murdoch University,2025,Tuition fee exempt,22,71
+f37c6c3d02b4a9133b354a8b3af038f0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Domestic student receiving RTP with fees offset,0,0
+fb43de8b4093b4405b3a1e73b1ec9832,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,FEE-HELP,223,529
+4cfd3eb46ac1ff9767ab74a94423cbca,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Non-award students,0,0
+ba4c39fe475e1c273389576d0a437068,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Not provided,0,0
+b89a02352b3870393aeef358c6b2ce49,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Overseas fee-paying students,9,26
+ac78e96d3cc1c1d32a801f008410829a,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Overseas student receiving RTP with fees offset,0,0
+d5aff05e4b63821a1a41fe0c446e01b7,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Paid up front,165,484
+ccc1a677c99d4e7cc88ed259e5a190bb,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Student contribution exempt,0,0
+9494c3f0e3789596b5b070340251f2fe,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Student contribution liable,0,0
+70c37f8e22d0c9246a656c242491564c,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,Tuition fee exempt,20,95
+ecb4bfc35941592203f76df6fc766e73,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Domestic student receiving RTP with fees offset,0,0
+d2fab7524e80d4ef171eababeb3a764b,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,FEE-HELP,648,1599
+b3f6b49fd3d496303c1a16c32cdf3dfd,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Non-award students,7,48
+73f946642ae26b9bf737181ea8b56f98,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Not provided,0,0
+00321814be443c2aa145612898375769,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Overseas fee-paying students,58,114
+6ef950535cf706a4e7996c1539f9abe1,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Overseas student receiving RTP with fees offset,0,0
+9da653c15c05b23146c81454095e1869,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Paid up front,249,733
+6c8da012838a5ad66d663bd0cf696d53,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Student contribution exempt,0,0
+9e7dd56b2ae1af9d885f7918713b610f,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Student contribution liable,0,0
+3c35dcd806a1b7c227762245da60bff4,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,Tuition fee exempt,0,0
+e66d62a5402205c20f648c4f1fd4983e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Domestic student receiving RTP with fees offset,0,0
+890b8cc5f1ece2f74dcf8c2701583f64,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,FEE-HELP,14826,25259
+cc2ec416d7b3e604ef7ddc560e5ab6b7,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Non-award students,3,21
+4821a6b5a84b718b17b0448d7f7f607a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Not provided,1,3
+4d2021a23fad8aae9b342e46d07d0a5f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Overseas fee-paying students,43825,63965
+2ecb0f55f9ad7ab4e81a993567f04400,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Overseas student receiving RTP with fees offset,0,0
+629488eae1dcbb0eec8b3530737799e7,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Paid up front,7842,20818
+f2669b82bc26b6aeffd7302439f63c3e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Student contribution exempt,0,0
+2e4d02dfea2d41f9e5bfc6f28c7bc882,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Student contribution liable,98,140
+b086e94196e1d6b4aa381014b06f4e55,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,Tuition fee exempt,3,5
+3a56b2afd3090456e6b36c9b51deba16,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Domestic student receiving RTP with fees offset,0,0
+0a4e6ea051d328c50dc5511316796d0a,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,FEE-HELP,3093,5583
+e3791f27faf0f420aa6a90d727243d2e,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Non-award students,1,
+209f21eecec2621cceffd765e794325f,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Not provided,0,2
+4539fd3abd26453986b2381172164db4,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Overseas fee-paying students,1073,1519
+35cfc5e2f461e7b54a9c9db98629b656,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Overseas student receiving RTP with fees offset,0,0
+d6b4fd56ce5dbd49b112af1e90f39dbc,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Paid up front,456,1066
+3774ff8534dc6a0bcc4da02e5150ed22,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Student contribution exempt,0,0
+89664ec4af9860519a0c8d7ee126a040,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Student contribution liable,283,390
+b2171d6ed995b85ec12e310d3c1f624d,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,Tuition fee exempt,0,0
+d789fa7630ac04a5fa4fa63c85f8a9e6,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Domestic student receiving RTP with fees offset,0,0
+673a8ebeddaa570cef57e7800ce2ff6b,NUHEP_SA,Non-University Higher Education Providers (SA),2025,FEE-HELP,1536,3382
+0a0cf9919abb76cc155b3553437e5bb0,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Non-award students,0,0
+7e866091d720e28e68141334440a6659,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Not provided,0,0
+1d8e9483d3d1487e5483ff8206189c52,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Overseas fee-paying students,5145,6958
+7b17c44c1e0f5b40d53a8c10c619aa16,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Overseas student receiving RTP with fees offset,0,0
+202b388b3af31c50c29ba1cd321926a8,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Paid up front,354,970
+cb22a33d4adc43dde6ff7deed4a1b0ba,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Student contribution exempt,0,0
+5a54dd41d83538fd58bcb6428a4f2687,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Student contribution liable,159,187
+0b76adcac3d2f0fc53779993a2475ed2,NUHEP_SA,Non-University Higher Education Providers (SA),2025,Tuition fee exempt,24,165
+a8c3a5e880e798d7073ad4558b16794b,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Domestic student receiving RTP with fees offset,0,0
+579758cb77ffa1a637daa18114af946f,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,FEE-HELP,4840,6906
+00855b64a3f59cab9e45ebe595b09519,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Non-award students,0,
+d2f092e4521edddb60e2537b67bc6904,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Not provided,0,0
+2c467dbaaf2dddb2f0988190db85f44c,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Overseas fee-paying students,25334,33789
+2b86f620d4c7984394d05a863a75497e,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Overseas student receiving RTP with fees offset,0,0
+60d0a8e5a6dbc8a9965aa92c70f09aea,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Paid up front,1067,1717
+cdcbb0231a1de6ab8b713642dc74d791,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Student contribution exempt,0,0
+3a9de59e956f3081ff6fa85d4386d3bc,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Student contribution liable,308,369
+558fa3e8edc47ecb969deb05fd332d0b,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,Tuition fee exempt,0,0
+7003bc1f25881d0977c241069485ced9,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Domestic student receiving RTP with fees offset,0,0
+f8d4fb0558190be10c2fe1a2aaaf9862,NUHEP_WA,Non-University Higher Education Providers (WA),2025,FEE-HELP,312,468
+ad29db417f717c3ede79fb20860494a9,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Non-award students,0,0
+83ded3ae4861b758c91ffb18c889ea13,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Not provided,0,0
+2b670c11825c6b455aecce56bae04ebd,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Overseas fee-paying students,5617,8338
+13b7cdbf991c2d9482b24b05d4c96833,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Overseas student receiving RTP with fees offset,0,0
+8b42f772eca2d858062496826c45fec5,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Paid up front,210,418
+49675c6956c3bebf34a2b1889cfe0392,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Student contribution exempt,0,0
+730bfc4d67f76933a0d380bec064100a,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Student contribution liable,0,0
+cf5caffa304fc1db44bacbaaeebf4266,NUHEP_WA,Non-University Higher Education Providers (WA),2025,Tuition fee exempt,0,0
 35d1157b94aa3397537b6a1e4e58fe04,3042,Queensland University of Technology,2025,Domestic student receiving RTP with fees offset,729,1220
 15e0450aabb1f27cd48881520d7a5e99,3042,Queensland University of Technology,2025,FEE-HELP,524,1280
 d22956de53fd4857c94fde57f5057464,3042,Queensland University of Technology,2025,Non-award students,24,188
@@ -609,6 +679,76 @@ f902f73ab34264a1456190b3a98d195c,1034,Murdoch University,2024,Overseas fee-payin
 c244abc36d26351bce3002ff8ce1baab,1034,Murdoch University,2024,Student contribution exempt,253,633
 76ebd6d100aa80685f2fa009b3c3c63b,1034,Murdoch University,2024,Student contribution liable,6173,8790
 370e1c22127227c052c8ec92c2fbd5ea,1034,Murdoch University,2024,Tuition fee exempt,24,68
+bf6e10d89752bdbbb1dec24824a718bf,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Domestic student receiving RTP with fees offset,0,0
+d62af1856a1d9fbf4cc916954f51a9f0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,FEE-HELP,185,539
+3b4da41402795792d58f1ff301ab703b,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Non-award students,0,0
+84254b0884dc9fb9668a61ba5653f7f2,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Not provided,0,0
+0697b91f91252470b0f21617f1a474e8,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Overseas fee-paying students,7,27
+35970a58deadc4348844d5d77c69275b,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Overseas student receiving RTP with fees offset,0,0
+30c81b1569fe53d30dca250418b4037f,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Paid up front,198,695
+648a556ef1a1a871cdcd6ce31adf1e13,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Student contribution exempt,0,0
+cdab614475b6fa567ebd5bebb248bd3d,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Student contribution liable,0,0
+06a46d196c4c74a178c2a4da6a6e4997,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,Tuition fee exempt,21,100
+b2e89e686a6d5b566a75a2b115219cf9,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Domestic student receiving RTP with fees offset,0,0
+b54e55c8819c37c610e43065f7bb42a0,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,FEE-HELP,654,1586
+2796574f9cb21a87d61ae769ae62171d,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Non-award students,7,46
+7dc9bdb9518f2782475a67e45e056c0a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Not provided,0,0
+976e90f84bcb9df7ebda2f72758d28c4,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Overseas fee-paying students,60,114
+4d378676c0647df26030ba963fefb9f9,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Overseas student receiving RTP with fees offset,0,0
+672f750e57947a09e8630f118a00559b,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Paid up front,250,762
+91d4b5e3aa0b39959ec01f3ca87d7da6,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Student contribution exempt,0,0
+476684b7713c9ad4d70b9305c512111f,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Student contribution liable,0,0
+02f3805444516e8ea6d7899ca7ce3f0c,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,Tuition fee exempt,0,0
+e00fa7074d9e873ac8f47f89a03a6b51,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Domestic student receiving RTP with fees offset,0,0
+47a7df152aa3d6e8718fb07d842cfe7f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,FEE-HELP,14904,25628
+47cfd1ef5a9081ba68a340cea6654892,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Non-award students,3,21
+15f308d330de3d66cd73cf9f3efbd837,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Not provided,0,
+1416b55161164c2549beda8891514209,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Overseas fee-paying students,35543,52089
+cafd26c76a145acc527d02b735c3922f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Overseas student receiving RTP with fees offset,0,0
+6b667069ca0370cdad15eb952d769c5b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Paid up front,7962,21153
+d45f8ac4e3adb20ab6e50a197f1527bb,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Student contribution exempt,0,0
+1158d3f69fbed077919c0420c786024b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Student contribution liable,77,126
+5d67eed21c80b8f445d1a2e84f64577b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,Tuition fee exempt,0,
+e1fe109dd7975b433702c63dcce65b25,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Domestic student receiving RTP with fees offset,0,0
+0526c70e505083375b6b2620b8d04bb3,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,FEE-HELP,2728,5422
+62df1425277db05ef7de67f0685e32b0,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Non-award students,2,
+659938a844d23db2811ce6ac3a234af5,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Not provided,0,
+d89c051de209da77349e8e8b1b7de3f6,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Overseas fee-paying students,882,1346
+9c62bbf2bc4bc9112145f98415a2d7fb,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Overseas student receiving RTP with fees offset,0,0
+b79c76b2598d1603db4488300ea3c5a0,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Paid up front,385,941
+03b9b7b6e80519cac8e1a2409a076814,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Student contribution exempt,0,0
+9efc8f80aa362915bf8d84088659ff24,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Student contribution liable,215,321
+80fcd23991fadb9150849c74e4bfd914,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,Tuition fee exempt,0,0
+106891e898512aab45c9398556819b61,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Domestic student receiving RTP with fees offset,0,0
+db8fe4092af451777abac285c5769452,NUHEP_SA,Non-University Higher Education Providers (SA),2024,FEE-HELP,1461,3202
+2fde46cd00b7d7e2bf30149468f6ca43,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Non-award students,0,0
+a1faf4b411175cb871b280454b82356b,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Not provided,0,0
+51745b2426debd8a9aa76faf5489dbc4,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Overseas fee-paying students,3034,4920
+a32a13c317bf89a38936e1a345b997d5,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Overseas student receiving RTP with fees offset,0,0
+8121e6a56bfd7df42352f135b04bd68f,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Paid up front,380,946
+5ea4cd95369fcb3ff8640d468eba55c4,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Student contribution exempt,0,0
+fd28da255c86d01926d74bbc56a2a071,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Student contribution liable,155,190
+786759f34729c2d87dfc55e12b4a41d7,NUHEP_SA,Non-University Higher Education Providers (SA),2024,Tuition fee exempt,26,177
+49e3f0f9754a15ec4a7c96128032a749,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Domestic student receiving RTP with fees offset,0,0
+818281514d904bdb89c179d26580354a,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,FEE-HELP,4129,6012
+66bbeec7d969ef043daa245a11fbbcb3,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Non-award students,2,
+5f7b8664b234996011e5a7c642e4aa24,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Not provided,0,0
+0bb99537709f24ed8623d81de35b73fd,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Overseas fee-paying students,21609,28019
+cf5be3929be1e0653ee61caff51884b9,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Overseas student receiving RTP with fees offset,0,0
+4e5052d3efde0b4fd5f5526513570fdb,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Paid up front,824,1253
+cd9ba9de62f2b5fdd115a08de46da428,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Student contribution exempt,0,0
+bd04436933282808236f5820f16d9982,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Student contribution liable,365,425
+aa0ac3ab360b51e6e6b65a9da066d859,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,Tuition fee exempt,0,0
+ab3702a91f165edd321ffa0f4f75f9eb,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Domestic student receiving RTP with fees offset,0,0
+435ad68cbec72bfb8000c4ec617c893f,NUHEP_WA,Non-University Higher Education Providers (WA),2024,FEE-HELP,377,573
+a1d4bf4703eed5f572ce7cb7eedf4ce5,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Non-award students,0,0
+3c5c6688346b99551ed75b9d07c396fe,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Not provided,0,0
+397640d3b2dcbb15441c0513bd7ad3bc,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Overseas fee-paying students,4629,7341
+e1bcd0570b85358ab51118bed05da26a,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Overseas student receiving RTP with fees offset,0,0
+c5dd99b892c597b64887fb2bd4832383,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Paid up front,198,355
+427cda3b1ec64ba087e1cc7937032392,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Student contribution exempt,0,0
+fa5ff8db260ed3c0b3376554b2776073,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Student contribution liable,0,0
+2c05658e49f27f47121fd1ce89a553f4,NUHEP_WA,Non-University Higher Education Providers (WA),2024,Tuition fee exempt,0,0
 7e555c4a014327cbb76c21903f0c5c93,3042,Queensland University of Technology,2024,Domestic student receiving RTP with fees offset,700,1271
 75f82dc4f00174113dcd2c34e9d16643,3042,Queensland University of Technology,2024,FEE-HELP,573,1450
 5c71047d2800c12d40cab8a4e794590c,3042,Queensland University of Technology,2024,Non-award students,37,277
@@ -1039,6 +1179,76 @@ cd0cfbe26d822de37163d7ef334bc4f9,1034,Murdoch University,2023,Overseas fee-payin
 a196a1d435c86965cab643e37a445e0a,1034,Murdoch University,2023,Student contribution exempt,304,679
 4b1f3c46bf52c5699138ba6b583a4e3b,1034,Murdoch University,2023,Student contribution liable,6472,9483
 57ed172122cf10dc418efda62b805a6e,1034,Murdoch University,2023,Tuition fee exempt,28,68
+5ba63a7f7f71f53392895de57b67cc93,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Domestic student receiving RTP with fees offset,0,0
+c780adca55f9a425aaa58bba222c5fb0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,FEE-HELP,142,540
+ff5a622dd2a1ddb5c59c5d9ddcf974ba,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Non-award students,0,0
+28b630daf763a84de31e692768169a6c,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Not provided,0,0
+97fca62d5005c7f020967a877d4169ae,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Overseas fee-paying students,14,45
+01f1853870d0e8f035e8fa19c395059a,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Overseas student receiving RTP with fees offset,0,0
+27f5cd06df293f70c2546ae2f8321dbc,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Paid up front,201,720
+568a9b91b8d7a16840e3e0c7739710d6,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Student contribution exempt,0,0
+01d15c6c1ec53d2722cb47ebe68cbf01,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Student contribution liable,0,0
+530bdd45e7d26bc77aa7b0939ef36ffa,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,Tuition fee exempt,0,
+9ed884393e0c8b44203dc4c84dd65b73,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Domestic student receiving RTP with fees offset,0,0
+8975e46c99d01a5d38d1de0447efa6e1,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,FEE-HELP,671,1682
+73bdc369163a86fad0dd60be61553578,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Non-award students,8,55
+3c937d152beb51faa185ffd2fdfec4fe,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Not provided,0,0
+34c9a337a4c42f3fbcc1f823318157fa,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Overseas fee-paying students,58,115
+a824588e5a569311242778b1211f1374,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Overseas student receiving RTP with fees offset,0,0
+ac0ef3bb4ca0c9df38cfd16e1fee166a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Paid up front,249,762
+793d7dbad3fe8db4b87f9d26c19a2339,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Student contribution exempt,0,0
+846aeb2e6e5d8d67fcae36500de4afd4,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Student contribution liable,0,0
+1d2268e08e7c31e302401210e897faae,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,Tuition fee exempt,0,0
+878637749a8f713f65806f362aee48dc,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Domestic student receiving RTP with fees offset,0,0
+ecbbee68d4b4111e07f3fb69f5ca0344,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,FEE-HELP,14731,25367
+2d1598faed8f696c5439f6f091b4f4b9,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Non-award students,2,17
+ef7219f796ffe1a24938d0bc0b358476,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Not provided,1,
+a5921315053752d49a018e3668c2045f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Overseas fee-paying students,24493,38173
+c53a6748b9eeceb85cde321c4f537879,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Overseas student receiving RTP with fees offset,0,0
+34a4db5ec6e06004acbed8bece5f4d52,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Paid up front,7860,21566
+bbe5c2d6a4ef468480c26a1cd522dad6,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Student contribution exempt,0,0
+01670ef1ab85452febfac9af3ce93f45,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Student contribution liable,40,
+50d261f4548cb639a5acfa3dce6535df,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,Tuition fee exempt,0,
+c4c9c279a6fa5d1032ce08261773915f,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Domestic student receiving RTP with fees offset,0,0
+40d08906017e1daddd2ab4316ec528e2,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,FEE-HELP,2788,5574
+7f061dd56029c3d7bd538a9e269cd59e,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Non-award students,0,0
+91a399d98dcecbfefeb8ab39e39fc621,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Not provided,0,0
+b7f5931185d0449ef9c7865c81fcc965,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Overseas fee-paying students,746,1155
+4143523aca71cc8bfc2d3d7c65494230,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Overseas student receiving RTP with fees offset,0,0
+220e2e9d411d835bb4d3577a318de944,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Paid up front,368,917
+ecbc7afc545f9b8bb5452b18c16a851e,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Student contribution exempt,0,0
+d5285fe40e3e11603a092fe56f16eecf,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Student contribution liable,143,235
+e91ae7ca25f2e9eaebc9a094fdf1638e,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,Tuition fee exempt,0,0
+40a579c2eeb25da64df67c98080bbbc2,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Domestic student receiving RTP with fees offset,0,0
+ede3c41f757af5c8ad3f3991c643bcf8,NUHEP_SA,Non-University Higher Education Providers (SA),2023,FEE-HELP,1513,3308
+b029a19ec35942a54601b0bc4e51cfbc,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Non-award students,0,0
+bb784afe22427c694a1813341cef45eb,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Not provided,0,0
+d5db1d6fa3676f40f1bc4bcd3bc5eb61,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Overseas fee-paying students,2013,3202
+4d75c4b5337ada25bf004e0a1e3405ba,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Overseas student receiving RTP with fees offset,0,0
+422a7d4387d3644875e8e66151baabc4,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Paid up front,369,1003
+0bf5fc4f2dee574c9d524c60c1644e04,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Student contribution exempt,0,0
+9a136fd79e0b68ba5f2eedaca8e3e750,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Student contribution liable,137,180
+5410bb883f92baa9208562f745e22f7a,NUHEP_SA,Non-University Higher Education Providers (SA),2023,Tuition fee exempt,41,237
+df3bcb619d7c6a04e8e36fb30c265a86,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Domestic student receiving RTP with fees offset,0,0
+5761a929576ea03da9fff8c574257efd,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,FEE-HELP,3646,5409
+fc05d897b7abe6bdeac343cadd4bb1c1,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Non-award students,0,
+35b3acb842293fe12b5148a462a0e8cf,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Not provided,14,26
+a60f75eba0b1c48e6533201b6694c20c,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Overseas fee-paying students,15628,21547
+29ebb4c1eccfe39e2ef040a7bb9cde54,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Overseas student receiving RTP with fees offset,0,0
+c49b374e26578aa26c51bcc5d087b40c,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Paid up front,707,1053
+4b7372af5601560802521fa3d7f4bd87,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Student contribution exempt,0,0
+4594f3e086e60d7fa0d3ae221b42efcc,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Student contribution liable,352,418
+95fb7e770c0506c13cef9abc9324ba59,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,Tuition fee exempt,1,
+91df00ef9e13c3ac89c5f7ebcfda3f02,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Domestic student receiving RTP with fees offset,0,0
+8354e2a0acd521f43fe93dac81a6d04c,NUHEP_WA,Non-University Higher Education Providers (WA),2023,FEE-HELP,436,667
+3e5ebca46eb9f7fcbb2aa2ca8c3d9ff9,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Non-award students,0,0
+191ace374682d623946a9e3d81c3686e,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Not provided,0,0
+7cd9254c93fa951c2d1f05ea527c0fad,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Overseas fee-paying students,3936,6391
+0b183f4178cc8918b31d8981f3a306b7,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Overseas student receiving RTP with fees offset,0,0
+cf107b7917aaba3e028d654d5e5290e7,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Paid up front,196,368
+59ed0187bc6aa971f9f0199eaaa27870,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Student contribution exempt,0,0
+d58e8de6799bc4551293530ced652da3,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Student contribution liable,0,0
+82b096b3432a9d624e7f223e0a00d089,NUHEP_WA,Non-University Higher Education Providers (WA),2023,Tuition fee exempt,0,0
 f83fd6e11d766d35cc8d501d5cd7231c,3042,Queensland University of Technology,2023,Domestic student receiving RTP with fees offset,832,1382
 4d8d7857d3ebc3d2a6e9a5c7e108e91b,3042,Queensland University of Technology,2023,FEE-HELP,688,1958
 2461ed1381402d303d1fa8ad1edaf940,3042,Queensland University of Technology,2023,Non-award students,45,335
@@ -1459,6 +1669,76 @@ ea2170ea3badcf2b1a447fb9c7ea7696,1034,Murdoch University,2022,Overseas fee-payin
 b99b9c3413487c4e5e42878707250578,1034,Murdoch University,2022,Student contribution exempt,402,904
 e769061313a2c631797dbea85e3a8c87,1034,Murdoch University,2022,Student contribution liable,7249,10602
 f377a3fd2e13293f8b9ad9c5ca4a13aa,1034,Murdoch University,2022,Tuition fee exempt,22,55
+12f8b71ff015a314267c1c62da96fee8,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Domestic student receiving RTP with fees offset,0,0
+46c1311e80c836f34b3e570d98712e32,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,FEE-HELP,157,611
+faf13962b8e6ee7872bc909a52f1a741,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Non-award students,0,0
+97b9bfe4c51c370e19d3e4788fa96b38,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Not provided,0,0
+66ba5e5c1f21fd056aba5e9da12ce956,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Overseas fee-paying students,41,102
+65b811a6b3fa047fd2ad9ca5e1459a9b,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Overseas student receiving RTP with fees offset,0,0
+4a7df6da66c987a040298f9cc3ea99bf,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Paid up front,247,853
+de3722bde604fc6cec069c154bc0ea1e,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Student contribution exempt,0,0
+fbeaa15b13d911f9d4b2ffa4629b88a2,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Student contribution liable,14,32
+27a1141cc5d683b97646d49fcf1040a5,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,Tuition fee exempt,0,0
+cf965d6eefd337118f7c2ae65688c56c,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Domestic student receiving RTP with fees offset,0,0
+b1813b0315cd4fd4e9d3ff30d818131a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,FEE-HELP,760,1905
+a48b5f97b31ca0b04ab5fad84ba2e73d,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Non-award students,7,63
+320c1adc584dd432944291c0ae2dea21,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Not provided,0,0
+9abce029edc5e69e494a8338297092e3,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Overseas fee-paying students,62,118
+9c97f77fb7fc79d0e00faa2f0a45dd2b,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Overseas student receiving RTP with fees offset,0,0
+d610991f94a7c93d07e93fb9ccb23970,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Paid up front,248,755
+d7d267f469f494e0be5907c79449a0bd,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Student contribution exempt,0,0
+41423da7aeb06e05955871b775882b22,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Student contribution liable,0,0
+edc82433af870afd85850df64de62855,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,Tuition fee exempt,0,0
+c24177aa777cd668210057573f8a6400,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Domestic student receiving RTP with fees offset,0,0
+dc047b9895d72b0f93080af15059c631,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,FEE-HELP,15276,25985
+251ea6bb84fd82a74f04ffbdfb298cb4,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Non-award students,2,9
+ec74130d25e9f00e34650d9c871d02bd,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Not provided,1,8
+f5fa5644e3446039b5cbb33f7dd90bc5,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Overseas fee-paying students,18501,30169
+bbd7accae0528f05e4b1fa623609900b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Overseas student receiving RTP with fees offset,0,0
+64d1eb13753039f516432ec6297d4416,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Paid up front,4534,10863
+f55e69ba6c729da2e0b5c1fefc535f5e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Student contribution exempt,0,0
+a7a8b7192bd0b1655be22376558652a7,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Student contribution liable,641,1032
+96a3f9a03004d0b1e52c8e30c48fbf34,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,Tuition fee exempt,8,11
+3fd7e1fcad1776c24790cfddb403363a,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Domestic student receiving RTP with fees offset,0,0
+1d6f8cd791a8877b4eaee8586c0e8a09,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,FEE-HELP,2859,5879
+3985ccb933f7cef2615e66ce5360cae0,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Non-award students,0,0
+af911f5bbddfe99f801559ed5ae0b225,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Not provided,0,0
+8e0a628551ba6062842d7e5c7606e635,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Overseas fee-paying students,697,1069
+08d916a4ca1e090e697ba466d19b297b,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Overseas student receiving RTP with fees offset,0,0
+794e9282f9f4557fae9621e3074f7955,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Paid up front,408,1133
+93480284a81f9bb625220297644510b7,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Student contribution exempt,0,0
+c5bfc48f0e9b81d9ac3346c5391bada5,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Student contribution liable,271,613
+1a66cdad27634b32ed4afe7c51f6de49,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,Tuition fee exempt,0,0
+f08d20c8eb8c8060e28c105f9c72fce2,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Domestic student receiving RTP with fees offset,0,0
+b68422f63abcd45ea4f33a366092b294,NUHEP_SA,Non-University Higher Education Providers (SA),2022,FEE-HELP,1562,3509
+1d2a674c24e7c6c0aa9487a8d642701d,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Non-award students,0,0
+897cc560e608b7afdb4a448054db62ed,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Not provided,1,10
+7fe07dc7f49fcfa35dbdefe4c157e811,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Overseas fee-paying students,1565,2672
+9553937ba0a753bc4a7b37aa278cf357,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Overseas student receiving RTP with fees offset,0,0
+fa7c1ac3feb0094c0b426104b1c9b6df,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Paid up front,352,975
+16c84adb073abe955282d359d8bf2563,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Student contribution exempt,0,0
+8343cc827aef9895f6ac4091fb00b56e,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Student contribution liable,118,151
+fc2c2dc98b941f7508171588c13b33f1,NUHEP_SA,Non-University Higher Education Providers (SA),2022,Tuition fee exempt,34,230
+d9222c82fb6f1c3556c8160f9bf5f149,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Domestic student receiving RTP with fees offset,0,0
+ac86b2e62b1e5cd55ee3aa7f39e44df7,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,FEE-HELP,4083,5823
+c35d25821df4037476fb14f2ad04a724,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Non-award students,0,
+31c7c007a4af56fcb1a508c72b11efd4,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Not provided,1,11
+fbfe2635a5f0a8fb4d373fdcce3b94e7,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Overseas fee-paying students,11121,16543
+a1ec4ad0c35d6af80fb385097c9ac604,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Overseas student receiving RTP with fees offset,0,0
+178f94200fffba2679679f938a7c0cb6,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Paid up front,627,996
+a9c8930c5137b300a175e7abed4def46,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Student contribution exempt,0,0
+39ecbd8743da9b845a5ad22ee4cb3aac,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Student contribution liable,347,443
+0f32d78da8717d73c336f050af56081d,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,Tuition fee exempt,0,
+bf5d60e48fe345e9b81f16b81657427b,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Domestic student receiving RTP with fees offset,0,0
+0f0ed2a4519cfad50bed4d3e66c44a7b,NUHEP_WA,Non-University Higher Education Providers (WA),2022,FEE-HELP,527,820
+32dad708486afe25681f86fc94522b07,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Non-award students,0,0
+a9038ba648d313e04931f0b483320dfa,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Not provided,0,0
+34514d3f91f0f9e3fb91c169f37c05a8,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Overseas fee-paying students,2384,4041
+050ca1cdc3c72a0c00ddc30a6d7a5797,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Overseas student receiving RTP with fees offset,0,0
+5a4d89b3d845906e1bbd69c98d103063,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Paid up front,186,354
+804dfab4e4f2adc768523f5c0f02a452,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Student contribution exempt,0,0
+3acf87505598ee527b4d6d46adb8ffd1,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Student contribution liable,104,246
+9e84ee5ca181575438cf5fc1ff8f53de,NUHEP_WA,Non-University Higher Education Providers (WA),2022,Tuition fee exempt,0,0
 4fd5349dd25b45790bf070d63ac505dc,3042,Queensland University of Technology,2022,Domestic student receiving RTP with fees offset,850,1382
 a7ab3aef158147dc1f35e7f5efc83b12,3042,Queensland University of Technology,2022,FEE-HELP,1066,2904
 3b322dc11bb467982362b2f29bd5dfac,3042,Queensland University of Technology,2022,Non-award students,49,329
@@ -1879,6 +2159,76 @@ cb6bc0c23590edb7584f4983fd955416,1034,Murdoch University,2021,Overseas fee-payin
 469b04c409052eec6fe20b80047e5491,1034,Murdoch University,2021,Student contribution exempt,549,1233
 cf816da783aee5ba1104f9596cdb86e6,1034,Murdoch University,2021,Student contribution liable,8265,11858
 ef6a14c1f7fc241d7eabd1a81d7e3cec,1034,Murdoch University,2021,Tuition fee exempt,21,65
+718f02363d3e85d28e780366a41cb015,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Domestic student receiving RTP with fees offset,0,0
+6d4db8af5516f7b9616a88f4225f201a,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,FEE-HELP,231,792
+7f85530d7b4f5ae840fa23b3c76bdf05,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Non-award students,0,0
+87c0d214e737eb756ffa3fbfb7ee6949,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Not provided,0,0
+1aa83ea2827ec69f388ac916cabcae53,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Overseas fee-paying students,39,121
+08d79ad1122b4bfe8d8acfcf5119e081,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Overseas student receiving RTP with fees offset,0,0
+9fa7fe9e30e1895e17ab8df669d9f2e9,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Paid up front,296,893
+ff18b6a706bb8273f91eb06a7c57d025,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Student contribution exempt,0,0
+17541522483a6d46f8a299a73cef38bf,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Student contribution liable,65,144
+2d60b8cb7dfedc546b25d9b0448cf9ef,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,Tuition fee exempt,0,0
+5fbc6c41b59a27ed0d1be592ba5410e5,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Domestic student receiving RTP with fees offset,0,0
+2fa52833ca73a91aa213cb514514b08d,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,FEE-HELP,885,2086
+ca79c9818cef73bcb641d240f26c4e99,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Non-award students,0,0
+832cb9f4c7b92a236dd3216abe2e5f46,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Not provided,0,0
+6e3d03c7e8a581d0bb7c2f951ee40357,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Overseas fee-paying students,66,125
+49fb5e2d9a93e5c15a257503cd36d521,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Overseas student receiving RTP with fees offset,0,0
+e63e17b65aacc783fc7163ca30afc9c7,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Paid up front,261,807
+b1690aa3d84e5a18e5d92f79883d2701,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Student contribution exempt,0,0
+ec9e97369e0ea62ec046f60ec3fe98d5,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Student contribution liable,0,0
+f3e31d4f04735cd0c42507f65e5db00c,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,Tuition fee exempt,0,0
+776294c0856ec54c0779907d80df17ff,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Domestic student receiving RTP with fees offset,0,0
+2cc74012920f1f7ba982a722928508b5,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,FEE-HELP,16712,27994
+4186ea50e648b237f604f62a58ccd37b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Non-award students,13,71
+09c2f43b164a2da140fb7c315d44903e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Not provided,48,101
+834876c955f0b3fb69ed29d49a18eb45,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Overseas fee-paying students,16652,25812
+93ad3846138f252fad2464fdb73d4b06,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Overseas student receiving RTP with fees offset,0,0
+66cf5958501d73370a1c933ad719f5f8,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Paid up front,4610,11152
+903ddb41101907ba2ff314fe0dcd730b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Student contribution exempt,18,36
+c8a8666fb6a5ec3c3a6e92a0581f1104,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Student contribution liable,722,1155
+737ee71fdcb7fa528558327d7d31e7ee,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,Tuition fee exempt,6,11
+d2a004fb9fec940e8c210f90231be46e,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Domestic student receiving RTP with fees offset,0,0
+cd409c2b9759ee2fdc6f6aa4fd5876a4,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,FEE-HELP,3382,6544
+d0e74709555feaef4a6b946542c2ae84,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Non-award students,0,0
+c84e9cef75c2aabdfb9ca4d32843cfba,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Not provided,0,
+1c93c730dac37fb658dbef7cd970d571,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Overseas fee-paying students,732,1120
+dd78eb836057a16c7416e4c53632c2b2,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Overseas student receiving RTP with fees offset,0,0
+a149be188c251c25a93898b9822796c7,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Paid up front,363,899
+3eac9c3a65b892b004db768907dbabca,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Student contribution exempt,0,0
+c3d9c4603cb070b21eb7035270ca20e6,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Student contribution liable,308,593
+6f2d93be4dda6677788fd5bd96b52c58,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,Tuition fee exempt,0,0
+b0d3e6a77e55e65c3d2a74918b2b8c14,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Domestic student receiving RTP with fees offset,0,0
+f211375071623161a0f5dc586fa961c9,NUHEP_SA,Non-University Higher Education Providers (SA),2021,FEE-HELP,1644,3630
+89dcdc1deb0214d8fa433d8c5f9c4456,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Non-award students,0,0
+55989b8e54a09d68144fb5e8d3911fd7,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Not provided,2,8
+f304a909e2af7bdb2c1b8a3328d48182,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Overseas fee-paying students,1618,2660
+675ab82f9cec7e4df1944d6400814a1b,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Overseas student receiving RTP with fees offset,0,0
+a6006d9d6762a32f4284967133f12fa9,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Paid up front,378,1026
+bc0fdb8c55569294b91c756f8788193a,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Student contribution exempt,0,0
+ddcaf6763304eeda18a194c0f9e5fd24,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Student contribution liable,166,257
+dce9bf9aebf3d052c47a6debc72a5336,NUHEP_SA,Non-University Higher Education Providers (SA),2021,Tuition fee exempt,50,338
+3862c3ead458327f34c69b62e060020d,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Domestic student receiving RTP with fees offset,0,0
+5d7c7d001a8b01ec8a7de29932d05ce3,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,FEE-HELP,4352,6145
+087ccf57de378fb032db415ae61e1839,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Non-award students,2,14
+2a9a8fa0cad9bd5383a9fcd1a68b3ed4,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Not provided,3,7
+e136daa01064402a72a9c43dff3c8f3b,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Overseas fee-paying students,13380,18760
+e710ca3f6c706d0e07eeb1546bb2a363,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Overseas student receiving RTP with fees offset,0,0
+c28f8322cacf782ad802871b647acd98,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Paid up front,628,985
+31184c2a9a0289f8e032333449a3f078,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Student contribution exempt,648,1301
+95bc4eb529801ad20c8ba54d00984888,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Student contribution liable,495,778
+015da5c30d107508921b234ea8d774a0,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,Tuition fee exempt,0,0
+f0f837737722e7723578387614e14d6f,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Domestic student receiving RTP with fees offset,0,0
+cb1903d92edcf1749dc35256d9532ced,NUHEP_WA,Non-University Higher Education Providers (WA),2021,FEE-HELP,553,843
+8e795433f407ce337d47e0a238bcf9e7,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Non-award students,0,0
+c270da993364e57178fbecf9368961b4,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Not provided,0,0
+9e3e3eb35dfaefbdd04735ae641620eb,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Overseas fee-paying students,1961,3344
+f082176d43c78fae949b4f8db1778b5a,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Overseas student receiving RTP with fees offset,0,0
+bd591cf57c30f645b2cda44883b3bf0e,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Paid up front,148,296
+a3099d4526e7b8aa1237a6b0a37a52cc,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Student contribution exempt,0,0
+a6a24e174457093f0ca206aa00619713,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Student contribution liable,74,168
+657a7b65cdfce3ac67c0b72e36128cc7,NUHEP_WA,Non-University Higher Education Providers (WA),2021,Tuition fee exempt,0,0
 9f82778793a24713a48f5635b726a206,3042,Queensland University of Technology,2021,Domestic student receiving RTP with fees offset,881,1509
 1416614c700e4cc0b75a494342015c68,3042,Queensland University of Technology,2021,FEE-HELP,1493,4505
 64023ea000d84904383cda66c04b81ad,3042,Queensland University of Technology,2021,Non-award students,45,294
@@ -2282,6 +2632,69 @@ b35394779de02f7957aad291ea925ae4,1034,Murdoch University,2020,Overseas fee-payin
 b6adc04a5534c107e9a4a2355f557c64,1034,Murdoch University,2020,Student contribution exempt,932,1930
 8b0bc7583d0e070fb978499bda16a42f,1034,Murdoch University,2020,Student contribution liable,8961,12646
 1699ad0d78153ee7d2fe6c47e3db2409,1034,Murdoch University,2020,Tuition fee exempt,18,62
+66f5a4324221344a5a4289b6f16fb99e,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Domestic student receiving RTP with fees offset,0,0
+d43b8d0d479fc2338d0147be4c70e24b,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,FEE-HELP,244,798
+4a26857f1e475bdec0298bc701d6ac1a,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Non-award students,0,0
+1a9804ef04537df900ab07915a85aadf,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Overseas fee-paying students,168,364
+460301b5e2cbf05cbe291bd2698f5b08,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Overseas student receiving RTP with fees offset,0,0
+78a977588de9b4994e5fc524443e201f,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Paid up front,221,687
+6801926e5ccb0efd80014f9b1ae76493,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Student contribution exempt,0,0
+76c9e490fafee39b580df07919f349ee,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Student contribution liable,30,65
+6c990168910f4a6091fd360b2f1aef87,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,Tuition fee exempt,0,0
+7e6c28a6c41a1b841727beec7e550e6c,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Domestic student receiving RTP with fees offset,0,0
+df32ba3f21ec44fbd962b82d355fbb80,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,FEE-HELP,1005,2303
+40d5e221f30df975a7c405f9842308fd,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Non-award students,0,0
+acc66f15f6bcf200164b452e000de975,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Overseas fee-paying students,67,122
+56947c9566d2099f26e57cf56d1e2e77,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Overseas student receiving RTP with fees offset,0,0
+a6d8f6ad0cb4cdb9c5a6ba0f68f83b54,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Paid up front,263,800
+95effd57f66752d306ead991e8c4bbc0,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Student contribution exempt,0,0
+a512a932644d08d3f0ec73d699fd94c0,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Student contribution liable,0,0
+530b8bdcc509ea6ac6269a9b05aa0d9d,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,Tuition fee exempt,0,0
+739c351a55fd76e1beb2e71051bf1e23,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Domestic student receiving RTP with fees offset,0,0
+c7e147a3b7184a0f4b5f84c74ebfe7f7,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,FEE-HELP,16821,28290
+31aedf97d3660826762be97a32644504,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Non-award students,15,55
+3bb430f014973ee030456049b21f50c3,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Overseas fee-paying students,19829,29168
+0a93c0dbd6fcd9db785dc306a0d51ce2,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Overseas student receiving RTP with fees offset,0,0
+7ba81d1896a843acedf3e57bfe4bda5f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Paid up front,4469,10973
+7b40ca0def6793c624369414fcfb6430,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Student contribution exempt,1,
+22e426ff70addc774c49764af41584f8,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Student contribution liable,610,
+0f8fb3197a9d47d1f69a1d84a1a0f4bf,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,Tuition fee exempt,24,33
+334175f065c661756c16543582cc3740,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Domestic student receiving RTP with fees offset,0,0
+5ae9143cb3986092bcc32513866c8384,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,FEE-HELP,3101,6097
+b6dd881530fc36a63ecfa89ece18cc06,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Non-award students,3,19
+2a20591a791d6ba3fd673fbfb94e9829,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Overseas fee-paying students,988,1495
+8e333d089e7fb7e49331cfa4d4b3007b,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Overseas student receiving RTP with fees offset,0,0
+17ddc4fa93563e357a888b47213e133c,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Paid up front,475,965
+7f7ee936ad9aa94192d54053ca6da1af,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Student contribution exempt,0,0
+5384a5996f04d5e181fbd11b35f709dc,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Student contribution liable,204,325
+2c1d4cfd4089c5bbc4b3a9e2628853d5,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,Tuition fee exempt,2,13
+6684144fcf6f231297ee74d240b69ab8,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Domestic student receiving RTP with fees offset,0,0
+1c959a8bfa1ef8e66efa75ca1cb4e80f,NUHEP_SA,Non-University Higher Education Providers (SA),2020,FEE-HELP,1712,3701
+61db1122e82bfd101992cb775e77c7dc,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Non-award students,0,0
+959b6cc68938f29a08c9369faa5abbc0,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Overseas fee-paying students,2159,3436
+a74d1a43c0e4a6dce33ce9e5f428a19c,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Overseas student receiving RTP with fees offset,0,0
+c411632128add7a558c2e7eae113a344,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Paid up front,377,982
+40d869881e12c205a3c258ea6b6c860d,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Student contribution exempt,0,0
+9e55183cfc6d11fb531839a9b0d9e864,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Student contribution liable,135,183
+c1b70c9af4a38764ed7de5628b61db20,NUHEP_SA,Non-University Higher Education Providers (SA),2020,Tuition fee exempt,63,399
+5c23ad2b3405743f0137836450d8628d,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Domestic student receiving RTP with fees offset,0,0
+75b7c243fb24ce12825d9e583e2cc750,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,FEE-HELP,3979,5473
+367c122f5614d1b3ef685816e74e7903,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Non-award students,0,
+0fc43f26768a37aed8d87130c437f43b,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Overseas fee-paying students,19361,25379
+c35ca430c62d6febaacc0261214b40ee,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Overseas student receiving RTP with fees offset,0,0
+a7ccedfe99194b63988c43e0dd508cf8,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Paid up front,729,
+5f262937929e03ba2e642f82f7ccc887,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Student contribution exempt,0,0
+de20547c643f2a86f26b3fd78bcf4f0e,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Student contribution liable,339,501
+c69b0acd738dd5dc54ed0da493c20534,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,Tuition fee exempt,2,
+a16a1b642dc1ac525d30f6bd66fd3b94,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Domestic student receiving RTP with fees offset,0,0
+e3e82b8ca52a3607239b1f26cbb222ee,NUHEP_WA,Non-University Higher Education Providers (WA),2020,FEE-HELP,625,864
+08864fb09e54283c829877e1b9e40f63,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Non-award students,0,0
+39803a3a115e3068155dd4c4fc9f31a4,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Overseas fee-paying students,2389,3615
+665121b718e02df4699e36257dadc0c3,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Overseas student receiving RTP with fees offset,0,0
+78e74d8cb088be8e49f2f744ae29f53e,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Paid up front,170,288
+262691f61de95ac5257fe037ff39c83c,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Student contribution exempt,0,0
+6e10ce8eac9023955d79a241834f51d1,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Student contribution liable,50,100
+4d7bbc4289539a110d25e9425fd7f51e,NUHEP_WA,Non-University Higher Education Providers (WA),2020,Tuition fee exempt,0,0
 5897110ff5643d07d5896df42866fdb8,3042,Queensland University of Technology,2020,Domestic student receiving RTP with fees offset,813,1473
 fbf01224bb09c2fc7339a1927aebb833,3042,Queensland University of Technology,2020,FEE-HELP,1402,4217
 1065a8dd190d91f14226420e4e13ff29,3042,Queensland University of Technology,2020,Non-award students,75,538
@@ -2660,6 +3073,69 @@ e2d2eaa6232f10b6c10f688c36c91de7,1034,Murdoch University,2019,Overseas student r
 4f281942b562eebf66abdbf437be42e4,1034,Murdoch University,2019,Student contribution exempt,852,1821
 2167c64325a072b69e2e0bfcf3c8430c,1034,Murdoch University,2019,Student contribution liable,8715,12205
 8ede195f96e9b7e3c471acf7139840a0,1034,Murdoch University,2019,Tuition fee exempt,12,36
+df4cd70aa392ba06af1378002e840425,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Domestic student receiving RTP with fees offset,0,0
+a55aa2d386cb9a5959268aa8f5f73f65,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,FEE-HELP,213,623
+69ae76400b93e52e5d35932fe12821cb,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Non-award students,0,0
+3116ab76eaa254bfdc42356e7633e077,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Overseas fee-paying students,164,331
+0e0e87f101b327f28f00f62bece65cba,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Overseas student receiving RTP with fees offset,0,0
+6bfa9486e96e884047caed42e49a36c1,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Paid up front,246,758
+a1c4baad6f123232272d80e464192ba7,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Student contribution exempt,0,0
+806156e32c73f163ef810d2e54debbd2,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Student contribution liable,0,0
+dd6b10a8aada09ddc9f8b076266f6f6d,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,Tuition fee exempt,0,0
+4397f00bee6b9511a844fbce4c2ef49d,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Domestic student receiving RTP with fees offset,0,0
+113c40712fc5a64905c2a57b86ed78a7,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,FEE-HELP,1026,2300
+dbbb3a0dba7a118083a6f38fc7273970,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Non-award students,0,0
+bdb3b7c467b2052445082ea4723a09df,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Overseas fee-paying students,87,137
+f55c453cd4451b92d3cee76e91489195,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Overseas student receiving RTP with fees offset,0,0
+c54ee38c99482f211c1c0b0e084df380,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Paid up front,253,771
+10d245a13dc5556a30d5558a1e3a4376,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Student contribution exempt,0,0
+07a8e38b1f11397058084b3fd4a86d06,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Student contribution liable,0,0
+1621ac4ce16431865314f45af56438c7,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,Tuition fee exempt,0,0
+e78686ab0d58500221a569a9a5a66cee,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Domestic student receiving RTP with fees offset,0,0
+1265af5f5ed3ae2464c068b102bd54d5,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,FEE-HELP,16578,26962
+5291b19f795b140eb7e1975150ab4850,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Non-award students,9,56
+a96742ba06d86b09604d62c9076d2af9,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Overseas fee-paying students,19053,29231
+b56cd00d6a5b52c151197c1ae3c3364b,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Overseas student receiving RTP with fees offset,0,0
+cc247d1d622187963455d4659faaf906,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Paid up front,3820,8969
+02d486d0e0009fd064cbbd72d7edd1d1,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Student contribution exempt,0,0
+945aa48011c34ab0d1f143a507eab43c,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Student contribution liable,509,649
+e85d56850e52943813eca2dbe8c929ce,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,Tuition fee exempt,29,56
+c3e0379a9ea3c296b0c9b0ed6c0fafc2,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Domestic student receiving RTP with fees offset,0,0
+23503079e02269bf459bb01b19bbf6ef,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,FEE-HELP,3103,5911
+6357da281ed033ec43f387e4c2bf6ab7,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Non-award students,0,
+aced545d37ec744321bf86f88524906a,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Overseas fee-paying students,1385,2012
+0ac2412ee13e1977973795dd484828c6,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Overseas student receiving RTP with fees offset,0,0
+2fe916baab0825efab4266b7180d8b31,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Paid up front,429,891
+a551b4e5864f0a88c3485d93a3d531a6,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Student contribution exempt,0,0
+e55305681458610211d97538910fc5d0,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Student contribution liable,148,184
+f2dfaab7dd2c9f3a80786d4fb7905a04,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,Tuition fee exempt,2,6
+f69e5055e013857cfeba7726eb1801aa,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Domestic student receiving RTP with fees offset,0,0
+c7aef6a9c6d582dff916bb2cfe3bb68f,NUHEP_SA,Non-University Higher Education Providers (SA),2019,FEE-HELP,1739,3797
+f7d6fbd8249ddbecb05444b3a5ce4e8a,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Non-award students,0,0
+648fd00cd1e787e54b89472fb35fcc03,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Overseas fee-paying students,2206,3568
+0b5ee297c4693ea5f1a207380bbfa5c9,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Overseas student receiving RTP with fees offset,0,0
+d85030fd9170fe69b27e0b8b76bc0bf0,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Paid up front,368,1025
+8fd5861803d79aff9b3f5d81252d2a51,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Student contribution exempt,0,0
+9a649cfcdae588552bef4b2298e677a9,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Student contribution liable,124,168
+2249fb9b250cac03221e4cbdbe18f359,NUHEP_SA,Non-University Higher Education Providers (SA),2019,Tuition fee exempt,51,330
+0d714103e34700faca5cabb826ac3168,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Domestic student receiving RTP with fees offset,0,0
+3e185086a6bc24b206c465fe5663ea0e,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,FEE-HELP,3733,5133
+ef977e75eeec77867349bde76c1631e3,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Non-award students,0,
+fed45048ec3dd63ec7dbc5d5ab68563e,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Overseas fee-paying students,21346,29112
+5fff27ebc0b762702547d35afc2a80cb,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Overseas student receiving RTP with fees offset,0,0
+19883c97e0697802777735814f4e5b75,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Paid up front,631,985
+bfc2bcb93afe13cb3c3019d5024977e0,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Student contribution exempt,0,0
+53d0619f6df71d9e523acafda84462a6,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Student contribution liable,238,294
+8c05475794ffee2263a6e2385d3e3531,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,Tuition fee exempt,6,24
+b1560b55981cd4053b6ca6d69e6d43f0,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Domestic student receiving RTP with fees offset,0,0
+1dd55074ae39e80bbde4f2b84b104248,NUHEP_WA,Non-University Higher Education Providers (WA),2019,FEE-HELP,585,865
+710648dd0b4aba3b76c2550233b90c1f,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Non-award students,0,
+84787cf6c50c601e55aa070ed8453c80,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Overseas fee-paying students,2566,3795
+628e8f778c6196ba78f337f9154457e5,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Overseas student receiving RTP with fees offset,0,0
+b1c8a4582980bf56ed9d3cfc27f4bd6f,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Paid up front,162,281
+f29b7ceef2c95df90deb6ff76cb21c55,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Student contribution exempt,0,0
+cb52c26a1bae9556c3fb3481c0ce062f,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Student contribution liable,0,0
+f321fadba5898c018a2e39601510f49e,NUHEP_WA,Non-University Higher Education Providers (WA),2019,Tuition fee exempt,0,0
 d0405db56648236d13d22dd2963b8319,3042,Queensland University of Technology,2019,Domestic student receiving RTP with fees offset,795,1440
 a512b8cefb6564b8664a23772c5bbae5,3042,Queensland University of Technology,2019,FEE-HELP,1132,3173
 f2827f02885930a2feb652603706a5a3,3042,Queensland University of Technology,2019,Non-award students,41,227
@@ -3038,6 +3514,69 @@ d110db77dda41b58d059dd202e216588,1034,Murdoch University,2018,Overseas student r
 5a7f2ce88bc9181162722bf0de36812e,1034,Murdoch University,2018,Student contribution exempt,825,1723
 f7eca0f4c3a405376cc0a7cd3a6dc057,1034,Murdoch University,2018,Student contribution liable,8340,11898
 47fcf981370920bec52afa73dda0e856,1034,Murdoch University,2018,Tuition fee exempt,14,45
+e888152a72921ddcc84b3439874f2522,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Domestic student receiving RTP with fees offset,0,0
+c2f0d7816d40de12faf935aaef90493c,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,FEE-HELP,224,613
+502ef5fa98c94bc99aabf4965bd16cd4,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Non-award students,0,0
+ad807e2351adca3dbe9239d277205d46,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Overseas fee-paying students,2,
+348ec0745abaa8b16abc81eef34c34d0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Overseas student receiving RTP with fees offset,0,0
+7e75c32ae4dd5e5b962c0865e74cc482,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Paid up front,157,518
+5ca7079107d678f6dd9da2353d26bf74,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Student contribution exempt,0,0
+d5135237941fcacb4ea53b3e83e8b7b0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Student contribution liable,0,0
+44404ad986063bdd6d656234030b880c,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,Tuition fee exempt,0,0
+0ca94a9f75da5447c8851c95f4787730,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Domestic student receiving RTP with fees offset,0,0
+bdb0307fc0e5a1322f80e9f40e5aa9a6,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,FEE-HELP,1087,2440
+e372b72043809d6dc8a5f6377fd2259e,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Non-award students,0,0
+c5aab4349ece3beceeb0e1b479a0a7f2,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Overseas fee-paying students,84,133
+af2a01e771f3975222ad313848c9bec3,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Overseas student receiving RTP with fees offset,0,0
+e955b38eda0b1d549a54083e59069af9,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Paid up front,276,824
+528121dab4e32e367b7c7ff9e0f6d849,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Student contribution exempt,0,0
+ab71533e7894f7d58979b7cb164271af,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Student contribution liable,0,0
+3b1cce2c7317d8155fd7df16ec52479c,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,Tuition fee exempt,0,0
+af0f3de199076d8cd1ba9b3b20e9cd3c,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Domestic student receiving RTP with fees offset,0,0
+70b4b7ee28267180e249ae04ee9eafcf,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,FEE-HELP,16899,27472
+3e71fb3666d071f2fc94a5cff6e9c447,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Non-award students,5,18
+187dc9d3234af56452ebb47a82b5f1be,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Overseas fee-paying students,16960,25596
+f85d5eacded455ebce36b7cc3aec6f02,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Overseas student receiving RTP with fees offset,0,0
+3ab03b9ec4072271b449c808fb8be9d7,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Paid up front,3594,7974
+6f6bc8e9724f83f3a6cfb539b8deab89,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Student contribution exempt,0,0
+f6ac1421630ca45e01140f3ae600152e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Student contribution liable,529,685
+947b5b8b889d78aa459a0f4aa4cd105f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,Tuition fee exempt,11,17
+c7a4000a6c19ef34e271df9719e4a0ed,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Domestic student receiving RTP with fees offset,0,0
+c707171f72e869c5adbcdebcb0c0ba42,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,FEE-HELP,3319,6205
+fe0d5a58c3cfc2d62e6df7b6f96c7f13,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Non-award students,0,0
+0debed5411b3a8edaa249614b19b68d8,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Overseas fee-paying students,1436,2011
+98341667d8932d73b8c2f1e4805208be,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Overseas student receiving RTP with fees offset,0,0
+079663516c3472c23a1db49bd77442b5,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Paid up front,416,831
+76373002bbccb2c912bcb9943976a783,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Student contribution exempt,0,0
+3faecca3335f675892d6dd4ce7a5a3ad,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Student contribution liable,144,189
+ab1924daa7607aca5fca89ceafcfe72d,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,Tuition fee exempt,5,6
+1645f69d544b4ec3923fc79d61a6ddf4,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Domestic student receiving RTP with fees offset,0,0
+d92f222d7d55aa2fb177612cbf42925d,NUHEP_SA,Non-University Higher Education Providers (SA),2018,FEE-HELP,1641,3877
+1a3de5fcf4417a430bdba5bcb2a42b1b,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Non-award students,0,0
+f035b94dcecbdd94aa25bd4798bb74b2,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Overseas fee-paying students,2550,4165
+eff6fde5355c26bc9a03b61ef754b7a1,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Overseas student receiving RTP with fees offset,0,0
+bdd211f9abd47489873f14f8b98c69d4,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Paid up front,384,1088
+d83663734aa3ea85fe2909cfccee98d3,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Student contribution exempt,0,0
+f748a46ce7348dbc905f8ea4e4958821,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Student contribution liable,127,161
+9f54ca4cf4a1c1c7288240a165a0e78d,NUHEP_SA,Non-University Higher Education Providers (SA),2018,Tuition fee exempt,119,718
+c59709bbef037037adaf28632496b810,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Domestic student receiving RTP with fees offset,0,0
+0d5372c1c3b0fecb06cfc68b50150a05,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,FEE-HELP,3685,5096
+d82c267afd3dd3ed00f1c9f8594746e5,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Non-award students,0,
+c6ddfccbbd05b8e03b1433fbe98701fb,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Overseas fee-paying students,19205,26177
+6387aefdb4adfca6b67e101e94ca1311,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Overseas student receiving RTP with fees offset,0,0
+fba2e78be531e4ad4a933a3cf5dcce2f,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Paid up front,610,
+4c9017b4fd1389a090aeb5a26ef95d3a,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Student contribution exempt,0,0
+aa9e7b8e93eecc12203e9ee4b9ebe994,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Student contribution liable,255,317
+12eef3a205ce1c9bee4f5f84c9113cfb,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,Tuition fee exempt,0,
+cd6fcef8045ab8db2e69e4b802081d8b,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Domestic student receiving RTP with fees offset,0,0
+cd2b05211a37bfc54ea01ecbfe7cc6fd,NUHEP_WA,Non-University Higher Education Providers (WA),2018,FEE-HELP,638,978
+4ab7b814381e1fe30516c1c8dd172847,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Non-award students,0,0
+9b5add355e80808c24b8fa86b73ed96b,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Overseas fee-paying students,2267,3295
+efc29c26e47ac5d876be9e44d6861e68,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Overseas student receiving RTP with fees offset,0,0
+d54735c509af19f5e169d0504a7897d5,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Paid up front,196,348
+2c491ece52d7e98e0dac212517d9defb,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Student contribution exempt,0,0
+8daca93ddd2be1660064be89bc9948f9,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Student contribution liable,0,0
+04544a0f3454d46bf6b03ea374f5e163,NUHEP_WA,Non-University Higher Education Providers (WA),2018,Tuition fee exempt,0,0
 d8c29279af2f7e83dcbb9d2faf59b426,3042,Queensland University of Technology,2018,Domestic student receiving RTP with fees offset,837,1506
 5b9dc776d060e0a9f63dd3b355d36c56,3042,Queensland University of Technology,2018,FEE-HELP,1091,3073
 e97aab0dce8f937a7dff0f5c09a00cc0,3042,Queensland University of Technology,2018,Non-award students,45,268
@@ -3416,6 +3955,78 @@ b5ba6c32a1f60722e18a818a026735c8,1034,Murdoch University,2017,Overseas fee-payin
 92c3966fd515b983113659635c8d32b0,1034,Murdoch University,2017,Student contribution exempt,758,1549
 da2bc3bc6e5f335f591f600c91d40fce,1034,Murdoch University,2017,Student contribution liable,8035,11642
 faf6a55cce3d4787633a369a95e94c80,1034,Murdoch University,2017,Tuition fee exempt,10,26
+a76d74eb2d225c6b7c1a6cd0d258aae1,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Domestic student receiving RTP with fees offset,0,0
+7195f5f294f7b47d6747613823a3e10b,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,FEE-HELP,178,453
+599ba1a4d6106fcb8e2c491019de4edc,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Non-award students,0,0
+43c9c51cea1bfc579f654f6c3da8bc5c,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Overseas fee-paying students,4,8
+0d9519b8250cab101c1232d6670da6ec,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Overseas student receiving RTP with fees offset,0,0
+17763b25c96eac1e689da6b746abefc5,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Paid up front,154,574
+781d14295e02058e0f073635df0306e6,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Student contribution exempt,0,0
+805e27c8c06636bb28e8841e29c157ab,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Student contribution liable,0,0
+ce1eb491510071e5152038c1ae5327ba,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,Tuition fee exempt,0,0
+fb26a22e518e0d56dd322b41ff1bd3ec,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Domestic student receiving RTP with fees offset,0,0
+61c685658001bea0d08e1712d1ad04d1,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,FEE-HELP,1144,2536
+b644196cacf259d3803bb19d1dea8388,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Non-award students,0,0
+8367948c58811598f66df450edfda920,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Overseas fee-paying students,87,136
+a171d737434429f36a3720e2d1f1777d,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Overseas student receiving RTP with fees offset,0,0
+9983efbd03d710927bcd561545cb2ada,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Paid up front,307,858
+764bb6e884b40dd3c8bf917db2ad5c85,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Student contribution exempt,0,0
+06938cb186774124b717226013eff1d5,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Student contribution liable,0,0
+53593601ffcd6575b9ab550e654bb897,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,Tuition fee exempt,0,0
+6725f6d649699f84ee1949f54f69eb41,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Domestic student receiving RTP with fees offset,0,0
+f4bc1ce33f5f660bfcfb6bc3a087e715,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,FEE-HELP,17367,27295
+b574206c62dc7b61396597c8c38d61d9,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Non-award students,5,24
+211cf14ad7a727957af3640407b9132a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Overseas fee-paying students,12259,19227
+f31339ae892d627369730af6f7588a8f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Overseas student receiving RTP with fees offset,0,0
+f6335d4c586409be7afee6bdcfb2e8cc,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Paid up front,3243,7139
+ffa02686cc76119e2c3de78f643fcc4e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Student contribution exempt,0,0
+252fba69d5f0e6ff10fb09c0754723b5,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Student contribution liable,582,735
+e44adcb9b2d18a6ad76adf3e3bdab34f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,Tuition fee exempt,31,75
+b93afe0dc2a3b890c0bee5719eb62ddc,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Domestic student receiving RTP with fees offset,0,0
+2f4a496d1b600baa85c28ca6f2668c4c,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,FEE-HELP,3677,6674
+0f74e09ccce0326890851807620682f8,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Non-award students,0,
+053e0bdd5e20677109177a465f8adac3,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Overseas fee-paying students,1476,2068
+a036d50864d3d03c0db2e3e7c34fa3e4,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Overseas student receiving RTP with fees offset,0,0
+4225795724398892f0b80111bd8a9934,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Paid up front,422,891
+58688084c24f7c0ec63728e3fb96648f,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Student contribution exempt,0,0
+0422ad19a15b7a2055d33d7a83dd53e3,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Student contribution liable,172,220
+547d4d7de5068748334e009d76bad79f,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,Tuition fee exempt,5,7
+702eaf1cecd4a05cf84d0030dba31ff6,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Domestic student receiving RTP with fees offset,0,0
+948271414842a49802ee078936af16f4,NUHEP_SA,Non-University Higher Education Providers (SA),2017,FEE-HELP,1991,4359
+5b9ac2d68b0af1a3d25e3d5390ab3c81,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Non-award students,0,
+5bf0a7edb3afc058df68b9c062f050eb,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Overseas fee-paying students,3780,5317
+677cb365e6eb142d1e857d62c822b918,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Overseas student receiving RTP with fees offset,0,0
+507456d4b666794f9d1679ee7d15bd83,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Paid up front,710,1453
+59527eaab0903e5012df1189631f4adf,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Student contribution exempt,0,0
+e07b51587bf872dc7dd5eaadb7e69771,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Student contribution liable,163,216
+6f1cc79143fceffe6a00d21d84ff50ad,NUHEP_SA,Non-University Higher Education Providers (SA),2017,Tuition fee exempt,1,6
+ef5343bb06a796e453d88ea6404b7089,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Domestic student receiving RTP with fees offset,0,0
+efefa0fddc00536b817853ff498b0456,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,FEE-HELP,0,0
+242c771ec87632e643f00e979eacff51,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Non-award students,0,0
+2cf768032f74a6bcc0726d75dfa5f6ea,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Overseas fee-paying students,0,0
+f913ef97a14357029829ef1a60997d39,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Overseas student receiving RTP with fees offset,0,0
+87af811191d8c66d61735db699923f65,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Paid up front,0,0
+0ea728f2d4e688627ee12449481a138a,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Student contribution exempt,0,0
+69f69ebb6908fa81ae9e5c4c41aef0df,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Student contribution liable,0,0
+a0845312d387ddea1c651f97c99b3449,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,Tuition fee exempt,0,0
+e014da1c4a9e43d3b729d7d38b0a1b60,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Domestic student receiving RTP with fees offset,0,0
+3dd825e6ff5a4ee048065d0c96f5d558,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,FEE-HELP,3881,5448
+0a6d5b4882c59f51678df22f2e8de579,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Non-award students,3,7
+35f911538c6cdc886ecdbc8f8bc7083e,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Overseas fee-paying students,18415,24756
+3bdea7bf8bd35ec907a6faa6b4eb6ebb,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Overseas student receiving RTP with fees offset,0,0
+5b59338cfef01951902fd4defb55a86c,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Paid up front,630,1050
+a312c85e8ab5fd22480581315d0c311a,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Student contribution exempt,0,0
+2e2f4d278114697d2f8c5a87bb8ddd7b,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Student contribution liable,249,301
+cda972d87e0eba62164ad2576aa9cfdb,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,Tuition fee exempt,1,
+6ac3d0dd9f034d4c900b08e069f2cd74,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Domestic student receiving RTP with fees offset,0,0
+b814e3f3d82fea07c674eacdc52d728b,NUHEP_WA,Non-University Higher Education Providers (WA),2017,FEE-HELP,772,1354
+625cb85dd0eaae1018c8679f9f7be962,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Non-award students,1,
+a0f3a3395861bcc1bda9eb0f59b1cb36,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Overseas fee-paying students,2172,3178
+49281547abea9923b9c6541edb974542,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Overseas student receiving RTP with fees offset,0,0
+f72798619ac20a7581819ebe82407977,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Paid up front,178,306
+7840e3bbabfcef49568e59af103a59f3,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Student contribution exempt,0,0
+d3d35a1d8f6900c5a1c6cf20079a00f8,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Student contribution liable,0,0
+e75ac74efb6a9007967a4fea201d8dc1,NUHEP_WA,Non-University Higher Education Providers (WA),2017,Tuition fee exempt,0,0
 c346cf5c75f15526eabac08bfd852ab4,3042,Queensland University of Technology,2017,Domestic student receiving RTP with fees offset,928,1636
 b1ff17a536f25c2d2141eb3c5b8b3324,3042,Queensland University of Technology,2017,FEE-HELP,1199,3255
 e77765e78336b378be8c0e082fb837ae,3042,Queensland University of Technology,2017,Non-award students,45,280
@@ -3777,6 +4388,70 @@ a0e573dc043f988b36225a12866fc34a,1034,Murdoch University,2016,RTS students,316,5
 4a2bae5d2f17aaf9a9f6543edf188488,1034,Murdoch University,2016,Student contribution exempt,466,941
 37838a2edfbecefd8fabceba28bc8a26,1034,Murdoch University,2016,Student contribution liable,7517,11206
 8ae26fa20cba69af6e289f891e29aeb6,1034,Murdoch University,2016,Tuition fee exempt,5,11
+d6948dbd1e9d404287a227dfaabbdc1d,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,FEE-HELP,60,
+08dabf097c51aa24288d4bb6f3421e64,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,Non-award students,0,0
+580b57f414a53e90f6ac5c90281378c0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,Overseas students (not split),2,
+04e281cc5e1b3fdf0547e496523629e0,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,Paid up front,7,
+e320ab13ddc4f2c792c6c532a7704cf9,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,RTS students,0,0
+a68e2a192182f5caedb5495dc2955095,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,Student contribution exempt,0,0
+4e7470dbd786c234f169750f6ea3c212,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,Student contribution liable,0,0
+4c30f26531862146870cde9c6028c372,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,Tuition fee exempt,0,0
+db1bf31056923fcb9548523a8392e1bf,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,FEE-HELP,1143,2449
+7390edf1efb90bb96f153659021b159a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,Non-award students,0,0
+35b26bdca6bf3973d73aa2fe1a4de571,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,Overseas students (not split),89,126
+d06c757dc671563ac0c6adb5d248282a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,Paid up front,292,811
+08d686d8a2a0cb49e3d86f643b16eafb,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,RTS students,0,0
+b57002539c5093b6e07bb53977f48433,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,Student contribution exempt,0,0
+56d2a83baace490de646dd087e93f55b,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,Student contribution liable,0,0
+adcb6928da109df72ed442664446c9d1,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,Tuition fee exempt,0,0
+5d43538739bd69913cfab1cfbf2f81ee,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,FEE-HELP,17285,27433
+677a3a3c852494315173bfd420f8fb73,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,Non-award students,26,58
+2eb5551e16ab93f774f6df10adb01f75,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,Overseas students (not split),10512,15713
+85938ef323be5b8604306c608576236d,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,Paid up front,3192,6971
+d9e5fe4be8149b4a54be971fc65aab49,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,RTS students,0,0
+29f86ec6f8c5b5eb067ef11f0b1b542a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,Student contribution exempt,4,11
+e87653f819abe0b0100200f301c05f39,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,Student contribution liable,620,784
+45af8e46195a0f293b6662e9c40fd410,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,Tuition fee exempt,21,46
+7b1ce314a507187f14e4cbd7fadf8556,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,FEE-HELP,3523,6304
+bda856f8e0c67f944655a0cfbc8788b2,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,Non-award students,0,
+3e359c0abd45a2d16ccc8517bcfce60a,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,Overseas students (not split),1455,2132
+34a992cc59b71d939d20299e3ab71ee8,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,Paid up front,466,1136
+a93a65f12d97447fb85bb578696c5d4e,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,RTS students,0,0
+ef43b2ec5c4ff258803f68d8ef215ec3,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,Student contribution exempt,0,0
+f263c1f5d6491efffdcfda80b90e4808,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,Student contribution liable,182,224
+a199e4288e94b55b6d1c3ed3be3c425c,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,Tuition fee exempt,0,0
+4217b36c1534c6d40fd210f77bb4fd29,NUHEP_SA,Non-University Higher Education Providers (SA),2016,FEE-HELP,3041,5562
+dc0a16dbf085d1cc12aba66f3b3f18c7,NUHEP_SA,Non-University Higher Education Providers (SA),2016,Non-award students,0,
+b40233851e2f4a91f5218056f66470e5,NUHEP_SA,Non-University Higher Education Providers (SA),2016,Overseas students (not split),4425,6226
+08ffd3287b740e50482653c426958f64,NUHEP_SA,Non-University Higher Education Providers (SA),2016,Paid up front,915,1719
+399d15b53012a4584091a133a4cf4179,NUHEP_SA,Non-University Higher Education Providers (SA),2016,RTS students,0,0
+c58c296525942ff12d8a49af3a2d3847,NUHEP_SA,Non-University Higher Education Providers (SA),2016,Student contribution exempt,0,0
+35f024b41ca89e258cb0dfaa27244925,NUHEP_SA,Non-University Higher Education Providers (SA),2016,Student contribution liable,173,222
+7dd3d6fddd0bce0b8ceacbe8d1f7d100,NUHEP_SA,Non-University Higher Education Providers (SA),2016,Tuition fee exempt,10,33
+5c09f896929ba075f16611405599fd7a,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,FEE-HELP,17,
+5ebfe8b2056ba43b7e6d98ef09c17209,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,Non-award students,0,0
+a5e81fea9ab3920dcabe37d3d0fc4ceb,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,Overseas students (not split),0,0
+835854f19f3432895012cf92c20ce8df,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,Paid up front,1,
+6226f302341b1c2163752eebe349d677,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,RTS students,0,0
+acbe385845536d53a17e1dad54980119,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,Student contribution exempt,0,0
+45c16574129eefdf2634a6b56a5caa25,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,Student contribution liable,0,0
+dd9392c933a3ab7824f4d920d7d9e6a4,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,Tuition fee exempt,0,0
+c83dd57b6bda91779c7205f0d825b4be,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,FEE-HELP,4030,5663
+74a3e2c70159b0d4bc8cc2cc4d779167,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,Non-award students,1,
+5a735b57bde5c8d569eda524c5923380,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,Overseas students (not split),15099,20659
+fec54e54fbfe79b74a4117f5552aa7af,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,Paid up front,597,1013
+297b4291e90c6842a1a9b7f6ad15acb3,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,RTS students,0,0
+20fba56ae6aecad78d2927e17f20bf12,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,Student contribution exempt,0,0
+ae5b04bc0836458945d306cfbfc767c4,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,Student contribution liable,282,364
+6d580c541eda9a2dc6ffab3942c19036,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,Tuition fee exempt,0,
+2f5ae7294f318090caee7921a72b1065,NUHEP_WA,Non-University Higher Education Providers (WA),2016,FEE-HELP,520,879
+e537d484aba31b025059a08063fc43ae,NUHEP_WA,Non-University Higher Education Providers (WA),2016,Non-award students,0,
+da3674eb9a221a5744ed65fc66d02003,NUHEP_WA,Non-University Higher Education Providers (WA),2016,Overseas students (not split),1578,2372
+8a10ca8908e142e0eb14ff5981f91bbd,NUHEP_WA,Non-University Higher Education Providers (WA),2016,Paid up front,142,267
+fe5aafb23352808e4a8d60f3b0408c61,NUHEP_WA,Non-University Higher Education Providers (WA),2016,RTS students,0,0
+66a36ece8588bc87fe765d43f6ba1376,NUHEP_WA,Non-University Higher Education Providers (WA),2016,Student contribution exempt,0,0
+f883b27ed47abe28690c40e7d28c8f38,NUHEP_WA,Non-University Higher Education Providers (WA),2016,Student contribution liable,0,0
+e15ad1fe5124fcc5653f86813b39056b,NUHEP_WA,Non-University Higher Education Providers (WA),2016,Tuition fee exempt,0,0
 6f62378f078d2c55bd2e1101ea579e77,3042,Queensland University of Technology,2016,FEE-HELP,1275,3534
 2fa2f9af95e7f757e8bf732a442dd389,3042,Queensland University of Technology,2016,Non-award students,48,280
 65a2f2e9dc8809918bbd91563892e225,3042,Queensland University of Technology,2016,Overseas students (not split),6153,7873
@@ -4113,6 +4788,70 @@ b52273f7da78c547ed5c157bf2440cbc,1034,Murdoch University,2015,RTS students,336,5
 f971c14d50a042c4177fd6158d08fbcc,1034,Murdoch University,2015,Student contribution exempt,294,593
 bd0efe9289a519c714f230f658dbfdc8,1034,Murdoch University,2015,Student contribution liable,7401,11042
 e40ee0a432ceca4169963392e72cd5cf,1034,Murdoch University,2015,Tuition fee exempt,8,19
+972de4f3be79702433a13192a456e632,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,FEE-HELP,60,77
+ddf5b051bf7ccd0a8a6ccf15812d72bd,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,Non-award students,0,0
+c6c930cb07f7fc971506ec1e8c4e9edf,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,Overseas students (not split),2,
+6fb201964eda1393abf33f16c78a3d3c,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,Paid up front,7,11
+f47f1da0dce7234700f285c54a54d33d,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,RTS students,0,0
+c8be43819d9d6627c83403023c219d6a,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,Student contribution exempt,0,0
+ee3257f895e80b12b9185b865d71f2ca,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,Student contribution liable,0,0
+b776fe9366f6bafd165943fd1b845075,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,Tuition fee exempt,0,0
+f478f9a87ba0ebc9bbf04a9b36523dec,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,FEE-HELP,1087,2352
+13aa802c9ff68fa6f868134f3f047630,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,Non-award students,0,
+bffaf65ad4dfc3ab834d362f8b1c23df,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,Overseas students (not split),82,
+ca4df5342ccfdea7a93a442777646eac,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,Paid up front,269,744
+059475eac11ba970ffa072403666d40b,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,RTS students,0,0
+d8f7147a45fc734119b3249b6e1eb4af,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,Student contribution exempt,0,0
+47668d4e8785c602e7395c810484df7a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,Student contribution liable,0,0
+e66f87993f3a9b0f82efd9beaf411570,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,Tuition fee exempt,0,0
+5ecebc4751d8c84470a1f48f0cb713bd,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,FEE-HELP,17867,26538
+6c29083dacf182169e0870f29e19b4f8,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,Non-award students,13,46
+aee02e25848196583c02c0dd8687bd92,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,Overseas students (not split),11131,15822
+03b600555ffe9c24a3b0742b08e4a825,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,Paid up front,2843,5984
+6bae292f5aa3004a61f0d9b2c90469ee,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,RTS students,0,0
+8e5a49bfcd0013908dce289f1ddd547a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,Student contribution exempt,0,0
+08d77b28672e64eaf80e1889bf33fb14,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,Student contribution liable,713,892
+9d74679606f6e03716f3276fa1d42a47,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,Tuition fee exempt,18,35
+cb50fe1ef382254173966c35c4bfb051,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,FEE-HELP,3389,6037
+5b995e47ea140d7af134a7d1cd337cb6,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,Non-award students,0,
+65fdc9a336239e2a795ef275c7e56b48,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,Overseas students (not split),1527,2223
+4352404fb99fe5e9e43d5d9894381645,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,Paid up front,444,1031
+4efaea34ff35c895da976b1b45978d33,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,RTS students,0,0
+776cddad706ef00c71bb7354b027fcf5,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,Student contribution exempt,0,0
+17ef7350ca6f49c3859b9c5bfd613329,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,Student contribution liable,190,242
+4077a70dbb8d941170ff1ecdf31c1c84,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,Tuition fee exempt,0,0
+d40aaf5807ba561eb12e198035d60fec,NUHEP_SA,Non-University Higher Education Providers (SA),2015,FEE-HELP,2947,5264
+02e6c60b1bdc7821c232fbf5782ce282,NUHEP_SA,Non-University Higher Education Providers (SA),2015,Non-award students,0,
+88a34b398c0db8883a3eb1b1e84211db,NUHEP_SA,Non-University Higher Education Providers (SA),2015,Overseas students (not split),3632,5653
+ce3e47275fd66b4596161af95a35551d,NUHEP_SA,Non-University Higher Education Providers (SA),2015,Paid up front,1022,2134
+3b100422410b59b4c4aec1a48cb79095,NUHEP_SA,Non-University Higher Education Providers (SA),2015,RTS students,0,0
+f77e2501dbb42844e3c1b7b056b3bb66,NUHEP_SA,Non-University Higher Education Providers (SA),2015,Student contribution exempt,0,0
+68cf3d7cecc75c3d629b5fcbaaf3e05d,NUHEP_SA,Non-University Higher Education Providers (SA),2015,Student contribution liable,139,189
+e813be2e51f5efb10129f5666e32ae9f,NUHEP_SA,Non-University Higher Education Providers (SA),2015,Tuition fee exempt,18,27
+e50914fc0a273937a00cb7712506e067,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,FEE-HELP,32,77
+3e17a9e96da749e315f23fcefc6247d1,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,Non-award students,0,0
+7f2ae8610ab1690c343e93e16205a1ce,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,Overseas students (not split),0,0
+cd71c53fa9b54645e8e7c4bed3bed7fe,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,Paid up front,2,7
+8e98bc8240b77e0b6c887118966b2034,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,RTS students,0,0
+c590a9a8d1ba7029e4b5bb7ea3e57db2,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,Student contribution exempt,0,0
+edb929411f41ff6d85970e686c1f23a2,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,Student contribution liable,0,0
+013fd856e2361dc59fce1f7ef45c2bf9,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,Tuition fee exempt,0,0
+7d8865920afa4cd26d8dbfb72ee2d64e,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,FEE-HELP,3986,5551
+6e41121f6bf5d5d56d23d796248b8f26,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,Non-award students,9,17
+18a13e59aedd30bdbcf9862bf021a9e2,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,Overseas students (not split),11141,16438
+84dc6ec8f0db6e9d5fad0b7cbf14e748,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,Paid up front,616,1190
+25640940f3da43644834dd9a155fb515,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,RTS students,0,0
+84cf39409035a5daf2d0435e98532dda,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,Student contribution exempt,0,0
+0f6f83d7fa96c6a251625ef3da8251a9,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,Student contribution liable,328,405
+906a45b8afcfd06b780fc32ced3ebac8,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,Tuition fee exempt,1,
+87be1a32e3b8d9206cd030e6f4f06441,NUHEP_WA,Non-University Higher Education Providers (WA),2015,FEE-HELP,266,490
+8be9a114de1c31cad7760b5feb485aac,NUHEP_WA,Non-University Higher Education Providers (WA),2015,Non-award students,2,5
+54a38d085dc5bbf0dc6de18d5b8578f8,NUHEP_WA,Non-University Higher Education Providers (WA),2015,Overseas students (not split),1328,1990
+479b3f6d298171f2dc49bc3900c8bf9a,NUHEP_WA,Non-University Higher Education Providers (WA),2015,Paid up front,97,195
+4d7c1d3fcb0f847ee90188d5ad29e6c2,NUHEP_WA,Non-University Higher Education Providers (WA),2015,RTS students,0,0
+939b2a28b5ec345748edf80f471e45e1,NUHEP_WA,Non-University Higher Education Providers (WA),2015,Student contribution exempt,0,0
+cf56de098dd950fdc5f9f0c1e2626333,NUHEP_WA,Non-University Higher Education Providers (WA),2015,Student contribution liable,0,0
+a0184c63f4d82a898e9714fd5378bcc8,NUHEP_WA,Non-University Higher Education Providers (WA),2015,Tuition fee exempt,0,0
 f3c0d53cf18da5b4a32eb7703e65958c,3042,Queensland University of Technology,2015,FEE-HELP,1321,3561
 0854748431cd2ca31a7b71fcf89970a5,3042,Queensland University of Technology,2015,Non-award students,54,302
 3a1d1bee2261e225f0535b404240c6ea,3042,Queensland University of Technology,2015,Overseas students (not split),6370,8246

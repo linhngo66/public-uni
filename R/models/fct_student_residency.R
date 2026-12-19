@@ -37,7 +37,7 @@ silver <- bronze |>
     residence_status = map_labels(detail, status_lookup, "residence status", ignore = detail[is_total]),
     value = parse_value(value_raw)
   ) |>
-  add_institution_code()
+  add_institution_code(state_col = "state")
 
 # ==== GOLD ====
 fct_student_residency <- silver |>

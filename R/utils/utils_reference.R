@@ -32,7 +32,7 @@ read_tcsi_providers <- function(path = "data-raw/source/tcsi-provider-codes.xlsx
     )
 }
 
-# Pivot "Non-University HEPs" rows: one code per state. Not TCSI codes.
+# Non-University HEP rows (pivots and section tables): one code per state. Not TCSI codes.
 institution_placeholders <- tibble::tribble(
   ~institution_code, ~state, ~institution,                                          ~short_name,
   "NUHEP_ACT",       "ACT",  "Non-University Higher Education Providers (ACT)",     "NUHEPs ACT",

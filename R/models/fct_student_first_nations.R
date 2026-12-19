@@ -23,7 +23,7 @@ silver <- bronze |>
     value = parse_value(value_raw),
     measure = paste0(measure, ifelse(block == "commencing", "_commencing", ""))
   ) |>
-  add_institution_code()
+  add_institution_code(state_col = "state")
 
 # ==== GOLD ====
 fct_student_first_nations <- silver |>

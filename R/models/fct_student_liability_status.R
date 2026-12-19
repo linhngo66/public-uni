@@ -14,8 +14,6 @@ bronze <- dplyr::bind_rows(
 )
 
 # ==== SILVER: map labels, parse, flag totals, add codes ====
-# Label (group | column) pattern -> status. Spelling varies by year.
-# 2015-2016: "RTS students", and overseas not split.
 status_patterns <- tibble::tribble(
   ~pattern,                                       ~value,
   "contribution liable",                          "Student contribution liable",
@@ -51,7 +49,7 @@ silver <- bronze |>
     value = parse_value(value_raw)
   ) |>
   dplyr::filter(!is_drop) |>
-  add_institution_code()
+  add_institution_code(state_col = "state")
 
 # ==== GOLD ====
 fct_student_liability_status <- silver |>

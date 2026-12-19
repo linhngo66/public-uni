@@ -17,6 +17,13 @@ f0dc9524831d151721d0a18d61554f61,3029,Flinders University,2025,200,463,125,309
 d6a9472201dec2d865c78b188b9ce69c,3025,Macquarie University,2025,206,445,133,295
 b301e450f12bda027a1272eeaa88bc34,3035,Monash University,2025,211,497,139,356
 407b283d2426b13fa2c21c7a19f14fce,1034,Murdoch University,2025,125,273,72,169
+cc5ec513b7750fcd97532128d7c024a1,NUHEP_ACT,Non-University Higher Education Providers (ACT),2025,30,39,12,15
+d809cd39f369574186d9caf160609b7b,NUHEP_MUL,Non-University Higher Education Providers (MUL),2025,6,15,3,6
+54ca31467863432ff8abccbd0a1d2a9a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2025,496,898,311,548
+ddbd6305d5d6beb7f6a5871409fea360,NUHEP_QLD,Non-University Higher Education Providers (QLD),2025,102,190,57,101
+477447d8a3f7a1c86f03410210d8b419,NUHEP_SA,Non-University Higher Education Providers (SA),2025,60,136,23,58
+f2eb2f047d90dc95c907288b13593807,NUHEP_VIC,Non-University Higher Education Providers (VIC),2025,74,122,50,77
+17fa4b13b9f1c04f4556abee20db4a3d,NUHEP_WA,Non-University Higher Education Providers (WA),2025,,9,1,3
 9a1db3bc3b3cb78aa62a254002d37594,3042,Queensland University of Technology,2025,401,980,263,673
 65f31cce983ed94148d16b8cbcbc3f24,3034,RMIT University,2025,97,241,71,171
 48f6c54ad82e8d9d60160c3e42d296d9,3038,Southern Cross University,2025,311,677,171,394
@@ -60,6 +67,13 @@ c0cc621688ca6d4cb8aead0d596ffbc8,3020,La Trobe University,2024,195,375,124,239
 e854284ed29219f0991d91f8684d00b2,3025,Macquarie University,2024,145,395,95,250
 7aefde63a405a64906b7c174e2dca418,3035,Monash University,2024,181,449,118,313
 1185ca97a60485c4007cbb3b6322d9f1,1034,Murdoch University,2024,104,264,65,167
+4c84e8fb42ea1507e6a135aef380e7e7,NUHEP_ACT,Non-University Higher Education Providers (ACT),2024,23,43,9,13
+ad5439caa4743f6e7d7f94036139936e,NUHEP_MUL,Non-University Higher Education Providers (MUL),2024,5,9,2,4
+f8c7921037457e8559d2c083f2649b5a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2024,519,909,307,524
+b6d7da330386398856f83a2a484e4ced,NUHEP_QLD,Non-University Higher Education Providers (QLD),2024,75,169,34,77
+96166e57d4adc40396ec6e4852c047b3,NUHEP_SA,Non-University Higher Education Providers (SA),2024,58,120,22,49
+5ddc635831fd2c7d080e94c0ee05e1cc,NUHEP_VIC,Non-University Higher Education Providers (VIC),2024,52,77,37,53
+c29d43bbf9679d42c3171ccf30eb1c26,NUHEP_WA,Non-University Higher Education Providers (WA),2024,,9,2,5
 e15792341b64fa94e93588944eb20ed7,3042,Queensland University of Technology,2024,354,948,230,625
 eb0afad3184f2e559b6d6ee3e504ef22,3034,RMIT University,2024,88,222,64,155
 fe4a5738555feda1ac7ade03696896ed,3038,Southern Cross University,2024,283,624,153,376
@@ -103,6 +117,13 @@ dfc116e91f6402d3e5c89e1dcb6132fc,3020,La Trobe University,2023,118,278,80,186
 1e31a153756d5ad91d5484add305f18f,3025,Macquarie University,2023,176,434,102,262
 9d5a47727c59ab29ef91e55b6db70128,3035,Monash University,2023,182,391,116,267
 0a336afdf75754b107012ee8eba928da,1034,Murdoch University,2023,110,276,69,176
+7608aa547c9b39634e6810ea0bab01fd,NUHEP_ACT,Non-University Higher Education Providers (ACT),2023,30,45,8,11
+7288059eb389714f0a2638fae5f18bf3,NUHEP_MUL,Non-University Higher Education Providers (MUL),2023,7,14,3,5
+02ab2770645deab9f24a9f74d91a580f,NUHEP_NSW,Non-University Higher Education Providers (NSW),2023,504,829,311,483
+509ceeebbecaf10b3644aedf39bc9894,NUHEP_QLD,Non-University Higher Education Providers (QLD),2023,87,166,44,78
+8d0f7dd0ab112d046dbef1fb015e7990,NUHEP_SA,Non-University Higher Education Providers (SA),2023,49,102,16,40
+cf612029e8dfc34f44bc7ea3ed6faf5f,NUHEP_VIC,Non-University Higher Education Providers (VIC),2023,29,55,18,33
+337c58b6cd9e678710ec571a7b3f1103,NUHEP_WA,Non-University Higher Education Providers (WA),2023,6,12,2,5
 cc696b62ac392475e058e5565724f5c0,3042,Queensland University of Technology,2023,387,964,249,627
 1044454b48fed14f59b6de866feadcdf,3034,RMIT University,2023,60,215,36,139
 59f997bcc54d6c9a090c5643bd282e81,3038,Southern Cross University,2023,271,587,143,345
@@ -145,6 +166,13 @@ a07145032226958c0ee6b10c40ea6b5c,3032,Griffith University,2022,440,1174,281,746
 8da3062062fe4379f53a0df76d73aaa8,3025,Macquarie University,2022,165,459,98,280
 7537deda28c1ce01eb89e645737f7aee,3035,Monash University,2022,126,334,84,229
 fb59c3cb2b15e880d4c5138e895fd4d5,1034,Murdoch University,2022,86,267,52,166
+17427c3aa630a526570692347804271d,NUHEP_ACT,Non-University Higher Education Providers (ACT),2022,28,38,7,10
+458d4f1dd3d91a7b572553f3afd5f12a,NUHEP_MUL,Non-University Higher Education Providers (MUL),2022,9,14,2,4
+f52c1c22421cae9880709b7cc3a98036,NUHEP_NSW,Non-University Higher Education Providers (NSW),2022,425,736,223,385
+5047f0560ea6f1566a28349683680d76,NUHEP_QLD,Non-University Higher Education Providers (QLD),2022,76,140,36,66
+80b5ce78059c5f58d21664331c67dfb5,NUHEP_SA,Non-University Higher Education Providers (SA),2022,43,81,17,35
+a3271e3f73394ac579ca99139d87c338,NUHEP_VIC,Non-University Higher Education Providers (VIC),2022,39,59,26,36
+9253cbab368085be1f2386f1962cc631,NUHEP_WA,Non-University Higher Education Providers (WA),2022,11,17,5,8
 e084ef11ef207061f9bd67719ff4563f,3042,Queensland University of Technology,2022,331,929,216,588
 17a3fe7d3a2273e442fb20cb3a58968d,3034,RMIT University,2022,99,253,63,163
 662097b522b9f4b896ac016a0562fbed,3038,Southern Cross University,2022,322,630,189,359
@@ -187,6 +215,13 @@ c907c2b31d45227947d028059caaa17f,3020,La Trobe University,2021,101,280,63,180
 2974fd8b547d697885df4c07979a03db,3025,Macquarie University,2021,192,464,122,305
 369b2cea801cf8df1a45d12e6fb0a58b,3035,Monash University,2021,167,354,110,254
 84c2bc8a9024035bcf0cf5d3763f9414,1034,Murdoch University,2021,96,333,52,205
+7194753c9e759af2bcb3ab5fa417d51e,NUHEP_ACT,Non-University Higher Education Providers (ACT),2021,38,45,11,12
+4b40197010003f8c839eebb4e5f6a6dd,NUHEP_MUL,Non-University Higher Education Providers (MUL),2021,8,17,3,8
+dc63ade88992d776a88174f0d95fdf9a,NUHEP_NSW,Non-University Higher Education Providers (NSW),2021,436,682,232,368
+024c6643c98e104647856f46b0c7c236,NUHEP_QLD,Non-University Higher Education Providers (QLD),2021,90,144,51,78
+2e925c89b80bc00499ae6665cbecfa0d,NUHEP_SA,Non-University Higher Education Providers (SA),2021,26,71,9,28
+1bd6e5b94f1950a55d5509ff799c0afc,NUHEP_VIC,Non-University Higher Education Providers (VIC),2021,47,65,32,43
+1188f48f6968fffec3c0ed18db19aa63,NUHEP_WA,Non-University Higher Education Providers (WA),2021,,9,3,6
 901fed33a67261ec3934991f81bbe0c1,3042,Queensland University of Technology,2021,428,1035,270,664
 f31ed528d4913f0e47aabe74bb659c92,3034,RMIT University,2021,80,246,53,167
 1cfba5ebb6fff5df24f6e87b4a6f7b3b,3038,Southern Cross University,2021,304,657,167,375
@@ -229,6 +264,13 @@ ba06260cd445a9ae1a754b630a107c29,3020,La Trobe University,2020,145,316,85,197
 1efbf36fee188f177a10cac5fe320ab6,3025,Macquarie University,2020,175,414,109,269
 bf8e86a32bec3f481a61eebe07eef5f4,3035,Monash University,2020,118,293,81,217
 6e5146c9b345cab24db9f4db96f8be54,1034,Murdoch University,2020,144,337,90,219
+a6670161b82382623d57a5a0aa891109,NUHEP_ACT,Non-University Higher Education Providers (ACT),2020,18,28,5,7
+c3cc7bbd9b718f86ba67b8a5976a29ff,NUHEP_MUL,Non-University Higher Education Providers (MUL),2020,20,20,8,8
+efa9bdf3cb88003790fb5ff9df3c3b8d,NUHEP_NSW,Non-University Higher Education Providers (NSW),2020,377,616,210,352
+969a45ca046a619bbcd2108270642a4b,NUHEP_QLD,Non-University Higher Education Providers (QLD),2020,161,309,116,208
+c932dbf6f1ce68f0855fc765a23bd3e7,NUHEP_SA,Non-University Higher Education Providers (SA),2020,34,80,15,33
+bd02aac0d86b92e72b8ea4d6140fda60,NUHEP_VIC,Non-University Higher Education Providers (VIC),2020,30,44,20,27
+1a3ef48c5c5873eca67da0717a0ed7a5,NUHEP_WA,Non-University Higher Education Providers (WA),2020,5,8,5,7
 c31704419b4553301e0dab6353d4c0a6,3042,Queensland University of Technology,2020,352,882,211,577
 a0303b206df89bafd0ef08064ab07173,3034,RMIT University,2020,94,243,65,169
 20a0a930caef74404b13e124385173ef,3038,Southern Cross University,2020,334,692,178,387
@@ -271,6 +313,13 @@ ccbc39df3f6d92d1598b29a647191de8,3020,La Trobe University,2019,106,266,66,172
 d4a8fdbb57f62f3342ffe13d9e7004c8,3025,Macquarie University,2019,140,380,100,264
 3852123519526a5280bc964d2040882b,3035,Monash University,2019,97,255,71,197
 8fd6fa2dd628d19e148aa6198d6c79ce,1034,Murdoch University,2019,135,329,88,217
+95a12b395c8020443679ad2529e64bba,NUHEP_ACT,Non-University Higher Education Providers (ACT),2019,8,11,3,4
+92ed3f252f02456d6ec87dd687b47968,NUHEP_MUL,Non-University Higher Education Providers (MUL),2019,,12,4,6
+b008a0f92437170c4e0a88f9d5bc8e85,NUHEP_NSW,Non-University Higher Education Providers (NSW),2019,363,581,212,341
+a7247a155d863821766f94bb2d9032db,NUHEP_QLD,Non-University Higher Education Providers (QLD),2019,53,99,29,52
+f816d585f3aa180805b6b9139fce2b50,NUHEP_SA,Non-University Higher Education Providers (SA),2019,37,91,17,38
+7c8cbcc9f6d84a2a6880a16ae1691484,NUHEP_VIC,Non-University Higher Education Providers (VIC),2019,23,35,18,25
+9d6652d75b111c7297aa79ae30c21f4f,NUHEP_WA,Non-University Higher Education Providers (WA),2019,6,9,3,4
 6420b3c394e4d2cd79504b54d1e77cc7,3042,Queensland University of Technology,2019,309,835,207,561
 a0095a82977b5845e650895edbe1bdc6,3034,RMIT University,2019,96,232,68,153
 b73e763c9c03642b6fb85779a2f1e947,3038,Southern Cross University,2019,270,631,153,369
@@ -313,6 +362,13 @@ bb0056a55304379cf97dad47ac730caa,3020,La Trobe University,2018,126,299,80,205
 954543d355b9f2ac45fb55599fe7c61d,3025,Macquarie University,2018,150,362,116,257
 9b9f8e4b211d86a096a228b73f0df93b,3035,Monash University,2018,97,234,70,173
 3c2219ecd1611b053263bf4211e70d38,1034,Murdoch University,2018,139,305,95,208
+21f9c2b5bbd302ea02e32ebd63048ed1,NUHEP_ACT,Non-University Higher Education Providers (ACT),2018,11,13,4,5
+fcc7a08223c558daaf69553edbcbdbf9,NUHEP_MUL,Non-University Higher Education Providers (MUL),2018,9,12,7,8
+6cbf9610bbbf50e6be5acfba7e1a4ef6,NUHEP_NSW,Non-University Higher Education Providers (NSW),2018,324,512,181,289
+f81fcf775cb663d4740a9480df790b3c,NUHEP_QLD,Non-University Higher Education Providers (QLD),2018,59,105,34,61
+ae87e3456f773553ddc9a1cf25b51720,NUHEP_SA,Non-University Higher Education Providers (SA),2018,33,101,12,37
+7fcd870a9a3ba72f794cc4ca04b72a24,NUHEP_VIC,Non-University Higher Education Providers (VIC),2018,21,33,17,24
+917da0eabb03cf397d1342109eb78189,NUHEP_WA,Non-University Higher Education Providers (WA),2018,,10,2,7
 eda658c36726856f3ced9bf9938a638b,3042,Queensland University of Technology,2018,317,830,218,557
 24f16ef06b6a88144ca7c8261c460c4e,3034,RMIT University,2018,91,212,71,158
 a4ee0e08d8546f9cfbe81fcf4c7bca65,3038,Southern Cross University,2018,309,636,188,381
@@ -355,6 +411,14 @@ c92d1abda3e15d3e5d150bd5a2b0cbb0,3020,La Trobe University,2017,140,281,94,198
 7b47a630c4007493532efadad9fd5b6d,3025,Macquarie University,2017,136,354,97,244
 882cdea28e07adbb7c474a302c4b3fc4,3035,Monash University,2017,83,200,54,142
 33cfaa989d153ab594d5591a2b59f19e,1034,Murdoch University,2017,148,294,96,187
+aa18fcc7547b64d66ef7467a2fe91304,NUHEP_ACT,Non-University Higher Education Providers (ACT),2017,5,9,2,3
+b939b0813ba3e74332d620a10c0cc981,NUHEP_MUL,Non-University Higher Education Providers (MUL),2017,,6,1,3
+5304d963d80c841001427927d9b47fa2,NUHEP_NSW,Non-University Higher Education Providers (NSW),2017,301,460,175,274
+75ae7c177fe391efaa455a3e1b50bd46,NUHEP_QLD,Non-University Higher Education Providers (QLD),2017,59,103,31,55
+91fac88ff09f32062de871c4d376e52a,NUHEP_SA,Non-University Higher Education Providers (SA),2017,41,103,14,40
+aa106713510ec1671479a80bdde6e3a7,NUHEP_TAS,Non-University Higher Education Providers (TAS),2017,0,0,0,0
+5a8067b4b81e4ae6606bd6c83898100d,NUHEP_VIC,Non-University Higher Education Providers (VIC),2017,26,39,18,26
+a7bfedd79da993b8398c89bc0b017a4b,NUHEP_WA,Non-University Higher Education Providers (WA),2017,52,59,19,22
 81fe5cb17a4085b71cda183369acc984,3042,Queensland University of Technology,2017,289,771,212,550
 baf7c6db9b320f75004a69fc3f4e3406,3034,RMIT University,2017,87,214,60,148
 91e81b88e3c16d0dd775410dcec91415,3038,Southern Cross University,2017,308,621,178,353
@@ -397,6 +461,14 @@ eb1b33f0f6d7e102a8d96719871dea01,3020,La Trobe University,2016,97,232,68,160
 c55d3820c65744306aa07cd5fe3d5445,3025,Macquarie University,2016,127,317,95,221
 ffc7d787e2e0ddfc0a99cb240948afc6,3035,Monash University,2016,73,172,48,128
 55539ff114487e4424e323190c5bf8a4,1034,Murdoch University,2016,136,276,78,165
+0148b783d1a3ed049b1dc98dd6b1e381,NUHEP_ACT,Non-University Higher Education Providers (ACT),2016,0,,0,2
+963a496b2334e4ef45ecf24c08cf60bd,NUHEP_MUL,Non-University Higher Education Providers (MUL),2016,,7,0,2
+63efa7937220883dfc8e946a33a9db6e,NUHEP_NSW,Non-University Higher Education Providers (NSW),2016,222,373,123,217
+aea7cfebf5a0b4f50b8636db02e8277a,NUHEP_QLD,Non-University Higher Education Providers (QLD),2016,50,87,25,44
+7a1c7de163caf0e804be2728c26a59e0,NUHEP_SA,Non-University Higher Education Providers (SA),2016,59,109,30,58
+f66dc5161c0c07809b3d3e7b4e3b5b60,NUHEP_TAS,Non-University Higher Education Providers (TAS),2016,0,0,0,0
+12240900229e52e742ba0851b7cc4751,NUHEP_VIC,Non-University Higher Education Providers (VIC),2016,22,30,16,21
+81b117db0c8335f077ec571f89b29693,NUHEP_WA,Non-University Higher Education Providers (WA),2016,9,15,5,8
 84c36dbbedd2da825208c8f54544dc8b,3042,Queensland University of Technology,2016,271,728,195,522
 4921937a58dfb804956d6fbe60182007,3034,RMIT University,2016,68,167,47,123
 dfad0a39cbafbf87020ca0fb2e2b1f33,3038,Southern Cross University,2016,282,542,178,344
@@ -439,6 +511,14 @@ f5b9d524956a6bfe65e4c2087381f279,1019,James Cook University,2015,353,779,208,488
 13a6fed08052f8ebfc8742f6b5f583d6,3025,Macquarie University,2015,96,271,66,187
 1f631846b6ccbf7e7b8c23f79d5c2c95,3035,Monash University,2015,74,176,53,125
 055ec73a0ef9fe87c0fa2582cd034735,1034,Murdoch University,2015,108,258,63,160
+2c4e8712562c694c767fd2c0f89fbe28,NUHEP_ACT,Non-University Higher Education Providers (ACT),2015,0,,0,1
+4a8c4117e9b7820e78bceaf1bf113bef,NUHEP_MUL,Non-University Higher Education Providers (MUL),2015,5,,3,4
+11be3f28f64dd2ac4aec2c8c983f24c7,NUHEP_NSW,Non-University Higher Education Providers (NSW),2015,192,318,130,213
+3eb3eabd8d7d77ab743aed644e92c95f,NUHEP_QLD,Non-University Higher Education Providers (QLD),2015,40,80,21,45
+14eae51546e6964d8d2dfaa501fcd438,NUHEP_SA,Non-University Higher Education Providers (SA),2015,62,94,30,49
+d64dd14ba7c29051fc2e8c84f41129c7,NUHEP_TAS,Non-University Higher Education Providers (TAS),2015,0,,0,0
+e8e7b9a7e7f58fc7a1fd6a998025ae1f,NUHEP_VIC,Non-University Higher Education Providers (VIC),2015,11,23,8,15
+924d0ea96b964010fac6273fe7e42ddd,NUHEP_WA,Non-University Higher Education Providers (WA),2015,,9,1,6
 8deef5a9847b9c31e3d03a92da3a0e66,3042,Queensland University of Technology,2015,237,655,172,476
 01f214f18a9b4cf7be19f996524932a0,3034,RMIT University,2015,74,157,59,118
 f46c5a8027440f761bb89febc40bdaad,3038,Southern Cross University,2015,295,529,182,324
