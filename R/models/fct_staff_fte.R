@@ -20,7 +20,12 @@ silver <- bronze |>
 # ==== GOLD ====
 fct_staff_fte <- silver |>
   dplyr::rename(staff_fte = fte_staff_count, broad_org_unit = organisational_unit) |>
-  dplyr::relocate(institution_code, .after = year)
+  dplyr::relocate(institution_code, .after = year) |>
+  dplyr::mutate(
+    is_professional_staff = current_duties_classification %in% c("Professional", "Non-academic classification level group"),
+    is_academic_staff = `function` %in% c("Teaching only function", "Teaching and research function") &
+      broad_org_unit == "Academic Organisational Units"
+  )
 
 grain <- c("institution_code", "year", "current_duties_classification", "function", "gender",
            "broad_org_unit", "work_contract")
