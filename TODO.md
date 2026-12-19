@@ -1,15 +1,15 @@
 # TODO
 
-Running list. Update after each task. Last review: 2026-12-15 (main = a9c78d4).
+Running list. Update after each task. Last review: 2026-12-19 (main = 6d4508e).
 
 ## Data and tests
 
--   [ ] Fix 3 failing dim-coverage rules (`tests/testthat/test-dims.R`):
-    -   "Not Provided" in fct_award_course_completion type_of_attendance (2021-2025)
-    -   broad liability "Overseas fee-paying students" in fct_student_load
-    -   course level pair Non-Award -\> Non-Award/Microcredentials in fct_student_load (2021-2023)
--   [ ] Test redesign, next items: reconciliation checks across facts, value ranges, test runner and report.
--   [ ] Slow sum tests (SLOW_TESTS=true): maybe models write small totals files instead.
+-   [ ] Test redesign, next items: value ranges, test runner and report.
+-   [ ] Reconciliation flags still open (`tests/reconcile/`):
+    -   Avondale (2252) and CMU (4374) are inside NUHEP_NSW / NUHEP_SA in the section tables, separate in the pivots.
+    -   Load pivot puts domestic non-award under Domestic fee-paying from 2020 (Other domestic before).
+    -   Griffith (3032) and JCU (1019) 2024 load ~1,000 below Section 5; check against the 2024-edition pivot.
+    -   Professional staff 2017-2020: pivot 3-5 FTE per institution below the student-staff ratio table.
 -   [ ] Floating-point noise in fct_student_staff_ratio ratios.
 -   [ ] Full rebuild takes \~14 min (was \~5.5). Pivot facts alone take \< 30 s each, so look elsewhere.
 -   [ ] `fact_column_values()` default path is relative to cwd; tests must pass `files =`.
@@ -38,3 +38,6 @@ Running list. Update after each task. Last review: 2026-12-15 (main = a9c78d4).
 -   `broad_field_of_education_secondary` NA -> "Not a Combined Course" in gold; dbml field-of-education column names match the CSVs.
 -   Dim coverage as validate code-list rules (`col %vin% dim_x`, `ref =`), one test per rule; failures list missing values with row count and years. Now also checks year, org unit, research codes and block-grant programs.
 -   Field of education: pre-2021 spellings mapped to the dim names (`fix_field_of_education()`) in load, enrolment and completions; column `broad_field_of_education` in load and dim_field_of_education.
+-   Dim-coverage failures fixed: "Not provided" type of attendance in completions; "Overseas students" in load; Non-Award -> Non-Award/Microcredentials in load, enrolment and dim_course_level.
+-   Reconciliation tests: hard invariants (`test-invariants.R`) and soft z-score/bias checks across facts (`test-reconcile.R`, reports in `tests/reconcile/`). Load maps overseas citizens to Overseas students.
+-   Old per-fact and slow (SLOW_TESTS) tests removed.
