@@ -2,7 +2,7 @@
 # Grain: year x institution x citizenship x course level x field x gender x liability status x commencing.
 # Source: student load pivot tables, 2021 edition (2016-2021) + 2025 edition (2021-2025).
 source("R/utils/utils_pivot_cache.R")
-source("R/utils/utils_reference.R")   # add_institution_code()
+source("R/utils/utils_reference.R") 
 
 # ==== BRONZE: read pivot caches, stack editions ====
 bronze <- read_pivot_editions(c(
@@ -15,8 +15,12 @@ silver <- bronze |>
   dplyr::mutate(dplyr::across(dplyr::where(is.character), \(x) dplyr::na_if(trimws(x), ""))) |>
   add_institution_code(name_col = "institution", state_col = "state") |>
   dplyr::select(-state) |>
-  dplyr::mutate(discipline = fix_field_of_education(discipline),
-                liability_status = dplyr::recode(liability_status, "Overseas fee-paying students" = "Overseas students")) |>
+  dplyr::mutate(
+    discipline = fix_field_of_education(discipline),
+    liability_status = dplyr::recode(liability_status, "Overseas fee-paying students" = "Overseas students"),
+    dplyr::across(c(detailed_course_level, broad_course_level),
+                  \(x) dplyr::recode(x, "Non-Award" = "Non-Award/Microcredentials"))
+  ) |>
   dplyr::summarise(student_load = sum(student_load), .by = -student_load)
 
 # ==== GOLD ====
