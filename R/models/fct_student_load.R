@@ -18,6 +18,7 @@ silver <- bronze |>
   dplyr::mutate(
     discipline = fix_field_of_education(discipline),
     liability_status = dplyr::recode(liability_status, "Overseas fee-paying students" = "Overseas students"),
+    liability_status = dplyr::if_else(citizenship == "Overseas", "Overseas students", liability_status, missing = liability_status),
     dplyr::across(c(detailed_course_level, broad_course_level),
                   \(x) dplyr::recode(x, "Non-Award" = "Non-Award/Microcredentials"))
   ) |>

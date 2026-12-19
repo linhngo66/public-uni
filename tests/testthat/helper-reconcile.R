@@ -16,8 +16,8 @@ expect_no_rows <- function(df, rule) {
 # Sum by `by`. incomplete = a suppressed (NA) cell among those summed.
 agg <- function(df, value, by) {
   df |>
-    dplyr::summarise(value = sum(.data[[value]], na.rm = TRUE),
-                     incomplete = any(is.na(.data[[value]])), .by = dplyr::all_of(by))
+    dplyr::summarise(incomplete = any(is.na(.data[[value]])),
+                     value = sum(.data[[value]], na.rm = TRUE), .by = dplyr::all_of(by))
 }
 
 # Published vs perturbed totals, years in both only.

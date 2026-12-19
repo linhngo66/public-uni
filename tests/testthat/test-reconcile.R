@@ -7,12 +7,12 @@ test_that("staff FTE: pivot vs student-staff ratio (professional, academic)", {
 
   report_reconcile("staff_professional", reconcile(
     agg(ssr, "staff_fte_professional", inst_year),
-    agg(dplyr::filter(fte, is_professional_staff), "staff_fte", inst_year),
+    agg(dplyr::mutate(fte, staff_fte = staff_fte * is_professional_staff), "staff_fte", inst_year),
     inst_year
   ))
   report_reconcile("staff_academic", reconcile(
     agg(ssr, "staff_fte_academic", inst_year),
-    agg(dplyr::filter(fte, is_academic_staff), "staff_fte", inst_year),
+    agg(dplyr::mutate(fte, staff_fte = staff_fte * is_academic_staff), "staff_fte", inst_year),
     inst_year
   ))
 })
