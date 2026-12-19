@@ -4,7 +4,7 @@ key_rules <- validate::validator(is_unique(key), is_complete(key))
 
 for (name in tables) {
   test_that(paste(name, "has a unique, non-null key"), {
-    df <- read_data(name)
+    df <- read_data(name, text = TRUE)
     key_col <- if (startsWith(name, "fct_")) "id" else names(df)[1]
     df <- dplyr::rename(df, key = dplyr::all_of(key_col))
     cf <- validate::confront(df, key_rules)

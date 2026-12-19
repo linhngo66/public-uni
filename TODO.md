@@ -12,7 +12,6 @@ Running list. Update after each task. Last review: 2026-12-19 (main = 6d4508e).
     -   Professional staff 2017-2020: pivot 3-5 FTE per institution below the student-staff ratio table.
 -   [ ] Floating-point noise in fct_student_staff_ratio ratios.
 -   [ ] Full rebuild takes \~14 min (was \~5.5). Pivot facts alone take \< 30 s each, so look elsewhere.
--   [ ] `fact_column_values()` default path is relative to cwd; tests must pass `files =`.
 -   [ ] Model header "Grain:" lines are older/shorter than the dbml grain notes; align.
 
 ## Schema docs (schema/he_warehouse_docs.dbml)

@@ -1,29 +1,29 @@
 # Dim coverage test
-course_level <- read_data("dim_course_level")
-org_unit <- read_data("dim_org_unit")
-liability <- read_data("dim_liability_status")
-subcategory <- read_data("dim_research_income_subcategory")
+course_level <- read_data("dim_course_level", text = TRUE)
+org_unit <- read_data("dim_org_unit", text = TRUE)
+liability <- read_data("dim_liability_status", text = TRUE)
+subcategory <- read_data("dim_research_income_subcategory", text = TRUE)
 
 ref <- list(
-  dim_year                   = read_data("dim_year")$year,
-  dim_gender                 = read_data("dim_gender")$gender,
-  dim_citizenship            = unique(read_data("dim_residence_status")$citizenship),
-  dim_residence_status       = read_data("dim_residence_status")$residence_status,
+  dim_year                   = read_data("dim_year", text = TRUE)$year,
+  dim_gender                 = read_data("dim_gender", text = TRUE)$gender,
+  dim_citizenship            = unique(read_data("dim_residence_status", text = TRUE)$citizenship),
+  dim_residence_status       = read_data("dim_residence_status", text = TRUE)$residence_status,
   dim_course_level_pair      = paste(course_level$detailed_course_level, course_level$broad_course_level),
-  dim_field_of_education     = read_data("dim_field_of_education")$broad_field_of_education,
-  dim_mode_of_attendance     = read_data("dim_mode_of_attendance")$mode_of_attendance,
-  dim_type_of_attendance     = read_data("dim_type_of_attendance")$type_of_attendance,
-  dim_special_course         = read_data("dim_special_course")$special_course,
+  dim_field_of_education     = read_data("dim_field_of_education", text = TRUE)$broad_field_of_education,
+  dim_mode_of_attendance     = read_data("dim_mode_of_attendance", text = TRUE)$mode_of_attendance,
+  dim_type_of_attendance     = read_data("dim_type_of_attendance", text = TRUE)$type_of_attendance,
+  dim_special_course         = read_data("dim_special_course", text = TRUE)$special_course,
   dim_liability_status       = liability$detailed_liability_status,
   dim_broad_liability_status = unique(liability$broad_liability_status),
-  dim_help_type              = read_data("dim_help_type")$help_type,
-  dim_loan_type              = read_data("dim_loan_type")$loan_type,
-  dim_equity_group           = read_data("dim_equity_group")$equity_group,
+  dim_help_type              = read_data("dim_help_type", text = TRUE)$help_type,
+  dim_loan_type              = read_data("dim_loan_type", text = TRUE)$loan_type,
+  dim_equity_group           = read_data("dim_equity_group", text = TRUE)$equity_group,
   dim_broad_org_unit         = unique(org_unit$broad_org_unit),
   dim_org_unit_pair          = paste(org_unit$broad_org_unit, org_unit$detailed_org_unit),
-  dim_research_category      = read_data("dim_research_income_category")$category_code,
+  dim_research_category      = read_data("dim_research_income_category", text = TRUE)$category_code,
   dim_research_subcategory_pair = paste(subcategory$category_code, subcategory$subcategory_code),
-  dim_rbg_program            = read_data("dim_rbg_program")$program_code
+  dim_rbg_program            = read_data("dim_rbg_program", text = TRUE)$program_code
 )
 
 pivot_student_rules <- validate::validator(
@@ -101,7 +101,7 @@ rules <- list(
 )
 
 for (fact in names(rules)) {
-  df <- read_data(fact)
+  df <- read_data(fact, text = TRUE)
   cf <- validate::confront(df, rules[[fact]], ref = ref)
   s <- validate::summary(cf)
   year_col <- intersect(c("year", "cohort_start_year"), names(df))[1]

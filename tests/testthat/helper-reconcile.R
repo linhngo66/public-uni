@@ -1,12 +1,5 @@
 # Reconciliation helpers
 
-read_fact <- function(name) {
-  path <- file.path(root, "data", paste0(name, ".csv"))
-  text_cols <- intersect(c("id", "institution_code"), names(readr::read_csv(path, n_max = 0, show_col_types = FALSE)))
-  types <- do.call(readr::cols, stats::setNames(as.list(rep("c", length(text_cols))), text_cols))
-  readr::read_csv(path, col_types = types, progress = FALSE, show_col_types = FALSE)
-}
-
 # no violating rows.
 expect_no_rows <- function(df, rule) {
   shown <- utils::capture.output(print(utils::head(df, 10)))

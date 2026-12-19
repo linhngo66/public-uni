@@ -1,7 +1,7 @@
 # Every fact carries a valid institution_code that joins dim_institution.
 fct_files <- list.files(file.path(root, "data"), pattern = "^fct_.*\\.csv$")
-dim <- read_data("dim_institution")
-facts <- fact_column_values(c("institution_code", "institution"), files = file.path(root, "data", fct_files))
+dim <- read_data("dim_institution", text = TRUE)
+facts <- fact_column_values(c("institution_code", "institution"))
 
 test_that("every fact has institution_code, with no NAs", {
   for (f in fct_files) {
