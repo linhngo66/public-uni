@@ -22,7 +22,8 @@ silver <- bronze |>
 fct_award_course_completion <- silver |>
   dplyr::relocate(institution_code, .after = year) |>
   dplyr::select(-state) |>
-  tidyr::replace_na(list(broad_field_of_education_secondary = "Not a Combined Course"))
+  tidyr::replace_na(list(broad_field_of_education_secondary = "Not a Combined Course")) |> 
+  dplyr::mutate(type_of_attendance = dplyr::recode(type_of_attendance, "Not Provided" = "Not provided"))
 
 grain <- c("institution_code", "year", "citizenship", "detailed_course_level",
            "broad_field_of_education_primary", "broad_field_of_education_secondary", "gender",
