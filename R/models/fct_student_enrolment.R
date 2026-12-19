@@ -15,7 +15,11 @@ silver <- bronze |>
   dplyr::mutate(dplyr::across(dplyr::where(is.character), \(x) dplyr::na_if(trimws(x), ""))) |>
   add_institution_code(name_col = "institution", state_col = "state") |>
   dplyr::select(-state) |>
-  dplyr::mutate(dplyr::across(dplyr::starts_with("broad_field_of_education"), fix_field_of_education)) |>
+  dplyr::mutate(
+    dplyr::across(dplyr::starts_with("broad_field_of_education"), fix_field_of_education),
+    dplyr::across(c(detailed_course_level, broad_course_level),
+                  \(x) dplyr::recode(x, "Non-Award" = "Non-Award/Microcredentials"))
+  ) |>
   dplyr::summarise(enrolment_count = sum(enrolment_count), .by = -enrolment_count)
 
 # ==== GOLD ====
