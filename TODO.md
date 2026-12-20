@@ -12,7 +12,15 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
 
 ## Schema docs (schema/he_warehouse_docs.dbml)
 
--   [ ] Overview: "Get access to the data" heading is empty.
+-   [ ] Overview: "Get access to the data" heading is empty (link to the Hugging Face dataset once published).
+
+## Publish to Hugging Face
+
+-   [ ] `write_model(df, name)` helper: write Parquet (`nanoparquet`) from the data frame, keep CSV while tests read it. One call per model.
+-   [ ] Stop tracking `data/` in git (`.gitignore`, `git rm --cached data/`); `fct_student_enrolment.csv` is already 90 MB (GitHub limit 100 MB).
+-   [ ] GitHub Action: set up R, run `R/run_all.R` and tests, then `hf upload` the Parquet files (secret `HF_TOKEN`). Publish only when tests pass.
+-   [ ] Dataset card `hf/README.md`: licence (check Dept of Education terms), one `configs` entry per table so the viewer shows each table.
+-   Note: Parquet (zstd) is ~10x smaller: enrolment 90.3 -> 8.5 MB, completions 38.2 -> 3.8 MB, load 31.8 -> 4.0 MB. DuckDB (installed) can write it.
 
 ## Done
 
