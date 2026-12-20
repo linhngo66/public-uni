@@ -1,7 +1,9 @@
 # fct_financial_metric: financial health metrics, one column per metric.
 # Grain: institution x year.
-# Source: data/fct_financial_performance, _position, _cash_flow, fct_student_load, fct_staff_fte (built first by run_all.R).
+# Source: data/fct_financial_performance, _position, _cash_flow, fct_student_load, fct_staff_fte, fct_research_income,
+# fct_research_block_grant (built first by run_all.R).
 # A-F use the whole institution; G-H use Higher education amounts (student and staff data exclude VET).
+# J uses HERDC research income and RBG RTP + RSP, not finance lines.
 source("R/utils/utils_financial.R")
 source("R/utils/utils_reference.R")
 
@@ -20,6 +22,8 @@ position    <- with_levels(read_fact("fct_financial_position"))
 cash_flow   <- with_levels(read_fact("fct_financial_cash_flow"))
 load        <- read_fact("fct_student_load")
 staff       <- read_fact("fct_staff_fte")
+herdc       <- read_fact("fct_research_income")
+rbg         <- read_fact("fct_research_block_grant")
 
 # ==== SILVER: amounts per institution-year ====
 domestic_codes  <- c("REV_CGS", "REV_HECS_HELP", "REV_FEE_HELP", "REV_UPFRONT_CONTRIBUTIONS", "REV_FEE_DOMESTIC_PG",
@@ -83,8 +87,13 @@ fte <- dplyr::summarise(staff,
   fte              = sum(staff_fte),
   fte_academic     = sum(staff_fte[!is_professional_staff]),
   fte_non_academic = sum(staff_fte[is_professional_staff]),
+  fte_research     = sum(staff_fte[`function` %in% c("Research only function", "Teaching and research function")]),
   .by = dplyr::all_of(by)
 )
+
+research <- dplyr::summarise(herdc, research_income = sum(amount_aud), .by = dplyr::all_of(by))
+block_grant <- dplyr::summarise(dplyr::filter(rbg, program_code %in% c("RTP", "RSP")), block_grant = sum(amount_aud),
+                                .by = dplyr::all_of(by))
 
 # ==== GOLD ====
 pct   <- function(n, d) dplyr::if_else(d > 0, round(100 * n / d, 2), NA_real_)
@@ -98,6 +107,8 @@ fct_financial_metric <- income |>
   dplyr::left_join(cash, by = by) |>
   dplyr::left_join(students, by = by) |>
   dplyr::left_join(fte, by = by) |>
+  dplyr::left_join(research, by = by) |>
+  dplyr::left_join(block_grant, by = by) |>
   dplyr::arrange(institution_code, year) |>
   dplyr::mutate(
     prior_revenue = dplyr::if_else(dplyr::lag(year) == year - 1L, dplyr::lag(revenue), NA_real_),
@@ -149,7 +160,12 @@ fct_financial_metric <- income |>
     employee_cost_per_fte_aud     = per(employee_he, fte),
     academic_cost_per_fte_aud     = per(academic_he, fte_academic),
     non_academic_cost_per_fte_aud = per(non_academic_he, fte_non_academic),
-    revenue_per_fte_aud           = per(revenue_he, fte)
+    revenue_per_fte_aud           = per(revenue_he, fte),
+    # J. Finance + research
+    research_income_revenue_pct          = pct(research_income, revenue),
+    block_grant_revenue_pct              = pct(block_grant, revenue),
+    research_income_per_fte_aud          = per(research_income, fte_research),
+    international_research_subsidy_ratio = ratio(international_he, research_income)
   ) |>
   dplyr::left_join(dplyr::distinct(performance, institution_code, year, institution), by = by) |>
   dplyr::relocate(institution, .after = institution_code) |>

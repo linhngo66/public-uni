@@ -859,11 +859,11 @@ Table fct_financial_metric [headercolor: #2F6B3A] {
   academic_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Academic Employee Benefits / FTE of staff who are not professional staff. Are academic salaries high or low compared with peers?']
   non_academic_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Non-Academic Employee Benefits / FTE where is_professional_staff. Same, for professional staff.']
   revenue_per_fte_aud decimal(16, 2) [note: 'Higher education revenue / staff FTE. How productive is the workforce?']
-  // J. Finance + research: PLANNED, not built yet (see table note)
-  research_intensity_pct decimal(8, 2) [note: 'PLANNED, not in the data yet. Research income / revenue x 100. How research-focused is it?']
-  block_grant_revenue_pct decimal(8, 2) [note: 'PLANNED, not in the data yet. Research block grant (RTP + RSP) / revenue x 100. How dependent is it on block grants?']
-  research_income_per_fte_aud decimal(16, 2) [note: 'PLANNED, not in the data yet. Research income / research-active academic FTE. How good are researchers at winning funds?']
-  international_research_subsidy_ratio decimal(8, 4) [note: 'PLANNED, not in the data yet. Fee Paying Overseas Students / research income. Proxy for how much international fees could fund research.']
+  // J. Finance + research (research income = HERDC total, fct_research_income)
+  research_income_revenue_pct decimal(8, 2) [note: 'HERDC research income (all categories) / revenue x 100. How research-focused is it? HERDC counts income by its own rules, so it does not match any finance line.']
+  block_grant_revenue_pct decimal(8, 2) [note: 'Research block grant RTP + RSP (fct_research_block_grant, same year) / revenue x 100. Empty when there is no RBG row (Avondale 2023). How dependent is it on block grants?']
+  research_income_per_fte_aud decimal(16, 2) [note: 'HERDC research income / FTE of staff with a Research only or Teaching and research function (casuals included). Very high where research FTE is tiny (Batchelor: 1.5-6 FTE). How good are researchers at winning funds?']
+  international_research_subsidy_ratio decimal(8, 4) [note: 'Higher education Fee Paying Overseas Students / HERDC research income. Large for universities with little research. Proxy for how much international fees could fund research.']
 
   indexes {
     (institution_code, year) [unique, name: 'grain']
