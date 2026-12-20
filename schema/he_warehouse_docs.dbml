@@ -42,12 +42,9 @@ Project "he_statistics_warehouse" {
     ## Before you analyse
     - **Small differences in totals:** detailed student counts are slightly adjusted by the Department to protect privacy, so their sums can differ a little from summary tables.
     - **2025 staff:** casual staff are published a year late, so 2025 staff totals exclude them.
-    - **Mergers:** each university keeps its own code across years.
-    - **Research funding:** amounts are in dollars as reported or allocated, not adjusted for inflation. The research files also cover some providers outside Table A; filter on `dim_institution.provider_table` for Table A only.
-    - **Finances:** amounts are in dollars (published in $'000), not adjusted for inflation. They cover Table A and Table B providers. In `fct_financial_performance`, expenses are negative so that rows add up to the result. Dual-sector universities include their VET (TAFE) activity; filter `sector` for Higher education only.
-      
-    ## Get access to the data
     
+    ## Get access to the data
+    Download every table as a CSV file from Hugging Face: [huggingface.co/datasets/lindseyngo66/public-uni](https://huggingface.co/datasets/lindseyngo66/public-uni)
   '''
 }
 

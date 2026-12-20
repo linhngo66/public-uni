@@ -10,16 +10,11 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
     -   Griffith (3032) and JCU (1019) 2024 load \~1,000 below Section 5; check against the 2024-edition pivot.
     -   Professional staff 2017-2020: pivot 3-5 FTE per institution below the student-staff ratio table.
 
-## Schema docs (schema/he_warehouse_docs.dbml)
-
--   [ ] Overview: "Get access to the data" heading is empty (link to the Hugging Face dataset once published).
-
 ## Publish to Hugging Face
 
 -   [ ] `write_model(df, name)` helper: write Parquet (`nanoparquet`) from the data frame, keep CSV while tests read it. One call per model.
 -   [ ] Stop tracking `data/` in git (`.gitignore`, `git rm --cached data/`); `fct_student_enrolment.csv` is already 90 MB (GitHub limit 100 MB).
 -   [ ] GitHub Action: set up R, run `R/run_all.R` and tests, then `hf upload` the Parquet files (secret `HF_TOKEN`). Publish only when tests pass.
--   [ ] Dataset card `hf/README.md`: licence (check Dept of Education terms), one `configs` entry per table so the viewer shows each table.
 -   Note: Parquet (zstd) is ~10x smaller: enrolment 90.3 -> 8.5 MB, completions 38.2 -> 3.8 MB, load 31.8 -> 4.0 MB. DuckDB (installed) can write it.
 
 ## Done
@@ -45,3 +40,4 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
 -   Finance 2018-2024: dim_financial_item, fct_financial_performance (by sector; expenses negative), fct_financial_position, fct_financial_cash_flow, fct_financial_metric (sections A-J; J uses HERDC research income and RBG RTP + RSP, not finance lines); `is_dual_sector` on dim_institution. Tests in `test-financial.R` against the source workbooks; dbml documented.
 -   Staff dims built: dim_staff_duties_classification, dim_staff_function, dim_work_contract; dim coverage rules for fct_staff_fte, `is_professional_staff` checked against the dim. dbml updated (staff flags, example uses them).
 -   Renamed columns: `function` -> `staff_function` (dim_staff_function, fct_staff_fte), `value` -> `metric_value` (fct_student_outcome_rate); money columns end in `amount_aud` (fct_student_help_amount: `charged_amount_aud`, `upfront_amount_aud`, `debt_amount_aud`). dbml: `is_active` added; overview lists Table A and B (plus CMU and non-university providers), no `agg_`.
+-   `README.md` at the repo root, used as the GitHub readme and the Hugging Face dataset card: CC BY 4.0, one `configs` entry per CSV table, links to Hugging Face (lindseyngo66/public-uni), dbdocs and GitHub. dbml overview "Get access to the data" links to the Hugging Face dataset.
