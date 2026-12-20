@@ -4,6 +4,10 @@ org_unit <- read_data("dim_org_unit", text = TRUE)
 liability <- read_data("dim_liability_status", text = TRUE)
 subcategory <- read_data("dim_research_income_subcategory", text = TRUE)
 duties <- read_data("dim_staff_duties_classification", text = TRUE)
+financial_item <- read_data("dim_financial_item", text = TRUE)
+financial_item_pair <- function(statement) {
+  with(financial_item[financial_item$statement == statement, ], paste(financial_item_code, financial_item))
+}
 
 ref <- list(
   dim_year                   = read_data("dim_year", text = TRUE)$year,
@@ -28,7 +32,11 @@ ref <- list(
   dim_staff_duties_classification = duties$current_duties_classification,
   dim_staff_professional_pair = paste(duties$current_duties_classification, duties$is_professional_classification),
   dim_staff_function         = read_data("dim_staff_function", text = TRUE)$`function`,
-  dim_work_contract          = read_data("dim_work_contract", text = TRUE)$work_contract
+  dim_work_contract          = read_data("dim_work_contract", text = TRUE)$work_contract,
+  dim_financial_item_performance = financial_item_pair("Income statement"),
+  dim_financial_item_position    = financial_item_pair("Balance sheet"),
+  dim_financial_item_cash_flow   = financial_item_pair("Cash flow"),
+  financial_sector           = c("Higher education", "VET")
 )
 
 pivot_student_rules <- validate::validator(
@@ -106,6 +114,19 @@ rules <- list(
   fct_research_block_grant = validate::validator(
     year %vin% dim_year,
     program_code %vin% dim_rbg_program
+  ),
+  fct_financial_performance = validate::validator(
+    year %vin% dim_year,
+    paste(financial_item_code, financial_item) %vin% dim_financial_item_performance,
+    sector %vin% financial_sector
+  ),
+  fct_financial_position = validate::validator(
+    year %vin% dim_year,
+    paste(financial_item_code, financial_item) %vin% dim_financial_item_position
+  ),
+  fct_financial_cash_flow = validate::validator(
+    year %vin% dim_year,
+    paste(financial_item_code, financial_item) %vin% dim_financial_item_cash_flow
   )
 )
 
