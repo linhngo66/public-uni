@@ -1,6 +1,6 @@
 # TODO
 
-Running list. Update after each task. Last review: 2026-12-19 (main = 6d4508e).
+Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
 
 ## Data and tests
 
@@ -11,7 +11,6 @@ Running list. Update after each task. Last review: 2026-12-19 (main = 6d4508e).
     -   Griffith (3032) and JCU (1019) 2024 load ~1,000 below Section 5; check against the 2024-edition pivot.
     -   Professional staff 2017-2020: pivot 3-5 FTE per institution below the student-staff ratio table.
 -   [ ] Floating-point noise in fct_student_staff_ratio ratios.
--   [ ] Full rebuild takes \~14 min (was \~5.5). Pivot facts alone take \< 30 s each, so look elsewhere.
 -   [ ] Model header "Grain:" lines are older/shorter than the dbml grain notes; align.
 
 ## Schema docs (schema/he_warehouse_docs.dbml)
@@ -40,3 +39,5 @@ Running list. Update after each task. Last review: 2026-12-19 (main = 6d4508e).
 -   Dim-coverage failures fixed: "Not provided" type of attendance in completions; "Overseas students" in load; Non-Award -> Non-Award/Microcredentials in load, enrolment and dim_course_level.
 -   Reconciliation tests: hard invariants (`test-invariants.R`) and soft z-score/bias checks across facts (`test-reconcile.R`, reports in `tests/reconcile/`). Load maps overseas citizens to Overseas students.
 -   Old per-fact and slow (SLOW_TESTS) tests removed.
+-   Test readers merged into `read_data(name, text =)`; `fact_column_values()` moved to test helpers (utils_dim.R removed).
+-   Full rebuild (`R/run_all.R`) back to ~3 min; all models build with no warnings, tests pass.
