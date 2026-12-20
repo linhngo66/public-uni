@@ -1,4 +1,4 @@
-id,institution_code,institution,year,loan_type,amount_charged,amount_paid_upfront,debt_amount
+id,institution_code,institution,year,loan_type,charged_amount_aud,upfront_amount_aud,debt_amount_aud
 85a3cf48e0fc54468c1bcde4fdf55bff,3006,Australian Catholic University,2025,CPS,181097499,19690175,161407324
 513d63984b721f1799e9082cfed1cd23,3006,Australian Catholic University,2025,Domestic fee-paying,15213968,3941538,11272430
 2190fd459ac626a1d2d6fb80ad5a9641,2252,Avondale University,2025,CPS,3127805,746596,2381209

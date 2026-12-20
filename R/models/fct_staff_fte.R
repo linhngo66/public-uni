@@ -1,5 +1,5 @@
 # fct_staff_fte: staff count and FTE.
-# Grain: year x institution x gender x duties x function x org unit x work contract.
+# Grain: year x institution x gender x duties x staff_function x org unit x work contract.
 # Source: staff pivot tables, 2021 edition (2017-2021) + 2025 edition (2021-2025).
 source("R/utils/utils_pivot_cache.R")
 source("R/utils/utils_reference.R")   # add_institution_code()
@@ -19,15 +19,15 @@ silver <- bronze |>
 
 # ==== GOLD ====
 fct_staff_fte <- silver |>
-  dplyr::rename(staff_fte = fte_staff_count, broad_org_unit = organisational_unit) |>
+  dplyr::rename(staff_fte = fte_staff_count, broad_org_unit = organisational_unit, staff_function = `function`) |>
   dplyr::relocate(institution_code, .after = year) |>
   dplyr::mutate(
     is_professional_staff = current_duties_classification %in% c("Professional", "Non-academic classification level group"),
-    is_academic_staff = `function` %in% c("Teaching only function", "Teaching and research function") &
+    is_academic_staff = staff_function %in% c("Teaching only function", "Teaching and research function") &
       broad_org_unit == "Academic Organisational Units"
   )
 
-grain <- c("institution_code", "year", "current_duties_classification", "function", "gender",
+grain <- c("institution_code", "year", "current_duties_classification", "staff_function", "gender",
            "broad_org_unit", "work_contract")
 fct_staff_fte <- add_id(fct_staff_fte, grain)
 

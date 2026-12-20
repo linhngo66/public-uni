@@ -1,7 +1,7 @@
 # fct_student_help_amount: HELP amounts charged, paid up front and deferred as debt.
 # Grain: institution x year x loan_type.
 # Source: Section 5, Table 5.8, 2015-2025.
-# Note: amount_charged is not always paid up front + debt in the source.
+# Note: charged_amount_aud is not always paid up front + debt in the source.
 source("R/utils/utils_excel.R")
 source("R/utils/utils_parse.R")
 source("R/utils/utils_reference.R")
@@ -9,8 +9,8 @@ source("R/utils/utils_reference.R")
 folder <- "data-raw/source/student/section-5-liability-status"
 
 # ==== BRONZE: read Table 5.8, all years ====
-measure_lookup <- c("amount charged" = "amount_charged", "amount paid up front" = "amount_paid_upfront",
-                    "help debt" = "debt_amount")
+measure_lookup <- c("amount charged" = "charged_amount_aud", "amount paid up front" = "upfront_amount_aud",
+                    "help debt" = "debt_amount_aud")
 
 # Table 5.8 -> long: institution_raw, loan_type, measure, value_raw.
 # Two blocks (CPS, domestic fee-paying) of 3 measure columns.
@@ -33,7 +33,7 @@ read_help_amount_sheet <- function(raw) {
   body[, measure_cols] |>
     stats::setNames(paste(rep(loan_type, each = 3), measure_lookup[labels[measure_cols]], sep = "__")) |>
     dplyr::mutate(institution_raw = squish(institution_raw)) |>
-    dplyr::filter(!is.na(.data[[paste0(loan_type[1], "__amount_charged")]]),
+    dplyr::filter(!is.na(.data[[paste0(loan_type[1], "__charged_amount_aud")]]),
                   !grepl("^total|^% change", institution_raw, ignore.case = TRUE)) |>
     tidyr::pivot_longer(-institution_raw, names_to = c("loan_type", "measure"), names_sep = "__",
                         values_to = "value_raw")
@@ -59,7 +59,7 @@ silver <- bronze |>
 fct_student_help_amount <- silver |>
   dplyr::select(institution_code, institution, year, loan_type, measure, value) |>
   tidyr::pivot_wider(names_from = measure, values_from = value) |>
-  dplyr::select(institution_code, institution, year, loan_type, amount_charged, amount_paid_upfront, debt_amount) |>
+  dplyr::select(institution_code, institution, year, loan_type, charged_amount_aud, upfront_amount_aud, debt_amount_aud) |>
   dplyr::arrange(dplyr::desc(year), institution, loan_type)
 
 grain <- c("institution_code", "year", "loan_type")

@@ -70,7 +70,7 @@ silver <- bronze |>
 
 # ==== GOLD ====
 fct_student_outcome_rate <- silver |>
-  dplyr::select(institution_code, institution, year, population, equity_group, metric, unit, value) |>
+  dplyr::select(institution_code, institution, year, population, equity_group, metric, unit, metric_value = value) |>
   dplyr::arrange(institution_code, year, population, metric, equity_group)
 
 grain <- c("institution_code", "year", "population", "equity_group", "metric")

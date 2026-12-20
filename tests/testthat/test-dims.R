@@ -31,7 +31,7 @@ ref <- list(
   dim_rbg_program            = read_data("dim_rbg_program", text = TRUE)$program_code,
   dim_staff_duties_classification = duties$current_duties_classification,
   dim_staff_professional_pair = paste(duties$current_duties_classification, duties$is_professional_classification),
-  dim_staff_function         = read_data("dim_staff_function", text = TRUE)$`function`,
+  dim_staff_function         = read_data("dim_staff_function", text = TRUE)$staff_function,
   dim_work_contract          = read_data("dim_work_contract", text = TRUE)$work_contract,
   dim_financial_item_performance = financial_item_pair("Income statement"),
   dim_financial_item_position    = financial_item_pair("Balance sheet"),
@@ -96,7 +96,7 @@ rules <- list(
     broad_org_unit %vin% dim_broad_org_unit,
     current_duties_classification %vin% dim_staff_duties_classification,
     paste(current_duties_classification, is_professional_staff) %vin% dim_staff_professional_pair,
-    `function` %vin% dim_staff_function,
+    staff_function %vin% dim_staff_function,
     work_contract %vin% dim_work_contract
   ),
   fct_staff_fte_ou = validate::validator(

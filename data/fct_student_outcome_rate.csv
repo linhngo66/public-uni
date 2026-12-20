@@ -1,4 +1,4 @@
-id,institution_code,institution,year,population,equity_group,metric,unit,value
+id,institution_code,institution,year,population,equity_group,metric,unit,metric_value
 2fbd5ee1c118b611188364cb647ec22c,1019,James Cook University,2011,Domestic undergraduate,First Nations,access,percent,4.27
 99c5b7945e946b6f84bdb48dcce8b359,1019,James Cook University,2011,Domestic undergraduate,Students with a disability,access,percent,3.85
 6677ea199f9c13b073fa8c5ecbb3bdf0,1019,James Cook University,2011,Domestic undergraduate,First Nations,participation,percent,4.05

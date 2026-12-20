@@ -1,5 +1,5 @@
 // Australian Higher Education Statistics Warehouse
-// Tables: fct_ = facts you query | agg_ = pre-built totals | dim_ = lookup lists
+// Tables: fct_ = facts you query | dim_ = lookup lists
 
 Project "he_statistics_warehouse" {
   database_type: 'DuckDB / Parquet'
@@ -7,7 +7,8 @@ Project "he_statistics_warehouse" {
     # Australian Higher Education Statistics Warehouse
     
     Clean, ready-to-analyse statistics on students, staff, research funding and finances at Australian universities 
-    (Table A providers, 2015-2025; research funding from 1992; finances 2018-2024). 
+    (Table A and B universities, 2015-2025; research funding from 1992; finances 2018-2024).
+    Some tables also include Carnegie Mellon University Australia (Table C) and non-university providers, grouped by state.
     Every fact table states its **grain** (what one row represents) in its note. Most share the same two keys: `institution_code` and `year`.
     
     ## Where to start
@@ -65,6 +66,7 @@ Table dim_institution [headercolor: #374151] {
   state varchar [note: 'From TCSI. MUL = multi-state.']
   provider_table varchar [note: 'A, B or C: TCSI HEP type, the list the university belongs to under the Higher Education Support Act. Non-university for placeholder rows.']
   is_university boolean [not null, note: 'TRUE for universities (Table A/B/C). FALSE for placeholder rows.']
+  is_active boolean [note: 'TRUE if the code is still active in TCSI (no active_to date). FALSE for closed codes, e.g. Carnegie Mellon from 2025. Empty for placeholder rows.']
   is_dual_sector boolean [not null, note: 'TRUE for dual-sector universities (higher education and VET), i.e. those on the dual-sector table of the latest Finance publication. Current value, applied to all years.']
   university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Today\'s network, applied to all years.']
   active_from date [note: 'TCSI effective from date of the code\'s current status, e.g. 2023 for Avondale (became Table B). 1987 = start of the code system. Not the university\'s founding date.']
@@ -196,7 +198,7 @@ Table dim_staff_duties_classification [headercolor: #E2A36B] {
 }
 
 Table dim_staff_function [headercolor: #E2A36B] {
-  function varchar [pk, note: 'Teaching only function, Teaching and research function, Research only function, or Other function.']
+  staff_function varchar [pk, note: 'Teaching only function, Teaching and research function, Research only function, or Other function.']
   is_teaching_function boolean [not null, note: 'TRUE for Teaching only and Teaching and research.']
 
   Note: '**Staff functions**: the main type of work a staff member does.'
@@ -399,9 +401,9 @@ Table fct_student_help_amount [headercolor: #0B5E5E] {
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2015-2025.']
   loan_type varchar [not null, ref: > dim_loan_type.loan_type, note: 'CPS or Domestic fee-paying.']
-  amount_charged decimal(14, 2) [note: 'Total student contributions and fees charged, AUD.']
-  amount_paid_upfront decimal(14, 2) [note: 'Amount students paid up-front, AUD.']
-  debt_amount decimal(14, 2) [note: 'Amount deferred as HELP debt, AUD.']
+  charged_amount_aud decimal(14, 2) [note: 'Total student contributions and fees charged, AUD.']
+  upfront_amount_aud decimal(14, 2) [note: 'Amount students paid up-front, AUD.']
+  debt_amount_aud decimal(14, 2) [note: 'Amount deferred as HELP debt, AUD.']
 
   indexes {
     (institution_code, year, loan_type) [unique, name: 'grain']
@@ -410,8 +412,8 @@ Table fct_student_help_amount [headercolor: #0B5E5E] {
   Note: '''
   **HELP amounts in dollars**: charged, paid up-front and taken as debt. Summary.
   **Grain:** one row per university, year and loan type.
-  - Example: share paid up-front = `amount_paid_upfront / amount_charged`.
-  - `amount_charged` does not always equal `amount_paid_upfront + debt_amount` in the published data; use each column as reported.
+  - Example: share paid up-front = `upfront_amount_aud / charged_amount_aud`.
+  - `charged_amount_aud` does not always equal `upfront_amount_aud + debt_amount_aud` in the published data; use each column as reported.
   - Universities only; non-university providers are excluded.
   '''
 }
@@ -429,7 +431,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
   equity_group varchar [ref: > dim_equity_group.equity_group]
   metric varchar [not null, note: 'attrition, retention, success, access or participation. See the table note for definitions.']
   unit varchar [not null, note: 'percent or ratio.']
-  value decimal(10, 4) [note: 'The rate or ratio. Check unit.']
+  metric_value decimal(10, 4) [note: 'The rate or ratio. Check unit.']
 
   indexes {
     (institution_code, year, population, equity_group, metric) [unique, name: 'grain']
@@ -447,7 +449,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
   | access | Commencing domestic students from the equity group as a % of all commencing domestic students in `year`. |
   | participation | All domestic students from the equity group as a % of all domestic students in `year`. |
 
-  - Always filter on `metric` and `population` first; different metrics sit in the same `value` column.
+  - Always filter on `metric` and `population` first; different metrics sit in the same `metric_value` column.
   - Rates with unit = ratio compare an equity group with everyone else: the group's rate divided by the rate for all students. 1.0 means the same as everyone else; below 1.0 means under-represented (access, participation) or worse outcomes (success, retention).
   **Sources:** Section 15 (2025); Section 16.1 - 16. 3, 16.8 - 16.10 (2025)
   '''
@@ -489,7 +491,7 @@ Table fct_staff_fte [headercolor: #C2650A] {
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2017-2025.']
   current_duties_classification varchar [not null, ref: > dim_staff_duties_classification.current_duties_classification, note: 'Job level.']
-  function varchar [not null, ref: > dim_staff_function.function, note: 'Teaching only, Teaching and research, Research only, or Other function.']
+  staff_function varchar [not null, ref: > dim_staff_function.staff_function, note: 'Teaching only, Teaching and research, Research only, or Other function.']
   gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
   broad_org_unit varchar [not null, note: 'Broad part of the university the staff member works in (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres). Same values as dim_org_unit.broad_org_unit.']
   work_contract varchar [not null, ref: > dim_work_contract.work_contract, note: 'Full-Time and Fractional Full-Time, or Actual Casual.']
@@ -499,12 +501,12 @@ Table fct_staff_fte [headercolor: #C2650A] {
   is_academic_staff boolean [not null, note: 'TRUE for academic staff: Teaching only or Teaching and research function, in an Academic Organisational Unit.']
 
   indexes {
-    (institution_code, year, current_duties_classification, function, gender, broad_org_unit, work_contract) [unique, name: 'grain']
+    (institution_code, year, current_duties_classification, staff_function, gender, broad_org_unit, work_contract) [unique, name: 'grain']
   }
 
   Note: '''
   **Staff numbers and FTE.** Detailed — filter and sum freely.
-  **Grain:** one row per university, year, current duties classification, function, gender, broad organisational unit and work contract. Combinations with no staff have no row.
+  **Grain:** one row per university, year, current duties classification, staff function, gender, broad organisational unit and work contract. Combinations with no staff have no row.
   - Example: academic FTE = filter `is_academic_staff = TRUE`, sum `staff_fte`. Professional FTE = filter `is_professional_staff = TRUE`. Totals are close to the staff FTE in `fct_student_staff_ratio` (detailed counts are perturbed).
   - Organisational unit is broad only here. For the detailed unit groups (OU subgroups), use `fct_staff_fte_ou`.
   - **2025:** casual staff are not yet published, so 2025 totals are lower than earlier years and not directly comparable.

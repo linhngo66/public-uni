@@ -87,7 +87,7 @@ fte <- dplyr::summarise(staff,
   fte              = sum(staff_fte),
   fte_academic     = sum(staff_fte[!is_professional_staff]),
   fte_non_academic = sum(staff_fte[is_professional_staff]),
-  fte_research     = sum(staff_fte[`function` %in% c("Research only function", "Teaching and research function")]),
+  fte_research     = sum(staff_fte[staff_function %in% c("Research only function", "Teaching and research function")]),
   .by = dplyr::all_of(by)
 )
 

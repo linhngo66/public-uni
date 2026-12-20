@@ -1,4 +1,4 @@
-id,year,institution_code,institution,gender,current_duties_classification,function,broad_org_unit,work_contract,staff_count,staff_fte,is_professional_staff,is_academic_staff
+id,year,institution_code,institution,gender,current_duties_classification,staff_function,broad_org_unit,work_contract,staff_count,staff_fte,is_professional_staff,is_academic_staff
 c01b6b260f400ace6e52eaaa8d11c957,2017,3033,The Australian National University,Female,Non-academic classification level group,Other function,Academic Organisational Units,Actual Casual,0,80.88,TRUE,FALSE
 9804129b0642f6ed5c529212dfc2a5a1,2017,3033,The Australian National University,Female,Senior lecturer (Level C),Other function,Academic Organisational Units,Full-Time and Fractional Full-Time,2,1.404,FALSE,FALSE
 4e373484b74203bd90b620ff5d40fd2f,2017,3033,The Australian National University,Female,Below lecturer (Level A),Other function,Academic Organisational Units,Full-Time and Fractional Full-Time,4,3.1,FALSE,FALSE

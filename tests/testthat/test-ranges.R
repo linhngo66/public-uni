@@ -50,9 +50,9 @@ ranges <- tibble::tribble(
   "fct_student_first_nations",     "student_enrolment",                 0,    Inf,
   "fct_student_first_nations",     "student_load_commencing",           0,    Inf,
   "fct_student_first_nations",     "student_load",                      0,    Inf,
-  "fct_student_help_amount",       "amount_charged",                    0,    Inf,
-  "fct_student_help_amount",       "amount_paid_upfront",               0,    Inf,
-  "fct_student_help_amount",       "debt_amount",                       0,    Inf,
+  "fct_student_help_amount",       "charged_amount_aud",                0,    Inf,
+  "fct_student_help_amount",       "upfront_amount_aud",                0,    Inf,
+  "fct_student_help_amount",       "debt_amount_aud",                   0,    Inf,
   "fct_student_help_assistance",   "help_recipients",                   0,    Inf,
   "fct_student_help_assistance",   "student_load",                      0,    Inf,
   "fct_student_liability_status",  "student_load",                      0,    Inf,
@@ -85,7 +85,7 @@ test_that("fct_student_outcome_rate: percent in [0, 100], ratio >= 0", {
   o <- read_data("fct_student_outcome_rate")
   # A new unit would skip both checks below
   expect_no_rows(dplyr::filter(o, !unit %in% c("percent", "ratio")), "fct_student_outcome_rate: unknown unit")
-  expect_no_rows(dplyr::filter(o, unit == "percent", value < 0 | value > 100), "fct_student_outcome_rate: percent outside [0, 100]")
+  expect_no_rows(dplyr::filter(o, unit == "percent", metric_value < 0 | metric_value > 100), "fct_student_outcome_rate: percent outside [0, 100]")
   # Ratios can exceed 1 (e.g. participation ratio up to ~237)
-  expect_no_rows(dplyr::filter(o, unit == "ratio", value < 0), "fct_student_outcome_rate: ratio < 0")
+  expect_no_rows(dplyr::filter(o, unit == "ratio", metric_value < 0), "fct_student_outcome_rate: ratio < 0")
 })

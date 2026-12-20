@@ -1,6 +1,6 @@
 # TODO
 
-Running list. Update after each task. Last review: 2026-12-21 (financial-data = e616383).
+Running list. Update after each task. Last review: 2026-12-21 (financial-data = 4b9f5f8).
 
 ## Data and tests
 
@@ -12,15 +12,7 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
 
 ## Schema docs (schema/he_warehouse_docs.dbml)
 
--   [ ] Add a test that CSV columns match the dbml.
--   [ ] Column missing from the dbml: `is_active` (dim_institution).
--   [ ] Stale values in notes: dim_course_level lists Non-Award and Non-Award/Microcredentials separately; facts say "Non-award"; `broad_liability_status` says "International fee-paying" (now "Overseas students").
--   [ ] dim_institution: say `state` and `provider_table` are current values for all years (institution and university_group already documented).
--   [ ] Text columns with no lookup: `commencing`; outcome `metric`, `unit`, `population` (fit a dim_outcome_metric with definitions).
--   [ ] `subcategory_name` in fct_research_income can disagree with dim_research_income_subcategory (not tested). Fill from the lookup at build time, or drop.
--   [ ] Naming: money columns `amount_aud` vs `amount_charged` / `debt_amount`; pick one suffix. `function` and `value` are SQL keywords.
--   [ ] Non-additive pairs: `*_commencing` + total in fct_student_residency and fct_student_first_nations. Option: store commencing + continuing.
--   [ ] Overview: says "Table A providers" (now Table A/B, CMU and NUHEP placeholders); "Get access to the data" heading is empty; line 2 still lists `agg_` (table is commented out).
+-   [ ] Overview: "Get access to the data" heading is empty.
 
 ## Done
 
@@ -44,3 +36,4 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
 -   Test runner `Rscript tests/testthat.R`: results by file plus reconciliation summary (`tests/reconcile/summary.csv`); exits 1 on failure.
 -   Finance 2018-2024: dim_financial_item, fct_financial_performance (by sector; expenses negative), fct_financial_position, fct_financial_cash_flow, fct_financial_metric (sections A-J; J uses HERDC research income and RBG RTP + RSP, not finance lines); `is_dual_sector` on dim_institution. Tests in `test-financial.R` against the source workbooks; dbml documented.
 -   Staff dims built: dim_staff_duties_classification, dim_staff_function, dim_work_contract; dim coverage rules for fct_staff_fte, `is_professional_staff` checked against the dim. dbml updated (staff flags, example uses them).
+-   Renamed columns: `function` -> `staff_function` (dim_staff_function, fct_staff_fte), `value` -> `metric_value` (fct_student_outcome_rate); money columns end in `amount_aud` (fct_student_help_amount: `charged_amount_aud`, `upfront_amount_aud`, `debt_amount_aud`). dbml: `is_active` added; overview lists Table A and B (plus CMU and non-university providers), no `agg_`.
