@@ -744,10 +744,7 @@ Table fct_financial_performance [headercolor: #2F6B3A] {
   Note: '''
   **Income statement** (revenue and expenses). Detailed — filter and sum freely.
   **Grain:** one row per university, year, sector and line item. Only the most detailed lines are stored. Totals such as Total Revenue come from summing by the `dim_financial_item` levels.
-  - Signed so that the sum of all rows = net operating result. Result before income tax = sum where `level_1` is Revenue or Expense.
-  - Example: total revenue = join `dim_financial_item`, filter `level_1 = 'Revenue'`, sum `amount_aud`. For total expenses as a positive number, sum where `level_1 = 'Expense'` and multiply by -1.
   - **Dual-sector universities** are split into Higher education and VET; add both sectors for the whole university. For 2018-2021 the source gives only Higher education and the university total, so VET = total - Higher education.
-  - A few expense lines are positive (e.g. leave provisions released) and a few revenue lines are negative (e.g. investment losses). Both are as published.
   **Source:** Department of Education, Finance publication (2018-2024), Tables 1 and 2.
   '''
 }
@@ -775,8 +772,6 @@ Table fct_financial_position [headercolor: #2F6B3A] {
   Note: '''
   **Balance sheet** (assets, liabilities and equity). Detailed, but **never sum across years**: each row is a balance on one date.
   **Grain:** one row per university, year and line item. Whole university (Higher education and VET together).
-  - Net assets = sum where `level_1 = 'Assets'` minus sum where `level_1 = 'Liabilities'`. This equals the sum where `level_1 = 'Equity'`.
-  - **Derived lines** (`dim_financial_item.is_derived`): the source gives current and non-current borrowings with only the interest-bearing part, and current provisions with only the part due after 12 months. The other part is stored as total minus the published part, so the lines add up.
   - Charles Sturt shows negative cash in 2019 and 2020 (a bank overdraft), as published.
   **Source:** Department of Education, Finance publication (2018-2024), Table 3.
   '''
@@ -805,9 +800,6 @@ Table fct_financial_cash_flow [headercolor: #2F6B3A] {
   Note: '''
   **Cash flow statement.** Detailed — filter and sum freely.
   **Grain:** one row per university, year and line item. Whole university (Higher education and VET together).
-  - Net cash from operating activities = sum where `level_1 = 'Operating Activities'`. Same for investing and financing.
-  - The sum of all rows = net change in cash, including exchange-rate effects.
-  - Opening and closing cash are not stored. Use `fct_financial_position` (`AST_CASH`) for cash at year end. For most universities the two agree, but a few define cash differently in the two statements (e.g. Wollongong, Bond, Torrens), and some restate the previous year.
   **Source:** Department of Education, Finance publication (2018-2024), Table 5.
   '''
 }
@@ -880,12 +872,7 @@ Table fct_financial_metric [headercolor: #2F6B3A] {
   Note: '''
   **Financial health metrics**, one column per metric. Rates — **never sum or average across universities**.
   **Grain:** one row per university and year.
-  - Built from `fct_financial_performance`, `fct_financial_position`, `fct_financial_cash_flow`, `fct_student_load` and `fct_staff_fte`. Each column note gives its formula and the question it answers. Item names refer to `dim_financial_item`.
   - For a group figure (e.g. Go8 operating margin), recalculate from the statement tables: sum the parts first, then divide. Do not average this table.
-  - **Whole university vs Higher education:** sections A-F use the whole university (Higher education and VET). Per-student and per-staff columns (G-H) use Higher education amounts only, because student and staff data exclude VET.
-  - Percentages are 0-100. A column is empty when its denominator is 0 or missing.
-  - Small providers can have extreme per-student or per-staff values (e.g. Batchelor, University of Divinity, Torrens), because their student or staff data do not cover the same activity as their finances.
-  - **Planned (section J):** four research columns are documented but not built. First check whether finance research lines (e.g. Australian Research Council, Education Research Grants) match `fct_research_income` and `fct_research_block_grant`, and choose which source each metric should use.
   '''
 }
 
@@ -912,9 +899,7 @@ Table dim_financial_item [headercolor: #6FAF7F] {
   is_derived boolean [not null, note: 'TRUE for the three balance sheet lines calculated as total minus the published part.']
 
   Note: '''
-  **Financial statement line items** for all three statements: the chart of accounts.
-  Only the most detailed lines are listed. Totals in the published statements are sums over `level_1` to `level_4`.
-  Expenses and income tax are stored as negative numbers in `fct_financial_performance`. Income tax and discontinued operations sit outside Revenue and Expense, because they come after the result before tax.
+  **Financial statement line items** for all three statements.
   '''
 }
 
@@ -926,32 +911,6 @@ Records dim_financial_item(financial_item_code, financial_item, statement, level
   'LIA_CUR_BORROWINGS_OTHER', 'Current Borrowings - Other', 'Balance sheet', 'Liabilities', 'Current Liabilities', 'Current Borrowings', 'Current Borrowings', 290, 2018, null, true
   'CF_INV_PPE', 'Payments for Property, Plant and Equipment', 'Cash flow', 'Investing Activities', 'Investing Activities', 'Investing Activities', 'Investing Activities', 210, 2018, null, false
 }
-
-//////////////////////////////////////////////////////////////////
-// SHARED SUMMARY
-//////////////////////////////////////////////////////////////////
-
-// Table agg_institution_year [headercolor: #374151] {
-//   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
-//   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
-//   year integer [not null, ref: > dim_year.year, note: 'Reporting year.']
-//   student_enrolment integer [note: 'All enrolled students.']
-//   student_enrolment_commencing integer [note: 'Commencing students. Included in student_enrolment.']
-//   student_enrolment_domestic integer [note: 'Domestic students.']
-//   student_enrolment_overseas integer [note: 'Overseas students.']
-//   student_load decimal(12, 4) [note: 'Total student load (EFTSL).']
-//   award_course_completion integer [note: 'Total completions.']
-//   student_enrolment_first_nations integer [note: 'First Nations students.']
-//   help_debt_amount decimal(14, 2) [note: 'Total HELP debt incurred, AUD.']
-
-//   indexes {
-//     (institution_code, year) [pk]
-//   }
-//   Note: '''
-//   **Headline totals per university and year.** One row per university and year.
-//   The quickest way to compare universities, and the table to join with other data at university × year level.
-//   '''
-// }
 
 //////////////////////////////////////////////////////////////////
 // TABLE GROUPS
