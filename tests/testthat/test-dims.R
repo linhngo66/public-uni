@@ -3,6 +3,7 @@ course_level <- read_data("dim_course_level", text = TRUE)
 org_unit <- read_data("dim_org_unit", text = TRUE)
 liability <- read_data("dim_liability_status", text = TRUE)
 subcategory <- read_data("dim_research_income_subcategory", text = TRUE)
+duties <- read_data("dim_staff_duties_classification", text = TRUE)
 
 ref <- list(
   dim_year                   = read_data("dim_year", text = TRUE)$year,
@@ -23,7 +24,11 @@ ref <- list(
   dim_org_unit_pair          = paste(org_unit$broad_org_unit, org_unit$detailed_org_unit),
   dim_research_category      = read_data("dim_research_income_category", text = TRUE)$category_code,
   dim_research_subcategory_pair = paste(subcategory$category_code, subcategory$subcategory_code),
-  dim_rbg_program            = read_data("dim_rbg_program", text = TRUE)$program_code
+  dim_rbg_program            = read_data("dim_rbg_program", text = TRUE)$program_code,
+  dim_staff_duties_classification = duties$current_duties_classification,
+  dim_staff_professional_pair = paste(duties$current_duties_classification, duties$is_professional_classification),
+  dim_staff_function         = read_data("dim_staff_function", text = TRUE)$`function`,
+  dim_work_contract          = read_data("dim_work_contract", text = TRUE)$work_contract
 )
 
 pivot_student_rules <- validate::validator(
@@ -80,7 +85,11 @@ rules <- list(
   fct_staff_fte = validate::validator(
     year %vin% dim_year,
     gender %vin% dim_gender,
-    broad_org_unit %vin% dim_broad_org_unit
+    broad_org_unit %vin% dim_broad_org_unit,
+    current_duties_classification %vin% dim_staff_duties_classification,
+    paste(current_duties_classification, is_professional_staff) %vin% dim_staff_professional_pair,
+    `function` %vin% dim_staff_function,
+    work_contract %vin% dim_work_contract
   ),
   fct_staff_fte_ou = validate::validator(
     year %vin% dim_year,

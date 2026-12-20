@@ -1,0 +1,5 @@
+function,is_teaching_function
+Teaching only function,TRUE
+Teaching and research function,TRUE
+Research only function,FALSE
+Other function,FALSE

@@ -4,7 +4,6 @@ Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
 
 ## Data and tests
 
--   [ ] Test redesign, next items: value ranges, test runner and report.
 -   [ ] Reconciliation flags still open (`tests/reconcile/`):
     -   Avondale (2252) and CMU (4374) are inside NUHEP_NSW / NUHEP_SA in the section tables, separate in the pivots.
     -   Load pivot puts domestic non-award under Domestic fee-paying from 2020 (Other domestic before).
@@ -14,8 +13,7 @@ Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
 ## Schema docs (schema/he_warehouse_docs.dbml)
 
 -   [ ] Add a test that CSV columns match the dbml.
--   [ ] Columns missing from the dbml: `is_professional_staff`, `is_academic_staff` (fct_staff_fte), `is_active` (dim_institution).
--   [ ] Tables in the dbml with no model: dim_staff_classification, dim_staff_function, dim_work_contract. The fct_staff_fte example joins dim_staff_classification; point it to the new flags.
+-   [ ] Column missing from the dbml: `is_active` (dim_institution).
 -   [ ] Stale values in notes: dim_course_level lists Non-Award and Non-Award/Microcredentials separately; facts say "Non-award"; `broad_liability_status` says "International fee-paying" (now "Overseas students").
 -   [ ] dim_institution: say `state` and `provider_table` are current values for all years (institution and university_group already documented).
 -   [ ] Text columns with no lookup: `commencing`; outcome `metric`, `unit`, `population` (fit a dim_outcome_metric with definitions).
@@ -42,3 +40,6 @@ Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
 -   Full rebuild (`R/run_all.R`) back to \~3 min; all models build with no warnings, tests pass.
 -   Derived course level, org unit and research category columns checked against their lookups (dim pair rules in `test-dims.R`).
 -   Model "Grain:" header lines checked: they match the `grain` vectors.
+-   Value range tests (`test-ranges.R`): counts and amounts >= 0 (perturbed pivot counts >= -1, research income unchecked), percentages in [0, 100].
+-   Test runner `Rscript tests/testthat.R`: results by file plus reconciliation summary (`tests/reconcile/summary.csv`); exits 1 on failure.
+-   Staff dims built: dim_staff_duties_classification, dim_staff_function, dim_work_contract; dim coverage rules for fct_staff_fte, `is_professional_staff` checked against the dim. dbml updated (staff flags, example uses them).

@@ -186,15 +186,15 @@ Table dim_equity_group [headercolor: #5FA8A8] {
 // STAFF LOOKUPS
 //////////////////////////////////////////////////////////////////
 
-Table dim_staff_classification [headercolor: #E2A36B] {
-  current_duties_classification varchar [pk, note: 'Job level, e.g. Lecturer (Level B), Above Senior Lecturer, HEW Level 5.']
-  is_academic_classification boolean [not null, note: 'TRUE for academic levels; FALSE for professional (HEW and other) levels.']
+Table dim_staff_duties_classification [headercolor: #E2A36B] {
+  current_duties_classification varchar [pk, note: 'Job level: Above Senior Lecturer, Senior lecturer (Level C), Lecturer (Level B), Below lecturer (Level A), Professional, Non-academic classification level group, or No information.']
+  is_professional_classification boolean [not null, note: 'TRUE for Professional and Non-academic classification level group (both are professional staff).']
 
-  Note: '**Staff classifications.** Use `is_academic_classification` to separate academic from professional staff.'
+  Note: '**Staff job levels.** Same rule as `fct_staff_fte.is_professional_staff`.'
 }
 
 Table dim_staff_function [headercolor: #E2A36B] {
-  function varchar [pk, note: 'Teaching only, Research only, Teaching and research, or Other function.']
+  function varchar [pk, note: 'Teaching only function, Teaching and research function, Research only function, or Other function.']
   is_teaching_function boolean [not null, note: 'TRUE for Teaching only and Teaching and research.']
 
   Note: '**Staff functions**: the main type of work a staff member does.'
@@ -209,7 +209,7 @@ Table dim_org_unit [headercolor: #E2A36B] {
 }
 
 Table dim_work_contract [headercolor: #E2A36B] {
-  work_contract varchar [pk, note: 'Full-time, Fractional full-time, or Actual casual.']
+  work_contract varchar [pk, note: 'Full-Time and Fractional Full-Time, or Actual Casual.']
   is_casual boolean [not null, note: 'TRUE for casual staff.']
 
   Note: '**Work contract types.**'
@@ -234,7 +234,7 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
   mode_of_attendance varchar [not null, ref: > dim_mode_of_attendance.mode_of_attendance, note: 'Internal, External or Multi-modal.']
   type_of_attendance varchar [not null, ref: > dim_type_of_attendance.type_of_attendance, note: 'Full-time or Part-time.']
   special_course varchar [not null, ref: > dim_special_course.special_course, note: 'Enabling, Non-award or Neither.']
-  student_enrolment integer [note: 'Number of students enrolled (headcount).']
+  student_enrolment integer [note: 'Number of students enrolled (headcount). Perturbed: some 2024 cells are -1.']
 
   indexes {
     (institution_code, year, citizenship, commencing, detailed_course_level, broad_field_of_education_primary, broad_field_of_education_secondary, gender, mode_of_attendance, type_of_attendance, special_course) [unique, name: 'grain']
@@ -486,13 +486,15 @@ Table fct_staff_fte [headercolor: #C2650A] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2017-2025.']
-  current_duties_classification varchar [not null, ref: > dim_staff_classification.current_duties_classification, note: 'Job level.']
-  function varchar [not null, ref: > dim_staff_function.function, note: 'Teaching only, Research only, Teaching and research, or Other.']
+  current_duties_classification varchar [not null, ref: > dim_staff_duties_classification.current_duties_classification, note: 'Job level.']
+  function varchar [not null, ref: > dim_staff_function.function, note: 'Teaching only, Teaching and research, Research only, or Other function.']
   gender varchar [not null, ref: > dim_gender.gender, note: 'Gender.']
   broad_org_unit varchar [not null, note: 'Broad part of the university the staff member works in (OU): Academic Organisational Units, Non-Academic Organisational Units, or CRC (Cooperative Research Centres). Same values as dim_org_unit.broad_org_unit.']
-  work_contract varchar [not null, ref: > dim_work_contract.work_contract, note: 'Full-time, Fractional full-time or Actual casual.']
-  staff_count integer [note: 'Number of staff (headcount).']
+  work_contract varchar [not null, ref: > dim_work_contract.work_contract, note: 'Full-Time and Fractional Full-Time, or Actual Casual.']
+  staff_count integer [note: 'Number of staff (headcount). Perturbed: a few cells are -1.']
   staff_fte decimal(12, 4) [note: 'Full-time equivalent. 1.0 = one person working full-time.']
+  is_professional_staff boolean [not null, note: 'TRUE for professional staff: classification Professional or Non-academic classification level group.']
+  is_academic_staff boolean [not null, note: 'TRUE for academic staff: Teaching only or Teaching and research function, in an Academic Organisational Unit.']
 
   indexes {
     (institution_code, year, current_duties_classification, function, gender, broad_org_unit, work_contract) [unique, name: 'grain']
@@ -501,7 +503,7 @@ Table fct_staff_fte [headercolor: #C2650A] {
   Note: '''
   **Staff numbers and FTE.** Detailed — filter and sum freely.
   **Grain:** one row per university, year, current duties classification, function, gender, broad organisational unit and work contract. Combinations with no staff have no row.
-  - Example: academic FTE = join `dim_staff_classification`, filter `is_academic_classification = TRUE`, sum `staff_fte`.
+  - Example: academic FTE = filter `is_academic_staff = TRUE`, sum `staff_fte`. Professional FTE = filter `is_professional_staff = TRUE`. Totals are close to the staff FTE in `fct_student_staff_ratio` (detailed counts are perturbed).
   - Organisational unit is broad only here. For the detailed unit groups (OU subgroups), use `fct_staff_fte_ou`.
   - **2025:** casual staff are not yet published, so 2025 totals are lower than earlier years and not directly comparable.
   '''
@@ -808,7 +810,7 @@ TableGroup student_attributes [color: #5FA8A8] {
 }
 
 TableGroup staff_attributes [color: #E2A36B] {
-  dim_staff_classification
+  dim_staff_duties_classification
   dim_staff_function
   dim_org_unit
   dim_work_contract

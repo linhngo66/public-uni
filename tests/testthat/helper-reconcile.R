@@ -1,11 +1,5 @@
 # Reconciliation helpers
 
-# no violating rows.
-expect_no_rows <- function(df, rule) {
-  shown <- utils::capture.output(print(utils::head(df, 10)))
-  expect(nrow(df) == 0, paste(c(paste0(rule, ": ", nrow(df), " violating rows"), shown), collapse = "\n"))
-}
-
 # Sum by `by`. incomplete = a suppressed (NA) cell among those summed.
 agg <- function(df, value, by) {
   df |>
@@ -64,6 +58,12 @@ report_reconcile <- function(name, rec, bias_groups = c("institution_code", "yea
   readr::write_csv(biased, file.path(out, paste0(name, "_bias.csv")), na = "")
 
   counts <- table(factor(rec$status, c("ok", "flag", "missing", "incomplete")))
+  summary_path <- file.path(out, "summary.csv")
+  row <- tibble::tibble(check = name, ok = counts[["ok"]], flag = counts[["flag"]], missing = counts[["missing"]],
+                        incomplete = counts[["incomplete"]], biased_groups = nrow(biased))
+  old <- if (file.exists(summary_path)) dplyr::filter(readr::read_csv(summary_path, show_col_types = FALSE), check != name)
+  readr::write_csv(dplyr::bind_rows(old, row), summary_path)
+
   if (nrow(bad) || nrow(biased)) {
     top <- utils::capture.output(print(utils::head(dplyr::filter(bad, status == "flag"), 5)))
     warning(paste(c(

@@ -9,6 +9,12 @@ read_data <- function(name, text = FALSE) {
   readr::read_csv(path, col_types = paste(types, collapse = ""), progress = FALSE)
 }
 
+# Fails with the first 10 rows if df has any.
+expect_no_rows <- function(df, rule) {
+  shown <- utils::capture.output(print(utils::head(df, 10)))
+  expect(nrow(df) == 0, paste(c(paste0(rule, ": ", nrow(df), " violating rows"), shown), collapse = "\n"))
+}
+
 # Distinct values of `cols` in each fact CSV (as text), plus `source` file name.
 fact_column_values <- function(cols) {
   files <- list.files(file.path(root, "data"), pattern = "^fct_.*\\.csv$", full.names = TRUE)
