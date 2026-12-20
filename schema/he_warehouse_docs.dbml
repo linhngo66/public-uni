@@ -2,7 +2,7 @@
 // Tables: fct_ = facts you query | dim_ = lookup lists
 
 Project "he_statistics_warehouse" {
-  database_type: 'DuckDB / Parquet'
+  database_type: 'CSV'
   note: '''
     # Australian Higher Education Statistics Warehouse
     
@@ -14,12 +14,12 @@ Project "he_statistics_warehouse" {
     ## Where to start
     | If you want to know… | Use |
     |---|---|
-    | How many students a university has, and who they are | `fct_student_enrolment` |
-    | Teaching volume (EFTSL) by field of education or funding type | `fct_student_load` |
-    | How many students finish a course | `fct_award_course_completion` |
+    | How many students a university has, and who they are | `fct_student_enrolment` ⚠️ |
+    | Teaching volume (EFTSL) by field of education or funding type | `fct_student_load` ⚠️ |
+    | How many students finish a course | `fct_award_course_completion` ⚠️ |
     | Attrition, retention, success and equity rates | `fct_student_outcome_rate` |
     | Share of students who finish within 4, 6 or 9 years | `fct_student_completion_rate` |
-    | Staff numbers and FTE | `fct_staff_fte` |
+    | Staff numbers and FTE | `fct_staff_fte` ⚠️ |
     | Student-staff ratio |`fct_student_staff_ratio`|
     | Research income, e.g. from the ARC | `fct_research_income` |
     | Research block grants (RTP, RSP) | `fct_research_block_grant` |
@@ -28,7 +28,9 @@ Project "he_statistics_warehouse" {
     | Cash flows | `fct_financial_cash_flow` |
     | Financial health ratios, e.g. operating margin | `fct_financial_metric` |
     | University names, codes and states | `dim_institution` |
-    
+
+    ⚠️ marks a perturbed table: its totals do not add up exactly. See *Before you analyse*.
+
     The **Default** diagram view shows these tables. Browse the rest by group: **Student**, **Staff**, **Research**, **Finance**, **Shared**, and the attribute lookup lists.
     
     ## Table types
@@ -40,7 +42,7 @@ Project "he_statistics_warehouse" {
     | Reference | Lookup lists | Join for labels and roll-up levels |
     
     ## Before you analyse
-    - **Small differences in totals:** detailed student counts are slightly adjusted by the Department to protect privacy, so their sums can differ a little from summary tables.
+    - ⚠️ **Perturbed tables:** `fct_student_enrolment`, `fct_student_load`, `fct_award_course_completion` and `fct_staff_fte`. To protect privacy, the Department slightly adjusts each count in these tables, so their sums differ a little from published totals and from the summary tables. A few `student_enrolment` (2024) and `staff_count` cells are -1.
     - **2025 staff:** casual staff are published a year late, so 2025 staff totals exclude them.
     
     ## Get access to the data
@@ -70,7 +72,7 @@ Table dim_institution [headercolor: #374151] {
   active_to date [note: 'TCSI effective to date. Empty if the code is still active.']
 
   Note: '''
-  **Universities.** One row per university: TCSI provider codes, Active codes sheet, HEP Table A and B.
+  **Universities.** One row per university, taken from the TCSI provider codes (Active codes sheet, HEP Table A and B).
   Use it to add state, Table A/B or university network to any table, or to list universities.
   '''
 }
@@ -224,7 +226,7 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
   id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
-  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2016-2025.']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2017-2025.']
   citizenship varchar [not null, note: 'Domestic or Overseas. Same values as dim_residence_status.citizenship.']
   commencing varchar [not null, note: 'Commencing (first year in the course) or Continuing.']
   detailed_course_level varchar [not null, ref: > dim_course_level.detailed_course_level, note: 'Detailed course level.']
@@ -242,10 +244,10 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Student enrolments.** Detailed — filter and sum freely.
+  **Student enrolments.** Detailed: filter and sum freely.
+  ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each count, so sums differ a little from published totals and from the summary tables. Some 2024 cells are -1.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, primary and secondary field of education, gender, mode of attendance, type of attendance and special course. Combinations with no students have no row.
   - Example: overseas commencing students by university = filter `citizenship = 'Overseas'`, `commencing = 'Commencing'`, then sum `student_enrolment` by `institution`, `year`.
-  - Counts are slightly adjusted for privacy, so totals can differ a little from summary tables.
   - To count students by field, use `broad_field_of_education_primary` only, or double-degree students are counted twice.
   '''
 }
@@ -269,12 +271,12 @@ Table fct_student_load [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Student load (EFTSL).** Detailed — filter and sum freely.
+  **Student load (EFTSL).** Detailed: filter and sum freely.
+  ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each value, so sums differ a little from published totals and from the summary tables.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, field of education (of the units taught), gender and broad liability status. Combinations with no load have no row.
-  Measures teaching volume rather than headcount: two part-time students may add up to one EFTSL. Used for funding and student–staff ratios.
+  Load measures teaching volume rather than headcount: two part-time students may add up to one EFTSL. It is used for funding and student-staff ratios.
   - Example: EFTSL by field = sum `student_load` by `broad_field_of_education`, `year`.
   - Field here is the field of the units taught, so it won't match enrolments by `broad_field_of_education_primary`, which is the field of the course.
-  - Values are slightly adjusted for privacy.
   '''
 }
 
@@ -299,10 +301,10 @@ Table fct_award_course_completion [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Award course completions** (graduates). Detailed — filter and sum freely.
+  **Award course completions** (graduates). Detailed: filter and sum freely.
+  ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each count, so sums differ a little from published totals.
   **Grain:** one row per university, year of completion, citizenship, detailed course level, primary and secondary field of education, gender, mode of attendance, type of attendance and special course. Combinations with no completions have no row.
   - Example: IT graduates by university = filter `broad_field_of_education_primary = 'Information Technology'`, sum by `institution`, `year`.
-  - Counts are slightly adjusted for privacy.
   '''
 }
 
@@ -423,7 +425,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
   id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
-  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2011 - 2024']
+  year integer [not null, ref: > dim_year.year, note: 'Reporting year, 2011-2025.']
   population varchar [not null, note: 'Student population groups: Domestic/Overseas/All commencing bachelor, Domestic undergraduate, Total domestic']
   equity_group varchar [ref: > dim_equity_group.equity_group]
   metric varchar [not null, note: 'attrition, retention, success, access or participation. See the table note for definitions.']
@@ -435,7 +437,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Student outcome rates**: how students progress and how equity groups are represented. Rates — **never sum or average**.
+  **Student outcome rates**: how students progress and how equity groups are represented. Rates: **never sum or average**.
   **Grain:** one row per university, year, population, equity group and metric.
 
   | metric | What it measures |
@@ -448,7 +450,7 @@ Table fct_student_outcome_rate [headercolor: #0B5E5E] {
 
   - Always filter on `metric` and `population` first; different metrics sit in the same `metric_value` column.
   - Rates with unit = ratio compare an equity group with everyone else: the group's rate divided by the rate for all students. 1.0 means the same as everyone else; below 1.0 means under-represented (access, participation) or worse outcomes (success, retention).
-  **Sources:** Section 15 (2025); Section 16.1 - 16. 3, 16.8 - 16.10 (2025)
+  **Sources:** Section 15 (2025); Sections 16.1-16.3 and 16.8-16.10 (2025).
   '''
 }
 
@@ -457,10 +459,10 @@ Table fct_student_completion_rate [headercolor: #0B5E5E] {
   institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University the students started at.']
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   cohort_start_year integer [not null, ref: > dim_year.year, note: 'Year the students started their course']
-  cohort_end_year integer [not null, ref: > dim_year.year, note: 'Last year of the observation window. Students are counted if having completed the degree up to and including this year.']
+  cohort_end_year integer [not null, ref: > dim_year.year, note: 'Last year of the observation window. Students who completed the degree in or before this year count as completed.']
   population varchar [not null, note: 'Student population groups: Domestic undergraduate, Commencing domestic bachelor']
   equity_group varchar [ref: > dim_equity_group.equity_group]
-  completion_window integer [not null, note: 'How long the cohort was followed: 4,6,9']
+  completion_window integer [not null, note: 'How long the cohort was followed: 4, 6 or 9 years.']
   pct_completed decimal(10, 4) [note: 'Completed in any year: % of the cohort who had completed a course by cohort_end_year']
   pct_never_returned decimal(10, 4) [note: 'Never came back after the first year: % of the cohort who studied only in cohort_start_year and did not enrol again.']
   pct_reenrolled_dropped_out decimal(10, 4) [note: 'Re-enrolled, but dropped out: % who came back after the first year but had left without completing by cohort_end_year.']
@@ -471,10 +473,10 @@ Table fct_student_completion_rate [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Student completion rates**: follows the students who started a bachelor course in `cohort_start_year` to `cohort_end_year` (four, six or nine years) and shows where each of them ended up. Rates — **never sum or average across rows**.
+  **Student completion rates**: the students who started a bachelor course in `cohort_start_year`, followed to `cohort_end_year` (four, six or nine years), and where each of them ended up. Rates: **never sum or average across rows**.
   **Grain:** one row per university, cohort start year, population, equity group and completion window.
   - Each student falls into exactly one of the four outcomes, so within a row the four `pct_` columns add up to 100%.
-  **Sources:** Section 16.5 - 16.7 (2025); Section 17.3 (2025)
+  **Sources:** Sections 16.5-16.7 and 17.3 (2025).
   '''
 }
 
@@ -502,9 +504,10 @@ Table fct_staff_fte [headercolor: #C2650A] {
   }
 
   Note: '''
-  **Staff numbers and FTE.** Detailed — filter and sum freely.
+  **Staff numbers and FTE.** Detailed: filter and sum freely.
+  ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each count, so total FTE comes close to the staff FTE in `fct_student_staff_ratio` but does not match it. A few `staff_count` cells are -1.
   **Grain:** one row per university, year, current duties classification, staff function, gender, broad organisational unit and work contract. Combinations with no staff have no row.
-  - Example: academic FTE = filter `is_academic_staff = TRUE`, sum `staff_fte`. Professional FTE = filter `is_professional_staff = TRUE`. Totals are close to the staff FTE in `fct_student_staff_ratio` (detailed counts are perturbed).
+  - Example: academic FTE = filter `is_academic_staff = TRUE`, sum `staff_fte`. Professional FTE = filter `is_professional_staff = TRUE`.
   - Organisational unit is broad only here. For the detailed unit groups (OU subgroups), use `fct_staff_fte_ou`.
   - **2025:** casual staff are not yet published, so 2025 totals are lower than earlier years and not directly comparable.
   '''
@@ -527,7 +530,7 @@ Table fct_staff_fte_ou [headercolor: #C2650A] {
   Note: '''
   **Staff FTE by organisational unit.** Summary.
   **Grain:** one row per university, year and detailed organisational unit (the broad unit follows from it).
-  Shows where staff work: academic discipline groups, student services, overheads and research centres. Excludes TAFE and independent operations.
+  It shows where staff work: academic discipline groups, student services, overheads and research centres. TAFE and independent operations are excluded.
   '''
 }
 
@@ -547,7 +550,7 @@ Table fct_student_staff_ratio [headercolor: #C2650A] {
   }
 
   Note: '''
-  **Student–staff ratios**, with the counts behind them. Rates — **never average across universities**.
+  **Student-staff ratios**, with the counts behind them. Rates: **never average across universities**.
   **Grain:** one row per university and year.
   - Example: sector ratio = `sum(student_load_onshore) / sum(staff_fte_academic)`, not the average of the ratios.
   **Sources:** Appendix 2 - Student staff ratio (2025)
@@ -573,7 +576,7 @@ Table fct_research_income [headercolor: #6B4FA0] {
   }
 
   Note: '''
-  **Research income** by source. Detailed — filter and sum freely.
+  **Research income** by source. Detailed: filter and sum freely.
   **Grain:** one row per university, year and income sub-category (the category follows from it); sub-categories not collected in a year have no row.
   - Example: ARC income over time = filter `subcategory_code = 'C1_ARC'`, sum `amount_aud` by `institution`, `year`.
   - Sub-categories changed in 2017: compare across 2017 by category or `dim_research_income_subcategory.comparable_group`.
@@ -603,10 +606,10 @@ Table fct_research_block_grant [headercolor: #6B4FA0] {
   }
 
   Note: '''
-  **Research block grants**: formula-based government funding for research and research training. Detailed — filter and sum freely.
+  **Research block grants**: formula-based government funding for research and research training. Detailed: filter and sum freely.
   **Grain:** one row per university, year and program.
   - Example: research training funding, including the programs RTP replaced = join `dim_rbg_program`, filter `current_program = 'RTP'`, sum `amount_aud` by `year`.
-  - 2021 RSP includes a one-off $1 billion COVID-19 boost
+  - 2021 RSP includes a one-off $1 billion COVID-19 boost.
   - Years are allocation years; 2026 is the planned allocation.
   '''
 }
@@ -741,7 +744,7 @@ Table fct_financial_performance [headercolor: #2F6B3A] {
   }
 
   Note: '''
-  **Income statement** (revenue and expenses). Detailed — filter and sum freely.
+  **Income statement** (revenue and expenses). Detailed: filter and sum freely.
   **Grain:** one row per university, year, sector and line item. Only the most detailed lines are stored. Totals such as Total Revenue come from summing by the `dim_financial_item` levels.
   - **Dual-sector universities** are split into Higher education and VET; add both sectors for the whole university. For 2018-2021 the source gives only Higher education and the university total, so VET = total - Higher education.
   **Source:** Department of Education, Finance publication (2018-2024), Tables 1 and 2.
@@ -797,7 +800,7 @@ Table fct_financial_cash_flow [headercolor: #2F6B3A] {
   }
 
   Note: '''
-  **Cash flow statement.** Detailed — filter and sum freely.
+  **Cash flow statement.** Detailed: filter and sum freely.
   **Grain:** one row per university, year and line item. Whole university (Higher education and VET together).
   **Source:** Department of Education, Finance publication (2018-2024), Table 5.
   '''
@@ -869,7 +872,7 @@ Table fct_financial_metric [headercolor: #2F6B3A] {
   }
 
   Note: '''
-  **Financial health metrics**, one column per metric. Rates — **never sum or average across universities**.
+  **Financial health metrics**, one column per metric. Rates: **never sum or average across universities**.
   **Grain:** one row per university and year.
   - For a group figure (e.g. Go8 operating margin), recalculate from the statement tables: sum the parts first, then divide. Do not average this table.
   '''
@@ -937,7 +940,7 @@ TableGroup staff [color: #C2650A] {
   fct_staff_fte_ou
   fct_student_staff_ratio
   Note: '''
-  **Staff**: staff numbers and FTE, FTE by organisational unit, and student–staff ratios.
+  **Staff**: staff numbers and FTE, FTE by organisational unit, and student-staff ratios.
   Start with `fct_staff_fte`.
   '''
 }
@@ -967,7 +970,7 @@ TableGroup shared [color: #374151] {
   dim_institution
   dim_year
   dim_gender
-  Note: '**Shared**: universities, years, and headline totals per university and year.'
+  Note: '**Shared**: universities, years and gender categories.'
 }
 
 TableGroup student_attributes [color: #5FA8A8] {
