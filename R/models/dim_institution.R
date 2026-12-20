@@ -2,17 +2,26 @@
 #   the pivot tables' "Non-University HEPs" groups.
 # Grain: institution_code.
 # Source: TCSI provider codes, Active codes HEP Table A/B + retired CMU 4374 (data-raw/source/tcsi-provider-codes.xlsx);
+#   is_dual_sector from the latest Finance workbook, Table 2.
 
 source("R/utils/utils_excel.R")
 source("R/utils/utils_reference.R")
+source("R/utils/utils_financial.R")
 
-# ==== BRONZE: TCSI, RBG attributes ====
+# ==== BRONZE: TCSI, RBG attributes, dual-sector HEPs ====
 bronze_tcsi <- read_tcsi_providers()
 bronze_rbg  <- read_hep_table("data-raw/source/rbg.xlsx", "Table 2")
+bronze_dual <- read_financial_sheet(utils::tail(financial_files(), 1), 2)
 
 # ==== SILVER: attributes ====
 rbg_attributes <- bronze_rbg |>
   dplyr::distinct(institution_code = `HEP Code`, university_group = Cohort)
+
+# Dual-sector HEPs in the latest Finance workbook.
+dual_sector_codes <- bronze_dual |>
+  dplyr::distinct(institution_raw) |>
+  add_institution_code(name_col = "institution_raw") |>
+  dplyr::pull(institution_code)
 
 short_names <- tibble::tribble(
   ~institution_code, ~short_name,
@@ -75,8 +84,9 @@ dim_institution <- bronze_tcsi |>
     is_active = ifelse(is.na(active_to), TRUE, FALSE)
   ) |>
   dplyr::bind_rows(placeholders) |>
+  dplyr::mutate(is_dual_sector = institution_code %in% dual_sector_codes) |>
   dplyr::select(institution_code, institution, legal_name, abbreviation, short_name, state,
-                provider_table, is_university, is_active, university_group, active_from, active_to) |>
+                provider_table, is_university, is_active, is_dual_sector, university_group, active_from, active_to) |>
   dplyr::arrange(institution_code)
 
 readr::write_csv(dim_institution, "data/dim_institution.csv", na = "")

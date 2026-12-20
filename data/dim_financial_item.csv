@@ -1,0 +1,134 @@
+financial_item_code,financial_item,statement,level_1,level_2,level_3,level_4,sort_order,first_year,last_year,is_derived
+REV_CGS,Commonwealth Grants Scheme and Other Grants,Income statement,Revenue,Australian Government Financial Assistance,Australian Government Grants,Australian Government Grants,10,2018,,FALSE
+REV_EDUCATION_RESEARCH,Education Research Grants,Income statement,Revenue,Australian Government Financial Assistance,Australian Government Grants,Australian Government Grants,20,2018,,FALSE
+REV_OTHER_CAPITAL,Other Capital Funding,Income statement,Revenue,Australian Government Financial Assistance,Australian Government Grants,Australian Government Grants,30,2018,,FALSE
+REV_ARC,Australian Research Council,Income statement,Revenue,Australian Government Financial Assistance,Australian Government Grants,Australian Government Grants,40,2018,,FALSE
+REV_OTHER_AUS_GOV,Other Australian Government Financial Assistance,Income statement,Revenue,Australian Government Financial Assistance,Australian Government Grants,Australian Government Grants,50,2018,,FALSE
+REV_HECS_HELP,HECS-HELP - Australian Government Payments,Income statement,Revenue,Australian Government Financial Assistance,HELP Australian Government Payments,HELP Australian Government Payments,60,2018,,FALSE
+REV_FEE_HELP,FEE-HELP - Australian Government Payments,Income statement,Revenue,Australian Government Financial Assistance,HELP Australian Government Payments,HELP Australian Government Payments,70,2018,,FALSE
+REV_VET_FEE_HELP,VET FEE-HELP - Australian Government Payments,Income statement,Revenue,Australian Government Financial Assistance,HELP Australian Government Payments,HELP Australian Government Payments,80,2018,,FALSE
+REV_VET_STUDENT_LOAN,VET Student Loan Program - Australian Government Payments,Income statement,Revenue,Australian Government Financial Assistance,HELP Australian Government Payments,HELP Australian Government Payments,90,2018,,FALSE
+REV_SA_HELP,SA-HELP - Australian Government Payments,Income statement,Revenue,Australian Government Financial Assistance,HELP Australian Government Payments,HELP Australian Government Payments,100,2018,,FALSE
+REV_STARTUP_HELP,STARTUP-HELP - Australian Government Payments,Income statement,Revenue,Australian Government Financial Assistance,HELP Australian Government Payments,HELP Australian Government Payments,110,2024,,FALSE
+REV_STATE_LOCAL_GOV,State and Local Government Financial Assistance,Income statement,Revenue,State and Local Government Financial Assistance,State and Local Government Financial Assistance,State and Local Government Financial Assistance,120,2018,,FALSE
+REV_UPFRONT_CONTRIBUTIONS,Upfront Student Contributions,Income statement,Revenue,Upfront Student Contributions,Upfront Student Contributions,Upfront Student Contributions,130,2018,,FALSE
+REV_FEE_CONTINUING_EDUCATION,Continuing Education,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,140,2018,,FALSE
+REV_FEE_OVERSEAS,Fee Paying Overseas Students,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,150,2018,,FALSE
+REV_FEE_DOMESTIC_PG,Fee Paying Non-Overseas Postgraduate Students,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,160,2018,,FALSE
+REV_FEE_DOMESTIC_UG,Fee Paying Non-Overseas Undergraduate Students,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,170,2018,,FALSE
+REV_FEE_DOMESTIC_NON_AWARD,Fee Paying Non-Overseas Non-Award Students,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,180,2018,,FALSE
+REV_FEE_DOMESTIC_OTHER,Other Domestic Course Fees and Charges,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,190,2018,,FALSE
+REV_FEE_SSAF,Student Services and Amenities Fees,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,200,2018,,FALSE
+REV_FEE_OTHER,Other Fees and Charges,Income statement,Revenue,Fees and Charges,Fees and Charges,Fees and Charges,210,2018,,FALSE
+REV_INVESTMENT,Investment Income,Income statement,Revenue,Investment Income,Investment Income,Investment Income,220,2018,,FALSE
+REV_ROYALTIES,"Royalties, Trademarks and Licenses",Income statement,Revenue,"Royalties, Trademarks and Licenses","Royalties, Trademarks and Licenses","Royalties, Trademarks and Licenses",230,2018,,FALSE
+REV_CONSULTANCY,Consultancy and Contracts,Income statement,Revenue,Consultancy and Contracts,Consultancy and Contracts,Consultancy and Contracts,240,2018,,FALSE
+REV_DONATIONS,Donations and Bequests,Income statement,Revenue,Other Income,Other Income,Other Income,250,2018,,FALSE
+REV_SCHOLARSHIPS,Scholarships and Prizes,Income statement,Revenue,Other Income,Other Income,Other Income,260,2018,,FALSE
+REV_NON_GOV_GRANTS,Non-Government Grants,Income statement,Revenue,Other Income,Other Income,Other Income,270,2018,,FALSE
+REV_GAIN_ON_DISPOSAL,"Net Gain on Disposal of Property, Plant and Equipment",Income statement,Revenue,Other Income,Other Income,Other Income,280,2018,,FALSE
+REV_FX_GAINS,Net Foreign Exchange Gains,Income statement,Revenue,Other Income,Other Income,Other Income,290,2018,,FALSE
+REV_SERVICE_CONCESSION,Revenue Related to Service Concession Arrangements,Income statement,Revenue,Other Income,Other Income,Other Income,300,2020,,FALSE
+REV_OTHER,Other Revenue,Income statement,Revenue,Other Income,Other Income,Other Income,310,2018,,FALSE
+REV_SHARE_OF_NET_RESULT,Share of Net Result,Income statement,Revenue,Share of Net Result,Share of Net Result,Share of Net Result,320,2018,,FALSE
+EXP_ACAD_SALARIES,Academic Salaries,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,330,2018,,FALSE
+EXP_ACAD_SUPER,Academic Contributions to Superannuation and Pension Schemes,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,340,2018,,FALSE
+EXP_ACAD_PAYROLL_TAX,Academic Payroll Tax,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,350,2018,,FALSE
+EXP_ACAD_WORKERS_COMP,Academic Workers Compensation,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,360,2018,,FALSE
+EXP_ACAD_LONG_SERVICE,Academic Long Service Leave Expense,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,370,2018,,FALSE
+EXP_ACAD_ANNUAL_LEAVE,Academic Annual Leave,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,380,2018,,FALSE
+EXP_ACAD_OTHER,Other Academic Employee Benefits,Income statement,Expense,Employee Benefits and On-Costs,Academic Employee Benefits,Academic Employee Benefits,390,2018,,FALSE
+EXP_NON_ACAD_SALARIES,Non-Academic Salaries,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,400,2018,,FALSE
+EXP_NON_ACAD_SUPER,Non-Academic Contributions to Superannuation and Pension Schemes,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,410,2018,,FALSE
+EXP_NON_ACAD_PAYROLL_TAX,Non-Academic Payroll Tax,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,420,2018,,FALSE
+EXP_NON_ACAD_WORKERS_COMP,Non-Academic Workers Compensation,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,430,2018,,FALSE
+EXP_NON_ACAD_LONG_SERVICE,Non-Academic Long Service Leave Expense,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,440,2018,,FALSE
+EXP_NON_ACAD_ANNUAL_LEAVE,Non-Academic Annual Leave,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,450,2018,,FALSE
+EXP_NON_ACAD_OTHER,Other Non-Academic Employee Benefits,Income statement,Expense,Employee Benefits and On-Costs,Non-Academic Employee Benefits,Non-Academic Employee Benefits,460,2018,,FALSE
+EXP_DEPRECIATION,Depreciation and Amortisation,Income statement,Expense,Depreciation and Amortisation,Depreciation and Amortisation,Depreciation and Amortisation,470,2018,,FALSE
+EXP_REPAIRS,Repairs and Maintenance,Income statement,Expense,Repairs and Maintenance,Repairs and Maintenance,Repairs and Maintenance,480,2018,,FALSE
+EXP_FINANCE_COSTS,Finance Costs,Income statement,Expense,Finance Costs,Finance Costs,Finance Costs,490,2018,,FALSE
+EXP_IMPAIRMENT,Impairment of Assets,Income statement,Expense,Impairment of Assets,Impairment of Assets,Impairment of Assets,500,2018,,FALSE
+EXP_INVESTMENT_LOSSES,Investment Losses,Income statement,Expense,Investment Losses,Investment Losses,Investment Losses,510,2018,,FALSE
+EXP_DEFERRED_SUPER,Deferred Superannuation Expense,Income statement,Expense,Deferred Superannuation Expense,Deferred Superannuation Expense,Deferred Superannuation Expense,520,2018,,FALSE
+EXP_SCHOLARSHIPS,"Scholarships, Grants and Prizes",Income statement,Expense,Other Expenses,Other Expenses,Other Expenses,530,2018,,FALSE
+EXP_NON_CAPITALISED_EQUIPMENT,Non-Capitalised Equipment,Income statement,Expense,Other Expenses,Other Expenses,Other Expenses,540,2018,,FALSE
+EXP_ADVERTISING,"Advertising, Marketing and Promotional Expenses",Income statement,Expense,Other Expenses,Other Expenses,Other Expenses,550,2018,,FALSE
+EXP_LOSS_ON_DISPOSAL,"Net Loss on Disposal of Property, Plant and Equipment",Income statement,Expense,Other Expenses,Other Expenses,Other Expenses,560,2018,,FALSE
+EXP_OTHER,Other Expenditure,Income statement,Expense,Other Expenses,Other Expenses,Other Expenses,570,2018,,FALSE
+DISCONTINUED_OPERATIONS,Discontinued Operations,Income statement,Discontinued Operations,Discontinued Operations,Discontinued Operations,Discontinued Operations,580,2018,,FALSE
+INCOME_TAX,Income Tax Expense,Income statement,Income Tax,Income Tax,Income Tax,Income Tax,590,2018,,FALSE
+AST_CASH,Cash and Cash Equivalents,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,10,2018,,FALSE
+AST_CUR_RECEIVABLES,Current Receivables,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,20,2018,,FALSE
+AST_CUR_CONTRACT,Current Contract Assets,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,30,2019,,FALSE
+AST_CUR_INVENTORIES,Current Inventories,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,40,2018,,FALSE
+AST_CUR_OTHER_FINANCIAL,Other Current Financial Assets,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,50,2018,,FALSE
+AST_CUR_OTHER_NON_FINANCIAL,Other Current Non-Financial Assets,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,60,2018,,FALSE
+AST_HELD_FOR_SALE,Non-Current Assets Classified as Held for Sale,Balance sheet,Assets,Current Assets,Current Assets,Current Assets,70,2018,,FALSE
+AST_NC_RECEIVABLES,Non-Current Receivables,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,80,2018,,FALSE
+AST_NC_CONTRACT,Non-Current Contract Assets,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,90,2019,,FALSE
+AST_NC_INVENTORIES,Non-Current Inventories,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,100,2018,,FALSE
+AST_EQUITY_METHOD,Investments using the Equity Method,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,110,2018,,FALSE
+AST_NC_OTHER_FINANCIAL,Other Non-Current Financial Assets,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,120,2018,,FALSE
+AST_PPE_CONSTRUCTION,Construction in Progress,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Property, Plant and Equipment",130,2018,,FALSE
+AST_PPE_LAND,Land,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Property, Plant and Equipment",140,2018,,FALSE
+AST_PPE_BUILDINGS,Buildings,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Property, Plant and Equipment",150,2018,,FALSE
+AST_PPE_LIBRARY,Library,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Property, Plant and Equipment",160,2018,,FALSE
+AST_PPE_PLANT,Plant and Equipment,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Other Property, Plant and Equipment",170,2018,,FALSE
+AST_PPE_LEASEHOLD,Leasehold Improvements,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Other Property, Plant and Equipment",180,2018,,FALSE
+AST_PPE_LEASED_PLANT,Leased Plant and Equipment,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Other Property, Plant and Equipment",190,2018,,FALSE
+AST_PPE_INFRASTRUCTURE,Infrastructure,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Other Property, Plant and Equipment",200,2018,,FALSE
+AST_PPE_OTHER,"Other Property, Plant and Equipment",Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Other Property, Plant and Equipment",210,2018,,FALSE
+AST_RIGHT_OF_USE,Right-of-Use Assets,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Property, Plant and Equipment",220,2019,,FALSE
+AST_SERVICE_CONCESSION,Service Concession Assets,Balance sheet,Assets,Non-Current Assets,"Property, Plant and Equipment","Property, Plant and Equipment",230,2020,,FALSE
+AST_INVESTMENT_PROPERTY,Investment Property,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,240,2018,,FALSE
+AST_INTANGIBLES,Intangible Assets,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,250,2018,,FALSE
+AST_NC_OTHER_NON_FINANCIAL,Other Non-Current Non-Financial Assets,Balance sheet,Assets,Non-Current Assets,Non-Current Assets,Non-Current Assets,260,2018,,FALSE
+LIA_CUR_PAYABLES,Current Payables,Balance sheet,Liabilities,Current Liabilities,Current Liabilities,Current Liabilities,270,2018,,FALSE
+LIA_CUR_BORROWINGS_INTEREST,Current Borrowings - Interest Bearing,Balance sheet,Liabilities,Current Liabilities,Current Borrowings,Current Borrowings,280,2018,,FALSE
+LIA_CUR_BORROWINGS_OTHER,Current Borrowings - Other,Balance sheet,Liabilities,Current Liabilities,Current Borrowings,Current Borrowings,290,2018,,TRUE
+LIA_CUR_LEASE,Current Lease Liabilities,Balance sheet,Liabilities,Current Liabilities,Current Liabilities,Current Liabilities,300,2019,,FALSE
+LIA_CUR_PROVISIONS_OVER_12M,Current Provisions - Greater than 12 Months,Balance sheet,Liabilities,Current Liabilities,Current Provisions,Current Provisions,310,2018,,FALSE
+LIA_CUR_PROVISIONS_WITHIN_12M,Current Provisions - Within 12 Months,Balance sheet,Liabilities,Current Liabilities,Current Provisions,Current Provisions,320,2018,,TRUE
+LIA_CUR_CONTRACT,Current Contract Liabilities,Balance sheet,Liabilities,Current Liabilities,Current Liabilities,Current Liabilities,330,2019,,FALSE
+LIA_CUR_OTHER,Other Current Liabilities,Balance sheet,Liabilities,Current Liabilities,Current Liabilities,Current Liabilities,340,2018,,FALSE
+LIA_NC_PAYABLES,Non-Current Payables,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Liabilities,Non-Current Liabilities,350,2018,,FALSE
+LIA_NC_BORROWINGS_INTEREST,Non-Current Borrowings - Interest Bearing,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Borrowings,Non-Current Borrowings,360,2018,,FALSE
+LIA_NC_BORROWINGS_OTHER,Non-Current Borrowings - Other,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Borrowings,Non-Current Borrowings,370,2018,,TRUE
+LIA_NC_LEASE,Non-Current Lease Liabilities,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Liabilities,Non-Current Liabilities,380,2019,,FALSE
+LIA_NC_PROVISIONS,Non-Current Provisions,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Liabilities,Non-Current Liabilities,390,2018,,FALSE
+LIA_NC_CONTRACT,Non-Current Contract Liabilities,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Liabilities,Non-Current Liabilities,400,2019,,FALSE
+LIA_NC_OTHER,Other Non-Current Liabilities,Balance sheet,Liabilities,Non-Current Liabilities,Non-Current Liabilities,Non-Current Liabilities,410,2018,,FALSE
+EQY_STATUTORY_FUNDS,Statutory Funds,Balance sheet,Equity,Equity,Equity,Equity,420,2018,,FALSE
+EQY_RESERVES,Reserves,Balance sheet,Equity,Equity,Equity,Equity,430,2018,,FALSE
+EQY_RETAINED_SURPLUS,Retained Surplus (includes Minority Interest),Balance sheet,Equity,Equity,Equity,Equity,440,2018,,FALSE
+CF_OP_AUS_GOV,Australian Government,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,10,2018,,FALSE
+CF_OP_STATE_GOV,State Government Grants,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,20,2018,,FALSE
+CF_OP_LOCAL_GOV,Local Government Grants,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,30,2018,,FALSE
+CF_OP_UPFRONT_CONTRIBUTIONS,Upfront Student Contributions,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,40,2018,,FALSE
+CF_OP_OS_HELP,OS-HELP (Net),Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,50,2018,,FALSE
+CF_OP_SUPER_SUPPLEMENTATION,Superannuation Supplementation,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,60,2018,,FALSE
+CF_OP_STUDENT_FEES,Receipts from Student Fees and other Customers,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,70,2018,,FALSE
+CF_OP_DIVIDENDS,Dividends Received,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,80,2018,,FALSE
+CF_OP_INTEREST_RECEIVED,Interest Received,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,90,2018,,FALSE
+CF_OP_OTHER_INFLOWS,Other Operating Inflows,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,100,2018,,FALSE
+CF_OP_SUPPLIERS_EMPLOYEES,Payments to Suppliers and Employees (GST Inclusive),Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,110,2018,,FALSE
+CF_OP_INTEREST_PAID,Interest Paid,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,120,2018,,FALSE
+CF_OP_GST,GST (Paid)/Recovered,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,130,2018,,FALSE
+CF_OP_INCOME_TAX,Income Taxes Paid,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,140,2018,,FALSE
+CF_OP_OTHER_OUTFLOWS,Other Operating Outflows,Cash flow,Operating Activities,Operating Activities,Operating Activities,Operating Activities,150,2018,,FALSE
+CF_INV_SALE_OF_PPE,"Proceeds from Sale of Property, Plant and Equipment",Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,160,2018,,FALSE
+CF_INV_FINANCIAL_ASSETS_IN,Proceeds from Financial Assets,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,170,2018,,FALSE
+CF_INV_RELATED_LOANS_IN,Proceeds from Related Party Loans,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,180,2018,,FALSE
+CF_INV_DISCONTINUED,Proceeds from Sale of Discontinued Operations,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,190,2018,,FALSE
+CF_INV_OTHER_IN,Proceeds from Other Investments,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,200,2018,,FALSE
+CF_INV_PPE,"Payments for Property, Plant and Equipment",Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,210,2018,,FALSE
+CF_INV_FINANCIAL_ASSETS_OUT,Payments for Financial Assets,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,220,2018,,FALSE
+CF_INV_RELATED_LOANS_OUT,Payments for Related Party Loans,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,230,2018,,FALSE
+CF_INV_OTHER_OUT,Payments for Other Investments,Cash flow,Investing Activities,Investing Activities,Investing Activities,Investing Activities,240,2018,,FALSE
+CF_FIN_BORROWINGS_IN,Proceeds from Borrowings,Cash flow,Financing Activities,Financing Activities,Financing Activities,Financing Activities,250,2018,,FALSE
+CF_FIN_OTHER_IN,Other Financing Inflows,Cash flow,Financing Activities,Financing Activities,Financing Activities,Financing Activities,260,2018,,FALSE
+CF_FIN_BORROWINGS_REPAID,Repayment of Borrowings,Cash flow,Financing Activities,Financing Activities,Financing Activities,Financing Activities,270,2018,,FALSE
+CF_FIN_LEASES_REPAID,Repayment of Lease Liabilities,Cash flow,Financing Activities,Financing Activities,Financing Activities,Financing Activities,280,2018,,FALSE
+CF_FIN_OTHER_OUT,Other Financing Outflows,Cash flow,Financing Activities,Financing Activities,Financing Activities,Financing Activities,290,2018,,FALSE
+CF_FX_EFFECT,Effects of Exchange Rate Changes on Cash and Cash Equivalents,Cash flow,Exchange Rate Effects,Exchange Rate Effects,Exchange Rate Effects,Exchange Rate Effects,300,2018,,FALSE
