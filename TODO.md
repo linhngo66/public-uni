@@ -10,10 +10,6 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
     -   Griffith (3032) and JCU (1019) 2024 load \~1,000 below Section 5; check against the 2024-edition pivot.
     -   Professional staff 2017-2020: pivot 3-5 FTE per institution below the student-staff ratio table.
 
-## Finance (PLAN-financial.md)
-
--   [ ] Finance source warnings in `test-financial.R` (total columns, negative cash, cash flow vs balance sheet cash): review when a new year is added.
-
 ## Schema docs (schema/he_warehouse_docs.dbml)
 
 -   [ ] Add a test that CSV columns match the dbml.
