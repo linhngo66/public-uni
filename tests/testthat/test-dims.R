@@ -127,6 +127,9 @@ rules <- list(
   fct_financial_cash_flow = validate::validator(
     year %vin% dim_year,
     paste(financial_item_code, financial_item) %vin% dim_financial_item_cash_flow
+  ),
+  fct_financial_metric = validate::validator(
+    year %vin% dim_year
   )
 )
 

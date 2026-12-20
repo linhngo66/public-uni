@@ -147,3 +147,16 @@ test_that("items appear only from first_year (to last_year)", {
     dplyr::distinct(financial_item_code, year, first_year, last_year)
   expect_no_rows(bad, "item outside first_year/last_year")
 })
+
+# ---- Metrics ----
+test_that("fct_financial_metric: revenue, expenses and margin match the performance fact", {
+  m <- read_data("fct_financial_metric")
+  calc <- dplyr::summarise(perf, revenue = sum(amount_aud[level_1 == "Revenue"]), expense = -sum(amount_aud[level_1 == "Expense"]),
+                           .by = c(institution_code, year)) |>
+    dplyr::mutate(margin = round(100 * (revenue - expense) / revenue, 2))
+  expect_equal(nrow(m), nrow(calc))
+  expect_no_rows(dplyr::inner_join(m, calc, by = c("institution_code", "year")) |>
+                   dplyr::filter(abs(total_revenue_aud - revenue) > 1 | abs(total_expenses_aud - expense) > 1 |
+                                   abs(operating_margin_pct - margin) > 0.01),
+                 "fct_financial_metric != recomputed from fct_financial_performance")
+})
