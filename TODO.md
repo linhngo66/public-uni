@@ -1,6 +1,6 @@
 # TODO
 
-Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
+Running list. Update after each task. Last review: 2026-12-21 (financial-data = e616383).
 
 ## Data and tests
 
@@ -9,6 +9,12 @@ Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
     -   Load pivot puts domestic non-award under Domestic fee-paying from 2020 (Other domestic before).
     -   Griffith (3032) and JCU (1019) 2024 load \~1,000 below Section 5; check against the 2024-edition pivot.
     -   Professional staff 2017-2020: pivot 3-5 FTE per institution below the student-staff ratio table.
+
+## Finance (PLAN-financial.md)
+
+-   [ ] Section J metrics (finance + research): check whether finance research lines match HERDC and RBG (ARC vs `C1_ARC`; Education Research Grants vs RTP + RSP, allocation years; research-like lines vs HERDC total). Choose a source for each metric, then build the four columns, add range tests and update the dbml (columns are documented as planned).
+-   [ ] Finance source warnings in `test-financial.R` (total columns, negative cash, cash flow vs balance sheet cash): review when a new year is added.
+-   [ ] Finance reader re-reads sheet titles for every table: the four finance models add \~40 s to a full rebuild. Reuse `sheet_tops()` per workbook if it matters.
 
 ## Schema docs (schema/he_warehouse_docs.dbml)
 
@@ -42,4 +48,5 @@ Running list. Update after each task. Last review: 2026-12-20 (main = 9bf0ab7).
 -   Model "Grain:" header lines checked: they match the `grain` vectors.
 -   Value range tests (`test-ranges.R`): counts and amounts >= 0 (perturbed pivot counts >= -1, research income unchecked), percentages in [0, 100].
 -   Test runner `Rscript tests/testthat.R`: results by file plus reconciliation summary (`tests/reconcile/summary.csv`); exits 1 on failure.
+-   Finance 2018-2024: dim_financial_item, fct_financial_performance (by sector; expenses negative), fct_financial_position, fct_financial_cash_flow, fct_financial_metric (sections A-H); `is_dual_sector` on dim_institution. Tests in `test-financial.R` against the source workbooks; dbml documented (section J planned).
 -   Staff dims built: dim_staff_duties_classification, dim_staff_function, dim_work_contract; dim coverage rules for fct_staff_fte, `is_professional_staff` checked against the dim. dbml updated (staff flags, example uses them).

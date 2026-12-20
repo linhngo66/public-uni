@@ -6,8 +6,8 @@ Project "he_statistics_warehouse" {
   note: '''
     # Australian Higher Education Statistics Warehouse
     
-    Clean, ready-to-analyse statistics on students, staff and research funding at Australian universities 
-    (Table A providers, 2015-2025; research funding from 1992). 
+    Clean, ready-to-analyse statistics on students, staff, research funding and finances at Australian universities 
+    (Table A providers, 2015-2025; research funding from 1992; finances 2018-2024). 
     Every fact table states its **grain** (what one row represents) in its note. Most share the same two keys: `institution_code` and `year`.
     
     ## Where to start
@@ -22,9 +22,13 @@ Project "he_statistics_warehouse" {
     | Student-staff ratio |`fct_student_staff_ratio`|
     | Research income, e.g. from the ARC | `fct_research_income` |
     | Research block grants (RTP, RSP) | `fct_research_block_grant` |
+    | Revenue, expenses and operating result | `fct_financial_performance` |
+    | Assets, liabilities and equity | `fct_financial_position` |
+    | Cash flows | `fct_financial_cash_flow` |
+    | Financial health ratios, e.g. operating margin | `fct_financial_metric` |
     | University names, codes and states | `dim_institution` |
     
-    The **Default** diagram view shows these tables. Browse the rest by group: **Student**, **Staff**, **Research**, **Shared**, and the attribute lookup lists.
+    The **Default** diagram view shows these tables. Browse the rest by group: **Student**, **Staff**, **Research**, **Finance**, **Shared**, and the attribute lookup lists.
     
     ## Table types
     | Type | What it means | Rule |
@@ -39,6 +43,7 @@ Project "he_statistics_warehouse" {
     - **2025 staff:** casual staff are published a year late, so 2025 staff totals exclude them.
     - **Mergers:** each university keeps its own code across years.
     - **Research funding:** amounts are in dollars as reported or allocated, not adjusted for inflation. The research files also cover some providers outside Table A; filter on `dim_institution.provider_table` for Table A only.
+    - **Finances:** amounts are in dollars (published in $'000), not adjusted for inflation. They cover Table A and Table B providers. In `fct_financial_performance`, expenses are negative so that rows add up to the result. Dual-sector universities include their VET (TAFE) activity; filter `sector` for Higher education only.
       
     ## Get access to the data
     
@@ -60,6 +65,7 @@ Table dim_institution [headercolor: #374151] {
   state varchar [note: 'From TCSI. MUL = multi-state.']
   provider_table varchar [note: 'A, B or C: TCSI HEP type, the list the university belongs to under the Higher Education Support Act. Non-university for placeholder rows.']
   is_university boolean [not null, note: 'TRUE for universities (Table A/B/C). FALSE for placeholder rows.']
+  is_dual_sector boolean [not null, note: 'TRUE for dual-sector universities (higher education and VET), i.e. those on the dual-sector table of the latest Finance publication. Current value, applied to all years.']
   university_group varchar [note: 'Current university network: Go8, ATN, IRU, RUN or non-aligned. Today\'s network, applied to all years.']
   active_from date [note: 'TCSI effective from date of the code\'s current status, e.g. 2023 for Avondale (became Table B). 1987 = start of the code system. Not the university\'s founding date.']
   active_to date [note: 'TCSI effective to date. Empty if the code is still active.']
@@ -67,10 +73,6 @@ Table dim_institution [headercolor: #374151] {
   Note: '''
   **Universities.** One row per university: TCSI provider codes, Active codes sheet, HEP Table A and B.
   Use it to add state, Table A/B or university network to any table, or to list universities.
-
-  **Carnegie Mellon University Australia** (4374): Table C, code retired in TCSI. Kept because it appears in the student pivot tables.
-
-  **Placeholder rows** (`is_university = FALSE`): one per state, for the pivot tables' "Non-University Higher Education Providers" group, i.e. the non-university providers in that state not listed by name. Not TCSI codes. Older labels map to the same state code: NSW "(excluding Avondale)" and SA "Private Universities and ..." (2016-2020; SA then also included private universities). Filter on `is_university` to list universities only.
   '''
 }
 
@@ -722,6 +724,210 @@ Records dim_rbg_program(program_code, program_name, first_year, last_year, is_cu
 }
 
 //////////////////////////////////////////////////////////////////
+// FINANCE
+//////////////////////////////////////////////////////////////////
+
+Table fct_financial_performance [headercolor: #2F6B3A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
+  year integer [not null, ref: > dim_year.year, note: 'Financial year (calendar year), 2018-2024.']
+  sector varchar [not null, note: 'Higher education or VET. VET rows exist only for dual-sector universities (dim_institution.is_dual_sector).']
+  financial_item_code varchar [not null, ref: > dim_financial_item.financial_item_code, note: 'Line item code, e.g. REV_CGS.']
+  financial_item varchar [not null, note: 'Line item name as published, e.g. Commonwealth Grants Scheme and Other Grants.']
+  amount_aud decimal(16, 2) [not null, note: 'AUD. Revenue is positive; expenses and income tax are negative. Published in $\'000 and multiplied by 1,000.']
+
+  indexes {
+    (institution_code, year, sector, financial_item_code) [unique, name: 'grain']
+  }
+
+  Note: '''
+  **Income statement** (revenue and expenses). Detailed — filter and sum freely.
+  **Grain:** one row per university, year, sector and line item. Only the most detailed lines are stored. Totals such as Total Revenue come from summing by the `dim_financial_item` levels.
+  - Signed so that the sum of all rows = net operating result. Result before income tax = sum where `level_1` is Revenue or Expense.
+  - Example: total revenue = join `dim_financial_item`, filter `level_1 = 'Revenue'`, sum `amount_aud`. For total expenses as a positive number, sum where `level_1 = 'Expense'` and multiply by -1.
+  - **Dual-sector universities** are split into Higher education and VET; add both sectors for the whole university. For 2018-2021 the source gives only Higher education and the university total, so VET = total - Higher education.
+  - A few expense lines are positive (e.g. leave provisions released) and a few revenue lines are negative (e.g. investment losses). Both are as published.
+  **Source:** Department of Education, Finance publication (2018-2024), Tables 1 and 2.
+  '''
+}
+
+Records fct_financial_performance(institution_code, institution, year, sector, financial_item_code, financial_item, amount_aud) {
+  '3035', 'Monash University', 2024, 'Higher education', 'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 385340000
+  '3035', 'Monash University', 2024, 'Higher education', 'REV_FEE_OVERSEAS', 'Fee Paying Overseas Students', 1136180000
+  '3035', 'Monash University', 2024, 'Higher education', 'EXP_ACAD_SALARIES', 'Academic Salaries', -773640000
+  '3027', 'University of South Australia', 2024, 'Higher education', 'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 234590000
+}
+
+Table fct_financial_position [headercolor: #2F6B3A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
+  year integer [not null, ref: > dim_year.year, note: 'Balance at 31 December of this year, 2018-2024.']
+  financial_item_code varchar [not null, ref: > dim_financial_item.financial_item_code, note: 'Line item code, e.g. AST_CASH.']
+  financial_item varchar [not null, note: 'Line item name as published, e.g. Cash and Cash Equivalents.']
+  amount_aud decimal(16, 2) [not null, note: 'AUD, as published: assets, liabilities and equity are positive. Reserves and retained surplus can be negative. Published in $\'000 and multiplied by 1,000.']
+
+  indexes {
+    (institution_code, year, financial_item_code) [unique, name: 'grain']
+  }
+
+  Note: '''
+  **Balance sheet** (assets, liabilities and equity). Detailed, but **never sum across years**: each row is a balance on one date.
+  **Grain:** one row per university, year and line item. Whole university (Higher education and VET together).
+  - Net assets = sum where `level_1 = 'Assets'` minus sum where `level_1 = 'Liabilities'`. This equals the sum where `level_1 = 'Equity'`.
+  - **Derived lines** (`dim_financial_item.is_derived`): the source gives current and non-current borrowings with only the interest-bearing part, and current provisions with only the part due after 12 months. The other part is stored as total minus the published part, so the lines add up.
+  - Charles Sturt shows negative cash in 2019 and 2020 (a bank overdraft), as published.
+  **Source:** Department of Education, Finance publication (2018-2024), Table 3.
+  '''
+}
+
+Records fct_financial_position(institution_code, institution, year, financial_item_code, financial_item, amount_aud) {
+  '3035', 'Monash University', 2024, 'AST_CASH', 'Cash and Cash Equivalents', 476713000
+  '3035', 'Monash University', 2024, 'LIA_NC_BORROWINGS_INTEREST', 'Non-Current Borrowings - Interest Bearing', 866294000
+  '3035', 'Monash University', 2024, 'LIA_NC_BORROWINGS_OTHER', 'Non-Current Borrowings - Other', 0
+  '3035', 'Monash University', 2024, 'EQY_RETAINED_SURPLUS', 'Retained Surplus (includes Minority Interest)', 2306149000
+}
+
+Table fct_financial_cash_flow [headercolor: #2F6B3A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
+  year integer [not null, ref: > dim_year.year, note: 'Financial year (calendar year), 2018-2024.']
+  financial_item_code varchar [not null, ref: > dim_financial_item.financial_item_code, note: 'Line item code, e.g. CF_OP_AUS_GOV.']
+  financial_item varchar [not null, note: 'Line item name as published, e.g. Payments for Property, Plant and Equipment.']
+  amount_aud decimal(16, 2) [not null, note: 'AUD, as published: cash in is positive, cash out is negative. Published in $\'000 and multiplied by 1,000.']
+
+  indexes {
+    (institution_code, year, financial_item_code) [unique, name: 'grain']
+  }
+
+  Note: '''
+  **Cash flow statement.** Detailed — filter and sum freely.
+  **Grain:** one row per university, year and line item. Whole university (Higher education and VET together).
+  - Net cash from operating activities = sum where `level_1 = 'Operating Activities'`. Same for investing and financing.
+  - The sum of all rows = net change in cash, including exchange-rate effects.
+  - Opening and closing cash are not stored. Use `fct_financial_position` (`AST_CASH`) for cash at year end. For most universities the two agree, but a few define cash differently in the two statements (e.g. Wollongong, Bond, Torrens), and some restate the previous year.
+  **Source:** Department of Education, Finance publication (2018-2024), Table 5.
+  '''
+}
+
+Records fct_financial_cash_flow(institution_code, institution, year, financial_item_code, financial_item, amount_aud) {
+  '3035', 'Monash University', 2024, 'CF_OP_AUS_GOV', 'Australian Government', 1412924000
+  '3035', 'Monash University', 2024, 'CF_OP_SUPPLIERS_EMPLOYEES', 'Payments to Suppliers and Employees (GST Inclusive)', -2832928000
+  '3035', 'Monash University', 2024, 'CF_INV_PPE', 'Payments for Property, Plant and Equipment', -182137000
+}
+
+Table fct_financial_metric [headercolor: #2F6B3A] {
+  id varchar [pk, note: 'Surrogate key: md5 of the grain columns.']
+  institution_code varchar [not null, ref: > dim_institution.institution_code, note: 'University code.']
+  institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
+  year integer [not null, ref: > dim_year.year, note: 'Financial year, 2018-2024.']
+  // A. Size and growth
+  total_revenue_aud decimal(16, 2) [note: 'Sum of Revenue lines. How big is the university?']
+  total_expenses_aud decimal(16, 2) [note: 'Sum of Expense lines, as a positive number. What does it cost to run?']
+  revenue_growth_pct decimal(8, 2) [note: '(Revenue - last year\'s revenue) / last year\'s revenue x 100. Empty in a university\'s first year. Is income growing or shrinking?']
+  expense_growth_pct decimal(8, 2) [note: 'Same as revenue_growth_pct, for expenses. Are costs growing faster than income?']
+  // B. Profitability
+  operating_result_aud decimal(16, 2) [note: 'Revenue - expenses, before income tax. Surplus or deficit this year?']
+  operating_margin_pct decimal(8, 2) [note: 'Operating result / revenue x 100. How much of each dollar earned is left over?']
+  // C. Revenue mix
+  revenue_aus_gov_pct decimal(8, 2) [note: 'Australian Government Financial Assistance (level_2) / revenue x 100. How reliant is it on Commonwealth policy?']
+  revenue_cth_grants_pct decimal(8, 2) [note: 'Australian Government Grants (level_3) / revenue x 100. How much is direct grant funding?']
+  revenue_help_pct decimal(8, 2) [note: 'HELP Australian Government Payments (level_3) / revenue x 100. How much comes through student loans?']
+  revenue_state_local_pct decimal(8, 2) [note: 'State and Local Government Financial Assistance / revenue x 100. Does state funding matter here?']
+  revenue_international_pct decimal(8, 2) [note: 'Fee Paying Overseas Students / revenue x 100. How exposed is it to international student policy?']
+  revenue_domestic_students_pct decimal(8, 2) [note: '(CGS + HECS-HELP + FEE-HELP + upfront student contributions + the four domestic fee lines) / revenue x 100. How much depends on domestic teaching?']
+  revenue_investment_pct decimal(8, 2) [note: 'Investment Income / revenue x 100. Can be negative. How reliant is it on markets?']
+  revenue_philanthropy_pct decimal(8, 2) [note: 'Donations and Bequests / revenue x 100. How much is gifts?']
+  revenue_commercial_pct decimal(8, 2) [note: '(Consultancy and Contracts + Royalties, Trademarks and Licenses) / revenue x 100. Does it earn from industry?']
+  revenue_concentration_hhi decimal(6, 4) [note: 'Sum of squared shares of the 9 level_2 revenue groups (a negative group counts as 0). 1 = one source only; lower = more spread. How diversified is income?']
+  // D. Cost structure
+  employee_costs_revenue_pct decimal(8, 2) [note: 'Employee Benefits and On-Costs / revenue x 100. Can it afford its workforce?']
+  academic_costs_revenue_pct decimal(8, 2) [note: 'Academic Employee Benefits / revenue x 100. How much income goes to academic staff?']
+  non_academic_costs_revenue_pct decimal(8, 2) [note: 'Non-Academic Employee Benefits / revenue x 100. How much income goes to professional staff?']
+  employee_costs_expenses_pct decimal(8, 2) [note: 'Employee Benefits and On-Costs / expenses x 100. How much of spending is people?']
+  academic_costs_expenses_pct decimal(8, 2) [note: 'Academic Employee Benefits / expenses x 100. How much of spending is academic staff?']
+  non_academic_costs_expenses_pct decimal(8, 2) [note: 'Non-Academic Employee Benefits / expenses x 100. How much of spending is professional staff?']
+  scholarships_expenses_pct decimal(8, 2) [note: 'Scholarships, Grants and Prizes / expenses x 100. How much does it give back to students?']
+  // E. Liquidity and solvency
+  current_ratio decimal(8, 4) [note: 'Current assets / current liabilities. Can it pay bills due within 12 months? Below 1 means more due than on hand.']
+  debt_ratio decimal(8, 4) [note: 'Total liabilities / total assets. How much of its assets are funded by others?']
+  // F. Cash flow
+  operating_cash_margin_pct decimal(8, 2) [note: 'Net operating cash flow / revenue x 100. Is the surplus real cash?']
+  free_cash_flow_aud decimal(16, 2) [note: 'Net operating cash flow - payments for property, plant and equipment. What is left after investing in campus and equipment?']
+  debt_service_ratio decimal(10, 4) [note: '(Interest paid + borrowing repayments + lease repayments) / net operating cash flow. Empty when operating cash flow is 0 or negative. Above 1 usually means refinancing. How much operating cash goes to lenders?']
+  // G. Per student (Higher education only)
+  revenue_per_eftsl_aud decimal(16, 2) [note: 'Higher education revenue / student load (fct_student_load). How much income does each full-time student bring?']
+  expense_per_eftsl_aud decimal(16, 2) [note: 'Higher education expenses / student load. Rough cost per student (includes research).']
+  international_revenue_per_eftsl_aud decimal(16, 2) [note: 'Higher education Fee Paying Overseas Students / load of Overseas students. Average international price.']
+  domestic_revenue_per_eftsl_aud decimal(16, 2) [note: 'Higher education domestic student revenue (as in revenue_domestic_students_pct) / load of all other students. Funding per domestic student.']
+  // H. Per staff FTE (Higher education only)
+  employee_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Employee Benefits and On-Costs / staff FTE (fct_staff_fte). What does an average staff member cost?']
+  academic_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Academic Employee Benefits / FTE of staff who are not professional staff. Are academic salaries high or low compared with peers?']
+  non_academic_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Non-Academic Employee Benefits / FTE where is_professional_staff. Same, for professional staff.']
+  revenue_per_fte_aud decimal(16, 2) [note: 'Higher education revenue / staff FTE. How productive is the workforce?']
+  // J. Finance + research: PLANNED, not built yet (see table note)
+  research_intensity_pct decimal(8, 2) [note: 'PLANNED, not in the data yet. Research income / revenue x 100. How research-focused is it?']
+  block_grant_revenue_pct decimal(8, 2) [note: 'PLANNED, not in the data yet. Research block grant (RTP + RSP) / revenue x 100. How dependent is it on block grants?']
+  research_income_per_fte_aud decimal(16, 2) [note: 'PLANNED, not in the data yet. Research income / research-active academic FTE. How good are researchers at winning funds?']
+  international_research_subsidy_ratio decimal(8, 4) [note: 'PLANNED, not in the data yet. Fee Paying Overseas Students / research income. Proxy for how much international fees could fund research.']
+
+  indexes {
+    (institution_code, year) [unique, name: 'grain']
+  }
+
+  Note: '''
+  **Financial health metrics**, one column per metric. Rates — **never sum or average across universities**.
+  **Grain:** one row per university and year.
+  - Built from `fct_financial_performance`, `fct_financial_position`, `fct_financial_cash_flow`, `fct_student_load` and `fct_staff_fte`. Each column note gives its formula and the question it answers. Item names refer to `dim_financial_item`.
+  - For a group figure (e.g. Go8 operating margin), recalculate from the statement tables: sum the parts first, then divide. Do not average this table.
+  - **Whole university vs Higher education:** sections A-F use the whole university (Higher education and VET). Per-student and per-staff columns (G-H) use Higher education amounts only, because student and staff data exclude VET.
+  - Percentages are 0-100. A column is empty when its denominator is 0 or missing.
+  - Small providers can have extreme per-student or per-staff values (e.g. Batchelor, University of Divinity, Torrens), because their student or staff data do not cover the same activity as their finances.
+  - **Planned (section J):** four research columns are documented but not built. First check whether finance research lines (e.g. Australian Research Council, Education Research Grants) match `fct_research_income` and `fct_research_block_grant`, and choose which source each metric should use.
+  '''
+}
+
+Records fct_financial_metric(institution_code, institution, year, total_revenue_aud, operating_margin_pct, revenue_international_pct, current_ratio) {
+  '3035', 'Monash University', 2024, 3458994000, 5.23, 32.85, 0.8339
+  '3030', 'Deakin University', 2024, 1463675000, -0.64, 26.97, 0.5521
+}
+
+//////////////////////////////////////////////////////////////////
+// FINANCE LOOKUPS
+//////////////////////////////////////////////////////////////////
+
+Table dim_financial_item [headercolor: #6FAF7F] {
+  financial_item_code varchar [pk, note: 'Short code. Prefix shows the group: REV_, EXP_, AST_, LIA_, EQY_, CF_.']
+  financial_item varchar [not null, note: 'Line item name as published.']
+  statement varchar [not null, note: 'Income statement, Balance sheet or Cash flow.']
+  level_1 varchar [not null, note: 'Top group, e.g. Revenue, Expense, Assets, Liabilities, Equity, Operating Activities.']
+  level_2 varchar [not null, note: 'Next group, e.g. Fees and Charges, Current Assets. Repeats level_1 when the source has no group here.']
+  level_3 varchar [not null, note: 'Next group, e.g. Academic Employee Benefits. Repeats level_2 when there is none.']
+  level_4 varchar [not null, note: 'Lowest group, e.g. Other Property, Plant and Equipment. Repeats level_3 when there is none.']
+  sort_order integer [not null, note: 'Order of the line in the published statement. Sort by it to show lines in report order.']
+  first_year integer [not null, note: 'First year the line has data (2018 = from the start of the data).']
+  last_year integer [note: 'Last year the line has data; empty if current.']
+  is_derived boolean [not null, note: 'TRUE for the three balance sheet lines calculated as total minus the published part.']
+
+  Note: '''
+  **Financial statement line items** for all three statements: the chart of accounts.
+  Only the most detailed lines are listed. Totals in the published statements are sums over `level_1` to `level_4`.
+  Expenses and income tax are stored as negative numbers in `fct_financial_performance`. Income tax and discontinued operations sit outside Revenue and Expense, because they come after the result before tax.
+  '''
+}
+
+Records dim_financial_item(financial_item_code, financial_item, statement, level_1, level_2, level_3, level_4, sort_order, first_year, last_year, is_derived) {
+  'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 'Income statement', 'Revenue', 'Australian Government Financial Assistance', 'Australian Government Grants', 'Australian Government Grants', 10, 2018, null, false
+  'REV_HECS_HELP', 'HECS-HELP - Australian Government Payments', 'Income statement', 'Revenue', 'Australian Government Financial Assistance', 'HELP Australian Government Payments', 'HELP Australian Government Payments', 60, 2018, null, false
+  'REV_FEE_OVERSEAS', 'Fee Paying Overseas Students', 'Income statement', 'Revenue', 'Fees and Charges', 'Fees and Charges', 'Fees and Charges', 150, 2018, null, false
+  'EXP_ACAD_SALARIES', 'Academic Salaries', 'Income statement', 'Expense', 'Employee Benefits and On-Costs', 'Academic Employee Benefits', 'Academic Employee Benefits', 330, 2018, null, false
+  'LIA_CUR_BORROWINGS_OTHER', 'Current Borrowings - Other', 'Balance sheet', 'Liabilities', 'Current Liabilities', 'Current Borrowings', 'Current Borrowings', 290, 2018, null, true
+  'CF_INV_PPE', 'Payments for Property, Plant and Equipment', 'Cash flow', 'Investing Activities', 'Investing Activities', 'Investing Activities', 'Investing Activities', 210, 2018, null, false
+}
+
+//////////////////////////////////////////////////////////////////
 // SHARED SUMMARY
 //////////////////////////////////////////////////////////////////
 
@@ -787,6 +993,17 @@ TableGroup research [color: #6B4FA0] {
   '''
 }
 
+TableGroup finance [color: #2F6B3A] {
+  fct_financial_performance
+  fct_financial_position
+  fct_financial_cash_flow
+  fct_financial_metric
+  Note: '''
+  **Finance**: income statement, balance sheet and cash flow line items (2018-2024), and financial health metrics.
+  Start with `fct_financial_performance` or `fct_financial_metric`.
+  '''
+}
+
 TableGroup shared [color: #374151] {
   // agg_institution_year
   dim_institution
@@ -824,6 +1041,11 @@ TableGroup research_attributes [color: #9B6FD0] {
   Note: '**Research lookup lists**: income categories and sub-categories (with groups for comparing across 2017), and block grant programs (with their current program).'
 }
 
+TableGroup finance_attributes [color: #6FAF7F] {
+  dim_financial_item
+  Note: '**Finance lookup list**: statement line items and the groups they add up to.'
+}
+
 //////////////////////////////////////////////////////////////////
 // DIAGRAM VIEWS (Default works on every plan; named views need a paid plan)
 //////////////////////////////////////////////////////////////////
@@ -839,6 +1061,8 @@ DiagramView Default {
     fct_student_staff_ratio
     fct_research_income
     fct_research_block_grant
+    fct_financial_performance
+    fct_financial_metric
     dim_institution
   }
 }
@@ -867,15 +1091,25 @@ DiagramView "Research" {
   }
 }
 
+DiagramView "Finance" {
+  TableGroups {
+    finance
+    finance_attributes
+    shared
+  }
+}
+
 DiagramView "All user tables" {
   TableGroups {
     student
     staff
     research
+    finance
     shared
     student_attributes
     staff_attributes
     research_attributes
+    finance_attributes
   }
 }
 
