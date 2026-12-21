@@ -36,7 +36,7 @@ Project "he_statistics_warehouse" {
     ## Table types
     | Type | What it means | Rule |
     |---|---|---|
-    | Detailed | Most detailed level published | Filter and sum freely |
+    | Detailed | Most detailed level published | Filter and sum freely; headcounts, FTE and balances only within a year |
     | Summary | One fixed breakdown | Use as is; totals may differ slightly from detailed tables |
     | Rates | Percentages and ratios | Never sum or average; recalculate from counts |
     | Reference | Lookup lists | Join for labels and roll-up levels |
@@ -244,7 +244,7 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Student enrolments.** Detailed: filter and sum freely.
+  **Student enrolments.** Detailed: filter and sum within a year. Don't add across years: a student enrolled in two years is counted twice.
   ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each count, so sums differ a little from published totals and from the summary tables. Some 2024 cells are -1.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, primary and secondary field of education, gender, mode of attendance, type of attendance and special course. Combinations with no students have no row.
   - Example: overseas commencing students by university = filter `citizenship = 'Overseas'`, `commencing = 'Commencing'`, then sum `student_enrolment` by `institution`, `year`.
@@ -504,7 +504,7 @@ Table fct_staff_fte [headercolor: #C2650A] {
   }
 
   Note: '''
-  **Staff numbers and FTE.** Detailed: filter and sum freely.
+  **Staff numbers and FTE.** Detailed: filter and sum within a year. Don't add across years: a staff member employed in two years is counted twice.
   ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each count, so total FTE comes close to the staff FTE in `fct_student_staff_ratio` but does not match it. A few `staff_count` cells are -1.
   **Grain:** one row per university, year, current duties classification, staff function, gender, broad organisational unit and work contract. Combinations with no staff have no row.
   - Example: academic FTE = filter `is_academic_staff = TRUE`, sum `staff_fte`. Professional FTE = filter `is_professional_staff = TRUE`.
@@ -528,7 +528,7 @@ Table fct_staff_fte_ou [headercolor: #C2650A] {
   }
 
   Note: '''
-  **Staff FTE by organisational unit.** Summary.
+  **Staff FTE by organisational unit.** Summary. Sum within a year only; don't add across years.
   **Grain:** one row per university, year and detailed organisational unit (the broad unit follows from it).
   It shows where staff work: academic discipline groups, student services, overheads and research centres. TAFE and independent operations are excluded.
   '''
@@ -585,12 +585,12 @@ Table fct_research_income [headercolor: #6B4FA0] {
   '''
 }
 
-Records fct_research_income(institution_code, institution, year, category_code, subcategory_code, subcategory_name, amount_aud) {
-  '3006', 'Australian Catholic University', 2024, 1, 'C1_NHMRC', 'Commonwealth National Health and Medical Research Council', 974404
-  '3006', 'Australian Catholic University', 2024, 1, 'C1_ARC', 'Commonwealth Australian Research Council', 3445763
-  '3006', 'Australian Catholic University', 2024, 1, 'C1_MRFF', 'Medical Research Future Fund', 70993
-  '3006', 'Australian Catholic University', 2024, 2, 'C2_CWLTH_OWN', 'Commonwealth (own purpose)', 231183
-  '1019', 'James Cook University', 2024, 3, 'C3_INTL_FORPROFIT', 'International for-profit organisations', -655303
+Records fct_research_income(id, institution_code, institution, year, category_code, subcategory_code, subcategory_name, amount_aud) {
+  '89697ac64580afae91ed7afeaffac4be', '3006', 'Australian Catholic University', 2024, 1, 'C1_NHMRC', 'Commonwealth National Health and Medical Research Council', 974404
+  '8b7125c017db085d457225ea92327f62', '3006', 'Australian Catholic University', 2024, 1, 'C1_ARC', 'Commonwealth Australian Research Council', 3445763
+  '391c99ef8a206f99399ace2cf22ee42c', '3006', 'Australian Catholic University', 2024, 1, 'C1_MRFF', 'Medical Research Future Fund', 70993
+  '7a3ca245845fd0cf86746d95e19ef78c', '3006', 'Australian Catholic University', 2024, 2, 'C2_CWLTH_OWN', 'Commonwealth (own purpose)', 231183
+  '88282c7d72a1bf71970b235597af4f96', '1019', 'James Cook University', 2024, 3, 'C3_INTL_FORPROFIT', 'International for-profit organisations', -655303
 }
 
 Table fct_research_block_grant [headercolor: #6B4FA0] {
@@ -614,12 +614,12 @@ Table fct_research_block_grant [headercolor: #6B4FA0] {
   '''
 }
 
-Records fct_research_block_grant(institution_code, institution, year, program_code, amount_aud) {
-  '3030', 'Deakin University', 2026, 'RSP', 28555035
-  '3030', 'Deakin University', 2026, 'RTP', 34831005
-  '2236', 'Curtin University', 2026, 'RSP', 25109253
-  '2236', 'Curtin University', 2026, 'RTP', 31256282
-  '6102', 'Adelaide University', 2026, 'RSP', 64130915
+Records fct_research_block_grant(id, institution_code, institution, year, program_code, amount_aud) {
+  'b679f65610fe4e4c7ab580124233b5f0', '3030', 'Deakin University', 2026, 'RSP', 28555035
+  '0f2b1b6115d176aeda4cf09d16719c31', '3030', 'Deakin University', 2026, 'RTP', 34831005
+  '9134d6faa408dc9cbbcc1ae02c40a651', '2236', 'Curtin University', 2026, 'RSP', 25109253
+  'a4d0ae95f465e52432c3f22ff1cef7e1', '2236', 'Curtin University', 2026, 'RTP', 31256282
+  '5a5922acdcf250b962af05a10883fb0f', '6102', 'Adelaide University', 2026, 'RSP', 64130915
 }
 
 //////////////////////////////////////////////////////////////////
@@ -737,7 +737,7 @@ Table fct_financial_performance [headercolor: #2F6B3A] {
   sector varchar [not null, note: 'Higher education or VET. VET rows exist only for dual-sector universities (dim_institution.is_dual_sector).']
   financial_item_code varchar [not null, ref: > dim_financial_item.financial_item_code, note: 'Line item code, e.g. REV_CGS.']
   financial_item varchar [not null, note: 'Line item name as published, e.g. Commonwealth Grants Scheme and Other Grants.']
-  amount_aud decimal(16, 2) [not null, note: 'AUD. Revenue is positive; expenses and income tax are negative. Published in $\'000 and multiplied by 1,000.']
+  amount_aud decimal(16, 2) [not null, note: 'AUD. Revenue is positive; expenses and income tax are negative.']
 
   indexes {
     (institution_code, year, sector, financial_item_code) [unique, name: 'grain']
@@ -751,11 +751,11 @@ Table fct_financial_performance [headercolor: #2F6B3A] {
   '''
 }
 
-Records fct_financial_performance(institution_code, institution, year, sector, financial_item_code, financial_item, amount_aud) {
-  '3035', 'Monash University', 2024, 'Higher education', 'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 385340000
-  '3035', 'Monash University', 2024, 'Higher education', 'REV_FEE_OVERSEAS', 'Fee Paying Overseas Students', 1136180000
-  '3035', 'Monash University', 2024, 'Higher education', 'EXP_ACAD_SALARIES', 'Academic Salaries', -773640000
-  '3027', 'University of South Australia', 2024, 'Higher education', 'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 234590000
+Records fct_financial_performance(id, institution_code, institution, year, sector, financial_item_code, financial_item, amount_aud) {
+  '03d6390db42c7521f23921ab71ea4887', '3035', 'Monash University', 2024, 'Higher education', 'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 385340000
+  '0c141cbfdeb7a1493142de0f9db53714', '3035', 'Monash University', 2024, 'Higher education', 'REV_FEE_OVERSEAS', 'Fee Paying Overseas Students', 1136180000
+  '13eb5c66c74fbf90e55cc4ca6f2121de', '3035', 'Monash University', 2024, 'Higher education', 'EXP_ACAD_SALARIES', 'Academic Salaries', -773640000
+  'ddec53929e77c8c4c4b3345ccb1b7165', '3027', 'University of South Australia', 2024, 'Higher education', 'REV_CGS', 'Commonwealth Grants Scheme and Other Grants', 234590000
 }
 
 Table fct_financial_position [headercolor: #2F6B3A] {
@@ -765,7 +765,7 @@ Table fct_financial_position [headercolor: #2F6B3A] {
   year integer [not null, ref: > dim_year.year, note: 'Balance at 31 December of this year, 2018-2024.']
   financial_item_code varchar [not null, ref: > dim_financial_item.financial_item_code, note: 'Line item code, e.g. AST_CASH.']
   financial_item varchar [not null, note: 'Line item name as published, e.g. Cash and Cash Equivalents.']
-  amount_aud decimal(16, 2) [not null, note: 'AUD, as published: assets, liabilities and equity are positive. Reserves and retained surplus can be negative. Published in $\'000 and multiplied by 1,000.']
+  amount_aud decimal(16, 2) [not null, note: 'AUD, as published: assets, liabilities and equity are positive. Reserves and retained surplus can be negative.']
 
   indexes {
     (institution_code, year, financial_item_code) [unique, name: 'grain']
@@ -779,11 +779,11 @@ Table fct_financial_position [headercolor: #2F6B3A] {
   '''
 }
 
-Records fct_financial_position(institution_code, institution, year, financial_item_code, financial_item, amount_aud) {
-  '3035', 'Monash University', 2024, 'AST_CASH', 'Cash and Cash Equivalents', 476713000
-  '3035', 'Monash University', 2024, 'LIA_NC_BORROWINGS_INTEREST', 'Non-Current Borrowings - Interest Bearing', 866294000
-  '3035', 'Monash University', 2024, 'LIA_NC_BORROWINGS_OTHER', 'Non-Current Borrowings - Other', 0
-  '3035', 'Monash University', 2024, 'EQY_RETAINED_SURPLUS', 'Retained Surplus (includes Minority Interest)', 2306149000
+Records fct_financial_position(id, institution_code, institution, year, financial_item_code, financial_item, amount_aud) {
+  '12f9483068a022d0421d1de3aa8ac9a5', '3035', 'Monash University', 2024, 'AST_CASH', 'Cash and Cash Equivalents', 476713000
+  'c72ddcdc1851e0befa02cd05ac0fbf8b', '3035', 'Monash University', 2024, 'LIA_NC_BORROWINGS_INTEREST', 'Non-Current Borrowings - Interest Bearing', 866294000
+  '38d4320c8a518553c42fd8cde0d81995', '3035', 'Monash University', 2024, 'LIA_NC_BORROWINGS_OTHER', 'Non-Current Borrowings - Other', 0
+  '2ba6f59ddfe8caaff4f34b716f6eba6c', '3035', 'Monash University', 2024, 'EQY_RETAINED_SURPLUS', 'Retained Surplus (includes Minority Interest)', 2306149000
 }
 
 Table fct_financial_cash_flow [headercolor: #2F6B3A] {
@@ -793,7 +793,7 @@ Table fct_financial_cash_flow [headercolor: #2F6B3A] {
   year integer [not null, ref: > dim_year.year, note: 'Financial year (calendar year), 2018-2024.']
   financial_item_code varchar [not null, ref: > dim_financial_item.financial_item_code, note: 'Line item code, e.g. CF_OP_AUS_GOV.']
   financial_item varchar [not null, note: 'Line item name as published, e.g. Payments for Property, Plant and Equipment.']
-  amount_aud decimal(16, 2) [not null, note: 'AUD, as published: cash in is positive, cash out is negative. Published in $\'000 and multiplied by 1,000.']
+  amount_aud decimal(16, 2) [not null, note: 'AUD, as published: cash in is positive, cash out is negative.']
 
   indexes {
     (institution_code, year, financial_item_code) [unique, name: 'grain']
@@ -806,10 +806,10 @@ Table fct_financial_cash_flow [headercolor: #2F6B3A] {
   '''
 }
 
-Records fct_financial_cash_flow(institution_code, institution, year, financial_item_code, financial_item, amount_aud) {
-  '3035', 'Monash University', 2024, 'CF_OP_AUS_GOV', 'Australian Government', 1412924000
-  '3035', 'Monash University', 2024, 'CF_OP_SUPPLIERS_EMPLOYEES', 'Payments to Suppliers and Employees (GST Inclusive)', -2832928000
-  '3035', 'Monash University', 2024, 'CF_INV_PPE', 'Payments for Property, Plant and Equipment', -182137000
+Records fct_financial_cash_flow(id, institution_code, institution, year, financial_item_code, financial_item, amount_aud) {
+  'e74e6eea3e4a646e9ab0dcf14f4f23e5', '3035', 'Monash University', 2024, 'CF_OP_AUS_GOV', 'Australian Government', 1412924000
+  'de6fd7f9da0ef1ccf38827a5b8f75db8', '3035', 'Monash University', 2024, 'CF_OP_SUPPLIERS_EMPLOYEES', 'Payments to Suppliers and Employees (GST Inclusive)', -2832928000
+  'f234c25d2c6350847bf09bdc464006f9', '3035', 'Monash University', 2024, 'CF_INV_PPE', 'Payments for Property, Plant and Equipment', -182137000
 }
 
 Table fct_financial_metric [headercolor: #2F6B3A] {
@@ -818,54 +818,54 @@ Table fct_financial_metric [headercolor: #2F6B3A] {
   institution varchar [not null, note: 'University name (TCSI trading name, same as dim_institution).']
   year integer [not null, ref: > dim_year.year, note: 'Financial year, 2018-2024.']
   // A. Size and growth
-  total_revenue_aud decimal(16, 2) [note: 'Sum of Revenue lines. How big is the university?']
-  total_expenses_aud decimal(16, 2) [note: 'Sum of Expense lines, as a positive number. What does it cost to run?']
-  revenue_growth_pct decimal(8, 2) [note: '(Revenue - last year\'s revenue) / last year\'s revenue x 100. Empty in a university\'s first year. Is income growing or shrinking?']
-  expense_growth_pct decimal(8, 2) [note: 'Same as revenue_growth_pct, for expenses. Are costs growing faster than income?']
+  total_revenue_aud decimal(16, 2) [note: 'Total revenue (AUD) = sum of Revenue lines. How big is the university?']
+  total_expenses_aud decimal(16, 2) [note: 'Total expenses (AUD) = sum of Expense lines, as a positive number. What does it cost to run?']
+  revenue_growth_pct decimal(8, 2) [note: 'Revenue growth (%) = (revenue - last year\'s revenue) / last year\'s revenue × 100. Is income growing or shrinking? Empty in a university\'s first year.']
+  expense_growth_pct decimal(8, 2) [note: 'Expense growth (%) = (expenses - last year\'s expenses) / last year\'s expenses × 100. Are costs growing faster than income? Empty in a university\'s first year.']
   // B. Profitability
-  operating_result_aud decimal(16, 2) [note: 'Revenue - expenses, before income tax. Surplus or deficit this year?']
-  operating_margin_pct decimal(8, 2) [note: 'Operating result / revenue x 100. How much of each dollar earned is left over?']
+  operating_result_aud decimal(16, 2) [note: 'Operating result (AUD) = revenue - expenses, before income tax. Was there a surplus or a deficit this year?']
+  operating_margin_pct decimal(8, 2) [note: 'Operating margin (%) = operating result / revenue × 100. How much of each dollar earned is left over?']
   // C. Revenue mix
-  revenue_aus_gov_pct decimal(8, 2) [note: 'Australian Government Financial Assistance (level_2) / revenue x 100. How reliant is it on Commonwealth policy?']
-  revenue_cth_grants_pct decimal(8, 2) [note: 'Australian Government Grants (level_3) / revenue x 100. How much is direct grant funding?']
-  revenue_help_pct decimal(8, 2) [note: 'HELP Australian Government Payments (level_3) / revenue x 100. How much comes through student loans?']
-  revenue_state_local_pct decimal(8, 2) [note: 'State and Local Government Financial Assistance / revenue x 100. Does state funding matter here?']
-  revenue_international_pct decimal(8, 2) [note: 'Fee Paying Overseas Students / revenue x 100. How exposed is it to international student policy?']
-  revenue_domestic_students_pct decimal(8, 2) [note: '(CGS + HECS-HELP + FEE-HELP + upfront student contributions + the four domestic fee lines) / revenue x 100. How much depends on domestic teaching?']
-  revenue_investment_pct decimal(8, 2) [note: 'Investment Income / revenue x 100. Can be negative. How reliant is it on markets?']
-  revenue_philanthropy_pct decimal(8, 2) [note: 'Donations and Bequests / revenue x 100. How much is gifts?']
-  revenue_commercial_pct decimal(8, 2) [note: '(Consultancy and Contracts + Royalties, Trademarks and Licenses) / revenue x 100. Does it earn from industry?']
-  revenue_concentration_hhi decimal(6, 4) [note: 'Sum of squared shares of the 9 level_2 revenue groups (a negative group counts as 0). 1 = one source only; lower = more spread. How diversified is income?']
+  revenue_aus_gov_pct decimal(8, 2) [note: 'Australian Government share of revenue (%) = Australian Government Financial Assistance (level_2) / revenue × 100. How reliant is it on Commonwealth policy?']
+  revenue_cth_grants_pct decimal(8, 2) [note: 'Commonwealth grants share of revenue (%) = Australian Government Grants (level_3) / revenue × 100. How much is direct grant funding?']
+  revenue_help_pct decimal(8, 2) [note: 'HELP share of revenue (%) = HELP Australian Government Payments (level_3) / revenue × 100. How much comes through student loans?']
+  revenue_state_local_pct decimal(8, 2) [note: 'State and local government share of revenue (%) = State and Local Government Financial Assistance / revenue × 100. Does state funding matter here?']
+  revenue_international_pct decimal(8, 2) [note: 'International student share of revenue (%) = Fee Paying Overseas Students / revenue × 100. How exposed is it to international student policy?']
+  revenue_domestic_students_pct decimal(8, 2) [note: 'Domestic student share of revenue (%) = (CGS + HECS-HELP + FEE-HELP + upfront student contributions + the four domestic fee lines) / revenue × 100. How much depends on domestic teaching?']
+  revenue_investment_pct decimal(8, 2) [note: 'Investment share of revenue (%) = Investment Income / revenue × 100. How reliant is it on markets? Can be negative.']
+  revenue_philanthropy_pct decimal(8, 2) [note: 'Philanthropy share of revenue (%) = Donations and Bequests / revenue × 100. How much comes from gifts?']
+  revenue_commercial_pct decimal(8, 2) [note: 'Commercial share of revenue (%) = (Consultancy and Contracts + Royalties, Trademarks and Licenses) / revenue × 100. Does it earn from industry?']
+  revenue_concentration_hhi decimal(6, 4) [note: 'Revenue concentration (HHI) = sum of the squared shares of the 9 level_2 revenue groups (a negative group counts as 0). How diversified is income? 1 = one source only; lower = more spread.']
   // D. Cost structure
-  employee_costs_revenue_pct decimal(8, 2) [note: 'Employee Benefits and On-Costs / revenue x 100. Can it afford its workforce?']
-  academic_costs_revenue_pct decimal(8, 2) [note: 'Academic Employee Benefits / revenue x 100. How much income goes to academic staff?']
-  non_academic_costs_revenue_pct decimal(8, 2) [note: 'Non-Academic Employee Benefits / revenue x 100. How much income goes to professional staff?']
-  employee_costs_expenses_pct decimal(8, 2) [note: 'Employee Benefits and On-Costs / expenses x 100. How much of spending is people?']
-  academic_costs_expenses_pct decimal(8, 2) [note: 'Academic Employee Benefits / expenses x 100. How much of spending is academic staff?']
-  non_academic_costs_expenses_pct decimal(8, 2) [note: 'Non-Academic Employee Benefits / expenses x 100. How much of spending is professional staff?']
-  scholarships_expenses_pct decimal(8, 2) [note: 'Scholarships, Grants and Prizes / expenses x 100. How much does it give back to students?']
+  employee_costs_revenue_pct decimal(8, 2) [note: 'Employee costs to revenue (%) = Employee Benefits and On-Costs / revenue × 100. Can it afford its workforce?']
+  academic_costs_revenue_pct decimal(8, 2) [note: 'Academic staff costs to revenue (%) = Academic Employee Benefits / revenue × 100. How much income goes to academic staff?']
+  non_academic_costs_revenue_pct decimal(8, 2) [note: 'Professional staff costs to revenue (%) = Non-Academic Employee Benefits / revenue × 100. How much income goes to professional staff?']
+  employee_costs_expenses_pct decimal(8, 2) [note: 'Employee costs share of expenses (%) = Employee Benefits and On-Costs / expenses × 100. How much of spending goes on people?']
+  academic_costs_expenses_pct decimal(8, 2) [note: 'Academic staff share of expenses (%) = Academic Employee Benefits / expenses × 100. How much of spending goes on academic staff?']
+  non_academic_costs_expenses_pct decimal(8, 2) [note: 'Professional staff share of expenses (%) = Non-Academic Employee Benefits / expenses × 100. How much of spending goes on professional staff?']
+  scholarships_expenses_pct decimal(8, 2) [note: 'Scholarships share of expenses (%) = Scholarships, Grants and Prizes / expenses × 100. How much does it give back to students?']
   // E. Liquidity and solvency
-  current_ratio decimal(8, 4) [note: 'Current assets / current liabilities. Can it pay bills due within 12 months? Below 1 means more due than on hand.']
-  debt_ratio decimal(8, 4) [note: 'Total liabilities / total assets. How much of its assets are funded by others?']
+  current_ratio decimal(8, 4) [note: 'Current ratio = current assets / current liabilities. Can it pay bills due within 12 months? Below 1 means more is due than it has on hand.']
+  debt_ratio decimal(8, 4) [note: 'Debt ratio = total liabilities / total assets. How much of its assets are funded by others?']
   // F. Cash flow
-  operating_cash_margin_pct decimal(8, 2) [note: 'Net operating cash flow / revenue x 100. Is the surplus real cash?']
-  free_cash_flow_aud decimal(16, 2) [note: 'Net operating cash flow - payments for property, plant and equipment. What is left after investing in campus and equipment?']
-  debt_service_ratio decimal(10, 4) [note: '(Interest paid + borrowing repayments + lease repayments) / net operating cash flow. Empty when operating cash flow is 0 or negative. Above 1 usually means refinancing. How much operating cash goes to lenders?']
+  operating_cash_margin_pct decimal(8, 2) [note: 'Operating cash margin (%) = net operating cash flow / revenue × 100. Is the surplus real cash?']
+  free_cash_flow_aud decimal(16, 2) [note: 'Free cash flow (AUD) = net operating cash flow - payments for property, plant and equipment. What is left after investing in campus and equipment?']
+  debt_service_ratio decimal(10, 4) [note: 'Debt service ratio = (interest paid + borrowing repayments + lease repayments) / net operating cash flow. How much operating cash goes to lenders? Above 1 usually means refinancing. Empty when operating cash flow is 0 or negative.']
   // G. Per student (Higher education only)
-  revenue_per_eftsl_aud decimal(16, 2) [note: 'Higher education revenue / student load (fct_student_load). How much income does each full-time student bring?']
-  expense_per_eftsl_aud decimal(16, 2) [note: 'Higher education expenses / student load. Rough cost per student (includes research).']
-  international_revenue_per_eftsl_aud decimal(16, 2) [note: 'Higher education Fee Paying Overseas Students / load of Overseas students. Average international price.']
-  domestic_revenue_per_eftsl_aud decimal(16, 2) [note: 'Higher education domestic student revenue (as in revenue_domestic_students_pct) / load of all other students. Funding per domestic student.']
+  revenue_per_eftsl_aud decimal(16, 2) [note: 'Revenue per EFTSL (AUD) = Higher education revenue / student load (fct_student_load). How much income does each full-time student bring?']
+  expense_per_eftsl_aud decimal(16, 2) [note: 'Expenses per EFTSL (AUD) = Higher education expenses / student load. Roughly what does each full-time student cost? Includes research costs.']
+  international_revenue_per_eftsl_aud decimal(16, 2) [note: 'International revenue per EFTSL (AUD) = Higher education Fee Paying Overseas Students / load of Overseas students. What is the average international price?']
+  domestic_revenue_per_eftsl_aud decimal(16, 2) [note: 'Domestic revenue per EFTSL (AUD) = Higher education domestic student revenue (as in revenue_domestic_students_pct) / load of all other students. How much funding comes with each domestic student?']
   // H. Per staff FTE (Higher education only)
-  employee_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Employee Benefits and On-Costs / staff FTE (fct_staff_fte). What does an average staff member cost?']
-  academic_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Academic Employee Benefits / FTE of staff who are not professional staff. Are academic salaries high or low compared with peers?']
-  non_academic_cost_per_fte_aud decimal(16, 2) [note: 'Higher education Non-Academic Employee Benefits / FTE where is_professional_staff. Same, for professional staff.']
-  revenue_per_fte_aud decimal(16, 2) [note: 'Higher education revenue / staff FTE. How productive is the workforce?']
+  employee_cost_per_fte_aud decimal(16, 2) [note: 'Employee cost per FTE (AUD) = Higher education Employee Benefits and On-Costs / staff FTE (fct_staff_fte). What does an average staff member cost?']
+  academic_cost_per_fte_aud decimal(16, 2) [note: 'Academic staff cost per FTE (AUD) = Higher education Academic Employee Benefits / FTE of staff who are not professional staff. Are academic salaries high or low compared with peers?']
+  non_academic_cost_per_fte_aud decimal(16, 2) [note: 'Professional staff cost per FTE (AUD) = Higher education Non-Academic Employee Benefits / FTE where is_professional_staff. Are professional staff salaries high or low compared with peers?']
+  revenue_per_fte_aud decimal(16, 2) [note: 'Revenue per FTE (AUD) = Higher education revenue / staff FTE. How productive is the workforce?']
   // J. Finance + research (research income = HERDC total, fct_research_income)
-  research_income_revenue_pct decimal(8, 2) [note: 'HERDC research income (all categories) / revenue x 100. How research-focused is it? HERDC counts income by its own rules, so it does not match any finance line.']
-  block_grant_revenue_pct decimal(8, 2) [note: 'Research block grant RTP + RSP (fct_research_block_grant, same year) / revenue x 100. Empty when there is no RBG row (Avondale 2023). How dependent is it on block grants?']
-  research_income_per_fte_aud decimal(16, 2) [note: 'HERDC research income / FTE of staff with a Research only or Teaching and research function (casuals included). Very high where research FTE is tiny (Batchelor: 1.5-6 FTE). How good are researchers at winning funds?']
-  international_research_subsidy_ratio decimal(8, 4) [note: 'Higher education Fee Paying Overseas Students / HERDC research income. Large for universities with little research. Proxy for how much international fees could fund research.']
+  research_income_revenue_pct decimal(8, 2) [note: 'Research income to revenue (%) = HERDC research income (all categories) / revenue × 100. How research-focused is it? HERDC counts income by its own rules, so it does not match any finance line.']
+  block_grant_revenue_pct decimal(8, 2) [note: 'Block grants to revenue (%) = research block grant RTP + RSP (fct_research_block_grant, same year) / revenue × 100. How dependent is it on block grants? Empty when there is no block grant row (Avondale 2023).']
+  research_income_per_fte_aud decimal(16, 2) [note: 'Research income per research FTE (AUD) = HERDC research income / FTE of staff with a Research only or Teaching and research function (casuals included). How good are researchers at winning funds? Very high where research FTE is tiny (Batchelor: 1.5-6 FTE).']
+  international_research_subsidy_ratio decimal(8, 4) [note: 'International research subsidy ratio = Higher education Fee Paying Overseas Students / HERDC research income. How much could international fees fund research? A proxy only; large for universities with little research.']
 
   indexes {
     (institution_code, year) [unique, name: 'grain']
@@ -878,9 +878,9 @@ Table fct_financial_metric [headercolor: #2F6B3A] {
   '''
 }
 
-Records fct_financial_metric(institution_code, institution, year, total_revenue_aud, operating_margin_pct, revenue_international_pct, current_ratio) {
-  '3035', 'Monash University', 2024, 3458994000, 5.23, 32.85, 0.8339
-  '3030', 'Deakin University', 2024, 1463675000, -0.64, 26.97, 0.5521
+Records fct_financial_metric(id, institution_code, institution, year, total_revenue_aud, total_expenses_aud, revenue_growth_pct, expense_growth_pct, operating_result_aud, operating_margin_pct, revenue_aus_gov_pct, revenue_cth_grants_pct, revenue_help_pct, revenue_state_local_pct, revenue_international_pct, revenue_domestic_students_pct, revenue_investment_pct, revenue_philanthropy_pct, revenue_commercial_pct, revenue_concentration_hhi, employee_costs_revenue_pct, academic_costs_revenue_pct, non_academic_costs_revenue_pct, employee_costs_expenses_pct, academic_costs_expenses_pct, non_academic_costs_expenses_pct, scholarships_expenses_pct, current_ratio, debt_ratio, operating_cash_margin_pct, free_cash_flow_aud, debt_service_ratio, revenue_per_eftsl_aud, expense_per_eftsl_aud, international_revenue_per_eftsl_aud, domestic_revenue_per_eftsl_aud, employee_cost_per_fte_aud, academic_cost_per_fte_aud, non_academic_cost_per_fte_aud, revenue_per_fte_aud, research_income_revenue_pct, block_grant_revenue_pct, research_income_per_fte_aud, international_research_subsidy_ratio) {
+  '7aefde63a405a64906b7c174e2dca418', '3035', 'Monash University', 2024, 3458994000, 3278200000, 14.81, 8.49, 180794000, 5.23, 41.13, 28.79, 12.34, 1.58, 32.85, 26.22, 4.43, 0.97, 5.72, 0.3202, 46.27, 27.47, 18.79, 48.82, 28.99, 19.83, 14.12, 0.8339, 0.3787, 16.83, 400181000, 0.1676, 47419, 44940, 33583, 23187, 165856, 212901, 125365, 358479, 19.8, 6.91, 180786, 1.6589
+  'ecbab9d4fb871d473ef4e0caf9e6e694', '3030', 'Deakin University', 2024, 1463675000, 1473071000, 13.64, 10.12, -9396000, -0.64, 48.95, 28.5, 20.45, 1.54, 26.97, 44.24, 7.05, 0.46, 8.37, 0.3414, 60.45, 28.25, 32.2, 60.07, 28.07, 31.99, 8.11, 0.5521, 0.2246, 6, 39643000, 0.1002, 35581, 35809, 34072, 21912, 170608, 176019, 166128, 282226, 11.21, 3.6, 90803, 2.4047
 }
 
 //////////////////////////////////////////////////////////////////
