@@ -3,7 +3,7 @@ title: "Use with AI"
 ---
 
 ::: {.page-intro}
-Overwhelmed and don't know to start with the data dictionary? 
+Overwhelmed and don't know where to start with the data dictionary? 
 
 Coming soon: one plugin that tells your AI copilot what each table means, how to load it and which totals to avoid.
 
