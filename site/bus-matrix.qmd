@@ -2,8 +2,8 @@
 title: "Bus matrix"
 ---
 
-::: {.page-intro}
-Read across to see what one row means and how you can break it down. Read down a column to see which tables can be compared on it.
+::: {.page-intro .page-intro-wide}
+Read across to see what one row means and how you can break it down. Read down a column to see which tables share it.
 
 For details on each table, see the [data dictionary](https://dbdocs.io/linhngo2monashedu/public-uni), or select a table name to open its entry there.
 :::

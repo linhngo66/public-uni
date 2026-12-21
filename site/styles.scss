@@ -149,6 +149,10 @@ footer.footer .nav-footer {
   font-size: 19px;
 }
 
+.page-intro-wide {
+  max-width: none;
+}
+
 .area-student { --area: #{$student}; }
 .area-staff { --area: #{$staff}; }
 .area-research { --area: #{$research}; }
@@ -300,7 +304,6 @@ table.bus-matrix {
 }
 
 .matrix-notes {
-  max-width: 46em;
   color: $muted;
 }
 
@@ -395,7 +398,6 @@ h2 {
 }
 
 .caution-box {
-  max-width: 46em;
   margin: 8px 0 32px;
   padding: 20px 24px;
   border-radius: 12px;
