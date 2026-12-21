@@ -36,7 +36,7 @@ Project "he_statistics_warehouse" {
     ## Table types
     | Type | What it means | Rule |
     |---|---|---|
-    | Detailed | Most detailed level published | Filter and sum freely; headcounts, FTE and balances only within a year |
+    | Detailed | Most detailed level published | Filter and sum freely; staff numbers, FTE and balances only within a year |
     | Summary | One fixed breakdown | Use as is; totals may differ slightly from detailed tables |
     | Rates | Percentages and ratios | Never sum or average; recalculate from counts |
     | Reference | Lookup lists | Join for labels and roll-up levels |
@@ -244,7 +244,7 @@ Table fct_student_enrolment [headercolor: #0B5E5E] {
   }
 
   Note: '''
-  **Student enrolments.** Detailed: filter and sum within a year. Don't add across years: a student enrolled in two years is counted twice.
+  **Student enrolments.** Detailed: filter and sum freely.
   ⚠️ **Perturbed.** To protect privacy, the Department slightly adjusts each count, so sums differ a little from published totals and from the summary tables. Some 2024 cells are -1.
   **Grain:** one row per university, year, citizenship, commencing, detailed course level, primary and secondary field of education, gender, mode of attendance, type of attendance and special course. Combinations with no students have no row.
   - Example: overseas commencing students by university = filter `citizenship = 'Overseas'`, `commencing = 'Commencing'`, then sum `student_enrolment` by `institution`, `year`.
