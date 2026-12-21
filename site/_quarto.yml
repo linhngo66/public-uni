@@ -13,6 +13,7 @@ website:
   title: "Higher Education Statistics"
   site-url: https://linhngo66.github.io/public-uni/
   repo-url: https://github.com/linhngo66/public-uni
+  llms-txt: true
   navbar:
     left:
       - href: get-started.qmd

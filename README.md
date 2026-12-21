@@ -142,7 +142,7 @@ Some student tables (enrolments, load, completions and residency) also include C
 
 For Python, SQL and more examples, see [Get started](https://linhngo66.github.io/public-uni/get-started.html).
 
-**1. Install once.** These are ready-built packages, so you do not need to compile anything. On Linux, see Get started.
+**1. Install once.** Go for pre-compiled version for faster installation. On Linux, see Get started.
 
 ```r
 install.packages(c("duckdb", "dplyr", "dbplyr"), type = "binary")

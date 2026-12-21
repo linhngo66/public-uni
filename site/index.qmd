@@ -1,4 +1,5 @@
 ---
+title: "Home"
 pagetitle: "Higher Education Statistics"
 ---
 
@@ -24,7 +25,9 @@ span <- max(years$to) - first_year + 1
 
 Data on students, staff, research funding and finances at Australian universities, sourced from the Department of Education.
 
+::: {.content-hidden when-format="llms-txt"}
 [Quick start](#quick-start){.hero-button .hero-button-primary} [Bus matrix](bus-matrix.qmd){.hero-button}
+:::
 ::::
 :::::
 
@@ -41,10 +44,10 @@ Data on students, staff, research funding and finances at Australian universitie
 
 ```{=html}
 <ul class="area-list">
-  <li class="area-student"><span class="area-mark"></span><span><strong>Students</strong><span>Enrolments, student load (EFTSL), course completions, HELP, First Nations students, outcome and completion rates</span></span></li>
-  <li class="area-staff"><span class="area-mark"></span><span><strong>Staff</strong><span>Staff numbers and FTE by job level, function and unit; student-staff ratios</span></span></li>
-  <li class="area-research"><span class="area-mark"></span><span><strong>Research funding</strong><span>Research income by source; research block grants (RTP, RSP)</span></span></li>
-  <li class="area-finance"><span class="area-mark"></span><span><strong>Finance</strong><span>Income statement, balance sheet, cash flow and financial health ratios</span></span></li>
+  <li class="area-student"><span class="area-mark"></span><span><strong>Students</strong> <span>Enrolments, student load (EFTSL), course completions, HELP, First Nations students, outcome and completion rates</span></span></li>
+  <li class="area-staff"><span class="area-mark"></span><span><strong>Staff</strong> <span>Staff numbers and FTE by job level, function and unit; student-staff ratios</span></span></li>
+  <li class="area-research"><span class="area-mark"></span><span><strong>Research funding</strong> <span>Research income by source; research block grants (RTP, RSP)</span></span></li>
+  <li class="area-finance"><span class="area-mark"></span><span><strong>Finance</strong> <span>Income statement, balance sheet, cash flow and financial health ratios</span></span></li>
 </ul>
 ```
 
@@ -74,6 +77,7 @@ This site is not produced or endorsed by the Department of Education.
 
 ### Years covered
 
+::: {.content-hidden when-format="llms-txt"}
 ```{r}
 #| echo: false
 #| output: asis
@@ -91,6 +95,15 @@ bars <- vapply(seq_len(nrow(years)), function(i) {
 }, "")
 cat("```{=html}\n<div class=\"years\">", bars, "</div>\n```\n", sep = "")
 ```
+:::
+
+::: {.content-visible when-format="llms-txt"}
+```{r}
+#| echo: false
+#| output: asis
+cat(paste0("- ", years$area, ": ", years$from, "–", years$to, "\n"), sep = "")
+```
+:::
 
 ::: {.years-notes}
 Student outcome rates start in 2011, and completion rates cover students who started from 2008 to 2022.
@@ -135,7 +148,7 @@ The Department has not yet published casual staff numbers for 2025, so 2025 head
 
 ### 1. Install once
 
-Go for non-compiled version for faster installation. On Linux, see [Get started](get-started.qmd).
+Go for pre-compiled version for faster installation. On Linux, see [Get started](get-started.qmd).
 
 </div>
 <div>
@@ -202,6 +215,13 @@ he("fct_student_enrolment") |>
 :::: {.band-inner}
 ## Resources
 
+::: {.content-visible when-format="llms-txt"}
+- [Bus matrix](bus-matrix.qmd): every data table, what one row means, whether it can be added up, and which tables can be compared.
+- [Data dictionary](https://dbdocs.io/linhngo2monashedu/public-uni): every column, its meaning and allowed values, with a diagram of how the tables connect.
+- [Use with AI](use-with-ai.qmd): coming soon, one file for your AI copilot, so it knows what each table means and which totals to avoid.
+:::
+
+::: {.content-hidden when-format="llms-txt"}
 ```{=html}
 <div class="cards">
   <a class="resource-card" href="bus-matrix.html">
@@ -221,5 +241,6 @@ he("fct_student_enrolment") |>
   </a>
 </div>
 ```
+:::
 ::::
 :::::

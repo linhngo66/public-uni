@@ -23,8 +23,8 @@ dbdocs <- function(table) {
 dot <- function(value) {
   if (is.na(value)) return("")
   switch(value,
-    same = '<span class="dot dot-same" role="img" aria-label="Yes"></span>',
-    different = '<span class="dot dot-different" role="img" aria-label="Yes, but defined differently"></span>',
+    same = '<span class="dot dot-same"><span class="visually-hidden">Yes</span></span>',
+    different = '<span class="dot dot-different"><span class="visually-hidden">Yes, but defined differently</span></span>',
     ""
   )
 }
@@ -35,7 +35,7 @@ legend <- paste0(
          c("Student", "Staff", "Research", "Finance"), "</li>", collapse = ""),
   '<li><span class="dot dot-same"></span>Same definition across tables</li>',
   '<li><span class="dot dot-different"></span>Different level or meaning: check before comparing</li>',
-  '<li><span class="pill-perturbed">Perturbed</span>Values slightly adjusted for privacy</li>',
+  '<li><span class="pill-perturbed">Perturbed</span> Values slightly adjusted for privacy</li>',
   "</ul>"
 )
 
@@ -49,10 +49,10 @@ rows <- vapply(seq_len(nrow(m)), function(i) {
   r <- m[i, ]
   cells <- vapply(dims, function(d) paste0('<td class="dim">', dot(r[[d]]), "</td>"), "")
   safe_class <- if (r$safe_to_add %in% c("Yes", "Within a year")) "safe" else "safe safe-warning"
-  pill <- if (r$perturbed) '<span class="row-pill"><span class="pill-perturbed">Perturbed</span></span>' else ""
+  pill <- if (r$perturbed) ' <span class="row-pill"><span class="pill-perturbed">Perturbed</span></span>' else ""
   paste0(
     '<tr class="area-', tolower(r$area), '"><th scope="row">',
-    '<a class="table-name" href="', dbdocs(r$table), '"><span class="area-mark"></span><span>', r$table, "</span></a>",
+    '<a class="table-name" href="', dbdocs(r$table), '"><span class="area-mark"></span><span>', r$table, "</span></a> ",
     '<span class="grain">', htmlEscape(r$short_grain), "</span>", pill,
     '</th><td class="', safe_class, '">', htmlEscape(r$safe_to_add), "</td>",
     paste(cells, collapse = ""), "</tr>"

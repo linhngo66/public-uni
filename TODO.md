@@ -19,10 +19,11 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
 
 ## Website
 
--   [ ] Upgrade Quarto to 1.9.36 or newer. Installed: 1.7.24 (Positron bundles 1.7.32); latest 1.11.9. `winget upgrade --id Posit.Quarto` needs admin approval.
--   [ ] Add `llms.txt` to the site (`llms-txt: true`, needs the Quarto upgrade). Spec in `site/prd.md`, under Later, not v1.
+-   [ ] Upgrade local Quarto to 1.9.36 or newer to preview `llms.txt`. Installed: 1.7.24 (Positron bundles 1.7.32). The GitHub Action already uses the latest (1.11.9). `winget upgrade --id Posit.Quarto` needs admin approval.
 
 ## Done
+
+-   Website live at <https://linhngo66.github.io/public-uni/>, with `llms.txt`.
 
 -   Refactor to one model per file, bronze/silver/gold, shared utils, checks in tests.
 -   dim_institution from TCSI (Table A/B + CMU 4374 + NUHEP\_<state> placeholders).

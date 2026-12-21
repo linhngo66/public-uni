@@ -64,7 +64,7 @@ Sources of truth:
 | Area, safe to add up, short grain | `site/data/bus_matrix_meta.csv` | Hand-kept, one row per fact table; build fails if a fact table is missing or the CSV names one the DBML lacks |
 | Page copy, including the years covered on Home | The `.qmd` files | Written by hand. Update the years when new data is published |
 
-Deploy with a GitHub Action on push to `main` when anything under `site/` or `schema/` changes. It installs Quarto, R and Node 22, runs `npm install` in `site/` to get `@dbml/core`, renders `site/` (Quarto runs `R/build_site_data.R` first, as its `pre-render` script), and publishes `site/_site` to GitHub Pages. The data pipeline’s own workflows stay separate.
+Deploy with a GitHub Action on push to `main` when anything under `site/` or `schema/` changes. It installs the latest Quarto (1.9.36 or newer is needed for `llms.txt`), R and Node 22, runs `npm install` in `site/` to get `@dbml/core`, renders `site/` (Quarto runs `R/build_site_data.R` first, as its `pre-render` script), and publishes `site/_site` to GitHub Pages. The data pipeline’s own workflows stay separate.
 
 ## Scope for v1
 
@@ -75,12 +75,12 @@ In scope:
 - A bus matrix built from the DBML and the metadata CSV.
 - A placeholder Use with AI page. The `SKILL.md` file it will offer is planned for later (see Later, not v1).
 - Light and dark themes, and pages that work at phone width.
+- `llms.txt` and a Markdown copy of each page, so AI tools can read the site. Set with `llms-txt: true` in `_quarto.yml`. Parts that read badly as text (hero buttons, resource cards, year bars) are swapped for plain lists with `.content-hidden` and `.content-visible when-format="llms-txt"`. The Use with AI page links to `llms.txt`.
 
 Out of scope:
 
 - An R package.
 - `SKILL.md` and the copilot test questions.
-- `llms.txt` and per-page Markdown copies (see Later, not v1).
 - Version numbers, release notes or a "last updated" date. Versioning is not decided yet.
 - A data dictionary on the site. dbdocs stays the dictionary, and the site links to it.
 - A table-comparison tool. The prototype’s earlier “Can I compare two tables?” picker was dropped.
@@ -308,6 +308,7 @@ The prototype at `site/prototype.html` shows layout and style only. Take numbers
 - [ ] Every page works at 360px wide, in light and dark mode, without sideways page scroll.
 - [ ] Page copy has passed the humanizer and contains no em dashes.
 - [ ] The website link in `README.md` points to the live site.
+- [ ] `llms.txt` lists all four pages, and the bus matrix copy gives each dot as text.
 
 ## Open items
 
@@ -331,10 +332,6 @@ Settled since the first draft:
 ## Later, not v1
 
 Kept here so the work is ready when it starts. Nothing in this section is built in v1.
-
-### llms.txt
-
-Needs Quarto 1.9.36 or newer. Set `llms-txt: true` under `website:` in `_quarto.yml`. Quarto then writes `llms.txt` and a Markdown copy of each page. Hide the hero buttons and resource cards from those copies with `.content-hidden when-format="llms-txt"`, if they read badly. Add a line with the `llms.txt` URL to the Use with AI page, and an acceptance check that it lists all four pages.
 
 ### Use with AI, full page
 
