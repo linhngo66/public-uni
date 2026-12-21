@@ -1,0 +1,282 @@
+---
+title: "Get started"
+---
+
+::: {.page-intro}
+Four steps from install to your first comparison. Your code reads the tables straight from Hugging Face.
+:::
+
+::: {.step}
+<div>
+
+### 1. Install once
+
+These are ready-built packages, so you do not need to compile anything.
+
+</div>
+<div>
+
+::: {.panel-tabset group="language"}
+#### R
+
+```{.r filename="R"}
+install.packages(c("duckdb", "dplyr", "dbplyr"), type = "binary")
+
+# On Linux, use this instead
+install.packages(c("duckdb", "dplyr", "dbplyr"), repos = sprintf(
+  "https://p3m.dev/cran/latest/bin/linux/manylinux_2_28-%s/%s",
+  R.version["arch"], substr(getRversion(), 1, 3)))
+```
+
+#### Python
+
+```{.bash filename="Terminal"}
+pip install duckdb pandas
+```
+
+#### SQL
+
+```{.bash filename="Terminal"}
+# macOS or Linux
+curl https://install.duckdb.org | sh
+
+# Windows
+winget install DuckDB.cli
+
+# Then open a SQL notebook in your browser
+duckdb -ui
+```
+:::
+
+</div>
+:::
+
+::: {.step}
+<div>
+
+### 2. Connect
+
+Run this at the start of each session. It points DuckDB at the tables on Hugging Face and reads `institution_code` as text, so tables join cleanly.
+
+</div>
+<div>
+
+::: {.panel-tabset group="language"}
+#### R
+
+```{.r filename="R"}
+library(dplyr)
+con <- DBI::dbConnect(duckdb::duckdb())
+
+# Lets DuckDB read from the web
+DBI::dbExecute(con, "INSTALL httpfs")
+DBI::dbExecute(con, "LOAD httpfs")
+
+# Opens any table by name
+he <- function(table) {
+  path <- sprintf("hf://datasets/lindseyngo66/public-uni/data/%s.csv", table)
+  types <- if (grepl("^fct_|^dim_institution$", table))
+    ", types = {'institution_code': 'VARCHAR'}" else ""
+  tbl(con, sql(sprintf("SELECT * FROM read_csv('%s'%s)", path, types)))
+}
+```
+
+#### Python
+
+```{.python filename="Python"}
+import duckdb
+
+# Gives a read_csv() call for any table by name
+def he(table):
+    path = f"hf://datasets/lindseyngo66/public-uni/data/{table}.csv"
+    if table.startswith("fct_") or table == "dim_institution":
+        return f"read_csv('{path}', types = {{'institution_code': 'VARCHAR'}})"
+    return f"read_csv('{path}')"
+```
+
+#### SQL
+
+```{.sql filename="DuckDB SQL"}
+-- Name the tables you need
+CREATE VIEW fct_student_load AS
+  FROM read_csv('hf://datasets/lindseyngo66/public-uni/data/fct_student_load.csv',
+                types = {'institution_code': 'VARCHAR'});
+CREATE VIEW fct_research_income AS
+  FROM read_csv('hf://datasets/lindseyngo66/public-uni/data/fct_research_income.csv',
+                types = {'institution_code': 'VARCHAR'});
+```
+:::
+
+</div>
+:::
+
+::: {.step}
+<div>
+
+### 3. Query one table
+
+Filter and total in DuckDB first, so only the result comes back. DuckDB still reads the whole file each time, so for large tables you query often, [download them once](#download).
+
+</div>
+<div>
+
+::: {.panel-tabset group="language"}
+#### R
+
+```{.r filename="R"}
+# Student load by field of education
+he("fct_student_load") |>
+  summarise(eftsl = sum(student_load, na.rm = TRUE),
+            .by = c(broad_field_of_education, year)) |>
+  arrange(year) |>
+  collect()
+```
+
+#### Python
+
+```{.python filename="Python"}
+# Student load by field of education; .df() returns pandas
+by_field = duckdb.sql(f"""
+    SELECT broad_field_of_education, year, sum(student_load) AS eftsl
+    FROM {he('fct_student_load')}
+    GROUP BY ALL
+    ORDER BY year
+""").df()
+```
+
+#### SQL
+
+```{.sql filename="DuckDB SQL"}
+-- Student load by field of education
+SELECT broad_field_of_education, year, sum(student_load) AS eftsl
+FROM fct_student_load
+GROUP BY ALL
+ORDER BY year;
+```
+:::
+
+</div>
+:::
+
+::: {.step}
+<div>
+
+### 4. Combine two tables
+
+Total each table to the columns they share, then join. The [bus matrix](bus-matrix.qmd) shows which columns tables share.
+
+</div>
+<div>
+
+::: {.panel-tabset group="language"}
+#### R
+
+```{.r filename="R"}
+# Research income per unit of student load
+load <- he("fct_student_load") |>
+  summarise(eftsl = sum(student_load, na.rm = TRUE),
+            .by = c(institution_code, institution, year))
+
+income <- he("fct_research_income") |>
+  summarise(income_aud = sum(amount_aud, na.rm = TRUE),
+            .by = c(institution_code, year))
+
+inner_join(load, income, by = c("institution_code", "year")) |>
+  mutate(income_per_eftsl = income_aud / eftsl) |>
+  collect()
+```
+
+#### Python
+
+```{.python filename="Python"}
+# Research income per unit of student load
+income_per_eftsl = duckdb.sql(f"""
+    WITH load AS (
+        SELECT institution_code, institution, year, sum(student_load) AS eftsl
+        FROM {he('fct_student_load')}
+        GROUP BY ALL
+    ),
+    income AS (
+        SELECT institution_code, year, sum(amount_aud) AS income_aud
+        FROM {he('fct_research_income')}
+        GROUP BY ALL
+    )
+    SELECT *, income_aud / eftsl AS income_per_eftsl
+    FROM load JOIN income USING (institution_code, year)
+""").df()
+```
+
+#### SQL
+
+```{.sql filename="DuckDB SQL"}
+-- Research income per unit of student load
+WITH load AS (
+  SELECT institution_code, institution, year, sum(student_load) AS eftsl
+  FROM fct_student_load
+  GROUP BY ALL
+),
+income AS (
+  SELECT institution_code, year, sum(amount_aud) AS income_aud
+  FROM fct_research_income
+  GROUP BY ALL
+)
+SELECT *, income_aud / eftsl AS income_per_eftsl
+FROM load JOIN income USING (institution_code, year);
+```
+:::
+
+</div>
+:::
+
+## Prefer to download the files? {#download}
+
+::: {.step}
+<div>
+
+Use the Hugging Face command-line tool to copy all tables, or only the ones you need, to your computer. This helps when you work offline, query large tables often, or your network blocks DuckDB's add-on.
+
+No Python? Download single files from the [Files tab on Hugging Face](https://huggingface.co/datasets/lindseyngo66/public-uni/tree/main/data).
+
+</div>
+<div>
+
+```{.bash filename="Terminal"}
+# Install once (needs Python)
+pip install -U huggingface_hub
+
+# All tables
+hf download lindseyngo66/public-uni --repo-type dataset --local-dir public-uni
+
+# Only the tables you name
+hf download lindseyngo66/public-uni \
+  data/fct_student_load.csv data/dim_institution.csv \
+  --repo-type dataset --local-dir public-uni
+
+# Every table matching a pattern, e.g. names starting fct_student_
+hf download lindseyngo66/public-uni --repo-type dataset \
+  --local-dir public-uni --include "data/fct_student_*"
+```
+
+</div>
+:::
+
+::::: {.column-screen .band .band-soft .band-end}
+:::: {.band-inner}
+::: {.caveats}
+<div>
+
+### Just want to look?
+
+Browse and filter every table in your web browser, with nothing to install: [huggingface.co/datasets/lindseyngo66/public-uni](https://huggingface.co/datasets/lindseyngo66/public-uni).
+
+</div>
+<div>
+
+### Connection error at work?
+
+DuckDB downloads a small add-on, `httpfs`, to read from the web. Your network may block that add-on or huggingface.co. If it does, [download the files](#download) instead.
+
+</div>
+:::
+::::
+:::::

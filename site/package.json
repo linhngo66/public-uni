@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Build tools for the public-uni website",
+  "dependencies": {
+    "@dbml/core": "13.1.1"
+  }
+}

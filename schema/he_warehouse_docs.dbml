@@ -1,16 +1,28 @@
-// Australian Higher Education Statistics Warehouse
+// Australian Higher Education Statistics
 // Tables: fct_ = facts you query | dim_ = lookup lists
 
 Project "he_statistics_warehouse" {
   database_type: 'CSV'
   note: '''
-    # Australian Higher Education Statistics Warehouse
-    
-    Clean, ready-to-analyse statistics on students, staff, research funding and finances at Australian universities 
-    (Table A and B universities, 2015-2025; research funding from 1992; finances 2018-2024).
-    Some tables also include Carnegie Mellon University Australia (Table C) and non-university providers, grouped by state.
-    Every fact table states its **grain** (what one row represents) in its note. Most share the same two keys: `institution_code` and `year`.
-    
+    # Australian Higher Education Statistics
+
+    Data on students, staff, research funding and finances at Australian universities, sourced from the Department of Education.
+
+    40 tables: 19 data tables with the numbers, such as enrolments and income (names start `fct_`), and 21 reference tables that list universities, fields of education and other codes (names start `dim_`).
+    Every data table states its **grain** (what one row represents) in its note. Most share the same two keys: `institution_code` and `year`.
+
+    ## Coverage
+    | Area | Years |
+    |---|---|
+    | Students | 2015–2025 |
+    | Staff | 2014–2025 |
+    | Research funding | 1992–2026 |
+    | Finance | 2018–2024 |
+
+    Student outcome rates start in 2011, and completion rates cover students who started from 2008 to 2022.
+
+    All Table A and Table B universities (40 and 4 today), as listed in the Higher Education Support Act. Some student tables (enrolments, load, completions and residency) also include Carnegie Mellon University Australia (Table C) and non-university providers.
+
     ## Where to start
     | If you want to know… | Use |
     |---|---|
@@ -42,11 +54,25 @@ Project "he_statistics_warehouse" {
     | Reference | Lookup lists | Join for labels and roll-up levels |
     
     ## Before you analyse
-    - ⚠️ **Perturbed tables:** `fct_student_enrolment`, `fct_student_load`, `fct_award_course_completion` and `fct_staff_fte`. To protect privacy, the Department slightly adjusts each count in these tables, so their sums differ a little from published totals and from the summary tables. A few `student_enrolment` (2024) and `staff_count` cells are -1.
-    - **2025 staff:** casual staff are published a year late, so 2025 staff totals exclude them.
-    
-    ## Get access to the data
-    Download every table as a CSV file from Hugging Face: [huggingface.co/datasets/lindseyngo66/public-uni](https://huggingface.co/datasets/lindseyngo66/public-uni)
+    - ⚠️ **Four tables are perturbed:** `fct_student_enrolment`, `fct_student_load`, `fct_award_course_completion` and `fct_staff_fte`. The Department slightly adjusts each count to protect privacy, so totals differ a little from published figures and from the summary tables. A few `student_enrolment` (2024) and `staff_count` cells are -1.
+    - **2025 staff totals exclude casual staff.** Casual staff for 2025 are not yet published. Therefore, total staff headcount and FTE in 2025 do not account for casual staff, unlike previous years.
+
+    ## Get the data
+    | | |
+    |---|---|
+    | Website | [linhngo66.github.io/public-uni](https://linhngo66.github.io/public-uni/) |
+    | Hugging Face dataset | [huggingface.co/datasets/lindseyngo66/public-uni](https://huggingface.co/datasets/lindseyngo66/public-uni) |
+    | GitHub repository | [github.com/linhngo66/public-uni](https://github.com/linhngo66/public-uni) |
+
+    ## Sources
+    All figures come from the Australian Government Department of Education:
+    - [Higher Education Statistics](https://www.education.gov.au/higher-education-statistics)
+    - [Higher Education Research Data Collection (HERDC) research income](https://www.education.gov.au/research-block-grants/resources/research-income-time-series)
+    - [Research block grant allocations](https://www.education.gov.au/research-block-grants/resources/research-block-grant-allocations-time-series)
+    - [Finance publication](https://www.education.gov.au/higher-education-publications/finance-publication)
+    - [TCSI provider codes and names](https://www.tcsisupport.gov.au/sites/default/files/2026-12/appendix-a-higher-education-vet-and-pir-provider-codes-and-names.xlsx)
+
+    This dataset is not produced or endorsed by the Department of Education. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
   '''
 }
 

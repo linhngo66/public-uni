@@ -1,0 +1,9 @@
+---
+title: "Use with AI"
+---
+
+::: {.page-intro}
+Coming soon: one file that tells your AI copilot what each table means, how to load it and which totals to avoid.
+
+Until then, give your copilot the data dictionary file, [`he_warehouse_docs.dbml`](https://github.com/linhngo66/public-uni/blob/main/schema/he_warehouse_docs.dbml). It lists every table and column, with notes on how to add them up.
+:::

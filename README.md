@@ -1,5 +1,5 @@
 ---
-pretty_name: Australian Higher Education Statistics Warehouse
+pretty_name: Australian Higher Education Statistics
 license: cc-by-4.0
 language:
   - en
@@ -97,150 +97,95 @@ configs:
     data_files: data/dim_financial_item.csv
 ---
 
-# Australian Higher Education Statistics Warehouse
+# Australian Higher Education Statistics
 
-Clean, ready-to-use statistics on Australian universities: students, staff, research funding and finances.
+Data on students, staff, research funding and finances at Australian universities, sourced from the Department of Education.
 
-The Australian Government publishes these figures every year in hundreds of Excel files. Each file has its own layout, and labels change over time. This warehouse brings them together into tidy tables that share the same university codes and years. You can compare universities and track trends without cleaning the files yourself.
+The Department publishes these figures every year in hundreds of Excel files. Each file has its own layout, and labels change over time. This dataset brings them together into tidy tables that share the same university codes and years, so you can compare universities and track trends without cleaning the files yourself.
 
 | | |
 |---|---|
-| 🌐 **Website** | `[TODO: website link]` |
+| 🌐 **Website** | [linhngo66.github.io/public-uni](https://linhngo66.github.io/public-uni/) |
 | 🤗 **Hugging Face dataset** | [huggingface.co/datasets/lindseyngo66/public-uni](https://huggingface.co/datasets/lindseyngo66/public-uni) |
 | 📖 **Data dictionary** | [dbdocs.io/linhngo2monashedu/public-uni](https://dbdocs.io/linhngo2monashedu/public-uni) |
 | 💻 **GitHub repository** | [github.com/linhngo66/public-uni](https://github.com/linhngo66/public-uni) |
 
-## Data overview
+## Overview
 
-| Subject | What you get | Years |
+### What's included
+
+40 tables, each one CSV file in the `data/` folder: 19 data tables with the numbers, such as enrolments and income (names start `fct_`), and 21 reference tables that list universities, fields of education and other codes (names start `dim_`).
+
+| Area | What you get | Years |
 |---|---|---|
-| **Students** | Enrolments, load (EFTSL), course completions, HELP loans, First Nations students, attrition, retention, success and completion rates | 2015-2025 (rates from 2008) |
-| **Staff** | Staff numbers and FTE, FTE by organisational unit, student-staff ratios | 2014-2025 |
-| **Research funding** | Research income by source (e.g. ARC, NHMRC, industry), research block grants (RTP, RSP) | 1992-2026 |
-| **Finance** | Income statement, balance sheet, cash flow, and 40 financial health metrics | 2018-2024 |
+| **Students** | Enrolments, student load (EFTSL), course completions, HELP, First Nations students, outcome and completion rates | 2015–2025 |
+| **Staff** | Staff numbers and FTE by job level, function and unit; student-staff ratios | 2014–2025 |
+| **Research funding** | Research income by source; research block grants (RTP, RSP) | 1992–2026 |
+| **Finance** | Income statement, balance sheet, cash flow and financial health ratios | 2018–2024 |
 
-**Who is covered:** all Table A and Table B universities. Some student tables also include Table C and non-university providers, grouped by state. The research tables include a few providers outside Table A.
+Student outcome rates start in 2011, and completion rates cover students who started from 2008 to 2022.
 
-**Format:** 19 fact tables and 21 lookup tables, each published as one CSV file in the `data/` folder.
+The [data dictionary](https://dbdocs.io/linhngo2monashedu/public-uni) describes every table and column, with a diagram of how the tables connect. The [bus matrix](https://linhngo66.github.io/public-uni/bus-matrix.html) shows what one row means in each data table, whether it can be added up, and which tables can be compared.
 
-- **Fact tables (`fct_`)** hold the numbers: counts, dollars, FTE, rates. These are the tables you query.
-- **Lookup tables (`dim_`)** hold lists of labels, such as universities, fields of education or equity groups. Join them to add roll-up levels or flags.
+### Universities covered
 
-The [data dictionary](https://dbdocs.io/linhngo2monashedu/public-uni) describes every table and column, with a diagram of how the tables join.
+All Table A and Table B universities (40 and 4 today), as listed in the Higher Education Support Act.
 
-## Where to start
-
-| If you want to know… | Use |
-|---|---|
-| How many students a university has, and who they are | `fct_student_enrolment` |
-| Teaching volume (EFTSL) by field of education or funding type | `fct_student_load` |
-| How many students finish a course | `fct_award_course_completion` |
-| Attrition, retention, success and equity rates | `fct_student_outcome_rate` |
-| Share of students who finish within 4, 6 or 9 years | `fct_student_completion_rate` |
-| Staff numbers and FTE | `fct_staff_fte` |
-| Student-staff ratio | `fct_student_staff_ratio` |
-| Research income, e.g. from the ARC | `fct_research_income` |
-| Research block grants (RTP, RSP) | `fct_research_block_grant` |
-| Revenue, expenses and operating result | `fct_financial_performance` |
-| Assets, liabilities and equity | `fct_financial_position` |
-| Cash flows | `fct_financial_cash_flow` |
-| Financial health ratios, e.g. operating margin | `fct_financial_metric` |
-| University names, codes, states and networks | `dim_institution` |
-
-## All tables
-
-### Fact tables
-
-| Table | One row per… | Years | Rows |
-|---|---|---|---|
-| **Students** | | | |
-| `fct_student_enrolment` | university, year, citizenship, commencing, course level, field, gender, mode, type of attendance, special course | 2017-2025 | 401,092 |
-| `fct_student_load` | university, year, citizenship, commencing, course level, field, gender, liability status | 2016-2025 | 172,905 |
-| `fct_award_course_completion` | university, year, citizenship, course level, field, gender, mode, type of attendance, special course | 2016-2025 | 178,452 |
-| `fct_student_residency` | university, year, residence status | 2015-2025 | 3,121 |
-| `fct_student_liability_status` | university, year, liability status | 2015-2025 | 5,053 |
-| `fct_student_first_nations` | university, year | 2015-2025 | 545 |
-| `fct_student_help_assistance` | university, year, HELP type | 2015-2025 | 2,178 |
-| `fct_student_help_amount` | university, year, loan type | 2015-2025 | 912 |
-| `fct_student_outcome_rate` | university, year, population, equity group, metric | 2011-2025 | 24,621 |
-| `fct_student_completion_rate` | university, cohort start year, population, equity group, completion window | 2008-2022 cohorts | 8,303 |
-| **Staff** | | | |
-| `fct_staff_fte` | university, year, job level, function, gender, organisational unit, work contract | 2017-2025 | 24,202 |
-| `fct_staff_fte_ou` | university, year, detailed organisational unit | 2014-2024 | 8,478 |
-| `fct_student_staff_ratio` | university, year | 2015-2024 | 430 |
-| **Research funding** | | | |
-| `fct_research_income` | university, year, income source | 1992-2024 | 23,089 |
-| `fct_research_block_grant` | university, year, grant program | 2001-2026 | 4,571 |
-| **Finance** | | | |
-| `fct_financial_performance` | university, year, sector, income statement line | 2018-2024 | 19,446 |
-| `fct_financial_position` | university, year, balance sheet line | 2018-2024 | 12,277 |
-| `fct_financial_cash_flow` | university, year, cash flow line | 2018-2024 | 8,610 |
-| `fct_financial_metric` | university, year | 2018-2024 | 287 |
-
-### Lookup tables
-
-| Group | Tables |
-|---|---|
-| Shared | `dim_institution`, `dim_year`, `dim_gender` |
-| Students | `dim_residence_status`, `dim_course_level`, `dim_field_of_education`, `dim_mode_of_attendance`, `dim_type_of_attendance`, `dim_special_course`, `dim_liability_status`, `dim_help_type`, `dim_loan_type`, `dim_equity_group` |
-| Staff | `dim_staff_duties_classification`, `dim_staff_function`, `dim_org_unit`, `dim_work_contract` |
-| Research | `dim_research_income_category`, `dim_research_income_subcategory`, `dim_rbg_program` |
-| Finance | `dim_financial_item` |
-
-## Quick start
-
-### R
-
-```r
-library(duckdb)
-
-con <- dbConnect(duckdb())
-base <- "hf://datasets/lindseyngo66/public-uni/data"
-metric <- dbGetQuery(con, sprintf(
-  "SELECT institution, year, operating_margin_pct FROM '%s/fct_financial_metric.csv'", base
-))
-```
-
-### Python
-
-```python
-import pandas as pd
-
-base = "hf://datasets/lindseyngo66/public-uni/data"
-enrolment = pd.read_csv(f"{base}/fct_student_enrolment.csv", dtype={"institution_code": str})
-institution = pd.read_csv(f"{base}/dim_institution.csv", dtype={"institution_code": str})
-```
-
-### SQL (DuckDB)
-
-DuckDB can query the files in place, without downloading them first. This example counts overseas commencing students by university network:
-
-```sql
-SELECT i.university_group, e.year, SUM(e.student_enrolment) AS students
-FROM read_csv('hf://datasets/lindseyngo66/public-uni/data/fct_student_enrolment.csv',
-               types = {'institution_code': 'VARCHAR'}) e
-JOIN read_csv('hf://datasets/lindseyngo66/public-uni/data/dim_institution.csv',
-              types = {'institution_code': 'VARCHAR'}) i USING (institution_code)
-WHERE e.citizenship = 'Overseas' AND e.commencing = 'Commencing'
-GROUP BY ALL
-ORDER BY year, university_group;
-```
+Some student tables (enrolments, load, completions and residency) also include Carnegie Mellon University Australia (Table C) and non-university providers.
 
 ## Before you analyse
 
-- **Small differences in totals.** The Department slightly adjusts detailed student counts to protect privacy. Their sums can differ a little from the summary tables.
+- **Four tables are perturbed.** The Department slightly adjusts each count to protect privacy, so totals differ a little from published figures. The [bus matrix](https://linhngo66.github.io/public-uni/bus-matrix.html) tags these tables.
+- **2025 staff totals exclude casual staff.** The Department has not yet published casual staff numbers for 2025, so 2025 headcount and FTE leave them out. Earlier years include them.
+
+## Quick start in R
+
+For Python, SQL and more examples, see [Get started](https://linhngo66.github.io/public-uni/get-started.html).
+
+**1. Install once.** These are ready-built packages, so you do not need to compile anything. On Linux, see Get started.
+
+```r
+install.packages(c("duckdb", "dplyr", "dbplyr"), type = "binary")
+```
+
+**2. Connect.** This gives you `he()`, which opens any table by name.
+
+```r
+library(dplyr)
+con <- DBI::dbConnect(duckdb::duckdb())
+DBI::dbExecute(con, "INSTALL httpfs")
+DBI::dbExecute(con, "LOAD httpfs")
+
+he <- function(table) {
+  path <- sprintf("hf://datasets/lindseyngo66/public-uni/data/%s.csv", table)
+  types <- if (grepl("^fct_|^dim_institution$", table))
+    ", types = {'institution_code': 'VARCHAR'}" else ""
+  tbl(con, sql(sprintf("SELECT * FROM read_csv('%s'%s)", path, types)))
+}
+```
+
+**3. Query your data.** Filter and total in DuckDB first, so only the result comes back to your machine.
+
+```r
+# Overseas students by university and year
+he("fct_student_enrolment") |>
+  filter(citizenship == "Overseas") |>
+  summarise(students = sum(student_enrolment, na.rm = TRUE),
+            .by = c(institution, year)) |>
+  collect()
+```
 
 ## Sources
 
 All figures come from the Australian Government Department of Education:
 
-- **Higher Education Statistics:** <https://www.education.gov.au/higher-education-statistics>
-- **Higher Education Research Data Collection (HERDC):** <https://www.education.gov.au/research-block-grants/resources/research-income-time-series>
-- **Research Block Grants:** <https://www.education.gov.au/research-block-grants/resources/research-block-grant-allocations-time-series>
-- **Finance publication:** <https://www.education.gov.au/higher-education-publications/finance-publication>
-- **TCSI:** <https://www.tcsisupport.gov.au/sites/default/files/2026-12/appendix-a-higher-education-vet-and-pir-provider-codes-and-names.xlsx>
+- [Higher Education Statistics](https://www.education.gov.au/higher-education-statistics)
+- [Higher Education Research Data Collection (HERDC) research income](https://www.education.gov.au/research-block-grants/resources/research-income-time-series)
+- [Research block grant allocations](https://www.education.gov.au/research-block-grants/resources/research-block-grant-allocations-time-series)
+- [Finance publication](https://www.education.gov.au/higher-education-publications/finance-publication)
+- [TCSI provider codes and names](https://www.tcsisupport.gov.au/sites/default/files/2026-12/appendix-a-higher-education-vet-and-pir-provider-codes-and-names.xlsx)
 
-This dataset is not produced or endorsed by the Department of Education.
+This project is not produced or endorsed by the Department of Education.
 
 ## Licence
 

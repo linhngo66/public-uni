@@ -1,0 +1,20 @@
+table,area,safe_to_add,short_grain
+fct_student_enrolment,Student,Yes,"One university, year and full student and course profile"
+fct_student_load,Student,Yes,"One university, year, student profile, field of units taught and broad liability status"
+fct_award_course_completion,Student,Yes,"One university, completion year and full student and course profile"
+fct_student_residency,Student,Yes,
+fct_student_liability_status,Student,Load only,
+fct_student_first_nations,Student,Yes,
+fct_student_help_assistance,Student,Not across types,
+fct_student_help_amount,Student,Yes,
+fct_student_outcome_rate,Student,Never,
+fct_student_completion_rate,Student,Never,
+fct_staff_fte,Staff,Within a year,"One university, year, job level, function, gender, broad unit and contract"
+fct_staff_fte_ou,Staff,Within a year,
+fct_student_staff_ratio,Staff,Never,
+fct_research_income,Research,Yes,
+fct_research_block_grant,Research,Yes,
+fct_financial_performance,Finance,Yes,"One university, year, sector and income statement line"
+fct_financial_position,Finance,Within a year,"One university, year and balance sheet line"
+fct_financial_cash_flow,Finance,Yes,"One university, year and cash flow line"
+fct_financial_metric,Finance,Never,

@@ -1,0 +1,225 @@
+---
+pagetitle: "Higher Education Statistics"
+---
+
+```{r}
+#| include: false
+counts <- read.csv("_generated/table_counts.csv")
+
+years <- data.frame(
+  area = c("Research funding", "Students", "Staff", "Finance"),
+  class = c("research", "student", "staff", "finance"),
+  from = c(1992, 2015, 2014, 2018),
+  to = c(2026, 2025, 2025, 2024)
+)
+first_year <- 1992
+span <- max(years$to) - first_year + 1
+```
+
+::::: {.column-screen .band .band-hero}
+:::: {.band-inner}
+```{=html}
+<p class="hero-title" role="heading" aria-level="1">Australian university statistics</p>
+```
+
+Data on students, staff, research funding and finances at Australian universities, sourced from the Department of Education.
+
+[Quick start](#quick-start){.hero-button .hero-button-primary} [Bus matrix](bus-matrix.qmd){.hero-button}
+::::
+:::::
+
+::::: {.column-screen .band}
+:::: {.band-inner}
+## Overview
+
+::: {.overview-grid}
+<div>
+
+### What's included
+
+`r counts$fact + counts$lookup` tables: `r counts$fact` data tables with the numbers, such as enrolments and income, and `r counts$lookup` reference tables that list universities, fields of education and other codes.
+
+```{=html}
+<ul class="area-list">
+  <li class="area-student"><span class="area-mark"></span><span><strong>Students</strong><span>Enrolments, student load (EFTSL), course completions, HELP, First Nations students, outcome and completion rates</span></span></li>
+  <li class="area-staff"><span class="area-mark"></span><span><strong>Staff</strong><span>Staff numbers and FTE by job level, function and unit; student-staff ratios</span></span></li>
+  <li class="area-research"><span class="area-mark"></span><span><strong>Research funding</strong><span>Research income by source; research block grants (RTP, RSP)</span></span></li>
+  <li class="area-finance"><span class="area-mark"></span><span><strong>Finance</strong><span>Income statement, balance sheet, cash flow and financial health ratios</span></span></li>
+</ul>
+```
+
+</div>
+<div>
+
+### Universities covered
+
+All Table A and Table B universities (40 and 4 today), as listed in the Higher Education Support Act.
+
+Some student tables (enrolments, load, completions and residency) also include Carnegie Mellon University Australia (Table C) and non-university providers.
+
+### Sources
+
+All figures come from the Australian Government Department of Education:
+
+- [Higher Education Statistics](https://www.education.gov.au/higher-education-statistics)
+- [Higher Education Research Data Collection (HERDC) research income](https://www.education.gov.au/research-block-grants/resources/research-income-time-series)
+- [Research block grant allocations](https://www.education.gov.au/research-block-grants/resources/research-block-grant-allocations-time-series)
+- [Finance publication](https://www.education.gov.au/higher-education-publications/finance-publication)
+- [TCSI provider codes and names](https://www.tcsisupport.gov.au/sites/default/files/2026-12/appendix-a-higher-education-vet-and-pir-provider-codes-and-names.xlsx)
+
+This site is not produced or endorsed by the Department of Education.
+
+</div>
+:::
+
+### Years covered
+
+```{r}
+#| echo: false
+#| output: asis
+bars <- vapply(seq_len(nrow(years)), function(i) {
+  y <- years[i, ]
+  range <- paste0(y$from, "–", y$to)
+  left <- round(100 * (y$from - first_year) / span, 2)
+  width <- round(100 * (y$to - y$from + 1) / span, 2)
+  paste0(
+    '<div class="years-row area-', y$class, '">',
+    '<span class="years-name">', y$area, '<span class="years-range-small"> ', range, "</span></span>",
+    '<div class="years-track"><div class="years-bar" style="left:', left, "%;width:", width, '%">',
+    '<span class="years-range" aria-hidden="true">', range, "</span></div></div></div>"
+  )
+}, "")
+cat("```{=html}\n<div class=\"years\">", bars, "</div>\n```\n", sep = "")
+```
+
+::: {.years-notes}
+Student outcome rates start in 2011, and completion rates cover students who started from 2008 to 2022.
+:::
+
+::::
+:::::
+
+::::: {.column-screen .band .band-caution}
+:::: {.band-inner}
+## Before you analyse
+
+::: {.caveats}
+<div>
+
+### Four tables are perturbed
+
+The Department slightly adjusts each count to protect privacy, so totals differ a little from published figures. The [bus matrix](bus-matrix.qmd) tags these tables.
+
+</div>
+<div>
+
+### 2025 staff totals exclude casual staff
+
+The Department has not yet published casual staff numbers for 2025, so 2025 headcount and FTE leave them out. Earlier years include them.
+
+</div>
+:::
+::::
+:::::
+
+::::: {.column-screen .band}
+:::: {.band-inner}
+::: {.section-head}
+## Quick start in R {#quick-start}
+
+[Python, SQL and more examples →](get-started.qmd)
+:::
+
+::: {.step}
+<div>
+
+### 1. Install once
+
+Go for non-compiled version for faster installation. On Linux, see [Get started](get-started.qmd).
+
+</div>
+<div>
+
+```{.r filename="R"}
+install.packages(c("duckdb", "dplyr", "dbplyr"), type = "binary")
+```
+
+</div>
+:::
+
+::: {.step}
+<div>
+
+### 2. Connect
+
+This gives you `he()`, which opens any table by name.
+
+</div>
+<div>
+
+```{.r filename="R"}
+library(dplyr)
+con <- DBI::dbConnect(duckdb::duckdb())
+DBI::dbExecute(con, "INSTALL httpfs")
+DBI::dbExecute(con, "LOAD httpfs")
+
+he <- function(table) {
+  path <- sprintf("hf://datasets/lindseyngo66/public-uni/data/%s.csv", table)
+  types <- if (grepl("^fct_|^dim_institution$", table))
+    ", types = {'institution_code': 'VARCHAR'}" else ""
+  tbl(con, sql(sprintf("SELECT * FROM read_csv('%s'%s)", path, types)))
+}
+```
+
+</div>
+:::
+
+::: {.step}
+<div>
+
+### 3. Query your data
+
+Filter and total in DuckDB first, so only the result comes back to your machine.
+
+</div>
+<div>
+
+```{.r filename="R"}
+# Overseas students by university and year
+he("fct_student_enrolment") |>
+  filter(citizenship == "Overseas") |>
+  summarise(students = sum(student_enrolment, na.rm = TRUE),
+            .by = c(institution, year)) |>
+  collect()
+```
+
+</div>
+:::
+::::
+:::::
+
+::::: {.column-screen .band .band-soft .band-last}
+:::: {.band-inner}
+## Resources
+
+```{=html}
+<div class="cards">
+  <a class="resource-card" href="bus-matrix.html">
+    <span class="card-title">Bus matrix</span>
+    <span>Every data table: what one row means, whether it can be added up, and which tables can be compared.</span>
+    <span class="card-open">Open bus matrix →</span>
+  </a>
+  <a class="resource-card" href="https://dbdocs.io/linhngo2monashedu/public-uni">
+    <span class="card-title">Data dictionary</span>
+    <span>Every column, its meaning and allowed values, with a diagram of how the tables connect.</span>
+    <span class="card-open">Open data dictionary →</span>
+  </a>
+  <a class="resource-card" href="use-with-ai.html">
+    <span class="card-title">Use with AI</span>
+    <span>Coming soon: one file for your AI copilot, so it knows what each table means and which totals to avoid.</span>
+    <span class="card-open">Open the AI guide →</span>
+  </a>
+</div>
+```
+::::
+:::::

@@ -17,6 +17,11 @@ Running list. Update after each task. Last review: 2026-12-21 (financial-data = 
 -   [ ] GitHub Action: set up R, run `R/run_all.R` and tests, then `hf upload` the Parquet files (secret `HF_TOKEN`). Publish only when tests pass.
 -   Note: Parquet (zstd) is ~10x smaller: enrolment 90.3 -> 8.5 MB, completions 38.2 -> 3.8 MB, load 31.8 -> 4.0 MB. DuckDB (installed) can write it.
 
+## Website
+
+-   [ ] Upgrade Quarto to 1.9.36 or newer. Installed: 1.7.24 (Positron bundles 1.7.32); latest 1.11.9. `winget upgrade --id Posit.Quarto` needs admin approval.
+-   [ ] Add `llms.txt` to the site (`llms-txt: true`, needs the Quarto upgrade). Spec in `site/prd.md`, under Later, not v1.
+
 ## Done
 
 -   Refactor to one model per file, bronze/silver/gold, shared utils, checks in tests.

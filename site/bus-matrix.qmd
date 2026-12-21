@@ -1,0 +1,75 @@
+---
+title: "Bus matrix"
+---
+
+::: {.page-intro}
+Read across to see what one row means and how you can break it down. Read down a column to see which tables can be compared on it.
+
+For details on each table, see the [data dictionary](https://dbdocs.io/linhngo2monashedu/public-uni), or select a table name to open its entry there.
+:::
+
+```{r}
+#| echo: false
+#| output: asis
+library(htmltools)
+
+m <- read.csv("_generated/bus_matrix.csv", check.names = FALSE, na.strings = "", stringsAsFactors = FALSE)
+dims <- setdiff(names(m), c("table", "area", "safe_to_add", "grain", "short_grain", "perturbed"))
+
+dbdocs <- function(table) {
+  sprintf("https://dbdocs.io/linhngo2monashedu/public-uni?table=%s&amp;schema=public&amp;view=table_structure", table)
+}
+
+dot <- function(value) {
+  if (is.na(value)) return("")
+  switch(value,
+    same = '<span class="dot dot-same" role="img" aria-label="Yes"></span>',
+    different = '<span class="dot dot-different" role="img" aria-label="Yes, but defined differently"></span>',
+    ""
+  )
+}
+
+legend <- paste0(
+  '<ul class="legend">',
+  paste0('<li class="area-', c("student", "staff", "research", "finance"), '"><span class="area-mark"></span>',
+         c("Student", "Staff", "Research", "Finance"), "</li>", collapse = ""),
+  '<li><span class="dot dot-same"></span>Same definition across tables</li>',
+  '<li><span class="dot dot-different"></span>Different level or meaning: check before comparing</li>',
+  '<li><span class="pill-perturbed">Perturbed</span>Values slightly adjusted for privacy</li>',
+  "</ul>"
+)
+
+header <- paste0(
+  '<tr><th scope="col">Table, and what one row is</th><th scope="col">Safe to add up?</th>',
+  paste0('<th scope="col" class="dim">', sub("Citizenship", "Citizen&shy;ship", htmlEscape(dims)), "</th>", collapse = ""),
+  "</tr>"
+)
+
+rows <- vapply(seq_len(nrow(m)), function(i) {
+  r <- m[i, ]
+  cells <- vapply(dims, function(d) paste0('<td class="dim">', dot(r[[d]]), "</td>"), "")
+  safe_class <- if (r$safe_to_add %in% c("Yes", "Within a year")) "safe" else "safe safe-warning"
+  pill <- if (r$perturbed) '<span class="row-pill"><span class="pill-perturbed">Perturbed</span></span>' else ""
+  paste0(
+    '<tr class="area-', tolower(r$area), '"><th scope="row">',
+    '<a class="table-name" href="', dbdocs(r$table), '"><span class="area-mark"></span><span>', r$table, "</span></a>",
+    '<span class="grain">', htmlEscape(r$short_grain), "</span>", pill,
+    '</th><td class="', safe_class, '">', htmlEscape(r$safe_to_add), "</td>",
+    paste(cells, collapse = ""), "</tr>"
+  )
+}, "")
+
+table <- paste0(
+  '<div class="matrix-scroll"><table class="bus-matrix" data-quarto-disable-processing="true">',
+  '<caption class="visually-hidden">Data tables and the breakdowns they share</caption>',
+  '<colgroup><col class="col-table"><col class="col-safe">',
+  strrep('<col class="col-dim">', length(dims)), "</colgroup>",
+  "<thead>", header, "</thead><tbody>", paste(rows, collapse = ""), "</tbody></table></div>"
+)
+
+cat("```{=html}\n", legend, "\n", table, "\n```\n", sep = "")
+```
+
+::: {.matrix-notes}
+"Within a year" means you can add across universities and groups, but not across years: a staff member or balance sheet line present in two years would be counted twice.
+:::

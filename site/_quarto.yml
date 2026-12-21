@@ -1,0 +1,56 @@
+project:
+  type: website
+  pre-render: R/build_site_data.R
+  render:
+    - index.qmd
+    - bus-matrix.qmd
+    - get-started.qmd
+    - use-with-ai.qmd
+
+lang: en-AU
+
+website:
+  title: "Higher Education Statistics"
+  site-url: https://linhngo66.github.io/public-uni/
+  repo-url: https://github.com/linhngo66/public-uni
+  navbar:
+    left:
+      - href: get-started.qmd
+        text: Get started
+      - href: use-with-ai.qmd
+        text: Use with AI
+      - href: bus-matrix.qmd
+        text: Bus matrix
+      - href: https://dbdocs.io/linhngo2monashedu/public-uni
+        text: Data dictionary
+    right:
+      - href: https://github.com/linhngo66/public-uni
+        icon: github
+        text: GitHub
+      - href: https://huggingface.co/datasets/lindseyngo66/public-uni
+        text: "🤗 Hugging Face"
+  page-footer:
+    background: "#0d4f4a"
+    foreground: "#ffffff"
+    left: |
+      **Source and licence**
+
+      © Commonwealth of Australia, Department of Education. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tables have been cleaned and restructured from the published files.
+    right: |
+      **Something looks wrong?**
+
+      Report an error: [GitHub issues](https://github.com/linhngo66/public-uni/issues)
+
+format:
+  html:
+    theme:
+      light: [default, styles.scss]
+      dark: [default, styles.scss, styles-dark.scss]
+    respect-user-color-scheme: true
+    toc: false
+    grid:
+      sidebar-width: 0px
+      margin-width: 0px
+      body-width: 1152px
+    code-copy: true
+    highlight-style: a11y-dark
