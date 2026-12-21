@@ -112,30 +112,7 @@ Student outcome rates start in 2011, and completion rates cover students who sta
 ::::
 :::::
 
-::::: {.column-screen .band .band-caution}
-:::: {.band-inner}
-## Before you analyse
-
-::: {.caveats}
-<div>
-
-### Four tables are perturbed
-
-The Department slightly adjusts each count to protect privacy, so totals differ a little from published figures. The [bus matrix](bus-matrix.qmd) tags these tables.
-
-</div>
-<div>
-
-### 2025 staff totals exclude casual staff
-
-The Department has not yet published casual staff numbers for 2025, so 2025 headcount and FTE leave them out. Earlier years include them.
-
-</div>
-:::
-::::
-:::::
-
-::::: {.column-screen .band}
+::::: {.column-screen .band .band-soft}
 :::: {.band-inner}
 ::: {.section-head}
 ## Quick start in R {#quick-start}
@@ -211,7 +188,7 @@ he("fct_student_enrolment") |>
 ::::
 :::::
 
-::::: {.column-screen .band .band-soft .band-last}
+::::: {.column-screen .band .band-last}
 :::: {.band-inner}
 ## Resources
 

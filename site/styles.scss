@@ -394,6 +394,29 @@ h2 {
   background: $soft;
 }
 
+.caution-box {
+  max-width: 46em;
+  margin: 8px 0 32px;
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: $caution-bg;
+
+  h3 {
+    margin: 0 0 8px;
+    color: $caution-fg;
+    font-size: 18px;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  li + li {
+    margin-top: 6px;
+  }
+}
+
 .band h2 {
   margin-top: 0;
   margin-bottom: 28px;

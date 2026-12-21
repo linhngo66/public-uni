@@ -120,13 +120,13 @@ Sections, in this order:
       - Finance: income statement, balance sheet, cash flow and financial health ratios.
    2. Universities covered: all Table A and Table B universities (40 and 4 today). Say that `dim_institution` holds each one’s code, name, state and network, and that `provider_table` filters to Table A. Some student tables (enrolments, load, completions, residency) also include Carnegie Mellon University Australia (Table C) and non-university providers grouped by state (`NUHEP_<state>`). Research, staff and finance tables cover Table A and B only.
    3. Years covered: one horizontal bar per area on a shared axis from 1992 to the latest year, labelled with its range. Written by hand in `index.qmd`. Today: Research funding 1992–2026 (2026 is the planned block grant allocation; research income runs to 2024), Students 2015–2025 (outcome rates from 2011, completion-rate cohorts from 2008), Staff 2014–2025, Finance 2018–2024.
-3. Before you analyse, on the pale orange band. Two caveats only, both confirmed in the DBML: four tables are perturbed (`fct_student_enrolment`, `fct_student_load`, `fct_award_course_completion`, `fct_staff_fte`; link to the bus matrix, where they are tagged), and 2025 staff totals exclude casual staff.
-4. Quick start in R. Three steps, each a row with a short heading and one line on the left and a code block on the right: install, connect, query your data. A link on the right of the heading reads “Python, SQL and more examples” and goes to Get started.
-5. Resources. Three cards linking to Bus matrix, Data dictionary and Use with AI, each with one sentence and an “Open” link. The Use with AI card says the AI guide is coming.
+3. Quick start in R, on the soft grey band. Three steps, each a row with a short heading and one line on the left and a code block on the right: install, connect, query your data. A link on the right of the heading reads “Python, SQL and more examples” and goes to Get started.
+4. Resources, on white. Three cards linking to Bus matrix, Data dictionary and Use with AI, each with one sentence and an “Open” link. The Use with AI card says the AI guide is coming.
 
 ### Bus matrix (`bus-matrix.qmd`)
 
 - Title, then two sentences: read across for what one row means and how it breaks down; read down for which tables share a breakdown. A third sentence points to the data dictionary for column details.
+- Before you analyse: a small pale orange box under the intro, above the legend. Two caveats only, both confirmed in the DBML: four tables are perturbed (`fct_student_enrolment`, `fct_student_load`, `fct_award_course_completion`, `fct_staff_fte`; they carry the Perturbed pill in the table), and 2025 staff totals exclude casual staff.
 - Legend: the four area colours; filled dot = same definition across tables; hollow dot = different level or meaning, check before comparing; the “Perturbed” pill = values slightly adjusted for privacy.
 - The table, one row per fact table (19 today), grouped Students, Staff, Research, Finance. Columns: “Table, and what one row is” (name in monospace linked to dbdocs, grain in grey below, Perturbed pill if flagged), “Safe to add up?” (Yes, Within a year, or a red warning such as Never), then one column per shared dimension: University, Year, Gender, Citizenship, Course level, Field of education, Attendance, Liability status, Equity group.
 - Finance tables share only University and Year. `fct_financial_performance` also has `sector` (Higher education or VET), which no other table has, so it gets no column.
@@ -235,7 +235,7 @@ Match the prototype’s look with a Bootstrap theme override in `styles.scss`. U
 | staff | #b4520f | Staff area |
 | research | #6b3fa0 | Research area |
 | finance | #1f5fad | Finance area (blue, so it stands apart from student teal) |
-| caution band | #fbf0e6 | “Before you analyse” band, Perturbed pill background |
+| caution band | #fbf0e6 | “Before you analyse” box, Perturbed pill background |
 | caution text | #8a3b0b | Perturbed pill text |
 | warning | #a3230f | “Never” and other warnings in Safe to add up |
 | code bg | #10211f | Code blocks |

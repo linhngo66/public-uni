@@ -8,6 +8,13 @@ Read across to see what one row means and how you can break it down. Read down a
 For details on each table, see the [data dictionary](https://dbdocs.io/linhngo2monashedu/public-uni), or select a table name to open its entry there.
 :::
 
+::: {.caution-box}
+### Before you analyse
+
+- **Four tables are perturbed.** The Department slightly adjusts each count to protect privacy, so totals differ a little from published figures. These tables are tagged Perturbed below.
+- **2025 staff totals exclude casual staff.** The Department has not yet published casual staff numbers for 2025, so 2025 headcount and FTE leave them out. Earlier years include them.
+:::
+
 ```{r}
 #| echo: false
 #| output: asis
